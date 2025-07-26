@@ -1,0 +1,72 @@
+# 📜 Scrolls of Schtevie
+
+Welcome to the official wiki for the Scrolls of Schtevie — the central archive for all modlists curated by Herr Schtevie.
+
+Each modlist has its own tailored installation guide, overview, and support resources. Choose your journey below:
+
+---
+
+## 📘 Journals of Jyggalag (JOJ)
+> *"Let Order guide your path."*
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/HerrSchtevie/Journals-of-Jyggalag/refs/heads/main/JOJ_dark_fantasy_splash.png" alt="JOJ Splash" width="800">
+</p>
+
+- [🧠 JOJ Overview](Journals-of-Jyggalag-Overview)  
+  High-level intro to the list, its themes, audience, and structure.
+
+- [📘 JOJ ReadMe](Journals-of-Jyggalag-ReadMe)  
+  Full install guide, requirements, and setup instructions via Wabbajack.
+
+- [📝 JOJ Changelog](JOJ-Changelog)  
+  Detailed record of all version updates, hotfixes, and patches.
+
+- [🎮 JOJ Controller Guide](JOJ-Controller-Guide)  
+  Step-by-step guide to enabling and customizing controller support.
+
+- [🧑‍🎨 JOJ EasyNPC Guide](JOJ-EasyNPC-Guide)  
+  Instructions for editing NPC appearances using EasyNPC and mugshots.
+
+- [🧪 JOJ Gameplay Guide](JOJ-Gameplay-Guide)  
+  Explains key gameplay systems, progression, mechanics, and builds.
+
+- [🧑‍🤝‍🧑 JOJ Follower Guide](JOJ-Follower-Guide)  
+  List of custom followers, where to find them, and compatibility notes.
+
+- [⚖️ JOJ Rule 11 Guide](JOJ-Rule-11-Guide)  
+  Modding the list? This outlines what's allowed, what breaks support, and how to do it cleanly.
+
+- [🛠️ JOJ Tool Running Guide](JOJ-Tool-Guide)  
+  Covers when and how to safely run DynDOLOD, TexGen, Synthesis, BodySlide, etc.
+
+
+---
+
+## ⚔️ Tomes of Talos (TOT)
+> *"Strength in voice, strength in faith."*
+
+<p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Tomes-of-Talos/refs/heads/main/TOT%20book.png" width="850"/> </p>
+
+- [📖 TOT Overview](Tomes-of-Talos-Overview)  
+  Introduction to the list, its themes, audience, and major features.
+
+- [📘 TOT ReadMe](Tomes-of-Talos-ReadMe)  
+  Full install guide, system requirements, and Wabbajack instructions.
+
+- [📝 TOT Changelog](Tomes-of-Talos-Changelog)  
+  Version history and update log for Tomes of Talos.
+
+
+---
+
+## 🏛️ Community
+> *Get help, give feedback, or simply bask in divine Discord degeneracy.*
+
+- [Join the Discord](https://discord.gg/scrollsofschtevie)
+- [Support on Ko-fi](https://ko-fi.com/herrschtevie)
+- [Nexus Author Page](https://next.nexusmods.com/profile/HerrSchtevie)
+
+---
+
+> *“In the beginning, there was Order… and now, there are Scrolls.”*
