@@ -13,8 +13,10 @@ Each modlist has its own tailored installation guide, overview, and support reso
   <a href="https://discord.gg/scrollsofschtevie"><strong>🧠 Join the Discord for support, updates, and madness</strong></a>
 </p>
 
+
 ---
 
+<div align="center">
 
 ## 📘 Journals of Jyggalag (JOJ)
 > *"Let Order guide your path."*
@@ -50,6 +52,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
 - [🛠️ JOJ Tool Running Guide](JOJ-Tool-Running-Guide)  
   Covers when and how to safely run DynDOLOD, TexGen, Synthesis, BodySlide, etc.
 
+</div>
 
 ---
 
