@@ -9,7 +9,12 @@ Welcome to the official wiki for the Scrolls of Schtevie — the central archive
 
 Each modlist has its own tailored installation guide, overview, and support resources. Choose your journey below:
 
+<p align="center">
+  <a href="https://discord.gg/scrollsofschtevie"><strong>🧠 Join the Discord for support, updates, and madness</strong></a>
+</p>
+
 ---
+
 
 ## 📘 Journals of Jyggalag (JOJ)
 > *"Let Order guide your path."*
