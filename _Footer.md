@@ -1,0 +1,21 @@
+---
+
+## 📜 About This Wiki
+
+The **Scrolls of Schtevie** serve as the official knowledge archive for all Skyrim modlists curated by Herr Schtevie, including:
+
+- 🧠 **Journals of Jyggalag (JOJ)** – A deep, immersive, and NSFW journey through the lands of Order.
+- ⚔️ **Tomes of Talos (TOT)** – A clean, combat-focused experience honoring Skyrim’s core spirit.
+
+More modlists may be added in the future — and with them, more scrolls will be written.
+
+If you enjoy these projects or want to get involved, visit the links below:
+
+- 💬 [Join the Discord](https://discord.gg/scrollsofschtevie)  
+- ☕ [Support on Ko-fi](https://ko-fi.com/herrschtevie)  
+- 🔗 [Visit the Nexus Author Page](https://next.nexusmods.com/profile/HerrSchtevie)
+
+---
+
+> *“Knowledge is power, but Order is purpose.”*  
+> *– Scrolls of Schtevie, Vol. I*
