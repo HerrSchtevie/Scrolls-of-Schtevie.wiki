@@ -16,8 +16,6 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 ---
 
-<div align="center">
-
 ## 📘 Journals of Jyggalag (JOJ)
 > *"Let Order guide your path."*
 
@@ -51,8 +49,6 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 - [🛠️ JOJ Tool Running Guide](JOJ-Tool-Running-Guide)  
   Covers when and how to safely run DynDOLOD, TexGen, Synthesis, BodySlide, etc.
-
-</div>
 
 ---
 
