@@ -1,0 +1,154 @@
+# 📖 Journals of Jyggalag (JOJ) – Modlist Overview
+
+[Installation Guide](JOJ-Install-Guide) • [Load Order Library](https://loadorderlibrary.com/lists/journals-of-jyggalag-2) • [Guides](JOJ-Customization) • [Discord](https://discord.gg/scrollsofschtevie)
+
+---
+
+**Journals of Jyggalag (JOJ)** is a fully automated Wabbajack modlist for Skyrim Special Edition that transforms the game into a stunning, lore-rich, and erotic adventure across Tamriel.  
+Featuring full integration of adult content, complete visual overhauls, quest expansions, and refined combat, JOJ creates an immersive, replayable experience for players who want both **intensity** and **intimacy**.
+
+Built on the bones of NGVO, this is Skyrim reimagined — darker, deeper, and far more dangerous.
+
+---
+
+## 🛡️ Choose Your Profile
+
+JOJ includes two profiles tailored to your system’s capabilities and gameplay preferences:
+
+- **Lord’s Vision** – Cabbage ENB, full graphics, and all features enabled  
+- **Performance** – Community Shaders, reduced visuals for smoother play on mid-tier PCs
+
+---
+
+## 🔮 Quests, Lore & Exploration
+
+From ancient Dwemer ruins to Daedric realms and underground cults, JOJ includes dozens of fully integrated, lore-rich quests:
+
+- Legacy of the Dragonborn  
+- The Forgotten City  
+- VIGILANT  
+- Project AHO  
+- Wyrmstooth  
+- Glenmoril  
+- Unslaad  
+- Carved Brink  
+- The Tools of Kagrenac  
+- The Gray Cowl of Nocturnal  
+- Sirenroot  
+- Olenveld  
+- DAc0da  
+- Moon and Star  
+- Legends of Aetherium  
+- Heart of the Reach  
+- Ascend  
+- Sleepwalking into a Nightmare  
+- ... and many more
+
+All quests are patched and rebalanced to feel like natural parts of the game world.
+
+---
+
+## ⚔️ Combat, Animations & Gameplay
+
+- **Elden Rim movesets** via BFCO  
+- **Optional Wolong movesets** through a custom ring system  
+- True directional movement + stamina-based dodge roll  
+- Full magic overhaul with modern Pandora animations  
+- Tuned for challenge and flexibility across all playstyles: mage, rogue, battlemage, archer, berserker
+
+---
+
+## 🌄 Visuals, Atmosphere & World Overhaul
+
+- Massive city and terrain overhauls: **JK’s Skyrim**, **Cities of the North**, **The Great Cities**  
+- Immersive lighting & weather via **Lux**, **Embers XD**, **Obsidian Weathers**  
+- High-resolution textures, performance-optimized ENBs, dense foliage, lush environments
+
+---
+
+## 🧙‍♂️ Armors, Magic & Loot
+
+- Huge collection of armors: a curated mix of **lore-friendly** and **NSFW** designs  
+- All outfits are HIMBO/3BA compatible and SPID-distributed  
+- Expanded weapon types: spears, halberds, katanas, javelins, shortswords  
+- Magic overhaul including: **Triumvirate**, **Odin**, **Mysticism**, **Apocalypse**, **Conduit**, **Lost Grimoire**
+
+---
+
+## 🔞 Adult Content Integration
+
+JOJ fully integrates adult content in a way that enhances immersion — not disrupt it.
+
+- Built on **OStim Standalone**, **OBody**, **3BA**, **HIMBO**  
+- Includes support for **Amorous Adventures for OStim**  
+- No defeat mods, no spammy triggers, no bloat  
+- NSFW systems are opt-in and fully controllable by the player  
+- Designed to feel immersive, not intrusive
+
+---
+
+## 🧑‍🤝‍🧑 NPC & Follower Overhauls
+
+- Every named NPC visually enhanced using a custom **EasyNPC merge**  
+- Fully compatible with **AI Overhaul**, **Follower Dialogue Expansion**, **3DNPC**, and more  
+- Dynamic outfits + follower OStim support  
+- Consistent appearance across regions for immersion
+
+### 🧭 Included Voiced Followers:
+Remiel, Auri, Xelzaz, Lucien, Inigo, Hoth, Jesper, Taliesin, Gore, Caesia, Lyssia, M'rissi, Katana, Redcap, Thogra, Merlin, Khajiit Will Follow — and more.
+
+> Want to know where to find them? See the [JOJ Follower Guide](JOJ-Follower-Guide)
+
+---
+
+## 💻 Performance & Requirements
+
+These are **hard requirements**. The modlist will not function correctly without them.
+
+### Required Software & Tools:
+- Skyrim Anniversary Edition (AE) with all Creation Club content  
+- Skyrim Special Edition Creation Kit (must be installed via Steam on the same drive as Skyrim)  
+- SSD (HDD installs will crash/freeze)  
+- Pagefile set to **at least 40GB**  
+- Visual C++ Redistributable  
+- .NET Framework  
+- .NET SDK (both **.NET 8** and **.NET 9**)
+
+> ❗ Your **Windows language must be set to English**  
+> 💾 Disk space required: **~288GB download / 562GB installed / ~850GB total**
+
+---
+
+### 🛡️ Lord’s Vision – Full Graphics / ENB
+
+| Component | Minimum                      | Recommended                    |
+|----------|------------------------------|--------------------------------|
+| CPU      | i5 10th Gen / Ryzen 5 3000   | i7 12th Gen / Ryzen 7 5000     |
+| GPU      | RTX 3060 Ti / RX 6600 XT     | RTX 4070 Ti / RX 7800 XT       |
+| RAM      | 16GB                         | 32GB                           |
+
+---
+
+### 🛡️ Performance Profile – Optimized / Shader-Based
+
+| Component | Minimum                      | Recommended                    |
+|----------|------------------------------|--------------------------------|
+| CPU      | i5-6500 / Ryzen 5 1st Gen     | i5 10th Gen / Ryzen 5 3000     |
+| GPU      | RTX 2060 / RX 5600 XT         | RTX 3060 Ti / RX 6600 XT       |
+| RAM      | 16GB                         | 16–32GB                        |
+
+---
+
+## 🛠️ Installation via Wabbajack
+
+JOJ installs via [Wabbajack](https://www.wabbajack.org), the fully automated modlist installer.  
+No modding experience required — just follow the [JOJ Installation Guide](JOJ-Install-Guide).
+
+---
+
+## 🤝 Join the Community
+
+Need help, want to show off your character, or looking to get involved in future patches?  
+Join the Scrolls of Schtevie Discord and be part of the chaos.
+
+💬 [Join the Discord Server](https://discord.gg/scrollsofschtevie)
