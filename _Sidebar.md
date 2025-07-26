@@ -10,7 +10,7 @@
 - [JOJ Gameplay Guide](JOJ-Gameplay-Guide)
 - [JOJ Follower Guide](JOJ-Follower-Guide)
 - [JOJ Rule 11 Guide](JOJ-Rule-11-Guide)
-- [JOJ Tool Running Guide](JOJ-Tool-Guide)
+- [JOJ Tool Running Guide](JOJ-Tool-Running-Guide)
 
 
 # ⚔️ Tomes of Talos (TOT)
