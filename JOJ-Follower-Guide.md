@@ -20,6 +20,7 @@ This guide was written by **Tidal**, a true **Crusader of Order**. A massive tha
 - [Taliesin – Thalmor in Shadow](#taliesin--thalmor-in-shadow)
 - [Thogra gra-Mugur](#thogra-gra-mugur)
 - [Redcap the Riekling](#redcap-the-riekling)
+- [Khajiit Will Follow](#khajiit-will-follow)
 
 ### 🔮 Magical Companions
 - [Lyssia – The Whispering Mage](#lyssia--the-whispering-mage)
@@ -143,6 +144,20 @@ Redcap is a unique, voice-acted, immersive follower mod with over 2600 lines of 
 **Location:** Basement of Anise's Cabin 
 
 ![image](https://github.com/user-attachments/assets/085f4dbc-6869-42d3-9660-4bcfb8bb6d02)
+
+---
+
+### Khajiit Will Follow
+[Khajiit Will Follow](https://www.nexusmods.com/skyrimspecialedition/mods/2227)  
+Adds 4 custom-voiced, marriageable khajiit followers (3 male, 1 female) to the world, each with their own unique quests, backstories, personalities, and play styles. Includes 13,800 lines of dialogue and massive content patches for both The Forgotten City and Vigilant quest mods.
+
+**Location:**
+- Bikhai - Whiterun
+- Ma'kara - Darkwater Crossing
+- Nanak - Solitude
+- S’ariq - Riften Jail
+
+![image](https://github.com/user-attachments/assets/d3a6e160-6609-43f4-bb9c-850c11a16594)
 
 ---
 
