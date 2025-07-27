@@ -1,6 +1,6 @@
 # Tomes of Talos (TOT)
 
-<img width="1024" height="1536" alt="TOT wabba cover" src="https://i.imgur.com/5g5Zjkm.png" />
+<img src="https://raw.githubusercontent.com/HerrSchtevie/Tomes-of-Talos/refs/heads/pictures/TOT%20book.png" alt="Tomes of Talos Book" width="512" />
 
 ---
 
