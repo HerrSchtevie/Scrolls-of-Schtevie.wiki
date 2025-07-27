@@ -37,7 +37,7 @@ This guide was written by **Tidal**, a true **Crusader of Order**. A massive tha
 - [Improved Follower Dialogue – Lydia *NFF Compatible*](#improved-follower-dialogue--lydia-nff-compatible)
 - [Follower Dialogue Expansion](#follower-dialogue-expansion)
 
-### Follower Banter Guide
+### 🗣️ Follower Banter & Commentary Guide
 - [Follower Banter Guide](#follower-banter-guide)
 
 ### Conclusion
