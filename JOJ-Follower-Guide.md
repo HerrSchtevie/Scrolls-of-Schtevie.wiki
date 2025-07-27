@@ -21,6 +21,7 @@ This guide was written by **Tidal**, a true **Crusader of Order**. A massive tha
 - [Thogra gra-Mugur](#thogra-gra-mugur)
 - [Redcap the Riekling](#redcap-the-riekling)
 - [Khajiit Will Follow](#khajiit-will-follow)
+- [Merlin the Corgi](#merlin-the-corgi)
 
 ### 🔮 Magical Companions
 - [Lyssia – The Whispering Mage](#lyssia--the-whispering-mage)
@@ -158,6 +159,16 @@ Adds 4 custom-voiced, marriageable khajiit followers (3 male, 1 female) to the w
 - S’ariq - Riften Jail
 
 ![image](https://github.com/user-attachments/assets/d3a6e160-6609-43f4-bb9c-850c11a16594)
+
+---
+
+### Merlin the Corgi
+[Merlin the Corgi](https://www.nexusmods.com/skyrimspecialedition/mods/56433)  
+Adds a magical corgi companion to join you on your adventures.
+
+**Location:** Summoning Circle just north of Morthal
+
+![image](https://github.com/user-attachments/assets/6314ed69-bad6-4a82-b952-ff29c02c6514)
 
 ---
 
