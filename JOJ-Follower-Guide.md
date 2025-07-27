@@ -38,7 +38,7 @@ This guide was written by **Tidal**, a true **Crusader of Order**. A massive tha
 - [Follower Dialogue Expansion](#follower-dialogue-expansion)
 
 ### Follower Banter & Commentary Guide
-- [Follower Banter & Commentary Guide](#follower-banter-&-commentary-guide)
+- [Follower Banter & Commentary Guide](#follower-banter--commentary-guide)
 
 ### Conclusion
 - [Conclusion](#conclusion)
