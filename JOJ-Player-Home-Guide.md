@@ -105,7 +105,7 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 
 ## Bathing Beauties Luxury Suites
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a844fd4f-d838-4830-a895-2ca275530883" />
+<img src="https://github.com/user-attachments/assets/a844fd4f-d838-4830-a895-2ca275530883" alt="image" />
 
 **Location:** Just outside Whiterun, road to Riverwood  
 **Acquisition:** Buy deed from NPC inside  
