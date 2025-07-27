@@ -12,7 +12,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Moonlight Tales Mini - MCM](https://www.nexusmods.com/skyrimspecialedition/mods/97942?tab=files) 
 [Conduit - Alternate Death Patch](https://www.nexusmods.com/skyrimspecialedition/mods/114826)  
 [Static Sunhelm Rewritten - Explicit Check](https://www.nexusmods.com/skyrimspecialedition/mods/110009?tab=files) (replaced Static Sunhelm Rewritten) 
-
+[Conduit - Alternate Death Patch](https://www.nexusmods.com/skyrimspecialedition/mods/114826)  
 
 ---
 
