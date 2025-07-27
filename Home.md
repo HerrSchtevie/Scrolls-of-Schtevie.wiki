@@ -41,6 +41,9 @@ Each modlist has its own tailored installation guide, overview, and support reso
 - [🧪 JOJ Gameplay Guide](JOJ-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.
 
+- [🏠 JOJ Player Home Guide](JOJ-Player-Home-Guide)  
+  A curated list of player homes sorted by size, style, and features — includes acquisition methods, highlights, and links for each.
+
 - [🧑‍🤝‍🧑 JOJ Follower Guide](JOJ-Follower-Guide)  
   List of custom followers, where to find them, and compatibility notes.
 
