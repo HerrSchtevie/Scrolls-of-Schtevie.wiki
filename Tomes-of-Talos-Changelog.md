@@ -21,6 +21,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Updated [Lux](https://www.nexusmods.com/skyrimspecialedition/mods/43158) and [Lux - Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/113002) on both profiles  
 - Fixed LOTD safehouse textures on Performance profile
 - Fixed TOT - 21 x 9 UI Patch levelingmenu.swf
+- Fixed controller issue with level up menu in TOT - Core UI and widecreen patches
 - Fixed white tree issue in Riverwood on Performance profile
 - Updated [BodySlide and Outfit Studio](https://www.nexusmods.com/skyrimspecialedition/mods/201?tab=files)
 - Updated [Lost Grimoire SSE](https://www.nexusmods.com/skyrimspecialedition/mods/4455?tab=files)
