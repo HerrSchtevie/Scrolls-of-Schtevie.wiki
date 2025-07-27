@@ -64,8 +64,6 @@ Each quest is patched and rebalanced to blend seamlessly into Skyrim’s world.
 - Enhanced lighting and weather using **Lux**, **Embers XD**, **Obsidian Weathers**  
 - High-res textures, handpicked ENBs, dense forests, and region-specific terrain
 
-> 🖼️ *Screenshots by Tidal*
-
 ---
 
 ## 🧙‍♂️ Armors, Magic & Loot
