@@ -1,6 +1,9 @@
 # Tomes of Talos (TOT)
 
-<img src="https://raw.githubusercontent.com/HerrSchtevie/Tomes-of-Talos/refs/heads/pictures/TOT%20book.png" alt="Tomes of Talos Book" width="512" />
+<p align="center">
+  <img src="https://github.com/HerrSchtevie/Scrolls-of-Schtevie/blob/main/TOT%20book.png?raw=true" alt="Tomes of Talos Book" width="512">
+</p>
+
 
 ---
 
