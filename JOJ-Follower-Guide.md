@@ -26,7 +26,6 @@ This guide was written by **Tidal**, a true **Crusader of Order**. A massive tha
 - [Astara Cosma – Imperial Librarian *NFF Compatible*](#astara-cosma--imperial-librarian-nff-compatible)
 
 ### ⚔️ Warriors & Combat Allies
-- [Astrid – Heart of Ice](#astrid--heart-of-ice)
 - [Hoth – Bounty Hunter of the North](#hoth--bounty-hunter-of-the-north)
 - [Inigo – The Loyal Khajiit](#inigo--the-loyal-khajiit)
 - [Gore – Soldier of Sorrow](#gore--soldier-of-sorrow)
@@ -165,16 +164,6 @@ Astara is a top-level mage stationed at the Arcanaeum. She's formal, calculating
 ---
 
 ## ⚔️ Warriors & Combat Allies
-
-### Astrid – Heart of Ice
-[Astrid - Heart of Ice](https://www.nexusmods.com/skyrimspecialedition/mods/132350)  
-Daughter of Eivor, Astrid hails from the harsh, frozen isle of Roscrea. She’s a battle-hardened warrior with **2,350 voiced lines**, a unique **marriage quest**, and a guarded but emotional storyline. Voiced by Chloe Elmore.
-
-**Location:** Bluewater Cave near Rorikstead
-
-![image](https://github.com/user-attachments/assets/48b8a798-d180-42ab-aeae-6ea832c49d8f)
-
----
 
 ### Hoth – Bounty Hunter of the North
 [Hoth](https://www.nexusmods.com/skyrimspecialedition/mods/16137)  
