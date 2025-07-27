@@ -19,6 +19,7 @@ This guide was written by **Tidal**, a true **Crusader of Order**. A massive tha
 - [Katana, Megara & Shale](#katana-megara--shale)
 - [Taliesin – Thalmor in Shadow](#taliesin--thalmor-in-shadow)
 - [Thogra gra-Mugur](#thogra-gra-mugur)
+- [Redcap the Riekling](#redcap-the-riekling)
 
 ### 🔮 Magical Companions
 - [Lyssia – The Whispering Mage](#lyssia--the-whispering-mage)
@@ -132,6 +133,16 @@ Thogra gra-Mugur is a woman on a mission. Currently, she is also dying. If you s
 **Location:** By the roadside close to the Nightgate Inn, going towards Windhelm
 
 ![image](https://github.com/user-attachments/assets/1a6193ab-3116-4af6-8989-ace5f1f21822)
+
+---
+
+### Redcap the Riekling
+[Redcap the Riekling](https://www.nexusmods.com/skyrimspecialedition/mods/73441)  
+Redcap is a unique, voice-acted, immersive follower mod with over 2600 lines of dialogue, a ton of fun and useful features, several new quests, new locations, interactive commentary on many quests, and a pet boar named Bigpig who he can summon in battle! Redcap has a big personality and a lot to offer!
+
+**Location:** Basement of Anise's Cabin 
+
+![image](https://github.com/user-attachments/assets/085f4dbc-6869-42d3-9660-4bcfb8bb6d02)
 
 ---
 
