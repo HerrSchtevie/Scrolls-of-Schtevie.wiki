@@ -18,7 +18,7 @@ This guide was written by **Tidal**, a true **Crusader of Order**. A massive tha
 - [Xelzaz – Telvanni Argonian Follower](#xelzaz--telvanni-argonian-follower)
 - [Katana, Megara & Shale](#katana-megara--shale)
 - [Taliesin – Thalmor in Shadow](#taliesin--thalmor-in-shadow)
-- [Thogra gra-Mugur - Orc Follower](#thogra-gra--mugur--orc-follower)
+- [Thogra gra-Mugur - Orc Follower](#thogra-gra-mugur-orc-follower)
 
 ### 🔮 Magical Companions
 - [Lyssia – The Whispering Mage](#lyssia--the-whispering-mage)
@@ -125,6 +125,16 @@ Once a Thalmor soldier, Taliesin turned rogue after a crisis of conscience. Now 
 
 ---
 
+### Thogra gra-Mugur - Orc Follower
+[Thogra gra-Mugur](https://www.nexusmods.com/skyrimspecialedition/mods/120007)  
+Thogra gra-Mugur is a woman on a mission. Currently, she is also dying. If you save her life, you will get a loyal (if somewhat gruff) follower and friend. But whether her loyalty will be rewarded, well... that is entirely up to you.
+
+**Location:** By the roadside close to the Nightgate Inn, going towards Windhelm
+
+![image](https://github.com/user-attachments/assets/1a6193ab-3116-4af6-8989-ace5f1f21822)
+
+---
+
 ## 🔮 Magical Companions
 
 ### Lyssia – The Whispering Mage
@@ -164,16 +174,6 @@ Astara is a top-level mage stationed at the Arcanaeum. She's formal, calculating
 **Location:** Arcanaeum, College of Winterhold
 
 ![image](https://github.com/user-attachments/assets/53d4edb1-57cb-4db4-801d-e4a3e55ec8d7)
-
----
-
-### Thogra gra-Mugur - Orc Follower
-[Thogra gra-Mugur](https://www.nexusmods.com/skyrimspecialedition/mods/120007)  
-Thogra gra-Mugur is a woman on a mission. Currently, she is also dying. If you save her life, you will get a loyal (if somewhat gruff) follower and friend. But whether her loyalty will be rewarded, well... that is entirely up to you.
-
-**Location:** By the roadside close to the Nightgate Inn, going towards Windhelm
-
-![image](https://github.com/user-attachments/assets/1a6193ab-3116-4af6-8989-ace5f1f21822)
 
 ---
 
