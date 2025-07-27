@@ -1,6 +1,6 @@
 # Tomes of Talos (TOT)
 
-<img width="1024" height="1024" alt="TOT wabba cover" src="https://github.com/user-attachments/assets/f1ce907a-91c4-4bc8-a13b-340c40ad7ba9" />
+<img width="1024" height="1024" alt="TOT wabba cover" src="https://i.imgur.com/5g5Zjkm.png" />
 
 ---
 
