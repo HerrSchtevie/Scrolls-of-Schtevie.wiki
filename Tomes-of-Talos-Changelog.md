@@ -26,14 +26,13 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Updated [BodySlide and Outfit Studio](https://www.nexusmods.com/skyrimspecialedition/mods/201?tab=files)
 - Updated [Lost Grimoire SSE](https://www.nexusmods.com/skyrimspecialedition/mods/4455?tab=files)
 - Removed Armors of the Velothi Pt. II (NPC dark face bug issues)    
-- Disabled slowdown effect for killmoves in [Dismembering Framework]() and [Sanguine Symphony](https://www.nexusmods.com/skyrimspecialedition/mods/148388) by default via MCM Recorder
+- Disabled slowdown effect for killmoves in [Dismembering Framework](https://www.nexusmods.com/skyrimspecialedition/mods/126203) and [Sanguine Symphony](https://www.nexusmods.com/skyrimspecialedition/mods/148388) by default via MCM Recorder
 - Updated DynDOLOD and TexGen
 - Change GrassControl.ini to load farther away grass (Lord's Vision only)  
 - Fixed Serana by having replacer overwrite NPC Merge
 - Fixed NFF Ignore Token SPID
 - Removed [Fluted Armor](https://www.nexusmods.com/skyrimspecialedition/mods/106381?tab=images) (too many BodySlide issues)
-- Applied fix in JOJ - Outfits for Auri
 - Fixed various NPC blackfaces
-
+  - Fixed by adjusting Synthesis patchers
 
 ---
