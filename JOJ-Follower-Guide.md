@@ -37,6 +37,9 @@ This guide was written by **Tidal**, a true **Crusader of Order**. A massive tha
 - [Improved Follower Dialogue – Lydia *NFF Compatible*](#improved-follower-dialogue--lydia-nff-compatible)
 - [Follower Dialogue Expansion](#follower-dialogue-expansion)
 
+### Follower Banter & Commentary Guide
+- [Follower Banter & Commentary Guide](#Follower-Banter-&-Commentary-Guide)
+
 ### Conclusion
 - [Conclusion](#conclusion)
 
@@ -261,6 +264,123 @@ The following vanilla followers are fully supported by FDE:
 - Sapphire  
 
 > These expansions give new life to Skyrim’s original companions, making them more expressive, responsive, and integrated into your adventures.
+
+---
+
+## 🗣️ Follower Banter & Commentary Guide
+
+### 💬 What Companions Have Good Banter Together?
+
+| Pairing                          | Approximate Banter Lines |
+|----------------------------------|---------------------------|
+| Auri → Gore                      | ~150 lines                |
+| Auri → Inigo                     | ~100+ lines               |
+| Auri → Lucien                    | ~100+ lines               |
+| Auri → Serana (SDA)             | ~100 lines                |
+| Lucien → Inigo                  | ~100+ lines               |
+| Lucien → Hoth                   | ~50+ lines                |
+| Xelzaz → Remiel                 | ~1150+ lines              |
+| Xelzaz → Redcap (3.3+)          | ~450 lines                |
+| Xelzaz → Redcap → Remiel (3.3+) | ~500 3-way lines          |
+| Xelzaz → Lucien                 | ~110+ lines               |
+| Xelzaz → Thogra (3.3+)          | ~160 lines                |
+| Remiel → Gore                   | ~350 lines                |
+| Remiel → Serana (SDA)           | ~200 lines                |
+| Remiel → Thogra (3.3+)          | ~150 lines                |
+| Remiel → Redcap (3.3+)          | ~400 lines                |
+| Remiel → Auri                   | ~250 lines                |
+
+> *Note: Most followers will have **incidental commentary** with IFD Lydia and SDA Serana via Vanilla Commentary Expansions, but these are often one-sided (i.e. no true banter response).*
+
+---
+
+### 🎭 Recommended Teams for Maximum Banter (by Cirus)
+
+#### **Team 1 – Have a Fun Time**
+- 🏹 Redcap (Ranged DPS)  
+- 🗡️ Remie (Rogue/Ranged DPS)  
+- 🧙 Xelzaz (Caster)  
+- 🛡️ Thogra (3.3+) (Melee)
+
+> For more flavor but **less/no banter**, consider adding:  
+> - **Taliesin** (no banter, but humorous)  
+> - **Jesper the Guard**
+
+---
+
+#### **Team 2 – A Tale of Personal Growth**
+- 🧠 Lucien (Custom-trained role)  
+- 🏹 Inigo (Rogue/Ranged)  
+- 🏹 Auri (Rogue/Ranged)  
+- 🛡️ Gore (Melee)  
+> *(Swap in **Kaidan** via Rule 11 for added emotional depth)*
+
+> For more flavor but **less/no banter**, consider adding:  
+> - **M'Karra** (Khajiit Will Follow)  
+> - **IFD Lydia**
+
+---
+
+#### **Team 3 – Vanilla+**
+- 🛡️ IFD Lydia (Melee)  
+- 🧙 SDA Serana (Ranged/Caster)  
+- ➕ Add **Auri** or **Remiel** for more banter
+
+> For more flavor but **less/no banter**, consider adding:  
+> - **Maven**, **Elenwen**, or **Ingrid** (3.3+)
+
+---
+
+#### **Team 4 – Katana Gaaang**
+- 🗡️ Entire **Katana – Journey in the Shadows** crew
+
+> For more flavor but **less/no banter**, consider adding:  
+> - **Gore**  
+> - **Hoth**
+
+---
+
+### 🧭 Modded Quest Commentary Coverage
+
+#### **Legacy of the Dragonborn**
+- 🗡️ Remiel – Expansive (~600 lines)  
+- 🛡️ IFD Lydia – Minimal (~50 lines)
+
+#### **Sirenroot**
+- 🧙 Xelzaz (~50–100 lines)
+
+#### **Wyrmstooth**
+- 🧙 Xelzaz  
+- 🛡️ IFD Lydia
+
+#### **Moon and Star**
+- 🧠 Lucien
+
+#### **Vigilant**
+- 🛡️ Gore  
+- 🏹 Auri  
+- 🐾 Khajiit Will Follow (3.3+) – ~5500 lines!
+
+#### **The Forgotten City**
+- 🐾 Khajiit Will Follow (3.3+) – ~1000 lines
+
+---
+
+### 🌐 Big Quest Mods *Not* in the List (But Supported via Rule 11)
+
+> These mods are not in JOJ by default but feature extensive follower commentary if you choose to add them:
+
+#### **Beyond Skyrim: Bruma**
+- 🛡️ IFD Lydia
+
+#### **Beyond Reach**
+- 🗡️ Remiel (~250 lines)
+
+#### **Astronautics**
+- 🗡️ Remiel (~130 lines)
+
+#### **Moonpath to Elsweyr**
+- 🧠 Lucien
 
 ---
 
