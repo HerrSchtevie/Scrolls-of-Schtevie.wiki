@@ -7,15 +7,24 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-[Mod name](nexus link)  
-[Mod name](nexus link)  
-[Mod name](nexus link)  
+[ElSopa - HD Medieval Anvil SE](https://www.nexusmods.com/skyrimspecialedition/mods/48825)  
+[Renthal's workbench](https://www.nexusmods.com/skyrimspecialedition/mods/23164)  
+[Moonlight Tales Mini - MCM](https://www.nexusmods.com/skyrimspecialedition/mods/97942?tab=files) 
+[Conduit - Alternate Death Patch](https://www.nexusmods.com/skyrimspecialedition/mods/114826)  
+[Static Sunhelm Rewritten - Explicit Check](https://www.nexusmods.com/skyrimspecialedition/mods/110009?tab=files) (replaced Static Sunhelm Rewritten) 
+
 
 ---
 
 ## Updates, Patches, and Removals
 
-- placeholder
-- placeholder
+- Updated [Lux](https://www.nexusmods.com/skyrimspecialedition/mods/43158) and [Lux - Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/113002) on both profiles  
+- Fixed LOTD safehouse textures on Performance profile
+- Fixed TOT - 21 x 9 UI Patch levelingmenu.swf
+- Fixed white tree issue in Riverwood on Performance profile
+- Updated [BodySlide and Outfit Studio](https://www.nexusmods.com/skyrimspecialedition/mods/201?tab=files)
+- Updated [Lost Grimoire SSE](https://www.nexusmods.com/skyrimspecialedition/mods/4455?tab=files)
+- Removed Armors of the Velothi Pt. II (NPC dark face bug issues)    
+
 
 ---
