@@ -127,7 +127,7 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 
 ## Mirele Bismath
 
-<li><img src="https://github.com/user-attachments/assets/455dcafb-081e-4952-8723-29e12ca154d0" alt="image" /></li>
+<img src="https://github.com/user-attachments/assets/455dcafb-081e-4952-8723-29e12ca154d0" alt="image" />
 
 **Location:** West of Riverwood on the lake  
 **Acquisition:** Pay 8000gp at the house  
@@ -148,7 +148,7 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 
 ## The Interdimensional Chambers
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d90e27e8-dd6e-4c73-9e69-8bc45fc76209" />
+<img src="https://github.com/user-attachments/assets/d90e27e8-dd6e-4c73-9e69-8bc45fc76209" alt="image" />
 
 **Location:** East of Irkingthand, portal access  
 **Acquisition:** Just enter; no deed required  
@@ -169,7 +169,7 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 
 ## Dwemer Storage Cube
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c59f2df6-1fc2-4150-85a4-56e2c7224170" />
+<img src="https://github.com/user-attachments/assets/c59f2df6-1fc2-4150-85a4-56e2c7224170" alt="image" />
 
 **Location:** Temple of Xrib (Sightless Pit, NW of Azura Shrine)  
 **Acquisition:** Pick up cube in Temple  
@@ -190,7 +190,7 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 
 ## Eclipse Cottage
 
-<img width="2560" height="1080" alt="image" src="https://github.com/user-attachments/assets/b8c7e99f-4b78-4941-a407-17e7bde98026" />
+<img src="https://github.com/user-attachments/assets/b8c7e99f-4b78-4941-a407-17e7bde98026" alt="image" />
 
 **Location:** Falkreath, beside graveyard  
 **Acquisition:** Key in satchel inside Bloated Man's Grotto  
@@ -208,7 +208,7 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 
 ## Breaking Dawn Cottage
 
-<img width="2560" height="1080" alt="image" src="https://github.com/user-attachments/assets/f1f022a5-2bc1-4576-bf2a-394f7386f720" />
+<img src="https://github.com/user-attachments/assets/f1f022a5-2bc1-4576-bf2a-394f7386f720" alt="image" />
 
 **Location:** Dawnstar, near Silus Vesuius's house  
 **Acquisition:** Satchel inside Nightcaller Temple  
@@ -226,7 +226,7 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 
 ## New Moon Cottage
 
-<img width="2560" height="1080" alt="image" src="https://github.com/user-attachments/assets/c0d35000-663d-4f64-86ff-e7dd2b7fe7b2" />
+<img src="https://github.com/user-attachments/assets/c0d35000-663d-4f64-86ff-e7dd2b7fe7b2" alt="image" />
 
 **Location:** Morthal, near Falion's house  
 **Acquisition:** Satchel in Movarth’s Lair  
@@ -244,7 +244,7 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 
 ## Levelers Tower
 
-<img width="1152" height="648" alt="image" src="https://github.com/user-attachments/assets/1beecf4f-32b5-403a-8482-05590e36051a" />
+<img src="https://github.com/user-attachments/assets/1beecf4f-32b5-403a-8482-05590e36051a" alt="image" />
 
 **Location:** North of Helgen, visible upon exit  
 **Acquisition:** No requirements  
