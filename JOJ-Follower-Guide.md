@@ -88,7 +88,7 @@ An Imperial academic with **5,000+ lines** of fully voiced dialogue. Lucien star
 
 **Location:** Dead Man’s Drink, Falkreath
 
-![image](https://github.com/user-attachments/assets/94a9c48c-0552-49b8-bd96-161e866c86bc)
+![image](https://github.com/user-attachments/assets/6022b9e9-4cb8-402a-867c-d1982275d740)
 
 ---
 
@@ -125,7 +125,7 @@ Once a Thalmor soldier, Taliesin turned rogue after a crisis of conscience. Now 
 
 **Location:** Shrine of Talos, south of Lake Ilinalta
 
-![image](https://github.com/user-attachments/assets/44ffc9b0-cc7a-4794-ba4a-84e0f385d1f4)
+![image](https://github.com/user-attachments/assets/a68f4b7f-dc16-4d17-8091-2e76715b1c4a)
 
 ---
 
