@@ -127,7 +127,7 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 
 ## Mirele Bismath
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/455dcafb-081e-4952-8723-29e12ca154d0" />
+<li><img src="https://github.com/user-attachments/assets/455dcafb-081e-4952-8723-29e12ca154d0" alt="image" /></li>
 
 **Location:** West of Riverwood on the lake  
 **Acquisition:** Pay 8000gp at the house  
