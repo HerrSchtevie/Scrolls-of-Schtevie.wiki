@@ -31,7 +31,7 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 
 ## Elysium Estate
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/82ff8ffa-ade1-44a2-88bd-238ab4f06f9d" />
+<img src="https://github.com/user-attachments/assets/82ff8ffa-ade1-44a2-88bd-238ab4f06f9d" alt="image" />
 
 **Location:** Southwest of Whiterun  
 **Acquisition:** Find the key hidden in the garden shrine to the right of the front door  
