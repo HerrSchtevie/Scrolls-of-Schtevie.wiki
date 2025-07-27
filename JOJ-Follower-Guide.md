@@ -133,7 +133,7 @@ Once a Thalmor soldier, Taliesin turned rogue after a crisis of conscience. Now 
 [M'Rissi](https://www.nexusmods.com/skyrimspecialedition/mods/9666)  
 M’rissi is a custom-voiced Khajiit follower with a rich, emotional backstory and a multi-stage questline. She features over 2,000 lines of dialogue, unique romantic interactions, and a branching narrative with impactful choices. Ideal for roleplayers who want deep companion storytelling with a morally gray edge.
 
-**Location:** Intercept Thalmor Patrol transporting Khajiit prisoner outside of Whiterun to begin the quest
+**Location:** Intercept Thalmor Patrol transporting Khajiit prisoner outside of Whiterun to begin the quest **(Level 15 Requirement)**
 
 ![image](https://github.com/user-attachments/assets/4b8e7aa7-8e84-439b-a21e-27c37d995dfa)
 
