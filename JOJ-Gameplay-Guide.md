@@ -21,13 +21,11 @@ Let the path of Order guide you.
 3. 🧭 [Questing](#-questing)
 4. 🧑‍🎨 [Face & Appearance Issues](#-face--appearance-issues)
 5. 🗺️ [Map Marker Issues](#-map-marker-issues)
-6. 🧾 [NPC Names](#-npc-names)
-7. 🐻 [Skinning Mechanics](#-skinning-mechanics)
-8. 🏃 [Change Dodge Key](#-change-dodge-key)
-9. 🏠 [Player Homes](#-player-homes)
-10. 🚫 [Fast Travel Disabled](#-fast-travel-disabled)
-11. 💀 [Death Alternatives](#-death-alternatives)
-12. ✅ [Conclusion](#-conclusion)
+6. 🏃 [Change Dodge Key](#-change-dodge-key)
+7. 🏠 [Player Homes](#-player-homes)
+8. 🚫 [Fast Travel Disabled](#-fast-travel-disabled)
+9. 💀 [Acheron Death Alternative](#-acheron-death-alternatives)
+10. ✅ [Conclusion](#-conclusion)
 
 
 ## 🧙 Character Creation and Progression
@@ -313,41 +311,6 @@ This will remove the “?” markers from your world map and prevent confusion w
 
 ---
 
-## 🧾 NPC Names
-
-This modlist uses **NPC’s Names Distributor** to ensure that all NPCs — even generic ones like bandits — have unique names. However, to preserve immersion, you won’t see these names until you interact directly with them.
-
-For example:
-- Until you talk to or attack an NPC, they’ll appear as “Nord Man” or “Bandit Plunderer”
-- After interaction, their custom name is revealed
-
-If you want to override this behavior:
-
-- Press `Right Ctrl + O`  
-  - This will **reveal all names immediately**, instead of waiting for interaction
-  - Note: This keybind also opens the **OBody menu** — simply press `Esc` to cancel the OBody menu if it appears
-
-- Press `Right Ctrl + N`  
-  - This will **disable custom names entirely** and revert everyone to generic titles (e.g., “Bandit Plunderer”)
-
-These features allow you to choose between immersive name discovery and full name visibility.
-
----
-
-## 🐻 Skinning Mechanics
-
-This is controlled by Simple Hunting Overhaul. It doesn't have an ini but does support some custom console commands. From the modpage:
-
-You can disable the skinned animal look by typing `Set _RemovePelts to 0`,  
-You can disable the need for a permit by typing `Set _EnablePermits to 0`,  
-You can disable the time passing + fadeout effect of looting by typing `Set _FadeTimePass to 0`,  
-You can disable the time passing of looting by typing `Set _FadeTimePass to 2`,  
-You can disable the fadeout effect of looting by typing `Set _FadeTimePass to 3`,
-
-For the love of Talos, please notice that there's a space between `set` and `_`.
-
----
-
 ## 🏃 Change Dodge Key
 
 By default, dodging is triggered by tapping your Sprint key. If you want to change this behavior, you’ll need to manually edit the TK Dodge configuration file.
@@ -399,21 +362,30 @@ Either option will restore your ability to fast travel.
 
 ---
 
-## 💀 Death Alternatives
+## 💀 Acheron Death Alternative
 
-There is no death alternative included in the list by default, but we encourage you to select and add one of your own choosing.
+**Journals of Jyggalag** uses **[Acheron – A Combat Death Alternative Framework](https://www.nexusmods.com/skyrimspecialedition/mods/108159)** by default.
 
-**Save corruption is a real risk** in Skyrim, but every player has different preferences for how death should be handled. Rather than force a specific system, we leave it up to you to decide what fits your playstyle.
+Acheron enhances hostile encounters by introducing a **Defeat State** system rather than relying on traditional death. This only applies to **combat scenarios**—non-hostile damage (e.g. falling, traps, or scripted kills) and executions (like killmoves) **can still result in true death**.
 
-A partial list of popular death alternative mods includes:
+Rather than forcing a player to reload every time they're downed, Acheron provides a flexible way to manage defeat, allowing for greater immersion, challenge, and narrative flexibility.
 
-- **Shade of Mortality**  
-- **Shadow of Skyrim**  
-- **Acheron**  
-- **Stay in the Fight**  
-- **Soul Resurrection**
+---
 
-If you’d like help picking one or getting it working correctly, feel free to ask in the **Rule 11** chat channel on our Discord.
+#### ⚙️ Acheron Defeat Triggers
+
+Acheron uses multiple configurable systems to determine when the player (or NPCs) should be defeated instead of dying:
+
+- **Lethal Trigger**  
+  Prevents a lethal hit from killing you outright. Instead, you're defeated and enter a downed state. This can be customized separately for the player and NPCs.
+
+- **Trauma Trigger**  
+  Calculates stagger potency and attack direction to simulate being overwhelmed or knocked out, even before reaching 0 HP. Factors like perks, blocking, and stagger multipliers are fully considered.
+
+- **Exposed Trigger**  
+  Based on how much armor you're wearing. Less armor increases the chance of being defeated. Ideal for users with **Armor Break** or **strip-based mods**, though Acheron includes a minimal armor-stripping feature for everyone.
+
+---
 
 ---
 
