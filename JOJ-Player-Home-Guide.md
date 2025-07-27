@@ -81,7 +81,7 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 
 ## Aemers Refuge
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7d67b4a8-804c-4368-a344-1e6aadb8cf27" />
+<img src="https://github.com/user-attachments/assets/7d67b4a8-804c-4368-a344-1e6aadb8cf27" alt="image" />
 
 **Location:** South of Ivarstead, mountaintop near Rift Imperial Camp  
 **Acquisition:** Explore via portal or Arcwind Point  
