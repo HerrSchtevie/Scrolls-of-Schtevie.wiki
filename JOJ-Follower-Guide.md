@@ -285,7 +285,7 @@ This mod transforms Serana into a deeply interactive companion with over **8,000
 
 **Location:** Serana is found during the *Dawnguard* DLC questline
 
-![image](https://github.com/user-attachments/assets/455faf9c-9e32-420c-926f-3b992e4f1874)
+![image](https://github.com/user-attachments/assets/cc72d3aa-c94b-4e44-b9a8-736c365567c4)
 
 ---
 
@@ -295,7 +295,7 @@ Lydia finally gets the attention she deserves with **1,400+ fully voiced lines**
 
 **Location:** Dragonsreach, Whiterun
 
-![image](https://github.com/user-attachments/assets/f8d23112-dd2e-4837-9a0e-5779b298f8f0)
+![image](https://github.com/user-attachments/assets/611fa085-fbf9-41f3-a0ae-08b2c588faa5)
 
 ---
 
