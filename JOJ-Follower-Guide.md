@@ -267,7 +267,7 @@ The following vanilla followers are fully supported by FDE:
 
 ---
 
-## 🗣️ Follower Banter Guide
+## Follower Banter Guide
 
 ### 💬 What Companions Have Good Banter Together?
 
