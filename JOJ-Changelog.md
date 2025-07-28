@@ -1,3 +1,24 @@
+# JOJ 3.3.3 (Updated - 07/28/2025)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+NONE
+
+---
+
+## Updates, Patches, and Removals
+
+- Updated [3BA](https://www.nexusmods.com/skyrimspecialedition/mods/30174) with adjustments so the MCM appears again
+- Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge to fix males missing eyebrows
+
+---
+
+
 # JOJ 3.3.2 (Updated - 07/27/2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
