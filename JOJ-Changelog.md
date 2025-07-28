@@ -15,6 +15,7 @@ NONE
 
 - Updated [3BA](https://www.nexusmods.com/skyrimspecialedition/mods/30174) with adjustments so the MCM appears again
 - Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge to fix males missing eyebrows
+- Rebuild a few BodySlides
 
 ---
 
