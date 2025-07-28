@@ -127,7 +127,7 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 ---
 
 ## Lair of the Succubi
-<img src="src="https://github.com/user-attachments/assets/41544085-6cce-494e-af88-df687adeea5f" alt="image" />
+<img src="https://github.com/user-attachments/assets/41544085-6cce-494e-af88-df687adeea5f" alt="image" />
 
 **Location:** North of Solitude  
 **Acquisition:** Kill Dremora Valkynaz guarding the door, loot his body for the key
