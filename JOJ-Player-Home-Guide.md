@@ -140,8 +140,8 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 - All included demoness followers spawn here
 
 **Pros:**
-- Best adult-themed home
-- Highly interactive NPC management
+- Teleport spell book on Master Bedroom table
+- Ultimate NSFW home
 
 **Modpage:** https://www.nexusmods.com/skyrimspecialedition/mods/83503
 
