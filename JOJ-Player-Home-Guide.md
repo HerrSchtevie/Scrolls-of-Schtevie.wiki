@@ -11,6 +11,7 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 - [Legacy of the Dragonborn Safehouse](#legacy-of-the-dragonborn-safehouse)
 - [Aemers Refuge](#aemers-refuge)
 - [Bathing Beauties Luxury Suites](#bathing-beauties-luxury-suites)
+- [Lair of the Succubi](#lair-of-the-succubi)
 
 ### 🛖 Small to Mid-Size Homes
 - [Mirele Bismath](#mirele-bismath)
@@ -122,6 +123,27 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 - Highly interactive NPC management
 
 **Modpage:** https://www.nexusmods.com/skyrimspecialedition/mods/95197
+
+---
+
+## Lair of the Succubi
+<img src="src="https://github.com/user-attachments/assets/41544085-6cce-494e-af88-df687adeea5f" alt="image" />
+
+**Location:** North of Solitude  
+**Acquisition:** Kill Dremora Valkynaz guarding the door, loot his body for the key
+**Vibe:** NSFW dungeon
+
+**Special Features:**
+- Three custom demonic female NPCs
+- Sacrifice/Throne room, Bath/Bar, Smelting/Cage room 
+- 4 follower beds and a Master Bedroom with bath
+- All included demoness followers spawn here
+
+**Pros:**
+- Best adult-themed home
+- Highly interactive NPC management
+
+**Modpage:** https://www.nexusmods.com/skyrimspecialedition/mods/83503
 
 ---
 
