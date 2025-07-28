@@ -138,6 +138,11 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 - Sacrifice/Throne room, Bath/Bar, Smelting/Cage room 
 - 4 follower beds and a Master Bedroom with bath
 - All included demoness followers spawn here
+   - [Daedric Descendants](https://www.nexusmods.com/skyrimspecialedition/mods/66330)
+   - [Demon Kali](https://www.nexusmods.com/skyrimspecialedition/mods/115290)
+   - [Laufey the Tiefling](https://www.nexusmods.com/skyrimspecialedition/mods/115821)
+   - [Selene Variations](https://www.nexusmods.com/skyrimspecialedition/mods/80941)
+   - [Vermillion](https://www.nexusmods.com/skyrimspecialedition/mods/143914)
 
 **Pros:**
 - Teleport spell book on Master Bedroom table
