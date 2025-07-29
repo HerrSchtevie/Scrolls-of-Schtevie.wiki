@@ -71,6 +71,7 @@ Let the path of Order guide you.
   - A **Vanity Mirror**: lets you change your appearance at any time.
   - A custom **Wolong Ring** in a jewelry chest, when equipped, your moveset will switch to [Wolong movesets](https://next.nexusmods.com/profile/black364/mods?gameId=1704) by default.
   - A variety of different weapon classes
+  - A **Hookshot** to make climbing and traversal easier
 - Exit options:
   - Speak to the dragon to choose an **alternate start**.
   - Exit the door to begin in Helgen as a **spectator** to the execution. (NOT RECOMMENDED)
@@ -245,7 +246,7 @@ The **Vicn series of quests** require more specific preparation and progression.
 #### Once completed:
 - You will encounter strange events near **Solitude**.
 - This will begin the first Vicn quest mod: **Dac0da**.
-- Completing Dac0da will unlock:
+- Completing Dac0da plus **Dawnguard** and **House of Horrors** will unlock:
   - **Vigilant**
   - **Glenmoril**
   - **Unslaad**
@@ -274,7 +275,7 @@ If you received the **Vanity Mirror** in the starting room:
 
 1. Open your **Inventory**
 2. Click on the **Vanity Mirror**
-3. This will open **RaceMenu**
+3. This will open **Limited RaceMenu**
 4. Press `R` to finalize and confirm your appearance
 5. Your character’s face should now display correctly
 
@@ -382,10 +383,10 @@ Acheron uses multiple configurable systems to determine when the player (or NPCs
   Prevents a lethal hit from killing you outright. Instead, you're defeated and enter a downed state. This can be customized separately for the player and NPCs.
 
 - **Trauma Trigger**  
-  Calculates stagger potency and attack direction to simulate being overwhelmed or knocked out, even before reaching 0 HP. Factors like perks, blocking, and stagger multipliers are fully considered.
+  Calculates stagger potency and attack direction to simulate being overwhelmed or knocked out, even before reaching 0 HP. Factors like perks, blocking, and stagger multipliers are fully considered. Not enabled by default.
 
 - **Exposed Trigger**  
-  Based on how much armor you're wearing. Less armor increases the chance of being defeated. Ideal for users with **Armor Break** or **strip-based mods**, though Acheron includes a minimal armor-stripping feature for everyone.
+  Based on how much armor you're wearing. Less armor increases the chance of being defeated. Ideal for users with **Armor Break** or **strip-based mods**, though Acheron includes a minimal armor-stripping feature for everyone. Not enabled by default.
 
 ---
 
