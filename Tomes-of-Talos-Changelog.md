@@ -1,4 +1,4 @@
-# TOT 1.1.0 (WORK IN PROGRESS)
+# TOT 1.1.0 (Updated - 07/29/2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
@@ -32,7 +32,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Fixed NFF Ignore Token SPID
 - Removed [Fluted Armor](https://www.nexusmods.com/skyrimspecialedition/mods/106381?tab=images) (too many BodySlide issues)
 - Removed [Lost Grimoire Addon - SPID NPC spell distribution](https://www.nexusmods.com/skyrimspecialedition/mods/4455?tab=files) and [NPC Spell Variant - Lost Grimoire](https://www.nexusmods.com/skyrimspecialedition/mods/152798)
-- Removed Armors of the Velothi Pt. II
 - Rebuilt NPC Merge
 - Rebuilt a few BodySlides (fixed a few followers not appearing as nevernude)
 - Updated Alternate Perspective room layout/equipment (Credit: Juntii)
