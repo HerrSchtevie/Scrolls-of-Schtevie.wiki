@@ -183,6 +183,10 @@ Before you begin, make sure you meet the following **hard requirements**:
 
 > 📺 Optional: [Watch Biggie’s Wabbajack Install Guide](https://www.youtube.com/watch?v=nApuOZWp12c&ab_channel=biggie_boss)
 
+6. **While Wabbajack is running:**
+   - Join the [Discord server](https://discord.gg/8ZCa7w8BZQ) and ask any questions you might have.
+   - Review the mod pages for [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219), [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043), and [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506) and start planning your character build.
+
 ---
 
 6. **Having Issues? Run Through This Checklist First**  
@@ -234,41 +238,7 @@ You can select your profile from the **dropdown in the upper-left corner of MO2*
 
 ---
 
-### 3. **Set the Executable and Launch the Game**
-
-- Ensure **`Tomes of Talos`** is selected as the modlist in the **top-right executable dropdown** in MO2.
-- Click **Run** to start the game.
-
----
-
-### 🛠️ Additional Notes
-
-- 🗣️ **Language:** Your Skyrim installation **must be set to English**  
-  → [How to change Skyrim’s language](https://help.bethesda.net/app/answers/detail/a_id/651/~/how-do-i-change-the-language-in-skyrim%3F)
-- 💾 **Storage:** The full installation requires approximately **707 GB of space**
-
----
-
-## 📚 Additional Guides
-
-For more information on controller support, NPC management, and running essential tools, check out the following:
-
-- 🎮 [Controller Guide](https://github.com/HerrSchtevie/Journals-of-Jyggalag/blob/Guides/Controller%20Guide.md)  
-  Step-by-step instructions for setting up controller support in TOT.
-
-- 🧑‍🤝‍🧑 [Easy NPC Guide](https://github.com/HerrSchtevie/Journals-of-Jyggalag/blob/Guides/Easy%20NPC%20Guide.md)  
-  A complete walkthrough on managing and customizing NPC appearances using EasyNPC.
-
-- 🛠️ [Tool Running Guide](https://github.com/HerrSchtevie/Journals-of-Jyggalag/blob/Guides/Tool%20Running%20Guide.md)  
-  Learn when and how to run tools like DynDOLOD, TexGen, xLODGen, and more.
-
-- ⚠️ [Rule 11 Modding Guide](https://github.com/HerrSchtevie/Journals-of-Jyggalag/blob/Guides/JOJ%20Rule%2011%20Guide.md)  
-  A detailed breakdown of how to add your own mods. This falls under **Rule 11** — support is not guaranteed and you’re on your own.
-
-
----
-
-## 🧠 Getting Started Guide
+### 3. **Configure JOJ to your preferences**
 
 Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Tomes of Talos is built to adapt — but it expects you to pick your setup and stick with it.
 
@@ -315,6 +285,64 @@ Controller support is fully integrated into TOT — but all related mods are **d
 
 Once enabled and properly sorted, you’ll have full access to enhanced controller features including radial wheels, custom stances, and a gamepad-friendly UI.
 
+### 4. **Set the Executable and Launch the Game**
+
+- Ensure **`Tomes of Talos`** is selected as the modlist in the **top-right executable dropdown** in MO2.
+- Click **Run** to start the game.
+
+> ⚠️ **Important Warning: Never Click "Unlock" in MO2**
+>
+> Do **not** click **"Unlock"** in Mod Organizer 2 while Tomes of Talos is launching or running.
+>
+> **The game may take several minutes to launch depending on your system specs.**  
+> That’s normal. Be patient. If it’s taking forever, your PC might just be a potato in disguise. Don’t take it out on MO2.
+> 
+> MO2 will automatically unlock when the game has fully closed.  
+> Manually clicking "Unlock" can break the virtual file system, sever mod links, or corrupt your entire install.
+
+
+### 5. **Character Creation and Safe Saving**
+
+- Savefile corruption is the leading cause of premature Dragonborn mortality. We *strongly* recommend you enable **Skyrim Save System Overhaul 3** (SSSO3) as a measure for protecting the quality of your savefile and ensuring a long and stable playthrough. This should ideally be done immediately after character creation. Detailed instructions are in our [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Gameplay-Guide), which should be your next stop after this document.
+ 
+---
+
+### 🛠️ Additional Notes
+
+- 🗣️ **Language:** Your Skyrim installation **must be set to English**  
+  → [How to change Skyrim’s language](https://help.bethesda.net/app/answers/detail/a_id/651/~/how-do-i-change-the-language-in-skyrim%3F)
+
+---
+
+## 📚 Additional Guides
+
+> ⚠️ **Disclaimer:** These guides were originally written for *Journals of Jyggalag* and may reference features, mechanics, or mods not present in **Tomes of Talos**.  
+> However, much of the content — including tool instructions, NPC customization, and gameplay tips — still applies and can be used as a helpful reference when playing TOT.  
+> Use your judgment when following these guides and disregard anything specific to JOJ-exclusive content.
+
+For more information on controller support, NPC management, and running essential tools, check out the following:
+
+- 🎮 [Controller Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Controller-Guide)  
+  Step-by-step instructions for setting up controller support in JOJ.
+
+- 🧑‍🤝‍🧑 [Easy NPC Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-EasyNPC-Guide)  
+  A complete walkthrough on managing and customizing NPC appearances using EasyNPC.
+
+- 🛠️ [Tool Running Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Tool-Running-Guide)  
+  Learn when and how to run tools like DynDOLOD, TexGen, xLODGen, and more.
+
+- ⚠️ [Rule 11 Modding Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Rule-11-Guide)  
+  A detailed breakdown of how to add your own mods. This falls under **Rule 11** — support is not guaranteed and you’re on your own.
+
+- 🧭 [JOJ Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Gameplay-Guide)  
+  Tips, tricks, and detailed info on systems, progression, and mechanics unique to the modlist.
+
+- 🧙‍♂️ [JOJ Follower Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Follower-Guide)  
+  A full breakdown of included followers, their locations, compatibility notes, and roleplay relevance.
+
+- 🏠 [JOJ Player Home Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Player-Home-Guide)  
+  Categorized listings of player homes with acquisition info, feature summaries, and locations.
+
 ---
 
 ## ⚖️ Rule 11 – Modlist Modification Disclaimer
@@ -333,7 +361,7 @@ That said, we understand modding is fun and personal. If you're stuck after maki
 
 Thank you for respecting the work that went into TOT, and for being part of the community!
 
-➡️ [Here is the in-depth guide to help you out if you really want to modify the list.](https://github.com/HerrSchtevie/Journals-of-Jyggalag/blob/Guides/JOJ%20Rule%2011%20Guide.md)
+➡️ [Here is the in-depth guide to help you out if you really want to modify the list.](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Rule-11-Guide)
 
 ---
 
@@ -355,7 +383,6 @@ If you encounter issues:
 ![TOT_Promo_Compressed](https://github.com/user-attachments/assets/cf080ab4-5fd0-4918-ad9b-b50bd330e34a)
 ![TOT_Lakeview_Compressed](https://github.com/user-attachments/assets/ffefe2ae-4455-46a6-be82-7d0f5202843a)
 ![TOT_Whiterun_Compressed](https://github.com/user-attachments/assets/28969daa-d264-4bc8-bf4f-eff47d527caf)
-
 
 
 ## 🔗 Links
