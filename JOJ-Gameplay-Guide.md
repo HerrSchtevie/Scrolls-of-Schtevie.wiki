@@ -44,7 +44,7 @@ Let the path of Order guide you.
 ---
 
 ### OBody and Character Appearance
-- Your character may appear **distorted or incorrect** in RaceMenu. This is expected.
+- Your character may appear **distorted or incorrect** in RaceMenu. This is expected. Finalizing your character and then reopening Racemenu via the Vanity Mirror should resolve most such issues.
 - **Do not** attempt to adjust body morphs in RaceMenu — the list uses **OBody**.
 - After finalizing your character:
   - Press `O` (default hotkey) to bring up the **OBody** BodySlide preset selector.
