@@ -34,5 +34,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Removed [Fluted Armor](https://www.nexusmods.com/skyrimspecialedition/mods/106381?tab=images) (too many BodySlide issues)
 - Fixed various NPC blackfaces
   - Fixed by adjusting Synthesis patchers
+- Removed [Lost Grimoire Addon - SPID NPC spell distribution](https://www.nexusmods.com/skyrimspecialedition/mods/4455?tab=files) and [NPC Spell Variant - Lost Grimoire](https://www.nexusmods.com/skyrimspecialedition/mods/152798)
+
+
 
 ---
