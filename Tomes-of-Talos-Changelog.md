@@ -35,5 +35,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Removed Armors of the Velothi Pt. II
 - Rebuilt NPC Merge
 - Rebuilt a few BodySlides
+- Updated Alternate Perspective room layout/equipment (Credit: Juntii)
 
 ---
