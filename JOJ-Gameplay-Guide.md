@@ -25,6 +25,7 @@ Let the path of Order guide you.
 7. 🏠 [Player Homes](#-player-homes)
 8. 🚫 [Fast Travel Disabled](#-fast-travel-disabled)
 9. 💀 [Acheron Death Alternative](#-acheron-death-alternatives)
+10. 🗡️ [Attacking Innocents](#-attacking-innocents)
 10. ✅ [Conclusion](#-conclusion)
 
 
@@ -391,7 +392,9 @@ Acheron uses multiple configurable systems to determine when the player (or NPCs
   Based on how much armor you're wearing. Less armor increases the chance of being defeated. Ideal for users with **Armor Break** or **strip-based mods**, though Acheron includes a minimal armor-stripping feature for everyone. Not enabled by default.
 
 ---
+## 🗡️ Attacking Innocents
 
+We use Simple Offense Suppression to ensure that you don't accidentally hurt innocent NPCs during chaotic brawls with Miraak cultists or the Sinister Seven. We understand that this can be frustrating when you want to just murder your favorite drinking buddy or send Nazeem to the actual Cloud District; for such moments, just use the SOS MCM to toggle NPC protection off.
 ---
 
 ## ✅ Conclusion
