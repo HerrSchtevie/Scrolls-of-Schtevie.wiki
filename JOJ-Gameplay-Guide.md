@@ -60,6 +60,7 @@ Let the path of Order guide you.
   - Your character will load into a small setup room.
   - A **JOJ Welcome message** will pop up immediately — this explains that the list is performing initial setup in the background and that **you must wait**.
   - Do **not** move or interact with anything while configuration messages appear.
+  - When the initial queue of notifications has finished, usually with Honed Metal as the last message, it's safe to click Commence.
   - Walk away from your keyboard, let everything initialize, and wait for the final confirmation message.
   - Once you see the popup that says **“Museum is done setting up,”** it’s safe to proceed.
 
