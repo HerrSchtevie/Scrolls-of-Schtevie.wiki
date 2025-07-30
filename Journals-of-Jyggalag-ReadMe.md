@@ -337,23 +337,26 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 For more information on controller support, NPC management, and running essential tools, check out the following:
 
-- 🎮 [Controller Guide](https://github.com/HerrSchtevie/Journals-of-Jyggalag/blob/Guides/Controller%20Guide.md)  
+- 🎮 [Controller Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Controller-Guide)  
   Step-by-step instructions for setting up controller support in JOJ.
 
-- 🧑‍🤝‍🧑 [Easy NPC Guide](https://github.com/HerrSchtevie/Journals-of-Jyggalag/blob/Guides/Easy%20NPC%20Guide.md)  
+- 🧑‍🤝‍🧑 [Easy NPC Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-EasyNPC-Guide)  
   A complete walkthrough on managing and customizing NPC appearances using EasyNPC.
 
-- 🛠️ [Tool Running Guide](https://github.com/HerrSchtevie/Journals-of-Jyggalag/blob/Guides/Tool%20Running%20Guide.md)  
+- 🛠️ [Tool Running Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Tool-Running-Guide)  
   Learn when and how to run tools like DynDOLOD, TexGen, xLODGen, and more.
 
-- ⚠️ [Rule 11 Modding Guide](https://github.com/HerrSchtevie/Journals-of-Jyggalag/blob/Guides/JOJ%20Rule%2011%20Guide.md)  
+- ⚠️ [Rule 11 Modding Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Rule-11-Guide)  
   A detailed breakdown of how to add your own mods. This falls under **Rule 11** — support is not guaranteed and you’re on your own.
 
-- 🧭 [JOJ Gameplay Guide](https://github.com/HerrSchtevie/Journals-of-Jyggalag/blob/Guides/JOJ%20Gameplay%20Guide.md)  
+- 🧭 [JOJ Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Gameplay-Guide)  
   Tips, tricks, and detailed info on systems, progression, and mechanics unique to the modlist.
 
-- 🧙‍♂️ [JOJ Follower Guide](https://github.com/HerrSchtevie/Journals-of-Jyggalag/blob/Guides/JOJ%20Follower%20Guide.md)  
+- 🧙‍♂️ [JOJ Follower Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Follower-Guide)  
   A full breakdown of included followers, their locations, compatibility notes, and roleplay relevance.
+
+- 🏠 [JOJ Player Home Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Player-Home-Guide)  
+  Categorized listings of player homes with acquisition info, feature summaries, and locations.
 
 ---
 
@@ -373,7 +376,7 @@ That said, we understand modding is fun and personal. If you're stuck after maki
 
 Thank you for respecting the work that went into JOJ, and for being part of the community!
 
-➡️ [Here is the in-depth guide to help you out if you really want to modify the list.](https://github.com/HerrSchtevie/Journals-of-Jyggalag/blob/Guides/JOJ%20Rule%2011%20Guide.md)
+➡️ [Here is the in-depth guide to help you out if you really want to modify the list.](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Rule-11-Guide)
 
 ---
 
