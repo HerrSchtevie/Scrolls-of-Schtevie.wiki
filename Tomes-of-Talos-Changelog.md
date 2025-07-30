@@ -34,6 +34,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Removed [Fluted Armor](https://www.nexusmods.com/skyrimspecialedition/mods/106381?tab=images) (too many BodySlide issues)
 - Removed [Lost Grimoire Addon - SPID NPC spell distribution](https://www.nexusmods.com/skyrimspecialedition/mods/4455?tab=files) and [NPC Spell Variant - Lost Grimoire](https://www.nexusmods.com/skyrimspecialedition/mods/152798)
 - Removed Armors of the Velothi Pt. II
-
+- Rebuilt NPC Merge
 
 ---
