@@ -322,7 +322,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 ### 5. **Character Creation and Safe Saving**
 
-- Savefile corruption is the leading cause of premature Dragonborn mortality. We *strongly* recommend you enable Skyrim Save System Overhaul 3 (SSSO3) as a measure for protecting the quality of your savefile and ensuring a long and stable playthrough. This should ideally be done immediately after character creation. Detailed instructions are in our [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Gameplay-Guide), which should be your next stop after this document.
+- Savefile corruption is the leading cause of premature Dragonborn mortality. We *strongly* recommend you enable **Skyrim Save System Overhaul 3** (SSSO3) as a measure for protecting the quality of your savefile and ensuring a long and stable playthrough. This should ideally be done immediately after character creation. Detailed instructions are in our [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Gameplay-Guide), which should be your next stop after this document.
  
 ---
 
