@@ -71,8 +71,9 @@ Let the path of Order guide you.
   - A copy of **The Firmament**: lets you choose any Standing Stone.
   - A **Vanity Mirror**: lets you change your appearance at any time.
   - A custom **Wolong Ring** in a jewelry chest, when equipped, your moveset will switch to [Wolong movesets](https://next.nexusmods.com/profile/black364/mods?gameId=1704) by default.
-  - A variety of different weapon classes
+  - A wide variety of starting weapons, armor, and spells
   - A **Hookshot** to make climbing and traversal easier
+  - Some starting supplies, consumables, and funding
 - Exit options:
   - Speak to the dragon to choose an **alternate start**.
   - Exit the door to begin in Helgen as a **spectator** to the execution. (NOT RECOMMENDED)
