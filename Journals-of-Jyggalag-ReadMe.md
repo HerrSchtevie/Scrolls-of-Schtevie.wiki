@@ -258,7 +258,7 @@ You can select your profile from the **dropdown in the upper-left corner of MO2*
 
 ---
 
-### 3. **Configure JOJ to you preferences**
+### 3. **Configure JOJ to your preferences**
 
 Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Journals of Jyggalag is built to adapt — but it expects you to pick your setup and stick with it.
 
@@ -305,7 +305,7 @@ Controller support is fully integrated into JOJ — but all related mods are **d
 
 Once enabled and properly sorted, you’ll have full access to enhanced controller features including radial wheels, custom stances, and a gamepad-friendly UI.
 
-### 3. **Set the Executable and Launch the Game**
+### 4. **Set the Executable and Launch the Game**
 
 - Ensure **`Journals of Jyggalag`** is selected as the modlist in the **top-right executable dropdown** in MO2.
 - Click **Run** to start the game.
@@ -320,13 +320,16 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 > MO2 will automatically unlock when the game has fully closed.  
 > Manually clicking "Unlock" can break the virtual file system, sever mod links, or corrupt your entire install.
 
+### 5. **Character Creation and Safe Saving**
+
+- Savefile corruption is the leading cause of premature Dragonborn mortality. We *strongly* recommend you enable Skyrim Save System Overhaul 3 (SSSO3) as a measure for protecting the quality of your savefile and ensuring a long and stable playthrough. This should ideally be done immediately after character creation. Detailed instructions are in our [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Gameplay-Guide), which should be your next stop after this document.
+ 
 ---
 
 ### 🛠️ Additional Notes
 
 - 🗣️ **Language:** Your Skyrim installation **must be set to English**  
   → [How to change Skyrim’s language](https://help.bethesda.net/app/answers/detail/a_id/651/~/how-do-i-change-the-language-in-skyrim%3F)
-- 💾 **Storage:** The full installation requires approximately **688 GB of space**
 
 ---
 
