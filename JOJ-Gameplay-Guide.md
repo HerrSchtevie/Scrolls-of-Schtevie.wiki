@@ -132,7 +132,7 @@ Let the path of Order guide you.
 ### 🔒 Before You Begin
 
 - **Do not enable the mod yet.**
-  - Keep SSSO3 disabled while creating your character and completing any tutorial or intro content.
+  - Leave SSSO3's MCM disabled while creating your character and completing any tutorial or intro content.
 - **Note your character’s exact name.**
   - You’ll need this later to name your config file correctly.
 
