@@ -1,3 +1,25 @@
+# JOJ 3.4.0 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+[OWL stuff](insert links)
+
+---
+
+## Updates, Patches, and Removals
+
+- Updated [Pandora Behavior Engine Plus](https://www.nexusmods.com/skyrimspecialedition/mods/133232)
+- Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge
+- Rebuild a few BodySlides
+
+---
+
+
 # JOJ 3.3.3 (Updated - 07/28/2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
