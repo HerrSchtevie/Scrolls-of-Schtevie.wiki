@@ -7,7 +7,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-[The Demonic Trio standalone CBBE 3ba followers](https://www.nexusmods.com/skyrimspecialedition/mods/75112?tab=description)  
 [SearchUI - Get Any Item Instantly](https://www.nexusmods.com/skyrimspecialedition/mods/155713?tab=files)  
 [Guard Armor Replacer SSE](https://www.nexusmods.com/skyrimspecialedition/mods/22671)  
 [BnP Wet Function Patch](https://www.nexusmods.com/skyrimspecialedition/mods/65274)  
