@@ -21,7 +21,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge  
 - Have [True Sons Of Skyrim Refined](https://www.nexusmods.com/skyrimspecialedition/mods/152628), [Men of Skyrim Refined](https://www.nexusmods.com/skyrimspecialedition/mods/152565), and [Modpocalypse NPCs - Legacy of the Dragonborn](https://www.nexusmods.com/skyrimspecialedition/mods/56635) overwrite NPC Merge
 - Rebuild a few BodySlides  
-- Added Aaronavich's OWL overhaul and tweaks and Music tweaks  
+- Added Aaronavich's OWL overhaul, megapatches, and Music tweaks  
 - Removed [Selene Variations Standalone High Poly 3ba followers ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/80941)  
 - Changed [Immersive Wenches](https://www.nexusmods.com/skyrimspecialedition/mods/595) outfit to [Maid Outfits by zzjay and GraceDarkling](https://www.nexusmods.com/skyrimspecialedition/mods/40217)  
 
