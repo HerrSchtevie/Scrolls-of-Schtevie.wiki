@@ -37,9 +37,9 @@ Let the path of Order guide you.
   - Available deities for worship
   - Standing Stone bonuses
 - Recommended reading before character creation:
-  - [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219)
-  - [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043)
-  - [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506)
+  - [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219) Integrated Races of Skyrim
+  - [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043) Integrated Standing Stones of Skyrim
+  - [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506) Faiths of Skyrim
 - **Do not** use console commands to change your race after creation.
 
 ---
