@@ -34,8 +34,8 @@ Let the path of Order guide you.
 ### Race Selection
 - Your choice of race determines:
   - Racial bonuses
-  - Available deities for worship
   - Standing Stone bonuses
+  - Available deities for worship
 - Recommended reading before character creation:
   - [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219) Integrated Races of Skyrim
   - [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043) Integrated Standing Stones of Skyrim
