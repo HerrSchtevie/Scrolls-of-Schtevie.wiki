@@ -177,7 +177,7 @@ Adds 4 custom-voiced, marriageable khajiit followers (3 male, 1 female) to the w
 [Merlin the Corgi](https://www.nexusmods.com/skyrimspecialedition/mods/56433)  
 Adds a magical corgi companion to join you on your adventures.
 
-**Location:** Summoning Circle just north of Morthal
+**Location:** Shivering Isles (Extended Cut Saints & Seducers quest)
 
 ![image](https://github.com/user-attachments/assets/6314ed69-bad6-4a82-b952-ff29c02c6514)
 
