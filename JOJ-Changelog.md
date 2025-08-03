@@ -21,6 +21,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Updates, Patches, and Removals
 
 - Updated [Pandora Behavior Engine Plus](https://www.nexusmods.com/skyrimspecialedition/mods/133232)  
+- Updated [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=description)  
 - Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge with new additions and reorganized NPC Appearances plugin group
 - Rebuild a few BodySlides  
 - Added Aaronavich's OWL overhaul, megapatches, and Music tweaks  
