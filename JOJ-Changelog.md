@@ -11,10 +11,10 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Guard Armor Replacer SSE](https://www.nexusmods.com/skyrimspecialedition/mods/22671)  
 [BnP Wet Function Patch](https://www.nexusmods.com/skyrimspecialedition/mods/65274)  
 [Praedy's apocrypha missing meshes](https://www.nexusmods.com/skyrimspecialedition/mods/127944)
-[Lalup's NPCs - Creation Club](https://www.nexusmods.com/skyrimspecialedition/mods/77129)
-[Val Serano](https://www.nexusmods.com/skyrimspecialedition/mods/103669?tab=files) and [Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/119001)
-[Kaiden](https://www.nexusmods.com/skyrimspecialedition/mods/19075)
-[Home in a Hat](https://www.nexusmods.com/skyrimspecialedition/mods/81722?tab=description)
+[Lalup's NPCs - Creation Club](https://www.nexusmods.com/skyrimspecialedition/mods/77129)  
+[Val Serano](https://www.nexusmods.com/skyrimspecialedition/mods/103669?tab=files) and [Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/119001)  
+[Kaiden](https://www.nexusmods.com/skyrimspecialedition/mods/19075)  
+[Home in a Hat](https://www.nexusmods.com/skyrimspecialedition/mods/81722?tab=description)  
 
 ---
 
