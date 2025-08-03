@@ -11,18 +11,22 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Guard Armor Replacer SSE](https://www.nexusmods.com/skyrimspecialedition/mods/22671)  
 [BnP Wet Function Patch](https://www.nexusmods.com/skyrimspecialedition/mods/65274)  
 [Praedy's apocrypha missing meshes](https://www.nexusmods.com/skyrimspecialedition/mods/127944)
+[Lalup's NPCs - Creation Club](https://www.nexusmods.com/skyrimspecialedition/mods/77129)
+[Val Serano](https://www.nexusmods.com/skyrimspecialedition/mods/103669?tab=files) and [Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/119001)
+[Kaiden](https://www.nexusmods.com/skyrimspecialedition/mods/19075)
+[Home in a Hat](https://www.nexusmods.com/skyrimspecialedition/mods/81722?tab=description)
 
 ---
 
 ## Updates, Patches, and Removals
 
 - Updated [Pandora Behavior Engine Plus](https://www.nexusmods.com/skyrimspecialedition/mods/133232)  
-- Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge  
-- Have [True Sons Of Skyrim Refined](https://www.nexusmods.com/skyrimspecialedition/mods/152628), [Men of Skyrim Refined](https://www.nexusmods.com/skyrimspecialedition/mods/152565), and [Modpocalypse NPCs - Legacy of the Dragonborn](https://www.nexusmods.com/skyrimspecialedition/mods/56635) overwrite NPC Merge
+- Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge with new additions and reorganized NPC Appearances plugin group
 - Rebuild a few BodySlides  
 - Added Aaronavich's OWL overhaul, megapatches, and Music tweaks  
 - Removed [Selene Variations Standalone High Poly 3ba followers ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/80941)  
 - Changed [Immersive Wenches](https://www.nexusmods.com/skyrimspecialedition/mods/595) outfit to [Maid Outfits by zzjay and GraceDarkling](https://www.nexusmods.com/skyrimspecialedition/mods/40217)  
+- Reran all patch hubs
 
 
 ---
