@@ -21,8 +21,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Updates, Patches, and Removals
 
-- Replaced [SunHelm Survival and needs](https://www.nexusmods.com/skyrimspecialedition/mods/39414) with [Survival Mode Improved - SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/78244)  
-- Updated [Pandora Behavior Engine Plus](https://www.nexusmods.com/skyrimspecialedition/mods/133232)  
+- Replaced [SunHelm Survival and needs](https://www.nexusmods.com/skyrimspecialedition/mods/39414) with [Survival Mode Improved - SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/78244)   
 - Updated [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=description)  
 - Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge with new additions and reorganized NPC Appearances plugin group
 - Rebuild a few BodySlides  
@@ -30,6 +29,20 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Removed [Selene Variations Standalone High Poly 3ba followers ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/80941)  
 - Changed [Immersive Wenches](https://www.nexusmods.com/skyrimspecialedition/mods/595) outfit to [Maid Outfits by zzjay and GraceDarkling](https://www.nexusmods.com/skyrimspecialedition/mods/40217)  
 - Reran all patch hubs
+
+- Removed the following:
+
+- [Kynreeve Armor SSE](https://www.nexusmods.com/skyrimspecialedition/mods/14899)  
+- [Ultimate Enchanter's Potion](https://www.nexusmods.com/skyrimspecialedition/mods/13761)  
+- [Carved Brink](https://www.nexusmods.com/skyrimspecialedition/mods/24351)  
+- [Sekiro Combat S - Sparks only and sound fixes](https://www.nexusmods.com/skyrimspecialedition/mods/119813)  
+- [Extra Drawing Animations](https://www.nexusmods.com/skyrimspecialedition/mods/37804)  
+- [Unused Sounds Restored](https://www.nexusmods.com/skyrimspecialedition/mods/33187)  
+- [Kthonia's Unique Weapon Pack - Dragonborn Weapons](https://www.nexusmods.com/skyrimspecialedition/mods/15050)  
+- [Lore Weapon Expansion SE](https://www.nexusmods.com/skyrimspecialedition/mods/9660)  
+- [Aegean Sentinel Halberd](https://www.nexusmods.com/skyrimspecialedition/mods/28826)  
+- [Minotaurs SE](https://www.nexusmods.com/skyrimspecialedition/mods/48864)  
+- [Ogres SE](https://www.nexusmods.com/skyrimspecialedition/mods/59363)  
 
 
 ---
