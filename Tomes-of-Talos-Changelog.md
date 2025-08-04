@@ -1,3 +1,51 @@
+# TOT 1.2.0 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+[SearchUI - Get Any Item Instantly](https://www.nexusmods.com/skyrimspecialedition/mods/155713?tab=files)  
+[BnP Wet Function Patch](https://www.nexusmods.com/skyrimspecialedition/mods/65274)  
+[Praedy's apocrypha missing meshes](https://www.nexusmods.com/skyrimspecialedition/mods/127944)  
+[Lalup's NPCs - Creation Club](https://www.nexusmods.com/skyrimspecialedition/mods/77129)  
+[Val Serano](https://www.nexusmods.com/skyrimspecialedition/mods/103669?tab=files) and [Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/119001)  
+[Kaiden](https://www.nexusmods.com/skyrimspecialedition/mods/19075) and [Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/111736?tab=description)  
+[Home in a Hat](https://www.nexusmods.com/skyrimspecialedition/mods/81722?tab=description)  
+[OnMagicEffectApply Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/67968?tab=description)  
+
+---
+
+## Updates, Patches, and Removals
+
+- Replaced [SunHelm Survival and needs](https://www.nexusmods.com/skyrimspecialedition/mods/39414) with [Survival Mode Improved - SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/78244)   
+- Updated [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=description)  
+- Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge with new additions and reorganized NPC Appearances plugin group
+- Rebuild a few BodySlides  
+- Added synthesis music tweaks
+- Reran all patch hubs
+- Rebuilt a few MCM Recorders
+- Reran all tools
+
+### Removed the following
+
+- [Kynreeve Armor SSE](https://www.nexusmods.com/skyrimspecialedition/mods/14899)  
+- [Ultimate Enchanter's Potion](https://www.nexusmods.com/skyrimspecialedition/mods/13761)  
+- [Carved Brink](https://www.nexusmods.com/skyrimspecialedition/mods/24351)  
+- [Sekiro Combat S - Sparks only and sound fixes](https://www.nexusmods.com/skyrimspecialedition/mods/119813)  
+- [Extra Drawing Animations](https://www.nexusmods.com/skyrimspecialedition/mods/37804)  
+- [Unused Sounds Restored](https://www.nexusmods.com/skyrimspecialedition/mods/33187)  
+- [Kthonia's Unique Weapon Pack - Dragonborn Weapons](https://www.nexusmods.com/skyrimspecialedition/mods/15050)  
+- [Lore Weapon Expansion SE](https://www.nexusmods.com/skyrimspecialedition/mods/9660)  
+- [Aegean Sentinel Halberd](https://www.nexusmods.com/skyrimspecialedition/mods/28826)  
+- [Minotaurs SE](https://www.nexusmods.com/skyrimspecialedition/mods/48864)  
+- [Ogres SE](https://www.nexusmods.com/skyrimspecialedition/mods/59363)  
+
+
+---
+
 # TOT 1.1.0 (Updated - 07/29/2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
