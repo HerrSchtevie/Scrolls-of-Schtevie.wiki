@@ -25,7 +25,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Updated [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=description)  
 - Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge with new additions and reorganized NPC Appearances plugin group
 - Rebuild a few BodySlides  
-- Added Aaronavich's OWL overhaul, megapatches, and Music tweaks  
+- Added Aaronavich's OWL overhaul and remade megapatches
+- Added synthesis [music fixer](https://github.com/poperigby/music-fixer) and unpacked music BSAs
 - Changed [Immersive Wenches](https://www.nexusmods.com/skyrimspecialedition/mods/595) outfit to [Maid Outfits by zzjay and GraceDarkling](https://www.nexusmods.com/skyrimspecialedition/mods/40217)  
 - Reran all patch hubs
 - Rebuilt a few MCM Recorders
