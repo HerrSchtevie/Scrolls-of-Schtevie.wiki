@@ -23,7 +23,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Replaced [SunHelm Survival and needs](https://www.nexusmods.com/skyrimspecialedition/mods/39414) with [Survival Mode Improved - SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/78244)   
 - Updated [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=description)  
 - Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge with new additions and reorganized NPC Appearances plugin group
-- Rebuild a few BodySlides  
+- Rebuild a few BodySlides (fixed M'Rissi nevernude issue)
 - Added synthesis music tweaks
 - Reran all patch hubs
 - Rebuilt a few MCM Recorders
