@@ -25,6 +25,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge with new additions and reorganized NPC Appearances plugin group
 - Rebuild a few BodySlides (fixed M'Rissi nevernude issue)
 - Added synthesis [music fixer](https://github.com/poperigby/music-fixer) and unpacked music BSAs
+- Updated F11 [Hotkey Reminder](https://www.nexusmods.com/skyrimspecialedition/mods/115853) keybinds 
 - Reran all patch hubs
 - Rebuilt a few MCM Recorders
 - Reran all tools
