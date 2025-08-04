@@ -24,7 +24,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Updated [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=description)  
 - Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge with new additions and reorganized NPC Appearances plugin group
 - Rebuild a few BodySlides (fixed M'Rissi nevernude issue)
-- Added synthesis music tweaks
+- Added synthesis music tweaks and unpacked music BSAs
 - Reran all patch hubs
 - Rebuilt a few MCM Recorders
 - Reran all tools
