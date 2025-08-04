@@ -44,6 +44,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - [Aegean Sentinel Halberd](https://www.nexusmods.com/skyrimspecialedition/mods/28826)  
 - [Minotaurs SE](https://www.nexusmods.com/skyrimspecialedition/mods/48864)  
 - [Ogres SE](https://www.nexusmods.com/skyrimspecialedition/mods/59363)  
+- [Music Replacer Reverter](https://www.nexusmods.com/skyrimspecialedition/mods/137806?tab=description)  
 
 
 ---
