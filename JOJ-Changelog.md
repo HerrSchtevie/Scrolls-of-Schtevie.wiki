@@ -21,6 +21,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Updates, Patches, and Removals
 
+- Replaced [SunHelm Survival and needs](https://www.nexusmods.com/skyrimspecialedition/mods/39414) with [Survival Mode Improved - SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/78244)  
 - Updated [Pandora Behavior Engine Plus](https://www.nexusmods.com/skyrimspecialedition/mods/133232)  
 - Updated [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=description)  
 - Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge with new additions and reorganized NPC Appearances plugin group
