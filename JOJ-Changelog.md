@@ -15,6 +15,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Val Serano](https://www.nexusmods.com/skyrimspecialedition/mods/103669?tab=files) and [Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/119001)  
 [Kaiden](https://www.nexusmods.com/skyrimspecialedition/mods/19075)  
 [Home in a Hat](https://www.nexusmods.com/skyrimspecialedition/mods/81722?tab=description)  
+[OnMagicEffectApply Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/67968?tab=description)  
 
 ---
 
