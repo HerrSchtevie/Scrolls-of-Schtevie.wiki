@@ -26,12 +26,13 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge with new additions and reorganized NPC Appearances plugin group
 - Rebuild a few BodySlides  
 - Added Aaronavich's OWL overhaul, megapatches, and Music tweaks  
-- Removed [Selene Variations Standalone High Poly 3ba followers ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/80941)  
 - Changed [Immersive Wenches](https://www.nexusmods.com/skyrimspecialedition/mods/595) outfit to [Maid Outfits by zzjay and GraceDarkling](https://www.nexusmods.com/skyrimspecialedition/mods/40217)  
 - Reran all patch hubs
+- Rebuilt a few MCM Recorders
 
 ### Removed the following
 
+- [Selene Variations Standalone High Poly 3ba followers ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/80941)  
 - [Kynreeve Armor SSE](https://www.nexusmods.com/skyrimspecialedition/mods/14899)  
 - [Ultimate Enchanter's Potion](https://www.nexusmods.com/skyrimspecialedition/mods/13761)  
 - [Carved Brink](https://www.nexusmods.com/skyrimspecialedition/mods/24351)  
