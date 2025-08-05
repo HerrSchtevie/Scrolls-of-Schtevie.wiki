@@ -29,6 +29,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Reran all patch hubs
 - Rebuilt a few MCM Recorders
 - Reran all tools
+- Updated OWL leveled lists load order for compatibility 
 
 ### Removed the following
 
