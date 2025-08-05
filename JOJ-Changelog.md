@@ -46,6 +46,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - [Minotaurs SE](https://www.nexusmods.com/skyrimspecialedition/mods/48864)  
 - [Ogres SE](https://www.nexusmods.com/skyrimspecialedition/mods/59363)  
 - [Music Replacer Reverter](https://www.nexusmods.com/skyrimspecialedition/mods/137806?tab=description)  
+- [BakaFactory's Animations for OStim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/106473) as it was taken down from Nexus
 
 
 ---
