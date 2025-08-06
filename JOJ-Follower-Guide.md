@@ -364,7 +364,7 @@ The following vanilla followers are fully supported by FDE:
 
 #### **Team 1 – Have a Fun Time**
 - 🏹 Redcap (Ranged DPS)  
-- 🗡️ Remie (Rogue/Ranged DPS)  
+- 🗡️ Remiel (Rogue/Ranged DPS)  
 - 🧙 Xelzaz (Caster)  
 - 🛡️ Thogra (3.3+) (Melee)
 
