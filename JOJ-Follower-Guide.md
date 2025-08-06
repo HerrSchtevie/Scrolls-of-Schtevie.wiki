@@ -332,6 +332,11 @@ The following vanilla followers are fully supported by FDE:
 
 | Pairing                          | Approximate Banter Lines |
 |----------------------------------|---------------------------|
+| Kaidan -> Lucien                 | ~100+ Lines               | 
+| Kaidan -> Inigo                  | ~100+ Lines               | 
+| Kaidan -> Auri                   | ~100+ Lines               | 
+| Val Serano -> Gore               | ~100+ Lines               | 
+| Val Serano -> Remiel             | ~100+ Lines               | 
 | Auri → Gore                      | ~150 lines                |
 | Auri → Inigo                     | ~100+ lines               |
 | Auri → Lucien                    | ~100+ lines               |
@@ -350,6 +355,8 @@ The following vanilla followers are fully supported by FDE:
 | Remiel → Auri                   | ~250 lines                |
 
 > *Note: Most followers will have **incidental commentary** with IFD Lydia and SDA Serana via Vanilla Commentary Expansions, but these are often one-sided (i.e. no true banter response).*
+
+> *Note: Kaidan also has extensive dialog with vanilla Companions followers.*
 
 ---
 
@@ -371,8 +378,8 @@ The following vanilla followers are fully supported by FDE:
 - 🧠 Lucien (Custom-trained role)  
 - 🏹 Inigo (Rogue/Ranged)  
 - 🏹 Auri (Rogue/Ranged)  
-- 🛡️ Gore (Melee)  
-> *(Swap in **Kaidan** via Rule 11 for added emotional depth)*
+- 🛡️ Kaidan (Melee)  
+> *(add  **Gore** for added emotional depth)*
 
 > For more flavor but **less/no banter**, consider adding:  
 > - **M'Karra** (Khajiit Will Follow)  
@@ -403,6 +410,7 @@ The following vanilla followers are fully supported by FDE:
 
 #### **Legacy of the Dragonborn**
 - 🗡️ Remiel – Expansive (~600 lines)  
+- 🛡️ Kaidan - Moderate (~100 lines)  
 - 🛡️ IFD Lydia – Minimal (~50 lines)
 
 #### **Sirenroot**
