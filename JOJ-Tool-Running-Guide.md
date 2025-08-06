@@ -619,21 +619,32 @@ Once TexGen completes, it will display a message and a **button to exit**:
 
 ---
 
+### DynDOLOD Setup Instructions
+
 3. Click `Advanced >>>`
-3. In the **top-left checkbox**, make sure **everything is checked**  
-   (Right-click > **Select All**)  
-4. Double check that your **Output Path** is set to the `Journals of Jyggalag - Outputs\DynDOLOD Output\`. 
-5. In the **top-right corner**, select your quality preset based on your profile:
 
-    - **Lord’s Vision** → Click **High**  
-    - **Performance** → Click **Medium**
+4. In the **top-left checkbox**, make sure **everything is checked**  
+   *(Right-click > Select All)*
 
-7. Match your other settings to the example provided below
+5. Double-check that your **Output Path** is set to:  
+   `Journals of Jyggalag - Outputs\DynDOLOD Output\`
 
-![image](https://github.com/user-attachments/assets/065ce9b7-c817-4fe4-a669-c45ffa5fb046)
+6. In the **top-right corner**, select your quality preset based on your profile:
 
-8. Allow DynDOLOD to run and complete. Be patient as this generally takes at least an hour, sometimes two depending on your PC specs.
-9. Once it completes, just click `Save and Exit`
+   - **Lord’s Vision** → Click **High**  
+     If you're using **Lord’s Vision**, you must also set the following:
+     - ✅ **Check the Grass LOD** box  
+     - **Density**: `100%`  
+     - **Mode**: `1`  
+     ![Lord’s Vision Example](<insert_Lords_Vision_screenshot_link_here>)
+
+   - **Performance** → Click **Medium**  
+     ![Example Settings](https://github.com/user-attachments/assets/065ce9b7-c817-4fe4-a669-c45ffa5fb046)
+
+7. Allow DynDOLOD to run and complete.  
+   ⏳ Be patient — this generally takes **at least an hour**, sometimes two depending on your PC specs.
+
+8. Once it completes, click `Save and Exit`
     
 ---
 
