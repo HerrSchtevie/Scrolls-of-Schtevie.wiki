@@ -7,7 +7,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-##Kaidan
+---
+
+## Kaidan
 ---
 [Kaidan - Extended Edition and Immersive Features](https://kaidanmod.com/) and HIMBO refit - Credit: Han Shot First, katarsi, and the Kaidan - Immersive Features Team  
 [Deadlands Expanded - A Kaidan Quest Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/152623)  
@@ -21,7 +23,53 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ---
 
-## Updates, Patches, and Removals
+## Other Additions
+
+[Helgen and Alternate Perspective NPC replacer](https://www.nexusmods.com/skyrimspecialedition/mods/137839)  
+[Riaria Lollimius - Opening scene Imperial Captain replacer](https://www.nexusmods.com/skyrimspecialedition/mods/70269)  
+[Billyy's animations for Ostim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/102778)  
+[Reimperialized Abandoned Prison - Location Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/134616)  
+[Visage of the Dragonborn 4k](https://www.nexusmods.com/skyrimspecialedition/mods/42567)  
+[Heels Sound - 2025 Edition](https://www.nexusmods.com/skyrimspecialedition/mods/153775)  
+[Heels - Sound Record Distributor (SRD) - Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/144402)  
+[Heels Sound Volume](https://www.nexusmods.com/skyrimspecialedition/mods/122633)  
+[Amorous Adventures OStim Standalone - OStim Sequences](https://www.nexusmods.com/skyrimspecialedition/mods/106773)  
+[Dynamic Location Pop-ups](https://www.nexusmods.com/skyrimspecialedition/mods/153122)  
+[Legacy of The Dragonborn Perk Menus](https://www.nexusmods.com/skyrimspecialedition/mods/47028)  
+[Ultra Enemy - Good Death](https://www.nexusmods.com/skyrimspecialedition/mods/127995)  
+[Lulu's Xelzaz - Xelzaz Visual replacer](https://www.nexusmods.com/skyrimspecialedition/mods/116476)  
+[The Dragon Cult - A Draugr Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/81422)  
+[Cannibal Draugr on Solstheim](https://www.nexusmods.com/skyrimspecialedition/mods/21238)  
+[Dwarven Automatons Pack- Mihail Monsters and Animals](https://www.nexusmods.com/skyrimspecialedition/mods/49589)  
+[You Handle Yourself Well - A Tougher Giant Encounter](https://www.nexusmods.com/skyrimspecialedition/mods/60502)  
+[Kykvendi - Dangerous Creatures - Engaging Combat](https://www.nexusmods.com/skyrimspecialedition/mods/135751)  
+[Engaging Combat - Keep Combat Dynamic at Higher Levels](https://www.nexusmods.com/skyrimspecialedition/mods/132625)  
+[FOMOD Plus - A Mod Installation Overhaul for Mod Organizer 2](https://www.nexusmods.com/skyrimspecialedition/mods/141001)  
+[Simply Balanced](https://www.nexusmods.com/skyrimspecialedition/mods/15541)  
+[Dragon Claws Auto-Unlock](https://www.nexusmods.com/skyrimspecialedition/mods/47329)  
+[Follower Dialogue Expansion - Faralda](https://www.nexusmods.com/skyrimspecialedition/mods/155510)  
+
+---
+
+## Updates
+
+[Follower Dialogue Expansion - Aela the Huntress](https://www.nexusmods.com/skyrimspecialedition/mods/114801)  
+[Follower Dialogue Expansion - Jenassa](https://www.nexusmods.com/skyrimspecialedition/mods/120255)  
+[Follower Dialogue Expansion - Brelyna Maryon](https://www.nexusmods.com/skyrimspecialedition/mods/113359)  
+[Follower Dialogue Expansion - Faendal](https://www.nexusmods.com/skyrimspecialedition/mods/130418)  
+[Follower Dialogue Expansion - Rayya](https://www.nexusmods.com/skyrimspecialedition/mods/143288)  
+[Follower Dialogue Expansion - Sapphire](https://www.nexusmods.com/skyrimspecialedition/mods/147428)  
+
+---
+
+## Removals 
+
+[]()  
+[]()  
+
+---
+
+## Tweaks
  
 - Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge with new additions and reorganized NPC Appearances plugin group
 - Reran all patch hubs
