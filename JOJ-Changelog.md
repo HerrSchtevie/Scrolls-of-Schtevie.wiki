@@ -22,7 +22,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Helgen and Alternate Perspective NPC replacer](https://www.nexusmods.com/skyrimspecialedition/mods/137839)  
 [Riaria Lollimius - Opening scene Imperial Captain replacer](https://www.nexusmods.com/skyrimspecialedition/mods/70269)  
 [BakaFactory's Animations for OStim Standalone](https://www.patreon.com/posts/bakafactorys-for-135800881)    
-[Billyy's animations for Ostim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/102778)  
 [Reimperialized Abandoned Prison - Location Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/134616)  
 [Visage of the Dragonborn 4k](https://www.nexusmods.com/skyrimspecialedition/mods/42567)  
 [Heels Sound - 2025 Edition](https://www.nexusmods.com/skyrimspecialedition/mods/153775)  
@@ -55,6 +54,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Follower Dialogue Expansion - Rayya](https://www.nexusmods.com/skyrimspecialedition/mods/143288)  
 [Follower Dialogue Expansion - Sapphire](https://www.nexusmods.com/skyrimspecialedition/mods/147428)  
 [Take me home Apparition - Lair of Succubi ESL](https://www.nexusmods.com/skyrimspecialedition/mods/153378)  
+[Billyy's animations for Ostim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/102778)  
 
 ---
 
