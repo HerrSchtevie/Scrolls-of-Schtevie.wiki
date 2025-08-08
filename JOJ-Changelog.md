@@ -39,7 +39,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [You Handle Yourself Well - A Tougher Giant Encounter](https://www.nexusmods.com/skyrimspecialedition/mods/60502)  
 [Kykvendi - Dangerous Creatures - Engaging Combat](https://www.nexusmods.com/skyrimspecialedition/mods/135751)  
 [Engaging Combat - Keep Combat Dynamic at Higher Levels](https://www.nexusmods.com/skyrimspecialedition/mods/132625)  
-[FOMOD Plus - A Mod Installation Overhaul for Mod Organizer 2](https://www.nexusmods.com/skyrimspecialedition/mods/141001)  
 [Simply Balanced](https://www.nexusmods.com/skyrimspecialedition/mods/15541)  
 [Dragon Claws Auto-Unlock](https://www.nexusmods.com/skyrimspecialedition/mods/47329)  
 [Follower Dialogue Expansion - Faralda](https://www.nexusmods.com/skyrimspecialedition/mods/155510)  
