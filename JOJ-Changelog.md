@@ -61,7 +61,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Removals 
 
-[placeholder](placeholder)  
+[Elephant's Script Latency Tester](https://www.nexusmods.com/skyrimspecialedition/mods/24124)  
 []()  
 
 ---
