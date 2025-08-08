@@ -53,6 +53,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Follower Dialogue Expansion - Faendal](https://www.nexusmods.com/skyrimspecialedition/mods/130418)  
 [Follower Dialogue Expansion - Rayya](https://www.nexusmods.com/skyrimspecialedition/mods/143288)  
 [Follower Dialogue Expansion - Sapphire](https://www.nexusmods.com/skyrimspecialedition/mods/147428)  
+[Take me home Apparition - Lair of Succubi ESL](https://www.nexusmods.com/skyrimspecialedition/mods/153378)  
 
 ---
 
