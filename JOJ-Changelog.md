@@ -7,6 +7,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
+##Kaidan
+---
 [Kaidan - Extended Edition and Immersive Features](https://kaidanmod.com/) and HIMBO refit - Credit: Han Shot First, katarsi, and the Kaidan - Immersive Features Team  
 [Deadlands Expanded - A Kaidan Quest Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/152623)  
 [Auri - Kaidan Banter Patch](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=384945&game_id=1704&nmm=1)  
