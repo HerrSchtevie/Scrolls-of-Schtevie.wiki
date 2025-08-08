@@ -43,6 +43,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Simply Balanced](https://www.nexusmods.com/skyrimspecialedition/mods/15541)  
 [Dragon Claws Auto-Unlock](https://www.nexusmods.com/skyrimspecialedition/mods/47329)  
 [Follower Dialogue Expansion - Faralda](https://www.nexusmods.com/skyrimspecialedition/mods/155510)  
+[JellyFishFP - Ultimate Animated Potions NG (1st person animations series)](https://www.nexusmods.com/skyrimspecialedition/mods/135235)   
 
 ---
 
