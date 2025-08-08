@@ -172,7 +172,7 @@ Let the path of Order guide you.
 
 ### 🧾 Set Up the Configuration File
 
-1. In **MO2**, enable the SSSO3 mod.
+1. In **MO2**, find the Skyrim Save System Overhaul 3 (SSSO 3) mod.
 2. Right-click the mod and choose **“Open in Explorer.”**
 3. Open the `SSSOConf` folder.
 4. Find and open the file: `playerid.txt`
