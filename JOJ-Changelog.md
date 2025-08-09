@@ -56,6 +56,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Take me home Apparition - Lair of Succubi ESL](https://www.nexusmods.com/skyrimspecialedition/mods/153378)  
 [Billyy's animations for Ostim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/102778)  
 
+Updated JOJ - Forms of Order with new community made presets (from `Forms of Order` Discord channel)
+
 ---
 
 ## Removals 
