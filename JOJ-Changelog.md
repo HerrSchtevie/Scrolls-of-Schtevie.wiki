@@ -81,6 +81,8 @@ Updated JOJ - Forms of Order with new community made presets (from `Forms of Ord
 - Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge with new additions and reorganized NPC Appearances plugin group
 - Reran all patch hubs
 - Rebuilt and added few MCM Recorders
+- Fixed IFD Lydia by adjusting IFD Ini file
+- Fixed Savior's Hide with new `JOJ - Armour WAAT Patch 1`
 
 
 ---
