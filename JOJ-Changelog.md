@@ -70,6 +70,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [minotaurs](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=209967&game_id=1704&nmm=1)  
 [ogres](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=358025&game_id=1704&nmm=1)  
 [Milos Hot Springs](https://www.nexusmods.com/skyrimspecialedition/mods/17144)  
+[Darenii Spells - Fire Frost and Shock Affinities](https://www.nexusmods.com/skyrimspecialedition/mods/122932)  
 
 ---
 
