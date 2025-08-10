@@ -71,7 +71,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Billyy's animations for Ostim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/102778)  
 [ColdSun's Visions - Karla Raven - The Revenant - Follower](https://www.nexusmods.com/skyrimspecialedition/mods/115187) Updated to ESL flagged plugin
 [JK's Interiors Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/35910)  
-[JK's Guild HQ Interiors Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/61416)   
+[JK's Guild HQ Interiors Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/61416)  
+[JK's College of Winterhold (Immersive and Obscure)](https://www.nexusmods.com/skyrimspecialedition/mods/67820)  
 
 Updated JOJ - Forms of Order with new community made presets (from `Forms of Order` Discord channel)
 
