@@ -73,6 +73,10 @@ Updated JOJ - Forms of Order with new community made presets (from `Forms of Ord
 [ogres](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=358025&game_id=1704&nmm=1)  
 [Milos Hot Springs](https://www.nexusmods.com/skyrimspecialedition/mods/17144)  
 [Darenii Spells - Fire Frost and Shock Affinities](https://www.nexusmods.com/skyrimspecialedition/mods/122932)  
+[ColdSun's Pantheon - Jondralyn - A Gregor Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/103903)  
+[ColdSun's Pantheon - Freyda - A Calder Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/103483)  
+[ColdSun's Pantheon - Valendra - A Valdimar Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/101868)  
+[ColdSun's Pantheon - Shae the Bastion - An Argis Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/102992)  
 
 ---
 
