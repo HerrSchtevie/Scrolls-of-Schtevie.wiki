@@ -42,6 +42,21 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Dragon Claws Auto-Unlock](https://www.nexusmods.com/skyrimspecialedition/mods/47329)  
 [Follower Dialogue Expansion - Faralda](https://www.nexusmods.com/skyrimspecialedition/mods/155510)  
 [JellyFishFP - Ultimate Animated Potions NG (1st person animations series)](https://www.nexusmods.com/skyrimspecialedition/mods/135235)   
+[Cosplay Basics - (CBBE 3BA)](https://www.nexusmods.com/skyrimspecialedition/mods/156408)  
+[Cosplay Pack Gala - hdt SMP (CBBE 3BA)](https://www.nexusmods.com/skyrimspecialedition/mods/156015)  
+[ELLE - Dark Assassin](https://www.nexusmods.com/skyrimspecialedition/mods/153943)  
+[DD - Daenerys Dress 3BA and SMP](https://www.nexusmods.com/skyrimspecialedition/mods/150417)  
+[Red Riding Hood (3BA SMP)](https://www.nexusmods.com/skyrimspecialedition/mods/155314)  
+[Azure Knight Armor](https://www.nexusmods.com/skyrimspecialedition/mods/148026)  
+[Daymarr Fortuna's Favor - CBBE](https://www.nexusmods.com/skyrimspecialedition/mods/149329)  
+[Lilyrim Naraka Bladepoint Mingyao Tidal Clash 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/152660)  
+[Blacksted Ebony Armor Mashup](https://www.nexusmods.com/skyrimspecialedition/mods/151200)  
+[Duskbound BHUNPv4 SMP](https://www.nexusmods.com/skyrimspecialedition/mods/153829)  
+[Duskbound 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/153951)  
+[Obi's Desert Sorceress outfit 4K 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/155483)  
+[Lady Morag Tong](https://www.nexusmods.com/skyrimspecialedition/mods/155533)  
+[]()  
+
 
 ---
 
