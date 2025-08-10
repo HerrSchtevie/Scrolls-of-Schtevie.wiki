@@ -87,6 +87,7 @@ Updated JOJ - Forms of Order with new community made presets (from `Forms of Ord
 - Rebuilt and added few MCM Recorders
 - Fixed IFD Lydia by modifying INI file
 - Fixed Savior's Hide with new `JOJ - Armour WAAT Patch 1`
+- Fixed Casual Pirate Outfit
 
 
 ---
