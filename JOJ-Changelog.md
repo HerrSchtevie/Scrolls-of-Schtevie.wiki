@@ -55,7 +55,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Duskbound 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/153951)  
 [Obi's Desert Sorceress outfit 4K 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/155483)  
 [Lady Morag Tong](https://www.nexusmods.com/skyrimspecialedition/mods/155533)  
-[]()  
 
 
 ---
@@ -72,6 +71,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Billyy's animations for Ostim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/102778)  
 [ColdSun's Visions - Karla Raven - The Revenant - Follower](https://www.nexusmods.com/skyrimspecialedition/mods/115187) Updated to ESL flagged plugin
 [JK's Interiors Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/35910)  
+[JK's Guild HQ Interiors Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/61416)   
 
 Updated JOJ - Forms of Order with new community made presets (from `Forms of Order` Discord channel)
 
