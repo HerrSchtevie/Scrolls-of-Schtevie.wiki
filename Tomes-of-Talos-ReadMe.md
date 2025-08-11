@@ -179,7 +179,7 @@ Before you begin, make sure you meet the following **hard requirements**:
    - Choose:
      - A **Download Location** – where Wabbajack will store mod archives. Select the `Downloaded mods` directory from step 3. 
        📦 Requires approximately **241 GB of free space**.
-     - An **Installation Location** – where the modlist will be fully installed and run from. Create a `\JOJ` directory in the \modlists folder from step 3.
+     - An **Installation Location** – where the modlist will be fully installed and run from. Create a `\TOT` directory in the \modlists folder from step 3.
        💾 Requires approximately **436 GB of free space**.  
        ⚠️ **This must be on an SSD** for performance and stability.
           Note that SSDs perform *very poorly* when over 85-90% capacity. Don't try to cram this onto a drive where it will only barely fit.
