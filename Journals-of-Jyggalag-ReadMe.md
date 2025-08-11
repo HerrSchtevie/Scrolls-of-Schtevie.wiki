@@ -164,7 +164,14 @@ Before you begin, make sure you meet the following **hard requirements**:
      ⚠️ **Do not install the regular Skyrim Creation Kit** — it is not compatible and will not work with this modlist.
    - **Launch the Creation Kit once** to initialize its content, allow it to complete downloading, then close it.  
 
-3. **Launch Wabbajack**
+3. **Create folders and Defender exceptions**
+   - In Windows, create a `\modlists` directory and a `\downloaded mods` directory if you do not already have them. They do not need to be on the same drive, but each needs to be on a drive with adequate available storage capacity. You do not have to use those exact names.
+   - Assuming you are using Windows Defender as your antivirus, open `Windows Security` -> `Virus and Threat Detection` -> `Manage settings`.
+   - Scroll all the way down to the Exclusions section. Click `Add or remove exclusions`.
+   - Select and add the two directories mentioned above.
+   - (If you're using an antivirus other than Defender, add exclusions in whatever manner your AV requires.)
+
+4. **Launch Wabbajack**
    - Open Wabbajack.
    - Click the **Modlists Browser** tab.
    - In the **upper-left corner**, enable both:
@@ -172,16 +179,17 @@ Before you begin, make sure you meet the following **hard requirements**:
      - ✅ **Show NSFW Lists**
    - Use the search bar to find **Journals of Jyggalag (JOJ)**.
 
-4. **Select the Modlist**
+5. **Select the Modlist**
    - Click on **Journals of Jyggalag**.
    - Choose:
-     - A **Download Location** – where Wabbajack will store mod archives (can be on any drive).  
+     - A **Download Location** – where Wabbajack will store mod archives. Select the `Downloaded mods` directory from step 3. 
        📦 Requires approximately **288 GB of free space**.
-     - An **Installation Location** – where the modlist will be fully installed and run from.  
+     - An **Installation Location** – where the modlist will be fully installed and run from. Create a `\JOJ` directory in the \modlists folder from step 3.
        💾 Requires approximately **562 GB of free space**.  
        ⚠️ **This must be on an SSD** for performance and stability.
+          Note that SSDs perform *very poorly* when over 85-90% capacity. Don't try to cram this onto a drive where it will only barely fit.
 
-5. **Manually Download the LoversLab Mod**  
+6. **Manually Download the LoversLab Mod**  
    One required mod **must be downloaded manually** from LoversLab:
 
    - **Mod Page:**  
@@ -197,19 +205,19 @@ Before you begin, make sure you meet the following **hard requirements**:
    > ❌ **If you skip this step**, Wabbajack will **fail during installation** and display an error telling you to manually download this mod.  
    > ✅ Downloading and placing it correctly will allow the install to continue without errors.
 
-6. **Start Installation**
+7. **Start Installation**
    - Click **Start** to begin the automated installation.
    - Wabbajack will handle the process automatically. If any files fail to download (e.g., Nexus permissions), Wabbajack will prompt you to log in or download manually.
 
    > 📺 *Optional:* [Watch Biggie’s Wabbajack Install Guide](https://www.youtube.com/watch?v=nApuOZWp12c&ab_channel=biggie_boss)
 
-7. **While Wabbajack is running:**
+8. **While Wabbajack is running:**
    - Join the [Discord server](https://discord.gg/8ZCa7w8BZQ) and ask any questions you might have.
    - Review the mod pages for [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219), [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043), and [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506) and start planning your character build.
 
 ---
 
-6. **Having Issues? Run Through This Checklist First**  
+9. **Having Issues? Run Through This Checklist First**  
 If Wabbajack is refusing to download or install the modlist, double-check the following **before requesting support**:
 
 - ❓ Did you completely clean your system of all traces of Skyrim before beginning?
