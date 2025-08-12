@@ -51,7 +51,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
   Modding the list? This outlines what's allowed, what breaks support, and how to do it cleanly.
 
 - [🛠️ JOJ Tool Running Guide](JOJ-Tool-Running-Guide)  
-  Covers when and how to safely run DynDOLOD, TexGen, Synthesis, BodySlide, etc.
+  Covers when and how to safely run Pandora, Synthesis, ParallaxGen, xLODGen, TexGen, and DynDOLOD
 
 ---
 
