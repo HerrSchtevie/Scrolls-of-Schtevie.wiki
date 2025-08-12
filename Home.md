@@ -69,6 +69,21 @@ Each modlist has its own tailored installation guide, overview, and support reso
 - [📝 TOT Changelog](Tomes-of-Talos-Changelog)  
   Version history and update log for Tomes of Talos.
 
+---
+
+## 🦌 Hymns of Hircine (HOH)
+> *"In the Name of the Hunter, Let None Escape."*
+
+<p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Tomes-of-Talos/refs/heads/main/TOT%20book.png" width="850"/> </p>
+
+- [📖 HOH Overview](Hymns-of-Hircine-Overview)  
+  Introduction to the list, its themes, audience, and major features.
+
+- [📘 HOH ReadMe](Hymns-of-Hircine-ReadMe)  
+  Full install guide, system requirements, and Wabbajack instructions.
+
+- [📝 HOH Changelog](Hymns-of-Hircine-Changelog)  
+  Version history and update log for Tomes of Talos.
 
 ---
 
