@@ -174,8 +174,9 @@ Each **Journals of Jyggalag** profile uses a prebuilt Synthesis configuration.
 
 If you receive a **blocking error** when launching or running Synthesis:
 
-1. Close Synthesis and try again.  
-2. If the issue persists, it’s typically caused by **Windows permissions** and is **not** related to Synthesis or JOJ.
+1. Wait. It's normal to see temporary blocking errors during app initialization. These should clear up in 2 minutes or less.
+2. Close Synthesis and try again.  
+3. If the issue persists, it’s typically caused by **Windows permissions** and is **not** related to Synthesis or JOJ.
 
 **Recommended Fixes:**
 - Run **MO2 as Administrator** and try again.
