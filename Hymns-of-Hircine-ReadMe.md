@@ -1,1 +1,1 @@
-placeholder
+The Lord of Order bends his will to Hircine’s call, shaping the Hunt yet to come. Soon, the path will be ready, and the chase shall begin.
