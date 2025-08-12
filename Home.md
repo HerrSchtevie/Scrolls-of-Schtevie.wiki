@@ -16,7 +16,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 ---
 
-## 📘 Journals of Jyggalag (JOJ)
+## 🛡️ Journals of Jyggalag (JOJ)
 > *"Let Order guide your path."*
 
 <p align="center">
@@ -55,7 +55,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 ---
 
-## ⚔️ Tomes of Talos (TOT)
+## 🗡️ Tomes of Talos (TOT)
 > *"Strength in voice, strength in faith."*
 
 <p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/TOT%20book.png" width="850"/> </p>
