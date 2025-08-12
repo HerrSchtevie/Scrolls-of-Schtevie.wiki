@@ -183,14 +183,6 @@ If you receive a **blocking error** when launching or running Synthesis:
 
 ---
 
-### 🔁 Final Step: Re-enable Plugins
-
-Return to **MO2** and re-enable the **three Synthesis plugins** under the `Outputs` separator.
-
-![image](https://github.com/user-attachments/assets/92fbd63c-b733-47f6-b16f-2c2cecdb2251)
-
----
-
 ## 🔧 Step 1.5: Optional VRAMr Output (Recommended for Performance Users)
 
 This step is **optional** and intended for users running the **Performance** profile who want to optimize texture memory usage.
