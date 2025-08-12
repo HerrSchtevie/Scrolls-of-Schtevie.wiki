@@ -83,7 +83,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
   Full install guide, system requirements, and Wabbajack instructions.
 
 - [📝 HOH Changelog](Hymns-of-Hircine-Changelog)  
-  Version history and update log for Tomes of Talos.
+  Version history and update log for Hymns of Hircine.
 
 ---
 
