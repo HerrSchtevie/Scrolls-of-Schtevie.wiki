@@ -19,6 +19,13 @@
 - [TOT ReadMe](Tomes-of-Talos-ReadMe)
 - [TOT Changelog](Tomes-of-Talos-Changelog)
 
+
+# 🦌 Hymns of Hircine (HOH)
+- [📖 HOH Overview](Hymns-of-Hircine-Overview)  
+- [📘 HOH ReadMe](Hymns-of-Hircine-ReadMe)  
+- [📝 HOH Changelog](Hymns-of-Hircine-Changelog)  
+
+
 # 🏛️ Community
 - [Discord](https://discord.gg/scrollsofschtevie)
 - [Ko-fi Support](https://ko-fi.com/herrschtevie)
