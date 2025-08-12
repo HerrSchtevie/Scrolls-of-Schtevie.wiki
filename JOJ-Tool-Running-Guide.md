@@ -139,9 +139,13 @@ Each **Journals of Jyggalag** profile uses a prebuilt Synthesis configuration.
 
 ### 🧭 Quick Setup Instructions
 
-1. Open **Synthesis** from the MO2 dropdown.
+1. Disable all mods in the Outputs that come after Synthesis. 
+<img width="744" height="487" alt="image" src="https://github.com/user-attachments/assets/ea0e1d24-1445-4dcd-abd9-c1fc4ade0bc2" />
 
-2. In the **top-right corner**, click the **profile**.
+
+2. Open **Synthesis** from the MO2 dropdown.
+
+3. In the **top-right corner**, click the **profile**.
 
 ![image](https://github.com/user-attachments/assets/00fbcd9f-d797-4df3-9701-381cb96c6047)
 
@@ -151,14 +155,18 @@ Each **Journals of Jyggalag** profile uses a prebuilt Synthesis configuration.
 
 ![image](https://github.com/user-attachments/assets/924a565a-6ee5-49c2-8c46-9c6a9a70d920)
 
-3. Once selected, click the **Run** button in the **bottom-left corner**.  
+4. Once selected, click the **Run** button in the **bottom-left corner**.  
    Synthesis will now execute all patchers relevant to your chosen profile.
 
-4. When complete, you’ll see **“Complete”** in purple text at the top-left corner.
+5. When complete, you’ll see **“Complete”** in purple text at the top-left corner.
 
 ![image](https://github.com/user-attachments/assets/95153c12-8ecf-4ffc-bd30-377fad04ffbf)
 
-5. You can now **close Synthesis**.
+6. You can now **close Synthesis**.
+
+7. Renable the mods in the Outputs section *except for* xLODGen Resource. 
+<img width="715" height="481" alt="image" src="https://github.com/user-attachments/assets/4f893a49-26a8-450b-9b10-c05264b41450" />
+
 
 ---
 
