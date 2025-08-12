@@ -58,7 +58,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
 ## ⚔️ Tomes of Talos (TOT)
 > *"Strength in voice, strength in faith."*
 
-<p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Tomes-of-Talos/refs/heads/main/TOT%20book.png" width="850"/> </p>
+<p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/TOT%20book%20v2.png" width="850"/> </p>
 
 - [📖 TOT Overview](Tomes-of-Talos-Overview)  
   Introduction to the list, its themes, audience, and major features.
