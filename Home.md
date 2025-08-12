@@ -71,7 +71,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 ---
 
-## 🦌 Hymns of Hircine (HOH)
+## 🦌 Hymns of Hircine (HOH) - Work in Progress
 > *"In the Name of the Hunter, Let None Escape."*
 
 <p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/HOH%20book.png" width="850"/> </p>
