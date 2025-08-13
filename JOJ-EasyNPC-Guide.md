@@ -118,18 +118,21 @@ EasyNPC works perfectly without mugshots — but having them makes it much easie
 
 ### 🧑‍🎤 NPC & Quest Mods
 - `Legacy of the Dragonborn.esm` *(Plugin 124)* - not in screenshots, must still be enabled
-- `3DNPC.esp` *(Plugin 150)*
-- `Wyrmstooth.esm` *(Plugin 154)*
-- `PAN_LamaesGaze.esp` *(Plugin 265)*
-- `AI Overhaul.esm` *(Plugin 283)*  
+- `3DNPC.esp` *(Plugin 129)*
+- `Wyrmstooth.esm` *(Plugin 133)*
+- `Immersive Wenches.esp` *(Plugin 205)*
+- `Skyrim Extended Cut - Saints and Seducers.esp` *(Plugin 212)*
+- `PAN_LamaesGaze.esp` *(Plugin 270)*
+- `AI Overhaul.esm` *(Plugin 288)*  
   > ⚠️ **Do not** set this as the default data source for any NPCs.
-- `Better Argonian Horns.esp` *(Plugin 449)*
-- `CS_Visions.esm` *(Plugin 2517)*
-- `ICNs_ImmersiveCollegeNPCs.esp` *(Plugin 2556)*
-- `Children of the Hist.esp` *(Plugin 3237)*
+- `Better Argonian Horns.esp` *(Plugin 441)*
+- `CS_Visions.esm` *(Plugin 2583)*
+- `ICNs_ImmersiveCollegeNPCs.esp` *(Plugin 2620)*
+- `Children of the Hist.esp` *(Plugin 3398)*
+- `All TSOS, MOS, and first 5 Project ja-Kha'jay esp *(Plugins 3399 - 3415)*
 
 ### 🧝 NPC Overhauls & Replacers
-- All plugins **below Plugin 3274 – Occlusion**  
+- All plugins **below Plugin 3459 – `Occlusion`**  
   These will include all of your NPC overhauls and appearance replacers.  
   Your plugin numbers may differ slightly depending on which mods you're using.  
   If you followed all the instructions under **"Step 1: Enable NPC Overhaul Mods"**, they’ll all appear here.
@@ -141,15 +144,17 @@ EasyNPC works perfectly without mugshots — but having them makes it much easie
  
 ![easynpc3](https://github.com/user-attachments/assets/93e3ed5c-8104-4232-bec5-fd7315a16d21)
 ![easynpc4](https://github.com/user-attachments/assets/ba5eacbf-7f7f-47e1-8331-34726f336a12)
-![image](https://github.com/user-attachments/assets/f81300ce-273f-446a-922a-cc33bebfa30d)
-![image](https://github.com/user-attachments/assets/9564a088-b614-415e-9409-4f99c656576e)
-![image](https://github.com/user-attachments/assets/61047918-5e06-4057-91cd-feaee19a1bfa)
-![image](https://github.com/user-attachments/assets/6f2c74e1-7c18-43f8-9e58-4619753d7b9f)
-![image](https://github.com/user-attachments/assets/984245e5-4883-4dd2-a399-11d8aa34c21e)
-![image](https://github.com/user-attachments/assets/fc29ad99-f6a6-4122-bcf1-3e90fb0ef6b3)
-![image](https://github.com/user-attachments/assets/ba4ca70c-2a52-415c-9513-f29a04e20c3f)
-![image](https://github.com/user-attachments/assets/f5e8aeb2-4345-436d-b6ed-c35b97328f0c)
-![image](https://github.com/user-attachments/assets/2b8cc1ef-60cc-40ed-ac5a-542d5272836b)
+![image](https://github.com/user-attachments/assets/fbe84399-418d-4565-beff-b2d958a19b29)
+![image](https://github.com/user-attachments/assets/813f9f98-0903-4d26-9454-62ae7d5f6a87)
+![image](https://github.com/user-attachments/assets/74d70b3a-15be-4fec-85c4-ce8241e11231)
+![image](https://github.com/user-attachments/assets/0e8bbb1e-55ec-426b-a48a-6c2840e85c8c)
+![image](https://github.com/user-attachments/assets/e8c6ec4b-3d1a-4803-aa6e-5a2800ec409f)
+![image](https://github.com/user-attachments/assets/389874b5-1bbd-4d2d-8c73-f4d193b4fd02)
+![image](https://github.com/user-attachments/assets/a42ac1ef-467b-4119-8817-bf539d25f67a)
+![image](https://github.com/user-attachments/assets/4b24f5f3-7e09-4cce-963b-cb7e4f6f73ab)
+![image](https://github.com/user-attachments/assets/a214731f-83be-4be8-a81d-897df91cb5d9)
+![image](https://github.com/user-attachments/assets/c13ac653-99b1-4faa-9d60-7a8916340afc)
+![image](https://github.com/user-attachments/assets/fba40b5c-d63b-4ae3-909a-752c8783ddad)
 ![image](https://github.com/user-attachments/assets/78805128-df04-4d5e-8dd3-c3ec74338e8a)
 
 ---
