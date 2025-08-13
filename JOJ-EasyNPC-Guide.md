@@ -281,7 +281,7 @@ This is especially helpful if you're making small tweaks later on or revisiting 
 2. Review the **Alerts** tab:
    - Warnings about "suspicious masters" can typically be ignored unless you're encountering build errors
    - The Archive `Wintersun - Faiths of Skyrim - Textures.bsa`, alert can be safely disregarded.   
-   - Plugin `Immersive Wenches Lein Replacer.esp`, alerts can be safely disregarded since we keep the master enabled in our load order to fetch resources from.   
+   - Plugin `Immersive Wenches Lein Replacer.esp`, alerts can be safely disregarded since we keep the master enabled in our load order to fetch resources from. This will be resolved in the EasyNPC Debug (Required After Merge) step towards the end of the guide.   
    - If any required NPC records are missing or unresolved, resolve those before continuing  
 
 3. Under **Output Settings**:
