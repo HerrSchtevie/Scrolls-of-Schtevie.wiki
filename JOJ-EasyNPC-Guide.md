@@ -330,7 +330,7 @@ You’ll now see **6 new plugins** added to your load order:
 2. **Place them directly underneath** `Children of the Hist.esp`
 3. Make sure they are ordered **exactly like this**:
 
-![image](https://github.com/user-attachments/assets/fa413e6b-8d9b-495b-9ae7-6e2f1efb0b72)
+![image](https://github.com/user-attachments/assets/66a53c6f-351e-4e9b-8242-d8933081a703)
 
 4. **Why some plugins are above and some are below the merge:**  
    - Plugins **above** `NPC Appearances Merged.esp` are **part of the merge file**, but must remain enabled so EasyNPC can fetch the correct resources from them.  
