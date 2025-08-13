@@ -36,8 +36,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Cannibal Draugr on Solstheim](https://www.nexusmods.com/skyrimspecialedition/mods/21238)  
 [Dwarven Automatons Pack- Mihail Monsters and Animals](https://www.nexusmods.com/skyrimspecialedition/mods/49589)  
 [You Handle Yourself Well - A Tougher Giant Encounter](https://www.nexusmods.com/skyrimspecialedition/mods/60502)  
-[Kykvendi - Dangerous Creatures - Engaging Combat](https://www.nexusmods.com/skyrimspecialedition/mods/135751)  
-[Engaging Combat - Keep Combat Dynamic at Higher Levels](https://www.nexusmods.com/skyrimspecialedition/mods/132625)  
 [Simply Balanced](https://www.nexusmods.com/skyrimspecialedition/mods/15541)  
 [Dragon Claws Auto-Unlock](https://www.nexusmods.com/skyrimspecialedition/mods/47329)  
 [Follower Dialogue Expansion - Faralda](https://www.nexusmods.com/skyrimspecialedition/mods/155510)  
@@ -57,7 +55,10 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Lady Morag Tong](https://www.nexusmods.com/skyrimspecialedition/mods/155533)  
 [Unofficial TCC Display Helper](https://www.nexusmods.com/skyrimspecialedition/mods/148952)  
 [Project ja-Kha'jay- Interesting NPCs Khajiit Addon](https://www.nexusmods.com/skyrimspecialedition/mods/60447)  
-
+[Sleep Tight SE](<https://www.nexusmods.com/skyrimspecialedition/mods/20680>)  
+[Sleep Tight SE Fixes](<https://www.nexusmods.com/skyrimspecialedition/mods/31620>)  
+[Go To Bed - DAR-OAR and Vanilla patch by Xtudo - Sleeping Animations](<https://www.nexusmods.com/skyrimspecialedition/mods/43714>)  
+[Simple Night Robes (Sleepwear)](<https://www.nexusmods.com/skyrimspecialedition/mods/98748>)  
 
 ---
 
@@ -95,6 +96,7 @@ Updated JOJ - Forms of Order with a few (not all) new community made presets (fr
 [ColdSun's Pantheon - Freyda - A Calder Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/103483)  
 [ColdSun's Pantheon - Valendra - A Valdimar Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/101868)  
 [ColdSun's Pantheon - Shae the Bastion - An Argis Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/102992)  
+[Use Those Blankets](https://www.nexusmods.com/skyrimspecialedition/mods/75481)
 
 ---
 
