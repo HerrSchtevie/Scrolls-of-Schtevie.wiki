@@ -139,9 +139,8 @@ Each **Journals of Jyggalag** profile uses a prebuilt Synthesis configuration.
 
 ### 🧭 Quick Setup Instructions
 
-1. Disable all mods in the Outputs that come after Synthesis. 
-<img width="744" height="487" alt="image" src="https://github.com/user-attachments/assets/ea0e1d24-1445-4dcd-abd9-c1fc4ade0bc2" />
-
+1. In the Plugins pane, disable all plugins in the Outputs that come after Synthesis. 
+<img width="549" height="186" alt="image" src="https://github.com/user-attachments/assets/9e3a4872-b469-4b06-b2da-2ec854bb1f2c" />
 
 2. Open **Synthesis** from the MO2 dropdown.
 
@@ -164,12 +163,8 @@ Each **Journals of Jyggalag** profile uses a prebuilt Synthesis configuration.
 
 6. You can now **close Synthesis**.
 
-7. Re-enable the mods in the Outputs section *except for* xLODGen Resource. 
-<img width="715" height="481" alt="image" src="https://github.com/user-attachments/assets/4f893a49-26a8-450b-9b10-c05264b41450" />
-
-8. Verify that your **Output Plugins** are sorted in the correct order; reorder them if necessary. 
-<img width="759" height="166" alt="image" src="https://github.com/user-attachments/assets/0dbcc658-a311-49c7-957f-8cebe5189c8e" />
-
+7. Re-enable the plugins in the Outputs section.
+<img width="548" height="184" alt="image" src="https://github.com/user-attachments/assets/4607f033-7823-41ac-90f5-8ffceb0e2732" />
 
 ---
 
