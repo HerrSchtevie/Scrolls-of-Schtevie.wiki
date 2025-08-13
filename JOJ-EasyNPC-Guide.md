@@ -1,9 +1,8 @@
 # 🧑‍🎨 EasyNPC Customization Guide – Journals of Jyggalag
 
-> ⚠️ **DISCLAIMER: PARTIALLY OUTDATED GUIDE** ⚠️  
-> This guide has **not yet been fully updated for version 3.4** of the modlist.  
-> I will revise it shortly, once the new EasyNPC build is finalized in the next update.  
-> In the meantime, most of the information still applies—but please proceed with caution if using v3.4.
+> ⚠️ **DISCLAIMER: PARTIALLY INACCURATE GUIDE** ⚠️  
+> This guide has **been fully updated for version 3.5** of the modlist, which is not yet live.  
+> Most of the information still applies—but please proceed with caution if using v3.4.
 
 ---
 
