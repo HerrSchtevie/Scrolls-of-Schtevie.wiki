@@ -70,11 +70,11 @@ EasyNPC works perfectly without mugshots — but having them makes it much easie
 1. In **MO2**, scroll to the `Easy NPC` separator in the left panel.  
 2. **Enable each mod one at a time, in order**, from top to bottom. Enabling mods one-by-one ensures the plugin order in the right panel mirrors the order of mods in the left panel, which helps preserve a clean and consistent plugin load order during the merge process.
 
-![image](https://github.com/user-attachments/assets/579a9d3d-eb7b-43f5-9e8b-7c73e0be60f9)
+![image](https://github.com/user-attachments/assets/fcfac2f5-6153-4a4e-99f9-54f7d82909c6)
 
 3. In the right panel (Plugins), the plugins can just stay at the very bottom below `Outputs`:  
 
-![image](https://github.com/user-attachments/assets/cbe8da81-e268-4fad-a265-721a07963f18)
+![image](https://github.com/user-attachments/assets/af811e84-4e57-49af-809b-502c252ae3b3)
 
 ---
 
@@ -129,7 +129,7 @@ EasyNPC works perfectly without mugshots — but having them makes it much easie
 - `CS_Visions.esm` *(Plugin 2583)*
 - `ICNs_ImmersiveCollegeNPCs.esp` *(Plugin 2620)*
 - `Children of the Hist.esp` *(Plugin 3398)*
-- `All TSOS, MOS, and first 5 Project ja-Kha'jay esp *(Plugins 3399 - 3415)*
+- `All TSOS, MOS, and first 5 Project ja-Kha'jay esps` *(Plugins 3399 - 3415)*
 
 ### 🧝 NPC Overhauls & Replacers
 - All plugins **below Plugin 3459 – `Occlusion`**  
