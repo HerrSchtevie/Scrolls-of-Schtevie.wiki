@@ -164,7 +164,7 @@ Each **Journals of Jyggalag** profile uses a prebuilt Synthesis configuration.
 6. You can now **close Synthesis**.
 
 7. Re-enable the plugins in the Outputs section.
-<img width="548" height="184" alt="image" src="https://github.com/user-attachments/assets/4607f033-7823-41ac-90f5-8ffceb0e2732" />
+![image](https://github.com/user-attachments/assets/d7397d3e-ff2c-404a-ba7b-2b1daa29fb73)
 
 ---
 
