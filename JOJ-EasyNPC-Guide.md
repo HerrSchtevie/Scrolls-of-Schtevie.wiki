@@ -25,11 +25,14 @@ EasyNPC is a GUI-based tool that lets you:
 
 ## ✨ Why It’s Included
 
-After repeated requests from v1.0.0 users, the latest version of **Journals of Jyggalag** includes **all the NPC overhauls** used in the original merge. This gives you the freedom to:
+Because we are an extremely **Rule 11–friendly** server, we actively encourage you to modify the list to your liking—and we include all the tools to help you do it. The nature of a modding community is to want to mod things, so we try to make it as easy as possible.  
+
+That’s why all **Scrolls of Schtevie Modlists** include **all the NPC overhauls** used in the original merge. This gives you the freedom to:
 
 - Use the default setup  
 - Customize your aesthetics  
 - Build your own merge safely  
+
 
 ---
 
