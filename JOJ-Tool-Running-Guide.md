@@ -139,8 +139,8 @@ Each **Journals of Jyggalag** profile uses a prebuilt Synthesis configuration.
 
 ### 🧭 Quick Setup Instructions
 
-1. In the Plugins pane, disable all plugins in the Outputs that come after Synthesis. 
-<img width="549" height="186" alt="image" src="https://github.com/user-attachments/assets/9e3a4872-b469-4b06-b2da-2ec854bb1f2c" />
+1. In the Plugins pane, disable *all* plugins in the Outputs Group. 
+![image](https://github.com/user-attachments/assets/2469c080-bc86-42a3-a396-0a1e76906dcc)
 
 2. Open **Synthesis** from the MO2 dropdown.
 
