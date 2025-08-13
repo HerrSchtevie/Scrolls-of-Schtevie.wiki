@@ -164,8 +164,11 @@ Each **Journals of Jyggalag** profile uses a prebuilt Synthesis configuration.
 
 6. You can now **close Synthesis**.
 
-7. Renable the mods in the Outputs section *except for* xLODGen Resource. 
+7. Re-enable the mods in the Outputs section *except for* xLODGen Resource. 
 <img width="715" height="481" alt="image" src="https://github.com/user-attachments/assets/4f893a49-26a8-450b-9b10-c05264b41450" />
+
+8. Verify that your **Output Plugins** are sorted in the correct order; reorder them if necessary. 
+<img width="759" height="166" alt="image" src="https://github.com/user-attachments/assets/0dbcc658-a311-49c7-957f-8cebe5189c8e" />
 
 
 ---
