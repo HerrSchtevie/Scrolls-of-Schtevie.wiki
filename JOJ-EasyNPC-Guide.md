@@ -25,7 +25,7 @@ EasyNPC is a GUI-based tool that lets you:
 
 ## ✨ Why It’s Included
 
-Because we are an extremely **Rule 11–friendly** server, we actively encourage you to modify the list to your liking—and we include all the tools to help you do it. The nature of a modding community is to want to mod things, so we try to make it as easy as possible.  
+We understand that people will want to mod the list, and we try to make that process as easy as possible. At the same time, there’s a mutual understanding that while support may be available for **Rule 11** modifications, it is not guaranteed.  
 
 That’s why all **Scrolls of Schtevie Modlists** include **all the NPC overhauls** used in the original merge. This gives you the freedom to:
 
