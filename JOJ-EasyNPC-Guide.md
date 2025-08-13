@@ -96,7 +96,7 @@ EasyNPC works perfectly without mugshots — but having them makes it much easie
 1. Launch **EasyNPC** from the MO2 executable dropdown.
 2. Let it fully load.
 3. **Deselect all plugins**:  
-   - Click the checkbox next to **"Load?"** (this will highlight all plugins), then press **Spacebar** to deselect everything.
+   - Click the checkbox next to **"Load?"** (this will highlight all plugins), then press **Spacebar** to deselect everything (must be pressed more than once usually, you'll know it's working on it when the Easy NPC screen freezes while it loads).
 4. Manually **reselect only the following plugins**:
 5. Your plugin numbers may be **slightly different** from mine.  
    - This depends on what **you’ve done to modify the list**, or honestly, what **I’ve changed since writing this guide**.  
@@ -126,6 +126,7 @@ EasyNPC works perfectly without mugshots — but having them makes it much easie
 - `AI Overhaul.esm` *(Plugin 288)*  
   > ⚠️ **Do not** set this as the default data source for any NPCs.
 - `Better Argonian Horns.esp` *(Plugin 441)*
+- `Apex_Khajiit.esp` *(Plugin 1844)*
 - `CS_Visions.esm` *(Plugin 2583)*
 - `ICNs_ImmersiveCollegeNPCs.esp` *(Plugin 2620)*
 - `Children of the Hist.esp` *(Plugin 3398)*
@@ -172,7 +173,7 @@ Before editing any NPCs, you need to **clear out leftover data** from any previo
    - ✅ Delete Logs  
    - ✅ Trim Autosave  
 
-![image](https://github.com/user-attachments/assets/1dc19c40-f794-4121-ac7f-3a1f31ba9a73)
+![image](https://github.com/user-attachments/assets/0ab2f1c2-dd21-43a6-b397-763bb62ad1be)
 
 Once done, return to the **Profiles** tab to begin customizing your NPCs.
 
@@ -245,7 +246,7 @@ Each NPC has **two selectors**:
 > ⚠️ **Important:**  
 > **Every NPC in your list must use either `USSEP` or `Skyrim.esm` as their Default Source. Again, this is done for you if you use my JOJ - NPC Merge Profile**
 
-![image](https://github.com/user-attachments/assets/1b82e21f-bc89-42cd-b771-984270bfbe27)
+![image](https://github.com/user-attachments/assets/2987257b-07a6-44e2-90d5-eef551e2bb78)
 
 > 💬 **"Plugin not loaded"** warnings can be ignored unless you are actively editing that NPC.  
 > These typically appear when mugshots don’t load, but they will not break your merge.
@@ -274,6 +275,7 @@ This is especially helpful if you're making small tweaks later on or revisiting 
 2. Review the **Alerts** tab:
    - Warnings about "suspicious masters" can typically be ignored unless you're encountering build errors
    - The Archive `Wintersun - Faiths of Skyrim - Textures.bsa`, alert can be safely disregarded.   
+   - Plugin `Immersive Wenches Lein Replacer.esp`, alerts can be safely disregarded since we keep the master enabled in our load order to fetch resources from.   
    - If any required NPC records are missing or unresolved, resolve those before continuing  
 
 3. Under **Output Settings**:
@@ -283,7 +285,7 @@ This is especially helpful if you're making small tweaks later on or revisiting 
 
 4. When ready, click **Build** in the upper right corner  
 
-![image](https://github.com/user-attachments/assets/503188d3-e1b5-47ae-9037-3125a9320b4c)
+![image](https://github.com/user-attachments/assets/ed66e7bf-35b9-480e-93df-54adac777f35)
 
 ---
 
