@@ -53,6 +53,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Duskbound 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/153951)  
 [Obi's Desert Sorceress outfit 4K 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/155483)  
 [Lady Morag Tong](https://www.nexusmods.com/skyrimspecialedition/mods/155533)  
+[Sprite Tights and Boots](https://www.nexusmods.com/skyrimspecialedition/mods/20680)  
 [Unofficial TCC Display Helper](https://www.nexusmods.com/skyrimspecialedition/mods/148952)  
 [Project ja-Kha'jay- Interesting NPCs Khajiit Addon](https://www.nexusmods.com/skyrimspecialedition/mods/60447)  
 [Sleep Tight SE](<https://www.nexusmods.com/skyrimspecialedition/mods/20680>)  
