@@ -42,7 +42,7 @@ While support may be available on our [Discord](https://discord.gg/8ZCa7w8BZQ), 
 ---
 
 > 💡 **Quick Tip:**  
-> If you only want to add a replacer or two—or overwrite my choices—it’s often easier to simply place your replacer plugin *below* `NPC Appearances Merged.esp` in the **right plugin panel** of MO2, then rerun Synthesis.  
+> If you only want to add a replacer or two—or overwrite my choices—it’s often easier to simply place your replacer plugin *below* `NPC Appearances Merged.esp` in the **right plugin panel** of MO2, then rerun Synthesis. A guide for running Synthesis can be found in the [JOJ Tool Running Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Tool-Running-Guide). 
 > If you plan to change a large number of NPCs or adjust multiple choices, please proceed with the full process below.
 
 ---
