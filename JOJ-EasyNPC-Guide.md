@@ -330,7 +330,13 @@ You’ll now see **6 new plugins** added to your load order:
 2. **Place them directly underneath** `Children of the Hist.esp`
 3. Make sure they are ordered **exactly like this**:
 
-![image](https://github.com/user-attachments/assets/ac004410-f183-41e9-901a-d3ee1ecebeed)
+![image](https://github.com/user-attachments/assets/fa413e6b-8d9b-495b-9ae7-6e2f1efb0b72)
+
+4. **Why some plugins are above and some are below the merge:**  
+   - Plugins **above** `NPC Appearances Merged.esp` are **part of the merge file**, but must remain enabled so EasyNPC can fetch the correct resources from them.  
+   - This is especially important for **beast race overhauls**.  
+   - Certain plugins, like TSOS and MOS, caused errors when their master files were disabled. These errors were resolved by leaving them enabled **above** the merge file.  
+   - Plugins **below** `NPC Appearances Merged.esp` are there specifically to **overwrite the merge data** with their own changes, or are patches for the Master plugins.
 
 ---
 
@@ -341,7 +347,7 @@ Once the new merge is active:
 - **Disable ALL mods under the EasyNPC separator**  
   These were only needed for the merge. Leaving them enabled will cause plugin duplication, blackface bugs, and instability.
 
-![image](https://github.com/user-attachments/assets/b1cb2944-6994-4152-a109-8ce9e240f74d)
+![image](https://github.com/user-attachments/assets/a4846cf5-7f56-4086-8aa5-cc1d439b738e)
   
 ---
 
