@@ -7,44 +7,119 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
+[Survival Mode Improved - SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/78244)   
 [SearchUI - Get Any Item Instantly](https://www.nexusmods.com/skyrimspecialedition/mods/155713?tab=files)  
 [BnP Wet Function Patch](https://www.nexusmods.com/skyrimspecialedition/mods/65274)  
 [Praedy's apocrypha missing meshes](https://www.nexusmods.com/skyrimspecialedition/mods/127944)  
 [Lalup's NPCs - Creation Club](https://www.nexusmods.com/skyrimspecialedition/mods/77129)  
 [Val Serano](https://www.nexusmods.com/skyrimspecialedition/mods/103669?tab=files) and [Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/119001)  
-[Kaiden](https://www.nexusmods.com/skyrimspecialedition/mods/19075) and [Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/111736?tab=description)  
+[Kaiden 2](https://www.nexusmods.com/skyrimspecialedition/mods/19075)  
 [Home in a Hat](https://www.nexusmods.com/skyrimspecialedition/mods/81722?tab=description)  
 [OnMagicEffectApply Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/67968?tab=description)  
+[Kaidan - Extended Edition and Immersive Features](https://kaidanmod.com/) and HIMBO refit - Credit: Han Shot First, katarsi, and the Kaidan - Immersive Features Team  
+[The Red-Eyed Warrior - A Kaidan NPC Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/125951)
+[Deadlands Expanded - A Kaidan Quest Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/152623)  
+[Kaidan 2 and Immersive Features Miscellaneous Overhauls Patch Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/133800)  
+[Auri - Kaidan Banter Patch](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=384945&game_id=1704&nmm=1)  
+[Kaidan - Immersive Features - Exterior Tent Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/154480)  
+[Kaidan 2 Weapons Revamped](https://www.nexusmods.com/skyrimspecialedition/mods/79210)  
+[Kaidan 2 Revamped Armor Meshes](https://www.nexusmods.com/skyrimspecialedition/mods/75089)   
+[Alternate Perspective - Kaidan 2](https://www.nexusmods.com/skyrimspecialedition/mods/153769)  
+[Helgen and Alternate Perspective NPC replacer](https://www.nexusmods.com/skyrimspecialedition/mods/137839)    
+[Reimperialized Abandoned Prison - Location Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/134616)  
+[Visage of the Dragonborn 4k](https://www.nexusmods.com/skyrimspecialedition/mods/42567)  
+[Heels Sound - 2025 Edition](https://www.nexusmods.com/skyrimspecialedition/mods/153775)  
+[Heels - Sound Record Distributor (SRD) - Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/144402)  
+[Heels Sound Volume](https://www.nexusmods.com/skyrimspecialedition/mods/122633)  
+[Dynamic Location Pop-ups](https://www.nexusmods.com/skyrimspecialedition/mods/153122)  
+[Legacy of The Dragonborn Perk Menus](https://www.nexusmods.com/skyrimspecialedition/mods/47028)  
+[Ultra Enemy - Good Death](https://www.nexusmods.com/skyrimspecialedition/mods/127995)  
+[Lulu's Xelzaz - Xelzaz Visual replacer](https://www.nexusmods.com/skyrimspecialedition/mods/116476)  
+[Dwarven Automatons Pack- Mihail Monsters and Animals](https://www.nexusmods.com/skyrimspecialedition/mods/49589)  
+[You Handle Yourself Well - A Tougher Giant Encounter](https://www.nexusmods.com/skyrimspecialedition/mods/60502)  
+[Simply Balanced](https://www.nexusmods.com/skyrimspecialedition/mods/15541)  
+[Dragon Claws Auto-Unlock](https://www.nexusmods.com/skyrimspecialedition/mods/47329)  
+[Follower Dialogue Expansion - Faralda](https://www.nexusmods.com/skyrimspecialedition/mods/155510)  
+[JellyFishFP - Ultimate Animated Potions NG (1st person animations series)](https://www.nexusmods.com/skyrimspecialedition/mods/135235)   
+[Unofficial TCC Display Helper](https://www.nexusmods.com/skyrimspecialedition/mods/148952)  
+[Project ja-Kha'jay- Interesting NPCs Khajiit Addon](https://www.nexusmods.com/skyrimspecialedition/mods/60447)  
+[Sleep Tight SE](<https://www.nexusmods.com/skyrimspecialedition/mods/20680>)  
+[Sleep Tight SE Fixes](<https://www.nexusmods.com/skyrimspecialedition/mods/31620>)  
+[Go To Bed - DAR-OAR and Vanilla patch by Xtudo - Sleeping Animations](<https://www.nexusmods.com/skyrimspecialedition/mods/43714>)  
+[Simple Night Robes (Sleepwear)](<https://www.nexusmods.com/skyrimspecialedition/mods/98748>)  
+[SkyTactics - Dynamic Combat Styles](https://www.nexusmods.com/skyrimspecialedition/mods/131148)  
+[Modern Attack Pace (Simple Version)](https://www.nexusmods.com/skyrimspecialedition/mods/154981?tab=description)  
+[Custom Skills - GLENMORIL](https://www.nexusmods.com/skyrimspecialedition/mods/45120)  
+ 
+---
+
+## Updates
+
+[VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=description)  
+[Follower Dialogue Expansion - Aela the Huntress](https://www.nexusmods.com/skyrimspecialedition/mods/114801)  
+[Follower Dialogue Expansion - Jenassa](https://www.nexusmods.com/skyrimspecialedition/mods/120255)  
+[Follower Dialogue Expansion - Brelyna Maryon](https://www.nexusmods.com/skyrimspecialedition/mods/113359)  
+[Follower Dialogue Expansion - Faendal](https://www.nexusmods.com/skyrimspecialedition/mods/130418)  
+[Follower Dialogue Expansion - Rayya](https://www.nexusmods.com/skyrimspecialedition/mods/143288)  
+[Follower Dialogue Expansion - Sapphire](https://www.nexusmods.com/skyrimspecialedition/mods/147428)  
+[Take me home Apparition - Lair of Succubi ESL](https://www.nexusmods.com/skyrimspecialedition/mods/153378)  
+[Billyy's animations for Ostim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/102778)  
+[ColdSun's Visions - Karla Raven - The Revenant - Follower](https://www.nexusmods.com/skyrimspecialedition/mods/115187) Updated to ESL flagged plugin  
+[Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
+[Hotkey Reminder](https://www.nexusmods.com/skyrimspecialedition/mods/115853) keybinds 
+
+Updated JOJ - Forms of Order with a few (not all) new community made presets (from `Forms of Order` Discord channel)
 
 ---
 
-## Updates, Patches, and Removals
+### Removals
 
-- Replaced [SunHelm Survival and needs](https://www.nexusmods.com/skyrimspecialedition/mods/39414) with [Survival Mode Improved - SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/78244)   
-- Updated [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=description)  
+[Kynreeve Armor SSE](https://www.nexusmods.com/skyrimspecialedition/mods/14899)  
+[Ultimate Enchanter's Potion](https://www.nexusmods.com/skyrimspecialedition/mods/13761)  
+[Carved Brink](https://www.nexusmods.com/skyrimspecialedition/mods/24351)  
+[Sekiro Combat S - Sparks only and sound fixes](https://www.nexusmods.com/skyrimspecialedition/mods/119813)  
+[Extra Drawing Animations](https://www.nexusmods.com/skyrimspecialedition/mods/37804)  
+[Unused Sounds Restored](https://www.nexusmods.com/skyrimspecialedition/mods/33187)  
+[Kthonia's Unique Weapon Pack - Dragonborn Weapons](https://www.nexusmods.com/skyrimspecialedition/mods/15050)  
+[Lore Weapon Expansion SE](https://www.nexusmods.com/skyrimspecialedition/mods/9660)  
+[Aegean Sentinel Halberd](https://www.nexusmods.com/skyrimspecialedition/mods/28826)  
+[Minotaurs SE](https://www.nexusmods.com/skyrimspecialedition/mods/48864)  
+[Ogres SE](https://www.nexusmods.com/skyrimspecialedition/mods/59363)  
+[Music Replacer Reverter](https://www.nexusmods.com/skyrimspecialedition/mods/137806?tab=description)  
+[SunHelm Survival and needs](https://www.nexusmods.com/skyrimspecialedition/mods/39414)   
+[Elephant's Script Latency Tester](https://www.nexusmods.com/skyrimspecialedition/mods/24124)  
+[Dwemer Storage Cube - A Portable Home](https://www.nexusmods.com/skyrimspecialedition/mods/475)  
+[Lonely BBLS](https://www.nexusmods.com/skyrimspecialedition/mods/126191)  
+[HORNY](https://www.nexusmods.com/skyrimspecialedition/mods/34322)  
+[Craftable Horse Barding](https://www.nexusmods.com/skyrimspecialedition/mods/23679)  
+[Snazzy Black Briar Lodge](https://www.nexusmods.com/skyrimspecialedition/mods/128330)  
+[Snazzy Interiors - Riften Black-Briar Manor](https://www.nexusmods.com/skyrimspecialedition/mods/92068)  
+[minotaurs](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=209967&game_id=1704&nmm=1)  
+[ogres](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=358025&game_id=1704&nmm=1)  
+[Milos Hot Springs](https://www.nexusmods.com/skyrimspecialedition/mods/17144)  
+[Darenii Spells - Fire Frost and Shock Affinities](https://www.nexusmods.com/skyrimspecialedition/mods/122932)  
+[ColdSun's Pantheon - Jondralyn - A Gregor Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/103903)  
+[ColdSun's Pantheon - Freyda - A Calder Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/103483)  
+[ColdSun's Pantheon - Valendra - A Valdimar Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/101868)  
+[ColdSun's Pantheon - Shae the Bastion - An Argis Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/102992)  
+[Use Those Blankets](https://www.nexusmods.com/skyrimspecialedition/mods/75481)  
+[Lawless - A Bandit Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/88080)  
+[Madmen - A Forsworn Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/98579)  
+
+---
+
+## Tweaks
+ 
 - Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge with new additions and reorganized NPC Appearances plugin group
-- Rebuild a few BodySlides (adjust custim follower .nif files)
-- Added synthesis [music fixer](https://github.com/poperigby/music-fixer) and unpacked music BSAs
+- Reran all patch hubs
+- Rebuilt and added few MCM Recorders
+- Fixed IFD Lydia by modifying INI file
+- Fixed Casual Pirate Outfit
 - Rebuilt a few MCM Recorders
-- Updated F11 [Hotkey Reminder](https://www.nexusmods.com/skyrimspecialedition/mods/115853) keybinds 
 - Reran all patch hubs
 - Reran all tools
-- Updated OWL leveled lists load order for compatibility 
-
-### Removed the following
-
-- [Kynreeve Armor SSE](https://www.nexusmods.com/skyrimspecialedition/mods/14899)  
-- [Ultimate Enchanter's Potion](https://www.nexusmods.com/skyrimspecialedition/mods/13761)  
-- [Carved Brink](https://www.nexusmods.com/skyrimspecialedition/mods/24351)  
-- [Sekiro Combat S - Sparks only and sound fixes](https://www.nexusmods.com/skyrimspecialedition/mods/119813)  
-- [Extra Drawing Animations](https://www.nexusmods.com/skyrimspecialedition/mods/37804)  
-- [Unused Sounds Restored](https://www.nexusmods.com/skyrimspecialedition/mods/33187)  
-- [Kthonia's Unique Weapon Pack - Dragonborn Weapons](https://www.nexusmods.com/skyrimspecialedition/mods/15050)  
-- [Lore Weapon Expansion SE](https://www.nexusmods.com/skyrimspecialedition/mods/9660)  
-- [Aegean Sentinel Halberd](https://www.nexusmods.com/skyrimspecialedition/mods/28826)  
-- [Minotaurs SE](https://www.nexusmods.com/skyrimspecialedition/mods/48864)  
-- [Ogres SE](https://www.nexusmods.com/skyrimspecialedition/mods/59363)  
-- [Music Replacer Reverter](https://www.nexusmods.com/skyrimspecialedition/mods/137806?tab=description)  
+- Updated OWL leveled lists load order for compatibility  
+- Added synthesis [music fixer](https://github.com/poperigby/music-fixer) and unpacked music BSAs
 
 
 ---
