@@ -59,6 +59,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [SkyTactics - Dynamic Combat Styles](https://www.nexusmods.com/skyrimspecialedition/mods/131148)  
 [Modern Attack Pace (Simple Version)](https://www.nexusmods.com/skyrimspecialedition/mods/154981?tab=description)  
 [Custom Skills - GLENMORIL](https://www.nexusmods.com/skyrimspecialedition/mods/45120)  
+[Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
+[Apostate Feris Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/127064)  
 
 ---
 
