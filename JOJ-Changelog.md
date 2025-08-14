@@ -84,6 +84,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Billyy's animations for Ostim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/102778)  
 [ColdSun's Visions - Karla Raven - The Revenant - Follower](https://www.nexusmods.com/skyrimspecialedition/mods/115187) Updated to ESL flagged plugin  
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
+[SkyParkour v3 - Procedural Parkour Framework (SPPF)](https://www.nexusmods.com/skyrimspecialedition/mods/132292)  
 
 Updated JOJ - Forms of Order with a few (not all) new community made presets (from `Forms of Order` Discord channel)
 
