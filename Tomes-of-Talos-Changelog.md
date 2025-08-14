@@ -68,7 +68,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
 [Hotkey Reminder](https://www.nexusmods.com/skyrimspecialedition/mods/115853) keybinds 
 
-Updated JOJ - Forms of Order with a few (not all) new community made presets (from `Forms of Order` Discord channel)
+Updated SOS - Forms of Order with a few (not all) new community made presets (from `Forms of Order` Discord channel)
 
 ---
 
