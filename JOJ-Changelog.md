@@ -58,6 +58,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Sleep Tight SE Fixes](<https://www.nexusmods.com/skyrimspecialedition/mods/31620>)  
 [Go To Bed - DAR-OAR and Vanilla patch by Xtudo - Sleeping Animations](<https://www.nexusmods.com/skyrimspecialedition/mods/43714>)  
 [Simple Night Robes (Sleepwear)](<https://www.nexusmods.com/skyrimspecialedition/mods/98748>)  
+[SkyTactics - Dynamic Combat Styles](https://www.nexusmods.com/skyrimspecialedition/mods/131148)  
+[Modern Attack Pace (Simple Version)](https://www.nexusmods.com/skyrimspecialedition/mods/154981?tab=description)  
 
 ---
 
@@ -96,7 +98,9 @@ Updated JOJ - Forms of Order with a few (not all) new community made presets (fr
 [ColdSun's Pantheon - Freyda - A Calder Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/103483)  
 [ColdSun's Pantheon - Valendra - A Valdimar Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/101868)  
 [ColdSun's Pantheon - Shae the Bastion - An Argis Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/102992)  
-[Use Those Blankets](https://www.nexusmods.com/skyrimspecialedition/mods/75481)
+[Use Those Blankets](https://www.nexusmods.com/skyrimspecialedition/mods/75481)  
+[Lawless - A Bandit Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/88080)  
+[Madmen - A Forsworn Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/98579)  
 
 ---
 
