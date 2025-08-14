@@ -61,6 +61,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Custom Skills - GLENMORIL](https://www.nexusmods.com/skyrimspecialedition/mods/45120)  
 [Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
 [Apostate Feris Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/127064)  
+[Carnivoriance](https://www.nexusmods.com/skyrimspecialedition/mods/141307)  
 
 ## Added 4 more preconfigured ENB Presets to Lord's Vision Profile
 
