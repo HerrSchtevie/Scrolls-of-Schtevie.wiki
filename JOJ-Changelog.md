@@ -62,6 +62,13 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
 [Apostate Feris Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/127064)  
 
+## Added 4 more preconfigured ENB Presets to Lord's Vision Profile
+
+[Kauz ENB](https://www.nexusmods.com/skyrimspecialedition/mods/111431)  
+[ENB of the Elders](https://www.nexusmods.com/skyrimspecialedition/mods/117327)  
+[Rudy ENB for NAT 3](https://www.nexusmods.com/skyrimspecialedition/mods/91675)  
+[Berserkyr ENB](https://www.nexusmods.com/skyrimspecialedition/mods/62381)  
+
 ---
 
 ## Updates
