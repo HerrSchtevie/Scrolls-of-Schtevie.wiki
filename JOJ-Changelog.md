@@ -60,6 +60,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Simple Night Robes (Sleepwear)](<https://www.nexusmods.com/skyrimspecialedition/mods/98748>)  
 [SkyTactics - Dynamic Combat Styles](https://www.nexusmods.com/skyrimspecialedition/mods/131148)  
 [Modern Attack Pace (Simple Version)](https://www.nexusmods.com/skyrimspecialedition/mods/154981?tab=description)  
+[Custom Skills - GLENMORIL](https://www.nexusmods.com/skyrimspecialedition/mods/45120)  
 
 ---
 
