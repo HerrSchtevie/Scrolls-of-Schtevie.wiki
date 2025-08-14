@@ -31,8 +31,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Legacy of The Dragonborn Perk Menus](https://www.nexusmods.com/skyrimspecialedition/mods/47028)  
 [Ultra Enemy - Good Death](https://www.nexusmods.com/skyrimspecialedition/mods/127995)  
 [Lulu's Xelzaz - Xelzaz Visual replacer](https://www.nexusmods.com/skyrimspecialedition/mods/116476)  
-[The Dragon Cult - A Draugr Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/81422)  
-[Cannibal Draugr on Solstheim](https://www.nexusmods.com/skyrimspecialedition/mods/21238)  
 [Dwarven Automatons Pack- Mihail Monsters and Animals](https://www.nexusmods.com/skyrimspecialedition/mods/49589)  
 [You Handle Yourself Well - A Tougher Giant Encounter](https://www.nexusmods.com/skyrimspecialedition/mods/60502)  
 [Simply Balanced](https://www.nexusmods.com/skyrimspecialedition/mods/15541)  
