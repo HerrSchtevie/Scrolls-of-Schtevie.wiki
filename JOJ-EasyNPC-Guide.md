@@ -283,8 +283,7 @@ This is especially helpful if you're making small tweaks later on or revisiting 
 1. Go to the **Build** tab  
 2. Review the **Alerts** tab:
    - Warnings about "suspicious masters" can typically be ignored unless you're encountering build errors
-   - The Archive `Wintersun - Faiths of Skyrim - Textures.bsa`, alert can be safely disregarded.   
-   - Plugin `Immersive Wenches Lein Replacer.esp`, alerts can be safely disregarded since we keep the master enabled in our load order to fetch resources from. This will be resolved in the EasyNPC Debug (Required After Merge) step towards the end of the guide.   
+   - The Archive `Wintersun - Faiths of Skyrim - Textures.bsa`, alert can be safely disregarded.    
    - If any required NPC records are missing or unresolved, resolve those before continuing  
 
 3. Under **Output Settings**:
@@ -294,7 +293,7 @@ This is especially helpful if you're making small tweaks later on or revisiting 
 
 4. When ready, click **Build** in the upper right corner  
 
-![image](https://github.com/user-attachments/assets/ed66e7bf-35b9-480e-93df-54adac777f35)
+![image](https://github.com/user-attachments/assets/5042fdf9-de20-4866-a8c9-4f02b3c65404)
 
 ---
 
