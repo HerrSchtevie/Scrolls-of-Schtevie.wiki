@@ -52,6 +52,11 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Custom Skills - GLENMORIL](https://www.nexusmods.com/skyrimspecialedition/mods/45120)  
 [Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
 [Apostate Feris Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/127064)  
+[Carnivoriance](https://www.nexusmods.com/skyrimspecialedition/mods/141307)  
+[Perfectly Valid Wards](https://www.nexusmods.com/skyrimspecialedition/mods/153401)  
+[360 Ward](https://www.nexusmods.com/skyrimspecialedition/mods/156225)  
+[Ward 360 Tweaks SOT](https://www.nexusmods.com/skyrimspecialedition/mods/156650)  
+[Edge UI - Widget Addon For Bathing In Skyrim - Keep In Clean and Dirt And Blood](https://www.nexusmods.com/skyrimspecialedition/mods/137879)  
 
 ## Added 4 more preconfigured ENB Presets to Lord's Vision Profile
 
@@ -71,11 +76,11 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Follower Dialogue Expansion - Faendal](https://www.nexusmods.com/skyrimspecialedition/mods/130418)  
 [Follower Dialogue Expansion - Rayya](https://www.nexusmods.com/skyrimspecialedition/mods/143288)  
 [Follower Dialogue Expansion - Sapphire](https://www.nexusmods.com/skyrimspecialedition/mods/147428)  
-[Take me home Apparition - Lair of Succubi ESL](https://www.nexusmods.com/skyrimspecialedition/mods/153378)  
-[Billyy's animations for Ostim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/102778)  
 [ColdSun's Visions - Karla Raven - The Revenant - Follower](https://www.nexusmods.com/skyrimspecialedition/mods/115187) Updated to ESL flagged plugin  
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
 [Hotkey Reminder](https://www.nexusmods.com/skyrimspecialedition/mods/115853)  
+[SkyParkour v3 - Procedural Parkour Framework (SPPF)](https://www.nexusmods.com/skyrimspecialedition/mods/132292)  
+[Tiny but Useful - Yet Another Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/62050)  
 
 Updated SOS - Forms of Order with a few (not all) new community made presets (from `Forms of Order` Discord channel)
 
@@ -114,6 +119,8 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
 [Use Those Blankets](https://www.nexusmods.com/skyrimspecialedition/mods/75481)  
 [Lawless - A Bandit Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/88080)  
 [Madmen - A Forsworn Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/98579)  
+[Unmasking Sybille](https://www.nexusmods.com/skyrimspecialedition/mods/109265)  
+[Less Obtrusive Wards](https://www.nexusmods.com/skyrimspecialedition/mods/56826)  
 
 ---
 
