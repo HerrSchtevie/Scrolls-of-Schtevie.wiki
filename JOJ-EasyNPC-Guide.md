@@ -139,7 +139,7 @@ EasyNPC works perfectly without mugshots — but having them makes it much easie
 - `CS_Visions.esm` *(Plugin 2583)*
 - `ICNs_ImmersiveCollegeNPCs.esp` *(Plugin 2620)*
 - `Children of the Hist.esp` *(Plugin 3398)*
-- `All TSOS, MOS, and first 5 Project ja-Kha'jay esps` *(Plugins 3399 - 3415)*
+- `All TSOS, MOS, first 5 Project ja-Kha'jay esps, and Modpocalypse NPCs (v3) Immersive Wenches.esp` *(Plugins 3399 - 3415)*
 
 ### 🧝 NPC Overhauls & Replacers
 - All plugins **below Plugin 3459 – `Occlusion`**  
@@ -161,7 +161,7 @@ EasyNPC works perfectly without mugshots — but having them makes it much easie
 ![image](https://github.com/user-attachments/assets/e8c6ec4b-3d1a-4803-aa6e-5a2800ec409f)
 ![image](https://github.com/user-attachments/assets/389874b5-1bbd-4d2d-8c73-f4d193b4fd02)
 ![image](https://github.com/user-attachments/assets/a42ac1ef-467b-4119-8817-bf539d25f67a)
-![image](https://github.com/user-attachments/assets/4b24f5f3-7e09-4cce-963b-cb7e4f6f73ab)
+![image](https://github.com/user-attachments/assets/5e106055-30f7-4e0c-a5cb-63769caf8b7c)
 ![image](https://github.com/user-attachments/assets/a214731f-83be-4be8-a81d-897df91cb5d9)
 ![image](https://github.com/user-attachments/assets/c13ac653-99b1-4faa-9d60-7a8916340afc)
 ![image](https://github.com/user-attachments/assets/fba40b5c-d63b-4ae3-909a-752c8783ddad)
