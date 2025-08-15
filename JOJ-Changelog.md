@@ -113,6 +113,7 @@ Updated JOJ - Forms of Order with a few (not all) new community made presets (fr
 [Lawless - A Bandit Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/88080)  
 [Madmen - A Forsworn Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/98579)  
 [Unmasking Sybille](https://www.nexusmods.com/skyrimspecialedition/mods/109265)   
+[Pride of Skyrim - AIO Male High Poly Head Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/48904)  
 
 ---
 
