@@ -53,9 +53,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
 [Apostate Feris Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/127064)  
 [Carnivoriance](https://www.nexusmods.com/skyrimspecialedition/mods/141307)  
-[Perfectly Valid Wards](https://www.nexusmods.com/skyrimspecialedition/mods/153401)  
-[360 Ward](https://www.nexusmods.com/skyrimspecialedition/mods/156225)  
-[Ward 360 Tweaks SOT](https://www.nexusmods.com/skyrimspecialedition/mods/156650)  
 [Edge UI - Widget Addon For Bathing In Skyrim - Keep In Clean and Dirt And Blood](https://www.nexusmods.com/skyrimspecialedition/mods/137879)  
 
 ## Added 4 more preconfigured ENB Presets to Lord's Vision Profile
