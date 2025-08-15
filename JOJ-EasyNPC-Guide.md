@@ -329,10 +329,10 @@ You’ll now see **6 new plugins** added to your load order:
 ### 📁 Organize Your Merge Plugins
 
 1. **Move all 6 plugins** into the `NPC Appearances` plugin group  
-2. **Place them directly underneath** `Children of the Hist.esp`
+2. **Place them directly underneath** `Modpocalypse NPCs (v3) Immersive Wenches.esp` (you cannot move them higher than this)
 3. Make sure they are ordered **exactly like this**:
 
-![image](https://github.com/user-attachments/assets/66a53c6f-351e-4e9b-8242-d8933081a703)
+![image](https://github.com/user-attachments/assets/2ded106e-834e-4fec-9152-b1ab36112833)
 
 4. **Why some plugins are above and some are below the merge:**  
    - Plugins **above** `NPC Appearances Merged.esp` are **part of the merge file**, but must remain enabled so EasyNPC can fetch the correct resources from them.  
