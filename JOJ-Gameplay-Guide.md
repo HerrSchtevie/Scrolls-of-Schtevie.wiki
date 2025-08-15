@@ -121,6 +121,10 @@ Let the path of Order guide you.
 - Enemy scaling examples:
   - Bandit zones: minimum level 5
   - Draugr zones: minimum level 10
+- The list has two mods for *very difficult* enemy encounters intended to challenge your combat preparation and skill: Sinister Seven, and Moonlight Tales.
+  - One or more of The Sinister Seven will seek you out every few levels starting at 12. If you're able to kill one, you should read the notes they carry, and consider those notes carefully as you prepare for the next attack. 
+  - Moonlight Werewolves are less predictable and might be encountered almost anywhere, mostly at night time. Running from them is an option... if you start early. 
+  - If you are certain that you prefer not to be surprised with boss-tier encounters during your Skyrim play, you have the option to disable Werewolf encounters in the Moonlight Tales MCM, and to change the S7 trigger levels to an arbitrarily high value in that MCM. We encourage you not to do this, though; the most memorable gaming moments are often from surprises.
  
 ---
 
