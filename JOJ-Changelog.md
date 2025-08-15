@@ -63,7 +63,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Carnivoriance](https://www.nexusmods.com/skyrimspecialedition/mods/141307)  
 [Perfectly Valid Wards](https://www.nexusmods.com/skyrimspecialedition/mods/153401)  
 [360 Ward](https://www.nexusmods.com/skyrimspecialedition/mods/156225)  
-[360 Ward - Other colors](https://www.nexusmods.com/skyrimspecialedition/mods/156803)  
 [Ward 360 Tweaks SOT](https://www.nexusmods.com/skyrimspecialedition/mods/156650)  
 [Edge UI - Widget Addon For Bathing In Skyrim - Keep In Clean and Dirt And Blood](https://www.nexusmods.com/skyrimspecialedition/mods/137879)  
 
