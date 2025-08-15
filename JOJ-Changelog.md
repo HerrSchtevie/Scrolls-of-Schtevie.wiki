@@ -19,7 +19,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Kaidan 2 Revamped Armor Meshes](https://www.nexusmods.com/skyrimspecialedition/mods/75089)   
 [Alternate Perspective - Kaidan 2](https://www.nexusmods.com/skyrimspecialedition/mods/153769)  
 [Kaidan NSFW - OStim](https://www.nexusmods.com/skyrimspecialedition/mods/119477)  
-[Helgen and Alternate Perspective NPC replacer](https://www.nexusmods.com/skyrimspecialedition/mods/137839)  
 [BakaFactory's Animations for OStim Standalone](https://www.patreon.com/posts/bakafactorys-for-135800881)    
 [Reimperialized Abandoned Prison - Location Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/134616)  
 [Visage of the Dragonborn 4k](https://www.nexusmods.com/skyrimspecialedition/mods/42567)  
