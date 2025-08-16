@@ -126,6 +126,7 @@ Updated JOJ - Forms of Order with a few (not all) new community made presets (fr
 - Fixed IFD Lydia by modifying INI file
 - Fixed Savior's Hide with new `JOJ - Armour WAAT Patch 1`
 - Fixed Casual Pirate Outfit
+- Consolidated `JOJ - MCM and INI Settings` into one shared mod across both profiles
 
 
 ---
@@ -164,7 +165,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Changed [Immersive Wenches](https://www.nexusmods.com/skyrimspecialedition/mods/595) outfit to [Maid Outfits by zzjay and GraceDarkling](https://www.nexusmods.com/skyrimspecialedition/mods/40217)  
 - Reran all patch hubs
 - Rebuilt a few MCM Recorders
-- Consolidated `JOJ - MCM and INI Settings` into one shared mod across both profiles
 
 ### Removed the following
 
