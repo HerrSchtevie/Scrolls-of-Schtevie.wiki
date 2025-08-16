@@ -164,6 +164,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Changed [Immersive Wenches](https://www.nexusmods.com/skyrimspecialedition/mods/595) outfit to [Maid Outfits by zzjay and GraceDarkling](https://www.nexusmods.com/skyrimspecialedition/mods/40217)  
 - Reran all patch hubs
 - Rebuilt a few MCM Recorders
+- Consolidated `JOJ - MCM and INI Settings` into one shared mod across both profiles
 
 ### Removed the following
 
