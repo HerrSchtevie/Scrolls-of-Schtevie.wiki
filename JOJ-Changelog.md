@@ -114,6 +114,7 @@ Updated JOJ - Forms of Order with a few (not all) new community made presets (fr
 [Madmen - A Forsworn Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/98579)  
 [Unmasking Sybille](https://www.nexusmods.com/skyrimspecialedition/mods/109265)   
 [Pride of Skyrim - AIO Male High Poly Head Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/48904)  
+[Val Serano - JK's Solitude Outskirts Compatibility Patch](https://www.nexusmods.com/skyrimspecialedition/mods/103669)  
 
 ---
 
