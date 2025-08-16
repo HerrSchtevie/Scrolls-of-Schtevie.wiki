@@ -493,10 +493,10 @@ Before running **TexGen**, you must temporarily **disable the following plugins*
 - `JOJ - Cell Patch - Lair of Succubi`  
   *(Found in the `JOJ Custom Patches` plugin group)*
 
-- `JOJ - Journal of Followers`  
+- `SOS - Journal of Followers`  
   *(Found in the `Alternate Perspective` plugin group)*
 
-- `JOJ - Alternate Perspective`  
+- `SOS - Alternate Perspective`  
   *(Also in the `Alternate Perspective` plugin group)*
 
 These plugins should remain **disabled** until after both **TexGen** and **DynDOLOD** are complete.  
