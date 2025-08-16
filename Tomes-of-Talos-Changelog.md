@@ -17,7 +17,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Home in a Hat](https://www.nexusmods.com/skyrimspecialedition/mods/81722?tab=description)  
 [OnMagicEffectApply Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/67968?tab=description)  
 [Kaidan - Extended Edition and Immersive Features](https://kaidanmod.com/) and HIMBO refit - Credit: Han Shot First, katarsi, and the Kaidan - Immersive Features Team  
-[The Red-Eyed Warrior - A Kaidan NPC Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/125951)
+[The Red-Eyed Warrior - A Kaidan NPC Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/125951)  
 [Deadlands Expanded - A Kaidan Quest Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/152623)  
 [Kaidan 2 and Immersive Features Miscellaneous Overhauls Patch Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/133800)  
 [Auri - Kaidan Banter Patch](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=384945&game_id=1704&nmm=1)  
