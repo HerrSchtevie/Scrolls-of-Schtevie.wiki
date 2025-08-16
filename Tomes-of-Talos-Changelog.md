@@ -85,6 +85,7 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
 
 ### Removals
 
+[SunHelm Survival and needs](https://www.nexusmods.com/skyrimspecialedition/mods/39414)  
 [Kynreeve Armor SSE](https://www.nexusmods.com/skyrimspecialedition/mods/14899)  
 [Ultimate Enchanter's Potion](https://www.nexusmods.com/skyrimspecialedition/mods/13761)  
 [Carved Brink](https://www.nexusmods.com/skyrimspecialedition/mods/24351)  
