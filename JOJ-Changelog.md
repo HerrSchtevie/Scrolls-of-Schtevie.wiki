@@ -1,3 +1,40 @@
+# JOJ 3.5.1 (Updated - 08.17.2025)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+---
+
+NONE
+
+---
+
+## Updates
+
+NONE
+
+
+---
+
+## Removals 
+
+`khajiitcaravans.esp` from [CoMAP - Common Marker Addon Project](https://www.nexusmods.com/skyrimspecialedition/mods/56123)
+
+---
+
+## Tweaks
+
+- Fixed the freeze at Western Watchtower during the main story 
+- Moved plugin `JOJ - Orcs are females too - Manaaz Patch` to ensure it wins conflicts  
+- Swtiched [Modern Attack Pace - Random version](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=648018&game_id=1704&nmm=1) to [Modern Attack Pace - Fixed version](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=648019&game_id=1704&nmm=1)
+
+
+---
+
 # JOJ 3.5.0 (Updated - 08.16.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
