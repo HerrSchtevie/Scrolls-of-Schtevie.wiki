@@ -125,7 +125,6 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
 - Reran all patch hubs
 - Rebuilt and added few MCM Recorders
 - Fixed IFD Lydia by modifying INI file
-- Fixed Casual Pirate Outfit
 - Rebuilt a few MCM Recorders
 - Reran all patch hubs
 - Reran all tools
