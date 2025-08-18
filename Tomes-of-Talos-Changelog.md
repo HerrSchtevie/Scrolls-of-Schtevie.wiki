@@ -53,6 +53,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Apostate Feris Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/127064)  
 [Carnivoriance](https://www.nexusmods.com/skyrimspecialedition/mods/141307)  
 [Edge UI - Widget Addon For Bathing In Skyrim - Keep In Clean and Dirt And Blood](https://www.nexusmods.com/skyrimspecialedition/mods/137879)  
+[NordWarUA's Vanilla Armor Replacers SSE](https://www.nexusmods.com/skyrimspecialedition/mods/31679)  
 
 ## Added 4 more preconfigured ENB Presets to Lord's Vision Profile
 
@@ -116,6 +117,7 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
 [Lawless - A Bandit Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/88080)  
 [Madmen - A Forsworn Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/98579)  
 [Unmasking Sybille](https://www.nexusmods.com/skyrimspecialedition/mods/109265)  
+[Realistic Armor](https://www.nexusmods.com/skyrimspecialedition/mods/36151)  
 
 ---
 
