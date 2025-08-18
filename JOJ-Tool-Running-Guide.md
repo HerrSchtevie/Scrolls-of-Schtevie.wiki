@@ -629,7 +629,7 @@ Once TexGen completes, it will display a message and a **button to exit**:
      - ✅ **Check the Grass LOD** box  
      - **Density**: `100%`  
      - **Mode**: `1`  
-     ![Lord's Vision Settings](https://github.com/user-attachments/assets/a39de73b-e1ce-4efd-8489-ebc3ebcd4832)
+     ![Lord's Vision Settings](https://github.com/user-attachments/assets/90b2adb8-60a2-4b1b-accf-e27c88aa6035)
 
    - **Performance** → Click **Medium**  
      ![Performance Settings](https://github.com/user-attachments/assets/065ce9b7-c817-4fe4-a669-c45ffa5fb046)
