@@ -48,6 +48,7 @@ Let the path of Order guide you.
 - Your character may appear **distorted or incorrect** in RaceMenu. This is expected. Finalizing your character and then reopening Racemenu via the Vanity Mirror should resolve most such issues.
 - **Do not** attempt to adjust body morphs in RaceMenu — the list uses **OBody**.
 - After finalizing your character:
+  - Before selecting a body, use The Firmament book to select a starting standing stone if you intend to. (This avoids a menuing bug that arises if use use OBody before reading The Firmament.) 
   - Press `O` (default hotkey) to bring up the **OBody** BodySlide preset selector.
     - If you're **not targeting** anything, the preset will apply to **your player character**.
     - If you're **targeting an NPC**, the preset will apply to **that NPC**.
