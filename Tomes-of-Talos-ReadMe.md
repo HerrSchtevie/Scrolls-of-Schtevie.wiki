@@ -39,10 +39,10 @@ Tomes of Talos is a lore-rich, SFW Skyrim modlist spun from the foundations of J
 
 ## 📋 Features
 
-- **Four Unique Profiles Included:**  
+- **Two Unique Profiles Included:**  
   TOT offers two distinct profiles tailored to your preferred experience:  
   - **Lord's Vision** – Cabbage ENB﻿, Full graphics, and all features enabled  
-  - **Performance** – Community Shaders﻿, same gameplay experience with reduced graphics for smoother play on lower-end systems
+  - **Performance** – Community Shaders﻿, same gameplay experience with optimized graphics for smoother play on lower-end systems
 
 - **Quest Mods:**  
   TOT includes a massive lineup of lore-rich, fully patched quests that expand Skyrim’s world with new factions, dungeons, and narratives. Major entries include:  
@@ -177,7 +177,7 @@ Before you begin, make sure you meet the following **hard requirements**:
 5. **Select the Modlist**
    - Click on **Journals of Jyggalag**.
    - Choose:
-     - A **Download Location** – where Wabbajack will store mod archives. Select the `Downloaded mods` directory from step 3. 
+     - A **Download Location** – where Wabbajack will store mod archives. Select the `\downloaded mods` directory from step 3. 
        📦 Requires approximately **241 GB of free space**.
      - An **Installation Location** – where the modlist will be fully installed and run from. Create a `\TOT` directory in the \modlists folder from step 3.
        💾 Requires approximately **436 GB of free space**.  
