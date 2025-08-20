@@ -42,8 +42,8 @@ Journals of Jyggalag (JOJ) is a NSFW Skyrim modlist combining stunning visuals, 
 
 - **Two Unique Profiles Included:**  
   JOJ offers two distinct profiles tailored to your preferred experience:  
-  - **Lord's Vision** – Cabbage ENB﻿, Full graphics, and all features enabled 
-  - **Performance** – Community Shaders﻿, same gameplay experience with reduced graphics for smoother play on lower-end systems
+  - **Lord's Vision** – ENB with multiple preset options﻿, full graphics, and all features enabled 
+  - **Performance** – Community Shaders﻿, same gameplay experience with optimized graphics for smoother play on lower-end systems
   
 - **Quest Mods:**  
   JOJ includes a massive lineup of lore-rich, fully patched quests that expand Skyrim’s world with new factions, dungeons, and narratives. Major entries include:  
