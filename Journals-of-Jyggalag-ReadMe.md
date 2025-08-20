@@ -182,7 +182,7 @@ Before you begin, make sure you meet the following **hard requirements**:
 5. **Select the Modlist**
    - Click on **Journals of Jyggalag**.
    - Choose:
-     - A **Download Location** – where Wabbajack will store mod archives. Select the `Downloaded mods` directory from step 3. 
+     - A **Download Location** – where Wabbajack will store mod archives. Select the `\downloaded mods` directory from step 3. 
        📦 Requires approximately **300 GB of free space**.
      - An **Installation Location** – where the modlist will be fully installed and run from. Create a `\JOJ` directory in the \modlists folder from step 3.
        💾 Requires approximately **575 GB of free space**.  
@@ -200,7 +200,7 @@ Before you begin, make sure you meet the following **hard requirements**:
 
    > ⚠️ You **must be logged into LoversLab** to access the direct download link.
 
-   Once downloaded, **place the file into your `Journals of Jyggalag\downloads` folder**.
+   Once downloaded, **place the file into your `\downloaded mods` folder**.
 
    > ❌ **If you skip this step**, Wabbajack will **fail during installation** and display an error telling you to manually download this mod.  
    > ✅ Downloading and placing it correctly will allow the install to continue without errors.
