@@ -328,9 +328,25 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 > MO2 will automatically unlock when the game has fully closed.  
 > Manually clicking "Unlock" can break the virtual file system, sever mod links, or corrupt your entire install.
 
-### 5. **Character Creation and Safe Saving**
+### 5. **Saving and Loading**
 
-- Savefile corruption is the leading cause of premature Dragonborn mortality. We *strongly* recommend you enable **Skyrim Save System Overhaul 3** (SSSO3) as a measure for protecting the quality of your savefile and ensuring a long and stable playthrough. This should ideally be done immediately after character creation. Detailed instructions are in our [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Gameplay-Guide), which should be your next stop after this document.
+- Skyrim’s default save and load system has long-standing issues that can introduce corruption into your saves over time. This corruption accumulates, eventually rendering saves unstable or unplayable. These are limitations of the Skyrim engine itself, not conflicts with this modlist.
+
+- To address this, we include Skyrim Save System Overhaul 3 (SSSO3). This mod ensures that saves are only written when the engine can safely create a clean file, greatly reducing the chance of progressive corruption. Refer to our [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Gameplay-Guide#-skyrim-save-system-overhaul-3) for configuration instructions.
+
+- When SSSO3 displays a “Saving Delayed” message, it means the engine is too busy to make a clean save. To improve your chances of saving safely:
+  -    Exit dialogues and menus
+  -    Exit combat
+  -    Stop moving and look at the ground to reduce load
+  -    Wait until the game confirms the save has completed
+  -    If saving is consistently blocked in one spot, move to a quieter nearby area and try again.
+
+- Loading during play is even riskier than saving. When you reload mid-session, leftover data from the current session mixes with the new one; then, the next time you save, that bad data is baked into your save file from then on.
+  -    Never quickload.
+  -    Always exit to desktop and restart Skyrim before loading another save, including when reloading after death.
+  -    Again, this guidance applies to all Skyrim configurations, not just JOJ.
+
+- To reduce the number of reloads you’ll need to perform, the list includes the Acheron death alternative mod. While it won’t prevent every death, it will minimize situations where you’re forced to reload. Feel free to use a different death alternative if you prefer.
  
 ---
 
