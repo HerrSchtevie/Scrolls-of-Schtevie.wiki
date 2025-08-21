@@ -31,10 +31,15 @@ NONE
 
 ## Tweaks
 
-- Added the following custom patches
-   - fghx
-   - gfh 
-   - fgd
+- Added/edited the following custom patches
+   - `JOJ - Modern Attack Pase - No Glow VFX.esp`
+   - `JOJ - Valhalla No Stun Sounds.esp`
+   - `JOJ - Landscape Patch - Solitude Arch.esp`
+   - `JOJ - Guards Armor Replacer Patch.esp`
+   - `JOJ - Cell Patch EETC.esp` (East India Trading Company)
+   - `JOJ - Landscape Patch - Hillgrund's Tomb.esp`
+   - `JOJ - Landscape Patch - Elysium Estate.esp`
+   - `JOJ - Welcome.esp`
 
 
 ---
