@@ -15,6 +15,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Updates
 
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
+[SSSO 3 Save Monitoring Utility](https://www.nexusmods.com/skyrimspecialedition/mods/133502) now the plugin version - Thanks, Orionis!
 
 ---
 
