@@ -126,7 +126,7 @@ EasyNPC works perfectly without mugshots — but having them makes it much easie
 - `Unofficial Skyrim Creation Club Content Patch.esl` *(Plugin 88)*
 
 ### 🧑‍🎤 NPC & Quest Mods
-- `Legacy of the Dragonborn.esm` *(Plugin 124)* - not in screenshots, must still be enabled
+- `Legacy of the Dragonborn.esm` *(Plugin 124)*
 - `3DNPC.esp` *(Plugin 129)*
 - `Wyrmstooth.esm` *(Plugin 133)*
 - `Immersive Wenches.esp` *(Plugin 205)*
