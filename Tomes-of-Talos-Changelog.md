@@ -132,6 +132,31 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
 - Reran all tools
 - Updated OWL leveled lists load order for compatibility  
 - Added synthesis [music fixer](https://github.com/poperigby/music-fixer) and unpacked music BSAs
+- Added the following custom patches:
+   - TOT - Armour Crafting Manuals 0.esp
+   - TOT - Cell Patch - Hob's Fall Cave.esp
+   - TOT - Cell Patch - JK's Castle Volkihar.esp
+   - TOT - Guards Armor Replacer Patch.esp
+   - TOT - Landscape Patch - Dawnstar Navmesh.esp
+   - TOT - Landscape Patch - Elysium Estate.esp
+   - TOT - Landscape Patch - Hillgrund's Tomb.esp
+   - TOT - Landscape Patch - Largashbur.esp
+   - TOT - Landscape Patch - Riverwood.esp
+   - TOT - Landscape Patch - Solitude Arch.esp
+   - TOT - Modern Attack Pace - No Glow VFX.esp
+   - TOT - Nail Polish Recipe Patch.esp
+   - TOT - NPC Merge Patch.esp
+   - TOT - Orcs are girls too - Mannaz Patch.esp
+   - TOT - Static Skill Leveling - Freyr Patch.esp
+   - TOT - Valhalla No Stun Sounds.esp
+- Turned off [Dynamic Location Pop-ups](https://www.nexusmods.com/skyrimspecialedition/mods/153122) sound by default
+- Reran [Water for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/37061) FOMOD (missing patches)
+- Reran [Remiel](https://www.nexusmods.com/skyrimspecialedition/mods/51874) FOMOD (missing [Thogra gra-Mugur](https://www.nexusmods.com/skyrimspecialedition/mods/120007) patch)
+- Patched [Get on with it- No more waiting for doors](https://www.nexusmods.com/skyrimspecialedition/mods/1125) door textures
+- Enable [Grass Cache Helper NG](https://www.nexusmods.com/skyrimspecialedition/mods/101095) by default
+- Move [Project ja-Kha'jay](https://www.nexusmods.com/skyrimspecialedition/mods/57610) `SkyrimMaiqReplacer.esp` below `NPC Appearances Merged.esp` to resolve Maiq face texture issues
+- Reorder [MCM Recorder](https://www.nexusmods.com/skyrimspecialedition/mods/61719) recordings so that [Bathing in Skyrim - Renewed](https://www.nexusmods.com/skyrimspecialedition/mods/135288) MCM Recorder loads last to resolve error message
+
 
 
 ---
