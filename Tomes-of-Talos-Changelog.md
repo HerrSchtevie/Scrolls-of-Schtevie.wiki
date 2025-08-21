@@ -133,23 +133,23 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
 - Updated OWL leveled lists load order for compatibility  
 - Added synthesis [music fixer](https://github.com/poperigby/music-fixer) and unpacked music BSAs
 - Added the following custom patches:
-   - TOT - Armour Crafting Manuals 0.esp
-   - TOT - Cell Patch - Hob's Fall Cave.esp
-   - TOT - Cell Patch - JK's Castle Volkihar.esp
-   - TOT - Guards Armor Replacer Patch.esp
-   - TOT - Landscape Patch - Dawnstar Navmesh.esp
-   - TOT - Landscape Patch - Elysium Estate.esp
-   - TOT - Landscape Patch - Hillgrund's Tomb.esp
-   - TOT - Landscape Patch - Largashbur.esp
-   - TOT - Landscape Patch - Riverwood.esp
-   - TOT - Landscape Patch - Solitude Arch.esp
-   - TOT - Modern Attack Pace - No Glow VFX.esp
-   - TOT - Nail Polish Recipe Patch.esp
-   - TOT - NPC Merge Patch.esp
-   - TOT - Orcs are girls too - Mannaz Patch.esp
-   - TOT - Static Skill Leveling - Freyr Patch.esp
-   - TOT - Valhalla No Stun Sounds.esp
-   - TOT - Landscape Patch - 7k Steps.esp
+   - `TOT - Armour Crafting Manuals 0.esp`
+   - `TOT - Cell Patch - Hob's Fall Cave.esp`
+   - `TOT - Cell Patch - JK's Castle Volkihar.esp`
+   - `TOT - Guards Armor Replacer Patch.esp`
+   - `TOT - Landscape Patch - Dawnstar Navmesh.esp`
+   - `TOT - Landscape Patch - Elysium Estate.esp`
+   - `TOT - Landscape Patch - Hillgrund's Tomb.esp`
+   - `TOT - Landscape Patch - Largashbur.esp`
+   - `TOT - Landscape Patch - Riverwood.esp`
+   - `TOT - Landscape Patch - Solitude Arch.esp`
+   - `TOT - Modern Attack Pace - No Glow VFX.esp`
+   - `TOT - Nail Polish Recipe Patch.esp`
+   - `TOT - NPC Merge Patch.esp`
+   - `TOT - Orcs are girls too - Mannaz Patch.esp`
+   - `TOT - Static Skill Leveling - Freyr Patch.esp`
+   - `TOT - Valhalla No Stun Sounds.esp`
+   - `TOT - Landscape Patch - 7k Steps.esp`
 - Turned off [Dynamic Location Pop-ups](https://www.nexusmods.com/skyrimspecialedition/mods/153122) sound by default
 - Reran [Water for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/37061) FOMOD (missing patches)
 - Reran [Remiel](https://www.nexusmods.com/skyrimspecialedition/mods/51874) FOMOD (missing [Thogra gra-Mugur](https://www.nexusmods.com/skyrimspecialedition/mods/120007) patch)
