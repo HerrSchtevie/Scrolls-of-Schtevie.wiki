@@ -118,6 +118,7 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
 [Madmen - A Forsworn Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/98579)  
 [Unmasking Sybille](https://www.nexusmods.com/skyrimspecialedition/mods/109265)  
 [Realistic Armor](https://www.nexusmods.com/skyrimspecialedition/mods/36151)  
+[Mage Armor- Flesh Replacer (No Runes Version)](https://www.nexusmods.com/skyrimspecialedition/mods/77628)  
 
 ---
 
