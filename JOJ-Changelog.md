@@ -7,23 +7,17 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
----
-
 [Code Vein - Io 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/157163)  
 
 ---
 
 ## Updates
 
----
-
 NONE
 
 ---
 
 ## Removals 
-
----
 
 [BWB - Kaidan 2 Steel Quiver and Arrows](https://www.nexusmods.com/skyrimspecialedition/mods/79210?tab=files&file_id=333671&nmm=1)  
 [Mage Armor- Flesh Replacer (No Runes Version)](https://www.nexusmods.com/skyrimspecialedition/mods/77628)  
