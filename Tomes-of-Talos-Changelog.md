@@ -78,6 +78,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Hotkey Reminder](https://www.nexusmods.com/skyrimspecialedition/mods/115853)  
 [SkyParkour v3 - Procedural Parkour Framework (SPPF)](https://www.nexusmods.com/skyrimspecialedition/mods/132292)  
 [Tiny but Useful - Yet Another Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/62050)  
+[SSSO 3 Save Monitoring Utility](https://www.nexusmods.com/skyrimspecialedition/mods/133502) now the plugin version - Thanks, [Orionis](https://next.nexusmods.com/profile/kOrionis?gameId=1704)!  
 
 Updated SOS - Forms of Order with a few (not all) new community made presets (from `Forms of Order` Discord channel)
 
