@@ -152,6 +152,7 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
    - `TOT - Static Skill Leveling - Freyr Patch.esp`
    - `TOT - Valhalla No Stun Sounds.esp`
    - `TOT - Landscape Patch - 7k Steps.esp`
+   - `TOT - Orc Strongholds - Lux Via - Northern Roads Patch.esp`
 - Turned off [Dynamic Location Pop-ups](https://www.nexusmods.com/skyrimspecialedition/mods/153122) sound by default
 - Reran [Water for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/37061) FOMOD (missing patches)
 - Reran [Remiel](https://www.nexusmods.com/skyrimspecialedition/mods/51874) FOMOD (missing [Thogra gra-Mugur](https://www.nexusmods.com/skyrimspecialedition/mods/120007) patch)
