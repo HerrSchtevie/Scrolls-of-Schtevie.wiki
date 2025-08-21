@@ -41,7 +41,7 @@ NONE
    - `JOJ - Landscape Patch - Elysium Estate.esp`
    - `JOJ - Welcome.esp`
 - Turned off [Dynamic Location Pop-ups](https://www.nexusmods.com/skyrimspecialedition/mods/153122) sound by default
-- Reran Water for ENB FOMOD (missing patches)
+- Reran [Water for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/37061) FOMOD (missing patches)
 - Reran [Remiel](https://www.nexusmods.com/skyrimspecialedition/mods/51874) FOMOD (missing [Thogra gra-Mugur](https://www.nexusmods.com/skyrimspecialedition/mods/120007) patch)
 - Patched [Get on with it- No more waiting for doors](https://www.nexusmods.com/skyrimspecialedition/mods/1125) door textures
 
