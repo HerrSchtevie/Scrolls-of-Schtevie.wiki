@@ -46,6 +46,7 @@ NONE
 - Patched [Get on with it- No more waiting for doors](https://www.nexusmods.com/skyrimspecialedition/mods/1125) door textures
 - Enable [Grass Cache Helper NG](https://www.nexusmods.com/skyrimspecialedition/mods/101095) by default
 - Move [Project ja-Kha'jay](https://www.nexusmods.com/skyrimspecialedition/mods/57610) `SkyrimMaiqReplacer.esp` below `NPC Appearances Merged.esp` to resolve Maiq face texture issues
+- Reorder [MCM Recorder](https://www.nexusmods.com/skyrimspecialedition/mods/61719) recordings so that [Bathing in Skyrim - Renewed](https://www.nexusmods.com/skyrimspecialedition/mods/135288) MCM Recorder loads last to resolve error message
 
 
 ---
