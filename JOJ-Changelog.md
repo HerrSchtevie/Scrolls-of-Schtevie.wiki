@@ -1,3 +1,44 @@
+# JOJ 3.5.2 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+---
+
+NONE
+
+---
+
+## Updates
+
+---
+
+NONE
+
+---
+
+## Removals 
+
+---
+
+NONE
+
+---
+
+## Tweaks
+
+- Added the following custom patches
+   - fghx
+   - gfh 
+   - fgd
+
+
+---
+
 # JOJ 3.5.1 (Updated - 08.17.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
