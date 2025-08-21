@@ -26,6 +26,7 @@ NONE
 ---
 
 [BWB - Kaidan 2 Steel Quiver and Arrows](https://www.nexusmods.com/skyrimspecialedition/mods/79210?tab=files&file_id=333671&nmm=1)  
+[Mage Armor- Flesh Replacer (No Runes Version)](https://www.nexusmods.com/skyrimspecialedition/mods/77628)  
 
 ---
 
