@@ -355,22 +355,6 @@ These homes vary in style and function, from immersive lore-friendly dwellings t
 
 ---
 
-## 🚫 Fast Travel Disabled
-
-Can’t fast travel?
-
-You’ve likely enabled survival mode through **Sunhelm**. By default, survival mode disables fast travel completely.
-
-To re-enable it, open the **Sunhelm MCM** from the Mod Configuration Menu.  
-From there, you have two options:
-
-- Re-enable **fast travel** directly  
-- Or disable **survival mode** altogether
-
-Either option will restore your ability to fast travel.
-
----
-
 ## 💀 Acheron Death Alternative
 
 **Journals of Jyggalag** uses **[Acheron – A Combat Death Alternative Framework](https://www.nexusmods.com/skyrimspecialedition/mods/108159)** by default.
