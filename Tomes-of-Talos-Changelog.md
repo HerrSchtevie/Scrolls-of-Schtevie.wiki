@@ -54,6 +54,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Carnivoriance](https://www.nexusmods.com/skyrimspecialedition/mods/141307)  
 [Edge UI - Widget Addon For Bathing In Skyrim - Keep In Clean and Dirt And Blood](https://www.nexusmods.com/skyrimspecialedition/mods/137879)  
 [NordWarUA's Vanilla Armor Replacers SSE](https://www.nexusmods.com/skyrimspecialedition/mods/31679)  
+[Adventurer Armor - My Version SE by Xtudo](https://www.nexusmods.com/skyrimspecialedition/mods/109333)  
 
 ## Added 4 more preconfigured ENB Presets to Lord's Vision Profile
 
