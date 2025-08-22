@@ -23,9 +23,8 @@ Let the path of Order guide you.
 5. 🗺️ [Map Marker Issues](#-map-marker-issues)
 6. 🏃 [Change Dodge Key](#-change-dodge-key)
 7. 🏠 [Player Homes](#-player-homes)
-8. 🚫 [Fast Travel Disabled](#-fast-travel-disabled)
-9. 💀 [Acheron Death Alternative](#-acheron-death-alternatives)
-10. 🗡️ [Attacking Innocents](#-attacking-innocents)
+8. 💀 [Acheron Death Alternative](#-acheron-death-alternatives)
+9. 🗡️ [Attacking Innocents](#-attacking-innocents)
 10. ✅ [Conclusion](#-conclusion)
 
 
