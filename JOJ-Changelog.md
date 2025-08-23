@@ -11,6 +11,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Code Vein - Io 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/157163)  
 [Ribbon Outfit](https://www.nexusmods.com/skyrimspecialedition/mods/155532)  
 [Adventurer Armor - My Version SE by Xtudo](https://www.nexusmods.com/skyrimspecialedition/mods/109333)  
+
+Performance Profile Only:
+
 [Terrain Blending - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/157076)  
 [Terrain Variation - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/148123)  
 [Sky Sync - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/153543)  
