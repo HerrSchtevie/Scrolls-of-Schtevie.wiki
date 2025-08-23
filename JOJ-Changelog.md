@@ -19,6 +19,10 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
 [SSSO 3 Save Monitoring Utility](https://www.nexusmods.com/skyrimspecialedition/mods/133502) now the plugin version - Thanks, [Orionis](https://next.nexusmods.com/profile/kOrionis?gameId=1704)!  
 [JK's Guild Interiors Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/61416)  
+- Updated the following custom patches
+   - `JOJ - Levelled List Consistency Patch.esp`
+   - `JOJ - Archivum Ultima.esp`
+   - `JOJ - NPC Patch.esp`
 
 ---
 
@@ -42,6 +46,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Welcome.esp`
    - `JOJ - TNG Breton Fix.esp`
    - `JOJ - Landscape Patch - 7k Steps.esp`
+   - `LOTD - Floating Sword Patch.esp`
+   - `LOTD - Dwarven Automations Patch.esp`
 - Turned off [Dynamic Location Pop-ups](https://www.nexusmods.com/skyrimspecialedition/mods/153122) sound by default
 - Reran [Water for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/37061) FOMOD (missing patches)
 - Reran [Remiel](https://www.nexusmods.com/skyrimspecialedition/mods/51874) FOMOD (missing [Thogra gra-Mugur](https://www.nexusmods.com/skyrimspecialedition/mods/120007) patch)
