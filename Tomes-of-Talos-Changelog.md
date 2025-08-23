@@ -55,6 +55,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Edge UI - Widget Addon For Bathing In Skyrim - Keep In Clean and Dirt And Blood](https://www.nexusmods.com/skyrimspecialedition/mods/137879)  
 [NordWarUA's Vanilla Armor Replacers SSE](https://www.nexusmods.com/skyrimspecialedition/mods/31679)  
 [Adventurer Armor - My Version SE by Xtudo](https://www.nexusmods.com/skyrimspecialedition/mods/109333)  
+[NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
 
 ## Added 4 more preconfigured ENB Presets to Lord's Vision Profile
 
@@ -81,6 +82,22 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Tiny but Useful - Yet Another Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/62050)  
 [SSSO 3 Save Monitoring Utility](https://www.nexusmods.com/skyrimspecialedition/mods/133502) now the plugin version - Thanks, [Orionis](https://next.nexusmods.com/profile/kOrionis?gameId=1704)!  
 [JK's Guild Interiors Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/61416)  
+
+Performance Profile Only
+
+[Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)  
+[Light Placer](https://www.nexusmods.com/skyrimspecialedition/mods/127557)  
+[CS Light](https://www.nexusmods.com/skyrimspecialedition/mods/138443)  
+[Light Limit Fix - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/99548)  
+[Screen Space Global Illumination (SSGI) - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/130375)  
+[Skylighting](https://www.nexusmods.com/skyrimspecialedition/mods/139352)  
+[Subsurface Scattering - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/114114)  
+[Wetness Effects - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/112739)  
+[NAT.CS III](https://www.nexusmods.com/skyrimspecialedition/mods/139567)  
+[Water Effects Brightness and Reflection Fix](https://www.nexusmods.com/skyrimspecialedition/mods/63862)  
+- Updated the following custom patches
+   - `TOT - Levelled List Consistency Patch.esp`
+   - `TOT - NPC Patch.esp`
 
 Updated SOS - Forms of Order with a few (not all) new community made presets (from `Forms of Order` Discord channel)
 
@@ -154,6 +171,9 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
    - `TOT - Static Skill Leveling - Freyr Patch.esp`
    - `TOT - Valhalla No Stun Sounds.esp`
    - `TOT - Landscape Patch - 7k Steps.esp`
+   - `LOTD - Floating Sword Patch.esp`
+   - `LOTD - Dwarven Automations Patch.esp`
+   - `TOT - Alternate Perspective - Dark Face Fix`
 - Turned off [Dynamic Location Pop-ups](https://www.nexusmods.com/skyrimspecialedition/mods/153122) sound by default
 - Reran [Water for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/37061) FOMOD (missing patches)
 - Reran [Remiel](https://www.nexusmods.com/skyrimspecialedition/mods/51874) FOMOD (missing [Thogra gra-Mugur](https://www.nexusmods.com/skyrimspecialedition/mods/120007) patch)
