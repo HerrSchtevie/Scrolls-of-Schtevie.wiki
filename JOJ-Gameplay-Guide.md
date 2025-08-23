@@ -234,6 +234,30 @@ This list includes expansions of many vanilla quests as well as quite a few new 
   - Check the installed mod list in MO2
   - Look through the “Quests” category to see what’s been added
 
+<details>
+ <summary>List of Major Quests</summary>
+Legacy of the Dragonborn<br> 
+Dac0da<br> 
+Vigilant<br>
+Unslaad<br>
+Glenmoril<br>
+The Tools of Kagrenac<br>
+Moon and Star<br>
+Wyrmstooth<br>
+Olenveld<br>
+The Forgotten City<br>
+Sirenroot<br>
+Project AHO<br>
+Heart of the Reach<br>
+Sleepwalking Into a Nightmare<br>
+Legends of Aetherium<br>
+Siege at Icemoth<br>
+The Gray Cowl of Nocturnal (10A Edition)<br>
+Saints and Seducers Extended Cut<br>
+There Is No Umbra Chapter I-III<br>
+Penitus Oculatus
+</details>
+
 ---
 
 ### Vicn Questline
