@@ -11,6 +11,11 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Code Vein - Io 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/157163)  
 [Ribbon Outfit](https://www.nexusmods.com/skyrimspecialedition/mods/155532)  
 [Adventurer Armor - My Version SE by Xtudo](https://www.nexusmods.com/skyrimspecialedition/mods/109333)  
+[Terrain Blending - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/157076)  
+[Terrain Variation - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/148123)  
+[Sky Sync - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/153543)  
+[Inverse Square Lighting - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/153542)  
+[First person magic hand light fix](https://www.nexusmods.com/skyrimspecialedition/mods/142757)  
 
 ---
 
@@ -19,6 +24,19 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
 [SSSO 3 Save Monitoring Utility](https://www.nexusmods.com/skyrimspecialedition/mods/133502) now the plugin version - Thanks, [Orionis](https://next.nexusmods.com/profile/kOrionis?gameId=1704)!  
 [JK's Guild Interiors Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/61416)  
+
+Performance Profile Only
+
+[Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492)  
+[Light Placer](https://www.nexusmods.com/skyrimspecialedition/mods/127557)  
+[CS Light](https://www.nexusmods.com/skyrimspecialedition/mods/138443)  
+[Light Limit Fix - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/99548)  
+[Screen Space Global Illumination (SSGI) - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/130375)  
+[Skylighting](https://www.nexusmods.com/skyrimspecialedition/mods/139352)  
+[Subsurface Scattering - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/114114)  
+[Wetness Effects - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/112739)  
+[NAT.CS III](https://www.nexusmods.com/skyrimspecialedition/mods/139567)  
+[Water Effects Brightness and Reflection Fix](https://www.nexusmods.com/skyrimspecialedition/mods/63862)  
 - Updated the following custom patches
    - `JOJ - Levelled List Consistency Patch.esp`
    - `JOJ - Archivum Ultima.esp`
