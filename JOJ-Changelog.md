@@ -76,7 +76,7 @@ Performance Profile Only
 - Reorder [MCM Recorder](https://www.nexusmods.com/skyrimspecialedition/mods/61719) recordings so that [Bathing in Skyrim - Renewed](https://www.nexusmods.com/skyrimspecialedition/mods/135288) MCM Recorder loads last to resolve error message
 - Reran [ParallaxGen](https://www.nexusmods.com/skyrimspecialedition/mods/120946) and [DynDOLOD](https://www.nexusmods.com/skyrimspecialedition/mods/68518)  
 - Replaced `NPC Appearances Merged.esp` via [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) with `JOJ - NPC Merge.esp` via [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
-- Changed [KreatE](https://www.nexusmods.com/skyrimspecialedition/mods/83757) hotkey to `Shift + End` 
+- Changed [KreatE](https://www.nexusmods.com/skyrimspecialedition/mods/83757) hotkey to `Shift + End` on Performance Profile
 
 
 ---
