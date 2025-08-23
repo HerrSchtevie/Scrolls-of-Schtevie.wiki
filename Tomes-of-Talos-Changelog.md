@@ -152,8 +152,7 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
 ---
 
 ## Tweaks
- 
-- Rebuilt [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) Merge with new additions and reorganized NPC Appearances plugin group
+
 - Reran all patch hubs
 - Rebuilt and added few MCM Recorders
 - Fixed IFD Lydia by modifying INI file
@@ -191,6 +190,8 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
 - Move [Project ja-Kha'jay](https://www.nexusmods.com/skyrimspecialedition/mods/57610) `SkyrimMaiqReplacer.esp` below `NPC Appearances Merged.esp` to resolve Maiq face texture issues
 - Reorder [MCM Recorder](https://www.nexusmods.com/skyrimspecialedition/mods/61719) recordings so that [Bathing in Skyrim - Renewed](https://www.nexusmods.com/skyrimspecialedition/mods/135288) MCM Recorder loads last to resolve error message
 - Reran [ParallaxGen](https://www.nexusmods.com/skyrimspecialedition/mods/120946) and [DynDOLOD](https://www.nexusmods.com/skyrimspecialedition/mods/68518)  
+- Replaced `NPC Appearances Merged.esp` via [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) with `JOJ - NPC Merge.esp` via [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
+- Changed [KreatE](https://www.nexusmods.com/skyrimspecialedition/mods/83757) hotkey to `Shift + End` on Performance Profile
 
 
 
