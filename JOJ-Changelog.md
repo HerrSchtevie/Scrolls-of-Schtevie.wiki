@@ -50,7 +50,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Move [Project ja-Kha'jay](https://www.nexusmods.com/skyrimspecialedition/mods/57610) `SkyrimMaiqReplacer.esp` below `NPC Appearances Merged.esp` to resolve Maiq face texture issues
 - Reorder [MCM Recorder](https://www.nexusmods.com/skyrimspecialedition/mods/61719) recordings so that [Bathing in Skyrim - Renewed](https://www.nexusmods.com/skyrimspecialedition/mods/135288) MCM Recorder loads last to resolve error message
 - Reran [ParallaxGen](https://www.nexusmods.com/skyrimspecialedition/mods/120946) and [DynDOLOD](https://www.nexusmods.com/skyrimspecialedition/mods/68518)  
-- Replaced `JOJ - NPC Merge` via [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) with JOJ - NPC Output via [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)     
+- Replaced `JOJ - NPC Merge` via [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) with `JOJ - NPC Output` via [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)     
 
 
 ---
