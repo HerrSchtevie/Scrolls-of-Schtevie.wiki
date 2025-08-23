@@ -57,6 +57,15 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Adventurer Armor - My Version SE by Xtudo](https://www.nexusmods.com/skyrimspecialedition/mods/109333)  
 [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
 
+Performance Profile Only:
+
+[Terrain Blending - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/157076)  
+[Terrain Variation - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/148123)  
+[Sky Sync - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/153543)  
+[Inverse Square Lighting - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/153542)  
+[First person magic hand light fix](https://www.nexusmods.com/skyrimspecialedition/mods/142757)  
+
+
 ## Added 4 more preconfigured ENB Presets to Lord's Vision Profile
 
 [Kauz ENB](https://www.nexusmods.com/skyrimspecialedition/mods/111431)  
