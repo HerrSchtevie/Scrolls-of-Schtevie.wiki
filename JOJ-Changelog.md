@@ -27,6 +27,9 @@ Performance Profile Only:
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
 [SSSO 3 Save Monitoring Utility](https://www.nexusmods.com/skyrimspecialedition/mods/133502) now the plugin version - Thanks, [Orionis](https://next.nexusmods.com/profile/kOrionis?gameId=1704)!  
 [JK's Guild Interiors Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/61416)  
+[Tem's Houses - Revised Edition - Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/128292)  
+[]()
+
 
 Performance Profile Only
 
@@ -70,6 +73,7 @@ Performance Profile Only
    - `LOTD - Floating Sword Patch.esp`
    - `LOTD - Dwarven Automations Patch.esp`
    - `JOJ - Alternate Perspective - Dark Face Fix`
+   - `JOJ - Cell Patch - Ivarstead Occlusion Fix`
 - Turned off [Dynamic Location Pop-ups](https://www.nexusmods.com/skyrimspecialedition/mods/153122) sound by default
 - Reran [Water for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/37061) FOMOD (missing patches)
 - Reran [Remiel](https://www.nexusmods.com/skyrimspecialedition/mods/51874) FOMOD (missing [Thogra gra-Mugur](https://www.nexusmods.com/skyrimspecialedition/mods/120007) patch)
