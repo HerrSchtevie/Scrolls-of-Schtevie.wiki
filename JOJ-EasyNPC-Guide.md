@@ -2,6 +2,17 @@
 
 ---
 
+> ⚠️ **WARNING — OBSOLETE GUIDE** ⚠️  
+>
+> As of **Journals of Jyggalag v3.5.2**, this guide is **no longer in use**.  
+>  
+> JOJ **no longer uses EasyNPC**. This guide remains here only as a **general reference** for anyone who still wishes to use EasyNPC on their own.  
+>
+> The current system is **[NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)** by **Piranha91**.  
+> Please refer to his official [README](https://github.com/Piranha91/NPC-Plugin-Chooser-2/blob/master/README.md) for full documentation and usage.  
+
+---
+
 Welcome, Champion of Order.
 
 This guide walks you through how to **rebuild or customize your NPC appearance merge** using [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/56095). This tool gives you full visual control over how characters appear in your game.
