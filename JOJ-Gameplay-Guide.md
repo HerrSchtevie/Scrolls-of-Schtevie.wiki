@@ -136,10 +136,6 @@ Let the path of Order guide you.
 
 ---
 
-### 🔒 Before You Begin
-
-- **Note your character’s exact name.**
-  - You’ll need this later to name your config file correctly. You can find this by accessing the Load menu if you're not certain.
 
 ---
 
@@ -148,50 +144,7 @@ Let the path of Order guide you.
 - Once you've finished the intro and entered the main game world (e.g., just outside the Helgen cave or your chosen start):
   - Create a **manual save**.
   - **Exit the game completely.**
-
----
-
-### 📂 Locate Your Save File
-
-- Navigate to your save directory, typically located at:
-
-`D:\modlists\JOJ3.0\profiles\Journals of Jyggalag - CHOSEN PROFILE\saves`
-
-**Identify the correct `.ess` file. Example:**
- 
-`Save39_25A5A6EA_0_4D617961_Tamriel_000701_20250527021932_10_1.ess`
-
-
-- **Extract the Character Key** from this filename:
-- This is the portion after the first underscore and before the worldspace name.
-- In the example above, the character key is:
-  ```
-  25A5A6EA_0_4D617961
-  ```
-> ⚠️ Your character key will be different — do not copy the example.
-
----
-
-### 🧾 Set Up the Configuration File
-
-1. In **MO2**, find the Skyrim Save System Overhaul 3 (SSSO 3) mod.
-2. Right-click the mod and choose **“Open in Explorer.”**
-3. Open the `SSSOConf` folder.
-4. Find and open the file: `playerid.txt`
-5. Replace the contents of the file:
-
- - From:
-   ```
-   notset
-   ```
- - To:
-   ```
-   YOUR_CHARACTER_KEY_HERE
-   ```
-   
-6. Use **File > Save As** and name the file with your character’s **exact name**:
-
- - `John Skyrim.txt`
+  - If this is your *first new character* after installing or updating the list, also **exit and restart MO2**.
 
 ---
 
@@ -199,28 +152,27 @@ Let the path of Order guide you.
 
 - Relaunch the game.
 - Load your save.
-- Open the **SSSO3 MCM menu** and configure your desired settings.
+- Open the **SSSO3 MCM menu** and configure the settings below.
 
 You're done! The new save system is now active and tailored to your character.
 
 ---
 
-⚙️ Recommended defaults:
+⚙️ Recommended settings:
 - 🕔 Autosave every: **5 minutes**
 - ⏳ Force autosave every: **15 minutes**
 - ♻️ Rotate autosaves after: **5 copies**
-- 📦 Rotate manual saves after: **5 copies**
-- 🎮 Controls:
-  
-  - Remap vanilla **quicksave/quickload** to unused keys
-  - Set **SSSO3 Manual Save** to `F5`
-  - Set **SSSO3 Manual Load** to `F9`
-    
+- 📦 Rotate manual saves after: **5 copies**  
 - 🛡️ In the **Save Shield** section, check the boxes for:
   
   - ✅ Combat State
   - ✅ Riding
   - ✅ High Speed
+
+- 🎮 Controls:
+  
+  - In the main Skyrim Controls interface, remap **vanilla quicksave** to any unused key
+  - In the SSSO3 MCM, set **Save Shortcut** to `F5`
 
 ---
 
