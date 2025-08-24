@@ -60,7 +60,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
 [360 Ward](https://www.nexusmods.com/skyrimspecialedition/mods/156225)  
 [Perfectly Valid Wards](https://www.nexusmods.com/skyrimspecialedition/mods/153401)  
-[Combat Pathing Revolution Patches - Smooth Moveset (OAR) 1.4](https://www.nexusmods.com/skyrimspecialedition/mods/157034)  
 
 Performance Profile Only:
 
@@ -159,7 +158,6 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
 [Synthesis AI Overhaul Patcher](https://github.com/Excinerus/AI-Overhaul-Patcher)  
 [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313)  
 [Less Obtrusive Wards](https://www.nexusmods.com/skyrimspecialedition/mods/56826)  
-[Weapon Styles - Draw-Sheathe animations for IED](https://www.nexusmods.com/skyrimspecialedition/mods/85085)  
 
 ---
 
