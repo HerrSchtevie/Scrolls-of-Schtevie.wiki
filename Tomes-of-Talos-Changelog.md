@@ -58,7 +58,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Adventurer Armor - My Version SE by Xtudo](https://www.nexusmods.com/skyrimspecialedition/mods/109333)  
 [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
 [360 Ward](https://www.nexusmods.com/skyrimspecialedition/mods/156225)  
-[Ward 360 Tweaks Sot for Mysticism](https://www.nexusmods.com/skyrimspecialedition/mods/156650)  
 [Perfectly Valid Wards](https://www.nexusmods.com/skyrimspecialedition/mods/153401)  
 
 Performance Profile Only:
