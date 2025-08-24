@@ -96,6 +96,7 @@ Performance Profile Only:
 [JK's Guild Interiors Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/61416)  
 [Tem's Houses - Revised Edition - Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/128292)  
 [powerofthree's Papyrus Extender](https://www.nexusmods.com/skyrimspecialedition/mods/22854)  
+[Smooth Moveset - OAR](https://www.nexusmods.com/skyrimspecialedition/mods/149713)  
 
 Performance Profile Only
 
