@@ -59,6 +59,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
 [360 Ward](https://www.nexusmods.com/skyrimspecialedition/mods/156225)  
 [Perfectly Valid Wards](https://www.nexusmods.com/skyrimspecialedition/mods/153401)  
+[Combat Pathing Revolution Patches - Smooth Moveset (OAR) 1.4](https://www.nexusmods.com/skyrimspecialedition/mods/157034)  
 
 Performance Profile Only:
 
