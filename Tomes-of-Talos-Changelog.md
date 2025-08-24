@@ -18,6 +18,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [OnMagicEffectApply Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/67968?tab=description)  
 [Kaidan - Extended Edition and Immersive Features](https://kaidanmod.com/) and HIMBO refit - Credit: Han Shot First, katarsi, and the Kaidan - Immersive Features Team  
 [The Red-Eyed Warrior - A Kaidan NPC Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/125951)  
+[Kaidan Refined - Redux Version A](https://www.nexusmods.com/skyrimspecialedition/mods/150677)  
 [Deadlands Expanded - A Kaidan Quest Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/152623)  
 [Kaidan 2 and Immersive Features Miscellaneous Overhauls Patch Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/133800)  
 [Auri - Kaidan Banter Patch](https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=384945&game_id=1704&nmm=1)  
@@ -56,6 +57,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [NordWarUA's Vanilla Armor Replacers SSE](https://www.nexusmods.com/skyrimspecialedition/mods/31679)  
 [Adventurer Armor - My Version SE by Xtudo](https://www.nexusmods.com/skyrimspecialedition/mods/109333)  
 [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
+[360 Ward](https://www.nexusmods.com/skyrimspecialedition/mods/156225)  
+[Ward 360 Tweaks Sot for Mysticism](https://www.nexusmods.com/skyrimspecialedition/mods/156650)  
+[Perfectly Valid Wards](https://www.nexusmods.com/skyrimspecialedition/mods/153401)  
 
 Performance Profile Only:
 
@@ -148,6 +152,7 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
 [Unmasking Sybille](https://www.nexusmods.com/skyrimspecialedition/mods/109265)  
 [Realistic Armor](https://www.nexusmods.com/skyrimspecialedition/mods/36151)  
 [Mage Armor- Flesh Replacer (No Runes Version)](https://www.nexusmods.com/skyrimspecialedition/mods/77628)  
+[Synthesis AI Overhaul Patcher](https://github.com/Excinerus/AI-Overhaul-Patcher)  
 
 ---
 
