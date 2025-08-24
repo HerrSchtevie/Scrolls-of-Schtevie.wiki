@@ -156,6 +156,7 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
 [Mage Armor- Flesh Replacer (No Runes Version)](https://www.nexusmods.com/skyrimspecialedition/mods/77628)  
 [Synthesis AI Overhaul Patcher](https://github.com/Excinerus/AI-Overhaul-Patcher)  
 [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313)  
+[Less Obtrusive Wards](https://www.nexusmods.com/skyrimspecialedition/mods/56826)   
 
 ---
 
