@@ -147,13 +147,14 @@ Let the path of Order guide you.
   - If this is your *first new character* after installing or updating the list, also **exit and restart MO2**.
 - Relaunch the game.
 - Load your save.
-- Open the **SSSO3 MCM menu** and configure the settings below.
+- Open the **Safe Save System Overhaul** MCM, enable the mod, and configure the settings below.
 
 You're done! The new save system is now active and tailored to your character.
 
 ---
 
 ⚙️ Recommended settings:
+- 🕔 Enable Timed Save: **enabled**
 - 🕔 Autosave every: **5 minutes**
 - ⏳ Force autosave every: **15 minutes**
 - ♻️ Rotate autosaves after: **5 copies**
