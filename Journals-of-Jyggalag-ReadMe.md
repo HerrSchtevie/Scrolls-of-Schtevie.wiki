@@ -72,9 +72,9 @@ Journals of Jyggalag (JOJ) is a NSFW Skyrim modlist combining stunning visuals, 
 
 | Component  | Specs                                  |
 |------------|---------------------------------------|
-| CPU        | Intel Core i7-12700F                  |
+| CPU        | AMD Ryzen 9 9950X3D                  |
 | GPU        | Radeon RX 7900 XT                     |
-| RAM        | 64GB DDR4 3200MHz                     |
+| RAM        | 64GB DDR5-6000                    |
 | Storage    | Samsung 990 EVO PLUS 4TB SSD (PCIe Gen 4x4)  |
 
 For reference, I run this list on a 32:9 ultrawide monitor (5120 x 1440) with smooth, consistent FPS on the Lord's Vision profile.
