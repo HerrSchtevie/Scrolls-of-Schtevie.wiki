@@ -14,7 +14,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [360 Ward](https://www.nexusmods.com/skyrimspecialedition/mods/156225)   
 [Perfectly Valid Wards](https://www.nexusmods.com/skyrimspecialedition/mods/153401)  
 [Kaidan Refined - Redux Version A](https://www.nexusmods.com/skyrimspecialedition/mods/150677)  
-[Combat Pathing Revolution Patches - Smooth Moveset (OAR) 1.4](https://www.nexusmods.com/skyrimspecialedition/mods/157034)  
 [Kaidan's Prison Pants Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/157562)  
 
 Performance Profile Only:
@@ -61,7 +60,6 @@ Performance Profile Only
 [BWB - Kaidan 2 Steel Quiver and Arrows](https://www.nexusmods.com/skyrimspecialedition/mods/79210?tab=files&file_id=333671&nmm=1)  
 [Mage Armor- Flesh Replacer (No Runes Version)](https://www.nexusmods.com/skyrimspecialedition/mods/77628)  
 [Synthesis AI Overhaul Patcher](https://github.com/Excinerus/AI-Overhaul-Patcher)  
-[Weapon Styles - Draw-Sheathe animations for IED](https://www.nexusmods.com/skyrimspecialedition/mods/85085)  
 [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313)  
 [Less Obtrusive Wards](https://www.nexusmods.com/skyrimspecialedition/mods/56826)   
 
