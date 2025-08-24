@@ -84,7 +84,6 @@ Performance Profile Only
 - Reran [Remiel](https://www.nexusmods.com/skyrimspecialedition/mods/51874) FOMOD (missing [Thogra gra-Mugur](https://www.nexusmods.com/skyrimspecialedition/mods/120007) patch)
 - Patched [Get on with it- No more waiting for doors](https://www.nexusmods.com/skyrimspecialedition/mods/1125) door textures
 - Enable [Grass Cache Helper NG](https://www.nexusmods.com/skyrimspecialedition/mods/101095) by default
-- Move [Project ja-Kha'jay](https://www.nexusmods.com/skyrimspecialedition/mods/57610) `SkyrimMaiqReplacer.esp` below `NPC Appearances Merged.esp` to resolve Maiq face texture issues
 - Reorder [MCM Recorder](https://www.nexusmods.com/skyrimspecialedition/mods/61719) recordings so that [Bathing in Skyrim - Renewed](https://www.nexusmods.com/skyrimspecialedition/mods/135288) MCM Recorder loads last to resolve error message
 - Reran [ParallaxGen](https://www.nexusmods.com/skyrimspecialedition/mods/120946) and [DynDOLOD](https://www.nexusmods.com/skyrimspecialedition/mods/68518)  
 - Replaced `NPC Appearances Merged.esp` via [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) with `JOJ - NPC Merge.esp` via [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
