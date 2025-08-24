@@ -1,7 +1,7 @@
 # Home
 - [Scrolls of Schtevie](Home)
 
-# 📘 Journals of Jyggalag (JOJ)
+# 🛡️ Journals of Jyggalag (JOJ)
 - [JOJ Overview](Journals-of-Jyggalag-Overview)
 - [JOJ ReadMe](Journals-of-Jyggalag-ReadMe)
 - [JOJ Changelog](JOJ-Changelog)
