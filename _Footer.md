@@ -4,7 +4,7 @@
 
 The **Scrolls of Schtevie** serve as the official knowledge archive for all Skyrim modlists curated by Herr Schtevie, including:
 
-- 🧠 **Journals of Jyggalag (JOJ)** – A deep, immersive, and NSFW journey through the lands of Order.
+- 🛡️ **Journals of Jyggalag (JOJ)** – A deep, immersive, and NSFW journey through the lands of Order.
 - ⚔️ **Tomes of Talos (TOT)** – A clean, combat-focused experience honoring Skyrim’s core spirit.
 - 🦌 **Hymns of Hircine (HOH)** - A primal, unforgiving hunt through Skyrim’s wilds, where survival and desire intertwine.
 
