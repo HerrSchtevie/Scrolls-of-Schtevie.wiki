@@ -193,7 +193,6 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
    - `TOT - Alternate Perspective - Dark Face Fix`
    - `TOT - Cell Patch - Ivarstead Occlusion Fix`
    - `TOT - Kaidan Refined VA IF AI Patch`
-   - `TOT - Uthgerd's unspicy outfit`
 - Turned off [Dynamic Location Pop-ups](https://www.nexusmods.com/skyrimspecialedition/mods/153122) sound by default
 - Reran [Water for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/37061) FOMOD (missing patches)
 - Reran [Remiel](https://www.nexusmods.com/skyrimspecialedition/mods/51874) FOMOD (missing [Thogra gra-Mugur](https://www.nexusmods.com/skyrimspecialedition/mods/120007) patch)
