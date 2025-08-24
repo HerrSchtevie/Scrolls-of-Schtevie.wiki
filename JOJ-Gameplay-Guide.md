@@ -139,17 +139,12 @@ Let the path of Order guide you.
 
 ---
 
-### 🎮 Save Your Game & Exit
+### 🎮 Save Your Game & Restart
 
 - Once you've finished the intro and entered the main game world (e.g., just outside the Helgen cave or your chosen start):
   - Create a **manual save**.
   - **Exit the game completely.**
   - If this is your *first new character* after installing or updating the list, also **exit and restart MO2**.
-
----
-
-### ✅ Final Steps
-
 - Relaunch the game.
 - Load your save.
 - Open the **SSSO3 MCM menu** and configure the settings below.
@@ -173,6 +168,7 @@ You're done! The new save system is now active and tailored to your character.
   
   - In the main Skyrim Controls interface, remap **vanilla quicksave** to any unused key
   - In the SSSO3 MCM, set **Save Shortcut** to `F5`
+  - Do not use either the vanilla or SSSO3 quickload option. If you must reload your game, exit to desktop first and restart Skyrim.
 
 ---
 
