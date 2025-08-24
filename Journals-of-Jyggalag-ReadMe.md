@@ -252,7 +252,7 @@ You can select your profile from the **dropdown in the upper-left corner of MO2*
 
 | Profile Name                | Description                                                                 |
 |-----------------------------|-----------------------------------------------------------------------------|
-| **Lord’s Vision**           | Cabbage ENB﻿, Full graphics, and all features enabled                        |
+| **Lord’s Vision**           | Multiple ENB preset options, full graphics, and all features enabled                        |
 | **Performance**             | Community Shaders﻿, same gameplay experience with reduced graphics for smoother play on lower-end systems             |
 
 > ⚠️ **IMPORTANT:** Once you choose a profile, **stick with it**.  
