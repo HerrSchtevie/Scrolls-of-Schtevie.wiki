@@ -63,6 +63,7 @@ Performance Profile Only
 [Mage Armor- Flesh Replacer (No Runes Version)](https://www.nexusmods.com/skyrimspecialedition/mods/77628)  
 [Synthesis AI Overhaul Patcher](https://github.com/Excinerus/AI-Overhaul-Patcher)  
 [Weapon Styles - Draw-Sheathe animations for IED](https://www.nexusmods.com/skyrimspecialedition/mods/85085)  
+[EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313)  
 
 ---
 
