@@ -1,4 +1,4 @@
-# JOJ 3.5.2 (WORK IN PROGRESS)
+# JOJ 3.5.2 (Updated - 08.24.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
