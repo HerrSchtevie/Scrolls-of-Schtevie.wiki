@@ -63,6 +63,7 @@ Performance Profile Only
 [Synthesis AI Overhaul Patcher](https://github.com/Excinerus/AI-Overhaul-Patcher)  
 [Weapon Styles - Draw-Sheathe animations for IED](https://www.nexusmods.com/skyrimspecialedition/mods/85085)  
 [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313)  
+[Less Obtrusive Wards](https://www.nexusmods.com/skyrimspecialedition/mods/56826)   
 
 ---
 
