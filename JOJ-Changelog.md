@@ -15,6 +15,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Ward 360 Tweaks Sot for Mysticism](https://www.nexusmods.com/skyrimspecialedition/mods/156650)  
 [Perfectly Valid Wards](https://www.nexusmods.com/skyrimspecialedition/mods/153401)  
 [Kaidan Refined - Redux Version A](https://www.nexusmods.com/skyrimspecialedition/mods/150677)  
+[Combat Pathing Revolution Patches - Smooth Moveset (OAR) 1.4](https://www.nexusmods.com/skyrimspecialedition/mods/157034)  
+[Kaidan's Prison Pants Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/157562)  
 
 Performance Profile Only:
 
@@ -33,6 +35,7 @@ Performance Profile Only:
 [JK's Guild Interiors Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/61416)  
 [Tem's Houses - Revised Edition - Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/128292)  
 [powerofthree's Papyrus Extender](https://www.nexusmods.com/skyrimspecialedition/mods/22854)  
+[Smooth Moveset - OAR](https://www.nexusmods.com/skyrimspecialedition/mods/149713)  
 
 
 Performance Profile Only
