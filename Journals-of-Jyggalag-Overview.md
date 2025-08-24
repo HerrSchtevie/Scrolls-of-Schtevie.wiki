@@ -15,7 +15,7 @@ Built on the bones of NGVO, this is Skyrim reimagined — darker, deeper, and fa
 
 JOJ includes two profiles tailored to your system’s capabilities and gameplay preferences:
 
-- **Lord’s Vision** – Cabbage ENB, full graphics, and all features enabled  
+- **Lord’s Vision** – ENB Multiple presets, full graphics, and all features enabled  
 - **Performance** – Community Shaders, reduced visuals for smoother play on mid-tier PCs
 
 ---
@@ -115,7 +115,7 @@ These are **hard requirements**. The modlist will not function correctly without
 - .NET SDK (both **.NET 8** and **.NET 9**)
 
 > ❗ Your **Windows language must be set to English**  
-> 💾 Disk space required: **~288GB download / 562GB installed / ~850GB total**
+> 💾 Disk space required: **~322GB download / 618GB installed / ~940GB total**
 
 ---
 
