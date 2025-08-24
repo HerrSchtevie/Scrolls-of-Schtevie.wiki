@@ -14,7 +14,7 @@
 - [JOJ Tool Running Guide](JOJ-Tool-Running-Guide)
 
 
-# ⚔️ Tomes of Talos (TOT)
+# 🗡️ Tomes of Talos (TOT)
 - [TOT Overview](Tomes-of-Talos-Overview)
 - [TOT ReadMe](Tomes-of-Talos-ReadMe)
 - [TOT Changelog](Tomes-of-Talos-Changelog)
