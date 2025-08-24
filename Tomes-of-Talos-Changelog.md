@@ -182,6 +182,7 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
    - `LOTD - Floating Sword Patch.esp`
    - `LOTD - Dwarven Automations Patch.esp`
    - `TOT - Alternate Perspective - Dark Face Fix`
+   - `JOJ - Cell Patch - Ivarstead Occlusion Fix`
 - Turned off [Dynamic Location Pop-ups](https://www.nexusmods.com/skyrimspecialedition/mods/153122) sound by default
 - Reran [Water for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/37061) FOMOD (missing patches)
 - Reran [Remiel](https://www.nexusmods.com/skyrimspecialedition/mods/51874) FOMOD (missing [Thogra gra-Mugur](https://www.nexusmods.com/skyrimspecialedition/mods/120007) patch)
