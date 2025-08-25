@@ -98,6 +98,7 @@ Performance Profile Only:
 [Tem's Houses - Revised Edition - Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/128292)  
 [powerofthree's Papyrus Extender](https://www.nexusmods.com/skyrimspecialedition/mods/22854)  
 [Smooth Moveset - OAR](https://www.nexusmods.com/skyrimspecialedition/mods/149713)  
+[Alt-Tab Stuck Key Fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/148466)  
 
 Performance Profile Only
 
