@@ -203,7 +203,7 @@ Updated SOS - Forms of Order with a few (not all) new community made presets (fr
 - Patched [Get on with it- No more waiting for doors](https://www.nexusmods.com/skyrimspecialedition/mods/1125) door textures
 - Enable [Grass Cache Helper NG](https://www.nexusmods.com/skyrimspecialedition/mods/101095) by default
 - Reorder [MCM Recorder](https://www.nexusmods.com/skyrimspecialedition/mods/61719) recordings so that [Bathing in Skyrim - Renewed](https://www.nexusmods.com/skyrimspecialedition/mods/135288) MCM Recorder loads last to resolve error message
-- Reran [ParallaxGen](https://www.nexusmods.com/skyrimspecialedition/mods/120946) and [DynDOLOD](https://www.nexusmods.com/skyrimspecialedition/mods/68518)  
+- Reran all tool outputs
 - Replaced `NPC Appearances Merged.esp` via [EasyNPC](https://www.nexusmods.com/skyrimspecialedition/mods/52313) with `TOT - NPC Merge.esp` via [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
 
 
