@@ -1,3 +1,43 @@
+# JOJ 3.5.3 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+---
+
+NONE
+
+---
+
+## Updates
+
+[Alt-Tab Stuck Key Fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/148466)  
+
+
+---
+
+## Removals 
+
+NONE
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches
+   - `JOJ - Cell Patch - Olenveld Lux Fix.esp`
+   - `JOJ - .esp`
+- Reinstalled Deadly Wenches and Lein's Wenches (invisible wench fix)
+- Rebuilt `JOJ - NPC Merge.esp` to fix female Cicero
+
+
+
+---
+
 # JOJ 3.5.2 (Updated - 08.24.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
