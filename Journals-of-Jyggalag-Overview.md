@@ -89,13 +89,13 @@ JOJ fully integrates adult content in a way that enhances immersion — not disr
 
 ## 🧑‍🤝‍🧑 NPC & Follower Overhauls
 
-- Every named NPC visually enhanced using a custom **EasyNPC merge**  
+- Every named NPC visually enhanced using a custom NPC appearance merge  
 - Fully compatible with **AI Overhaul**, **Follower Dialogue Expansion**, **3DNPC**, and more  
 - Dynamic outfits + follower OStim support  
 - Consistent appearance across regions for immersion
 
 ### 🧭 Included Voiced Followers:
-Remiel, Auri, Xelzaz, Lucien, Inigo, Hoth, Jesper, Taliesin, Gore, Caesia, Lyssia, M'rissi, Katana, Redcap, Thogra, Merlin, Khajiit Will Follow — and more.
+Kaidan, Remiel, Auri, Xelzaz, Lucien, Inigo, Hoth, Jesper, Taliesin, Gore, Caesia, Lyssia, M'rissi, Katana, Redcap, Thogra, Merlin, Khajiit Will Follow — and more.
 
 > Want to know where to find them? See the [JOJ Follower Guide](JOJ-Follower-Guide)
 
