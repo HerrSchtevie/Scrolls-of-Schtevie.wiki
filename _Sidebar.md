@@ -12,6 +12,7 @@
 - [JOJ Player Home Guide](JOJ-Player-Home-Guide)
 - [JOJ Rule 11 Guide](JOJ-Rule-11-Guide)
 - [JOJ Tool Running Guide](JOJ-Tool-Running-Guide)
+- [JOJ v3.5.2 NPC Hotfix](JOJ-v3.5.2-NPC-Hotfix)
 
 
 # 🗡️ Tomes of Talos (TOT)
