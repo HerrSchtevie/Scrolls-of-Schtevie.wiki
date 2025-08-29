@@ -61,11 +61,11 @@ This process also fixes the [CiceReal Replacer](https://www.nexusmods.com/skyrim
 4. **Right-click** the mugshot → choose **Select All from This Mod**.  
 5. Confirm the popup by clicking **Yes**.  
 
-<img width="1915" height="1038" alt="image" src="https://github.com/user-attachments/assets/26534599-de6b-4364-b36e-c81a50e2668f" />
+![image](https://github.com/user-attachments/assets/26534599-de6b-4364-b36e-c81a50e2668f)
 
-<img width="828" height="821" alt="image" src="https://github.com/user-attachments/assets/a5d628fc-907c-4732-9330-c2855663e47e" />
+![image](https://github.com/user-attachments/assets/a5d628fc-907c-4732-9330-c2855663e47e)
 
-<img width="487" height="199" alt="image" src="https://github.com/user-attachments/assets/44ac0ec0-a478-446a-8bfb-0623a30cce47" />
+![image](https://github.com/user-attachments/assets/44ac0ec0-a478-446a-8bfb-0623a30cce47)
 
 
 ---
@@ -82,7 +82,7 @@ If you prefer **Male Cicero**, you can skip this part.
 4. **Right-click** → choose **Select All from This Mod**.  
 5. Confirm with **Yes** in the popup.  
 
-<img width="1647" height="999" alt="image" src="https://github.com/user-attachments/assets/52e80168-ea0c-4d57-9b6a-376f7db316d2" />
+![image](https://github.com/user-attachments/assets/52e80168-ea0c-4d57-9b6a-376f7db316d2)
 
 ---
 
