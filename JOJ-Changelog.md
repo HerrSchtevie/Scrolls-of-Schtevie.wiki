@@ -16,6 +16,7 @@ NONE
 ## Updates
 
 [Alt-Tab Stuck Key Fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/148466)  
+[Synthesis](https://github.com/Mutagen-Modding/Synthesis)  
 
 
 ---
@@ -32,7 +33,7 @@ NONE
    - `JOJ - Cell Patch - Olenveld Lux Fix.esp`
    - `JOJ - .esp`
 - Reinstalled Deadly Wenches and Lein's Wenches (invisible wench fix)
-- Rebuilt `JOJ - NPC Merge.esp` to fix female Cicero
+- Rebuilt `JOJ - NPC Merge.esp` to fix female Cicero and Immersive Wench issues
 
 
 
