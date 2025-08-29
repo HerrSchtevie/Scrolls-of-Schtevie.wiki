@@ -10,6 +10,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ---
 
 [Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks a bunch, [Kyler45](https://next.nexusmods.com/profile/Kyler45?gameId=1704)!
+[The Great Village of Mixwater Mill SSE](https://www.nexusmods.com/skyrimspecialedition/mods/36350?tab=files&file_id=143875&nmm=1) 3DNPC Patch
 
 ---
 
@@ -23,7 +24,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Removals 
 
-NONE
+[Sekiro Combat S](https://www.nexusmods.com/skyrimspecialedition/mods/79206)
 
 ---
 
@@ -31,6 +32,11 @@ NONE
 
 - Added/edited the following custom patches
    - `JOJ - Cell Patch - Olenveld Lux Fix.esp`
+   - `JOJ - Patch or Order - Cell Patch.esp` replaced other `JOJ - Cell Patches`
+   - `JOJ - Patch or Order - Landscape Patch.esp` replaced other `JOJ - Landscape Patches`
+   - `JOJ - Survival Food Patch.esp` 
+   - `TKDodgeNG - Settings Loader` custom made mod for fixing TK Dodge MCM Menu
+   - `JOJ - Alternate Perspective - Lux.esp`
 - Rebuilt `JOJ - NPC Merge.esp` to resolve issues with [CiceReal Placer - Cicero Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/35381) and [Immersive Wenches](https://www.nexusmods.com/skyrimspecialedition/mods/595)
 
 
