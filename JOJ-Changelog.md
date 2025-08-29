@@ -19,6 +19,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Alt-Tab Stuck Key Fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/148466)  
 [Synthesis](https://github.com/Mutagen-Modding/Synthesis)  
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
+[Katana - Journey in the Shadows](https://www.nexusmods.com/skyrimspecialedition/mods/69622)  
 
 
 ---
