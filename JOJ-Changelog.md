@@ -9,7 +9,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ---
 
-NONE
+[Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) Thanks a bunch, [Kyler45](https://next.nexusmods.com/profile/Kyler45?gameId=1704)!
 
 ---
 
