@@ -53,7 +53,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
 - [🛠️ JOJ Tool Running Guide](JOJ-Tool-Running-Guide)  
   Covers when and how to safely run Pandora, Synthesis, ParallaxGen, xLODGen, TexGen, and DynDOLOD
 
-- [👩 JOJ v3.5.2 NPC Hotfix](JOJ-NPC-Hotfix)
+- [👩 JOJ v3.5.2 NPC Hotfix](JOJ-NPC-Hotfix) 
   Temporary guide to fix lingering NPC blackfaces and replacers for JOJ version 3.5.2
 
 ---
