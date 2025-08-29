@@ -69,7 +69,7 @@ This process also fixes the [CiceReal Replacer](https://www.nexusmods.com/skyrim
 
 ---
 
-## ⚙️ Step 3: Finishing Setup in NPC2
+## ⚙️ Step 4: Finishing Setup in NPC2
 1. Go to the **Settings** tab in NPC2.  
 2. Change only these settings:  
    - **Output Directory**: `My NPC2 Output` (or whatever you named the empty mod earlier).  
@@ -80,7 +80,7 @@ This process also fixes the [CiceReal Replacer](https://www.nexusmods.com/skyrim
 
 ---
 
-## ⚙️ Step 6: Run the Tool
+## ⚙️ Step 5: Run the Tool
 1. Go to the **Run** tab → click **Run Patch Generation**.  
 2. Wait for the green progress bar to complete.  
    - When you see `Finished`, you’re done.  
@@ -90,7 +90,7 @@ This process also fixes the [CiceReal Replacer](https://www.nexusmods.com/skyrim
 
 ---
 
-## ⚙️ Step 7: Organize in MO2
+## ⚙️ Step 6: Organize in MO2
 1. After closing NPC2, MO2 will reload.  
 2. Click the **refresh button** (top left in MO2).  
 3. Scroll to the `Outputs` separator of MO2. Your new mod (`My NPC2 Output`) will be there, disabled.  
@@ -112,7 +112,7 @@ This process also fixes the [CiceReal Replacer](https://www.nexusmods.com/skyrim
 
 ---
 
-## ⚙️ Step 8: Run Synthesis
+## ⚙️ Step 7: Run Synthesis
 1. Run **Synthesis**.  
 2. If you’re unsure how to use it, check the [Tool Running Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Tool-Running-Guide).  
 3. Once Synthesis completes, **close it**.  
