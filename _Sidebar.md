@@ -11,7 +11,7 @@
 - [JOJ Player Home Guide](JOJ-Player-Home-Guide)
 - [JOJ Rule 11 Guide](JOJ-Rule-11-Guide)
 - [JOJ Tool Running Guide](JOJ-Tool-Running-Guide)
-- [JOJ Easy NPC Guide - OBSOLETE](JOJ-EasyNPC-Guide-OBSOLETE)
+- [JOJ Easy NPC Guide - OBSOLETE](JOJ-EasyNPC-Guide-Obsolete)
 
 
 # 🗡️ Tomes of Talos (TOT)
