@@ -31,7 +31,8 @@ NONE
 
 - Added/edited the following custom patches
    - `JOJ - Cell Patch - Olenveld Lux Fix.esp`
-- Rebuilt `JOJ - NPC Merge.esp` to fix female Cicero and Immersive Wench issues
+- Rebuilt `JOJ - NPC Merge.esp` to resolve issues with [CiceReal Placer - Cicero Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/35381) and [Immersive Wenches](https://www.nexusmods.com/skyrimspecialedition/mods/595)
+
 
 
 
