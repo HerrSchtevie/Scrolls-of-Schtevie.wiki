@@ -51,40 +51,25 @@ This process also fixes the [CiceReal Replacer](https://www.nexusmods.com/skyrim
 
 ---
 
-## ⚙️ Step 3: Fixing the Wenches
-1. Search "wench" in the `In Appearance Mod` section
-2. Select one of the Wenches from the list.  
-3. In the preview panel, find the blank mugshot labeled:  
-   - `Modpocalypse NPCs - Immersive Wenches`  
-4. **Right-click** the mugshot → choose **Select All from This Mod**.  
-5. Confirm the popup by clicking **Yes**.  
+## ⚙️ Step 3: Load the `JOJ - NPC2 Choices.json` file
 
-![image](https://github.com/user-attachments/assets/dce7022b-8610-4e6f-8f23-675fcca345ca)
+1. At the top of NPC2, click **Import My Choices**.  
 
-![image](https://github.com/user-attachments/assets/a5d628fc-907c-4732-9330-c2855663e47e)
+![image](https://github.com/user-attachments/assets/529cbd3c-1c04-40e1-99f4-df57de0042f1)
 
-![image](https://github.com/user-attachments/assets/44ac0ec0-a478-446a-8bfb-0623a30cce47)
+2. Navigate to the following location in your JOJ file structure:  
 
+`tools\NPC Plugin Chooser 2-0-4\NPC Merge Profile\JOJ - NPC2 Choices.json'
 
----
+3. Click `JOJ - NPC2 Choices.json` and Open
 
-## ⚙️ Step 4: Fixing Cicero
-If you prefer **Male Cicero**, you can skip this part.  
+4. Click `Yes` on the confirmation popup
 
-1. In the search bar (top left), type `Cicero`.  
-2. You’ll see 6 entries:  
-   - Ignore `DBCiceroHorse`.  
-   - Focus on the 5 that just say `Cicero`.  
-3. For one of these, click the blank mugshot labeled:  
-   - `CiceReal Replacer`  
-4. **Right-click** → choose **Select All from This Mod**.  
-5. Confirm with **Yes** in the popup.  
-
-![image](https://github.com/user-attachments/assets/52e80168-ea0c-4d57-9b6a-376f7db316d2)
+![image](https://github.com/user-attachments/assets/49a9a939-6229-4607-bedb-b4bbb5244ae5)
 
 ---
 
-## ⚙️ Step 5: Finishing Setup in NPC2
+## ⚙️ Step 3: Finishing Setup in NPC2
 1. Go to the **Settings** tab in NPC2.  
 2. Change only these settings:  
    - **Output Directory**: `My NPC2 Output` (or whatever you named the empty mod earlier).  
