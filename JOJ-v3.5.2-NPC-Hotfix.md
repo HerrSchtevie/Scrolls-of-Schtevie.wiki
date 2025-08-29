@@ -47,7 +47,7 @@ This process also fixes the [CiceReal Replacer](https://www.nexusmods.com/skyrim
 1. Launch **NPC2**.  
 2. Let it fully load. You may see a warning about `RU - City Trees` — this is safe to ignore.  
 
-<img width="1916" height="1037" alt="image" src="https://github.com/user-attachments/assets/e99b5361-558f-4099-a093-2c3994e9bd2d" />
+![image](https://github.com/user-attachments/assets/e99b5361-558f-4099-a093-2c3994e9bd2d)
 
 ---
 
