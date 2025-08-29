@@ -50,7 +50,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
 - [🛠️ JOJ Tool Running Guide](JOJ-Tool-Running-Guide)  
   Covers when and how to safely run Pandora, Synthesis, ParallaxGen, xLODGen, TexGen, and DynDOLOD
 
-- [🧑‍🎨 JOJ EasyNPC Guide - OBSOLETE](JOJ-EasyNPC-Guide-Obsolete)
+- [🧑‍🎨 JOJ EasyNPC Guide - OBSOLETE](JOJ-EasyNPC-Guide-Obsolete)  
   Instructions for editing NPC appearances using EasyNPC and mugshots.
 
 ---
