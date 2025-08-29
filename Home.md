@@ -35,9 +35,6 @@ Each modlist has its own tailored installation guide, overview, and support reso
 - [🎮 JOJ Controller Guide](JOJ-Controller-Guide)  
   Step-by-step guide to enabling and customizing controller support.
 
-- [🧑‍🎨 JOJ EasyNPC Guide](JOJ-EasyNPC-Guide)  
-  Instructions for editing NPC appearances using EasyNPC and mugshots.
-
 - [🧪 JOJ Gameplay Guide](JOJ-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.
 
@@ -52,6 +49,9 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 - [🛠️ JOJ Tool Running Guide](JOJ-Tool-Running-Guide)  
   Covers when and how to safely run Pandora, Synthesis, ParallaxGen, xLODGen, TexGen, and DynDOLOD
+
+- [🧑‍🎨 JOJ EasyNPC Guide - OBSOLETE](JOJ-EasyNPC-Guide-OBSOLETE)  
+  Instructions for editing NPC appearances using EasyNPC and mugshots.
 
 ---
 
