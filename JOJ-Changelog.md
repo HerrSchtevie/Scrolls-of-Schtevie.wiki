@@ -26,7 +26,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Removals 
 
-[Sekiro Combat S](https://www.nexusmods.com/skyrimspecialedition/mods/79206)
+[Sekiro Combat S](https://www.nexusmods.com/skyrimspecialedition/mods/79206)  
+[Show Player In Menus](https://www.nexusmods.com/skyrimspecialedition/mods/81291)  
 
 ---
 
