@@ -52,14 +52,14 @@ This process also fixes the [CiceReal Replacer](https://www.nexusmods.com/skyrim
 ---
 
 ## ⚙️ Step 3: Fixing the Wenches
-1. Search "wench" in the `Appearance Mod` section
+1. Search "wench" in the `In Appearance Mod` section
 2. Select one of the Wenches from the list.  
 3. In the preview panel, find the blank mugshot labeled:  
    - `Modpocalypse NPCs - Immersive Wenches`  
 4. **Right-click** the mugshot → choose **Select All from This Mod**.  
 5. Confirm the popup by clicking **Yes**.  
 
-![image](https://github.com/user-attachments/assets/26534599-de6b-4364-b36e-c81a50e2668f)
+![image](https://github.com/user-attachments/assets/dce7022b-8610-4e6f-8f23-675fcca345ca)
 
 ![image](https://github.com/user-attachments/assets/a5d628fc-907c-4732-9330-c2855663e47e)
 
