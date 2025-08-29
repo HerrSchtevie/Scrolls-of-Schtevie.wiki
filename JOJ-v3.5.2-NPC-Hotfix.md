@@ -59,7 +59,7 @@ This process also fixes the [CiceReal Replacer](https://www.nexusmods.com/skyrim
 
 2. Navigate to the following location in your JOJ file structure:  
 
-`tools\NPC Plugin Chooser 2-0-4\NPC Merge Profile\JOJ - NPC2 Choices.json'
+`tools\NPC Plugin Chooser 2-0-4\NPC Merge Profile\JOJ - NPC2 Choices.json`
 
 3. Click `JOJ - NPC2 Choices.json` and Open
 
