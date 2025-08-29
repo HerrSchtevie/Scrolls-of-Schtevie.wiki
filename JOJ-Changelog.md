@@ -28,7 +28,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [Sekiro Combat S](https://www.nexusmods.com/skyrimspecialedition/mods/79206)  
 [Show Player In Menus](https://www.nexusmods.com/skyrimspecialedition/mods/81291)  
-   - I know everyone loves this mod, but it causes too many crashes. It's plug-and-play to add back yourself if you wish.
+   - I know everyone loves this mod, but it causes too many crashes. It's plug-and-play (and a Synthesis rerun) to add back yourself if you wish.
 
 ---
 
