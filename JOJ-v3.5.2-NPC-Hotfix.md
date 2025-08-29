@@ -1,5 +1,19 @@
 # 🛠️ Fixing the Immersive Wench Blackface & Cicero Replacer Issues (JOJ 3.5.2)
 
+---
+
+> ✅ **Note:**  
+> I’ve also gone ahead and published a **hotfix update (v3.5.3)**.  
+> - If you’d prefer to let **Wabbajack handle this process automatically**, simply update the modlist instead of following this guide.  
+> - To update:  
+>   1. Open **Wabbajack**.  
+>   2. Search for **Journals of Jyggalag** (make sure the boxes **“Non-featured”** and **“NSFW”** are checked).  
+>   3. Click **Journals of Jyggalag** → click **Install**.  
+>   4. Ensure your **install location** and **downloads location** match your current JOJ setup.  
+>   5. This will perform an **overwrite installation**, verifying your files and only downloading/removing the changes instead of redownloading everything.  
+
+---
+
 > ⚠️ **Disclaimer:**  
 > This guide is a **temporary workaround** for JOJ 3.5.2.  
 > - It modifies your **NPC Output** and requires rerunning tools.  
