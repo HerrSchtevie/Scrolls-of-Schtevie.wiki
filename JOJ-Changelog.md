@@ -31,7 +31,6 @@ NONE
 
 - Added/edited the following custom patches
    - `JOJ - Cell Patch - Olenveld Lux Fix.esp`
-- Reinstalled Deadly Wenches and Lein's Wenches (invisible wench fix)
 - Rebuilt `JOJ - NPC Merge.esp` to fix female Cicero and Immersive Wench issues
 
 
