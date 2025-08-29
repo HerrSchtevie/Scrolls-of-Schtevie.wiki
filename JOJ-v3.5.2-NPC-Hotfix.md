@@ -116,7 +116,7 @@ This process also fixes the [CiceReal Replacer](https://www.nexusmods.com/skyrim
 1. Run **Synthesis**.  
 2. If you’re unsure how to use it, check the [Tool Running Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Tool-Running-Guide).  
 3. Once Synthesis completes, **close it**.  
-4. **Re-enable all the plugins** you disabled in Step 7.  
+4. **Re-enable all the plugins** you disabled in Step 6.  
 
 <img width="388" height="211" alt="image" src="https://github.com/user-attachments/assets/eb796be4-77ff-4a0e-991b-39af164132d7" />
 
