@@ -10,7 +10,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ---
 
 [Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks a bunch, [Kyler45](https://next.nexusmods.com/profile/Kyler45?gameId=1704)!  
-[The Great Village of Mixwater Mill SSE](https://www.nexusmods.com/skyrimspecialedition/mods/36350?tab=files&file_id=143875&nmm=1) 3DNPC Patch
+[The Great Village of Mixwater Mill SSE](https://www.nexusmods.com/skyrimspecialedition/mods/36350?tab=files&file_id=143875&nmm=1) 3DNPC Patch  
+[Female running and walking animation SE CATA version](https://www.nexusmods.com/skyrimspecialedition/mods/152694)  
 
 ---
 
