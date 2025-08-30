@@ -35,8 +35,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Tweaks
 
 - Added/edited the following custom patches
-   - `JOJ - Patch or Order - Cell Patch.esp` replaced other `JOJ - Cell Patches`
-   - `JOJ - Patch or Order - Landscape Patch.esp` replaced other `JOJ - Landscape Patches`
+   - `JOJ - Patch of Order - Cell Patch.esp` replaced other `JOJ - Cell Patches`
+   - `JOJ - Patch of Order - Landscape Patch.esp` replaced other `JOJ - Landscape Patches`
    - `JOJ - Survival Food Patch.esp` 
    - `TKDodgeNG - Settings Loader` custom made mod for fixing TK Dodge MCM Menu - Thanks, Heisen!
    - `JOJ - Alternate Perspective - Lux.esp`
