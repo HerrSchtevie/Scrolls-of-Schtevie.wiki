@@ -29,8 +29,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [Sekiro Combat S](https://www.nexusmods.com/skyrimspecialedition/mods/79206)  
 [NordWarUA's Vanilla Armor Replacers SSE](https://www.nexusmods.com/skyrimspecialedition/mods/31679)  
-[Show Player In Menus](https://www.nexusmods.com/skyrimspecialedition/mods/81291)  
 [MTM's Tavern Clothes CBBE 3BBB SMP](https://www.nexusmods.com/skyrimspecialedition/mods/44245)  
+[Show Player In Menus](https://www.nexusmods.com/skyrimspecialedition/mods/81291)  
    - I know everyone loves this mod, but it causes too many crashes. It's plug-and-play (and a Synthesis rerun) to add back yourself if you wish.  
 
 ---
