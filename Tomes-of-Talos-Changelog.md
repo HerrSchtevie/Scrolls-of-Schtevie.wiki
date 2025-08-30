@@ -38,6 +38,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Added/edited the following custom patches
    - `TKDodgeNG - Settings Loader` custom made mod for fixing TK Dodge MCM Menu - Thanks, Heisen!
    - `TOT - Alternate Perspective - Lux.esp`
+   - `TOT - Survival Food Patch.esp`
 
 
 
