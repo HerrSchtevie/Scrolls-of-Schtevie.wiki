@@ -1,3 +1,48 @@
+# TOT 1.2.1 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+---
+
+[Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks a bunch, [Kyler45](https://next.nexusmods.com/profile/Kyler45?gameId=1704)!  
+[The Great Village of Mixwater Mill SSE](https://www.nexusmods.com/skyrimspecialedition/mods/36350?tab=files&file_id=143875&nmm=1) 3DNPC Patch
+
+---
+
+## Updates
+
+[Alt-Tab Stuck Key Fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/148466)  
+[Synthesis](https://github.com/Mutagen-Modding/Synthesis)  
+[Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
+[Katana - Journey in the Shadows](https://www.nexusmods.com/skyrimspecialedition/mods/69622)  
+
+
+---
+
+## Removals 
+
+[Sekiro Combat S](https://www.nexusmods.com/skyrimspecialedition/mods/79206)  
+[NordWarUA's Vanilla Armor Replacers SSE](https://www.nexusmods.com/skyrimspecialedition/mods/31679)  
+[Show Player In Menus](https://www.nexusmods.com/skyrimspecialedition/mods/81291)  
+   - I know everyone loves this mod, but it causes too many crashes. It's plug-and-play (and a Synthesis rerun) to add back yourself if you wish.
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches
+   - `TKDodgeNG - Settings Loader` custom made mod for fixing TK Dodge MCM Menu - Thanks, Heisen!
+   - `TOT - Alternate Perspective - Lux.esp`
+
+
+
+---
+
 # TOT 1.2.0 (Updated - 08/25/2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
