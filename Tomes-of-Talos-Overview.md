@@ -31,7 +31,6 @@ Explore ancient ruins, Daedric planes, and forgotten corners of Tamriel. TOT inc
 - Wyrmstooth  
 - Glenmoril  
 - Unslaad  
-- Carved Brink  
 - The Tools of Kagrenac  
 - The Gray Cowl of Nocturnal  
 - Sirenroot  
