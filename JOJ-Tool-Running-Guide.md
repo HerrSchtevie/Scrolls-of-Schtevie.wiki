@@ -567,7 +567,7 @@ Once TexGen completes, it will display a message and a **button to exit**:
 
 ---
 
-### 🔌 **Disable the following plugins in MO2:**
+### 🔌 **Disable the following plugins in MO2:** (pictures are not accurate and will be updated soon, follow the list instead)
 
 #### 📂 From the `Embers XD` plugin group:
 - `JKs Castle Volkihar - Embers XD patch.esp`
@@ -580,15 +580,14 @@ Once TexGen completes, it will display a message and a **button to exit**:
 ![image](https://github.com/user-attachments/assets/eb31b258-dd57-486d-89b4-37f7678f4805)
 
 #### 🧩 From the `JOJ Custom Patches` plugin group:
-- `JOJ - Cell Patch - Lair of Succubi.esp`
-- `JOJ - City Patch - Markarth.esp`
 - `JOJ - OCW Atlas Map Markers Fix.esp`
 
 ![image](https://github.com/user-attachments/assets/e41a85ec-aae8-4d4a-bead-e1920e1f30c1)
 
 #### 🔄 From the `Alternate Perspective` plugin group:
-- `JOJ - Alternate Perspective.esp`
+- `SOS - Alternate Perspective.esp`
 - `JOJ - Journal of Followers.esp`
+- `SOS - Alternate Perspective - Lux.esp`
 
 ![image](https://github.com/user-attachments/assets/88dbf116-4262-4363-969f-b6a31e3f29ad)
 
