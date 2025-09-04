@@ -44,7 +44,7 @@ Let the path of Order guide you.
 ---
 
 ### OBody and Character Appearance
-- Your character may appear **distorted or incorrect** in RaceMenu. This is expected. Finalizing your character and then reopening Racemenu via the Vanity Mirror should resolve most such issues.
+- Your character may appear **distorted or incorrect** in RaceMenu. This is expected. Finalizing your character and then reopening Racemenu via the Vanity Mirror should resolve most such issues. 
 - **Do not** attempt to adjust body morphs in RaceMenu — the list uses **OBody**.
 - After finalizing your character:
   - Before selecting a body, use The Firmament book to select a starting standing stone if you intend to. (This avoids a menuing bug that arises if you use OBody before reading The Firmament.) 
@@ -70,7 +70,7 @@ Let the path of Order guide you.
 ### Starting Tools and Options
 - Items found in the starting room:
   - A copy of **The Firmament**: lets you choose any Standing Stone.
-  - A **Vanity Mirror**: lets you change your appearance at any time.
+  - A **Vanity Mirror**: lets you change your appearance at any time. (Hotkey the Vanity Mirror to use it; using it directly from inventory will cause blur.)
   - A custom **Wolong Ring** in a jewelry chest, when equipped, your moveset will switch to [Wolong movesets](https://next.nexusmods.com/profile/black364/mods?gameId=1704) by default.
   - A wide variety of starting weapons, armor, and spells
   - A **Hookshot** to make climbing and traversal easier
