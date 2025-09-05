@@ -35,13 +35,14 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Revamped Assets Skyrim](https://www.nexusmods.com/skyrim/mods/75380)  
 [NordWarUA's Vanilla Armor Replacers - 3BA HIMBO Bodyslide](https://www.nexusmods.com/skyrimspecialedition/mods/133420)  
 [NordwarUA's Vanilla Armor Replacers - HIMBO Bodyslide](https://www.nexusmods.com/skyrimspecialedition/mods/53414)  
-- All previous `TOT - Landscape Patches` and `TOT - Cell Patches` have been removed/merged/replaced
 
 ---
 
 ## Tweaks
 
 - Added/edited the following custom patches
+   - `TOT - Patch of Faith - Cell Patch.esp` replaced other `TOT - Cell Patches`
+   - `TOT - Patch of Faith - Landscape Patch.esp` replaced other `TOT - Landscape Patches`
    - `TOT - Mighty Greatsword Animation Fix`
    - `TOT - Skyfall JK Blue Palace Patch`
    - `TOT - Trained Fighter Perk Description`
