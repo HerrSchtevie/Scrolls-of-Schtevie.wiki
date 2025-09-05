@@ -1,3 +1,55 @@
+# JOJ 3.6.0 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+---
+
+[Simply Order Summons - No Dialogue Menu Patch](https://www.nexusmods.com/skyrimspecialedition/mods/133420)  
+[Experience Quests Tweak](https://www.nexusmods.com/skyrimspecialedition/mods/57706)  
+[]()  
+[]()  
+
+---
+
+## Updates
+
+[Light Placer](https://www.nexusmods.com/skyrimspecialedition/mods/127557)  
+[Apocalypse - Magic of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/1090)  
+[Optimised Scripts for Apocalypse](https://www.nexusmods.com/skyrimspecialedition/mods/77161)  
+[]()  
+
+
+
+---
+
+## Removals 
+
+[Revamped Assets Skyrim](https://www.nexusmods.com/skyrim/mods/75380)  
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches
+   - `JOJ - Mighty Greatsword Animation Fix`
+   - `JOJ - Skyfall JK Blue Palace Patch`
+   - `JOJ - Trained Fighter Perk Description`
+   - `JOJ - Feris IFD Lydia voice patch`
+   - `SOS - Alternate Perspective - Lux.esp`
+   - `SOS - Alternate Perspective.esp`
+   - `SOS - OCW Atlas Map Markers Patch`
+- Reinstalled [Keyword Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/92529) to add missing patches
+- Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
+
+
+
+---
+
 # JOJ 3.5.3 (Updated - 08.30.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
