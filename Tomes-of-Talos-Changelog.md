@@ -35,7 +35,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Revamped Assets Skyrim](https://www.nexusmods.com/skyrim/mods/75380)  
 [NordWarUA's Vanilla Armor Replacers - 3BA HIMBO Bodyslide](https://www.nexusmods.com/skyrimspecialedition/mods/133420)  
 [NordwarUA's Vanilla Armor Replacers - HIMBO Bodyslide](https://www.nexusmods.com/skyrimspecialedition/mods/53414)  
-- All previous `TOT - Landscape Patches` and `TOT - Cell Patches` have been merged/replaced
+- All previous `TOT - Landscape Patches` and `TOT - Cell Patches` have been removed/merged/replaced
 
 ---
 
@@ -51,6 +51,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - OCW Atlas Map Markers Patch`
    - `TOT - Patch of Faith - Cell Patches.esp`
    - `TOT - Patch of Faith - Landscape Patches.esp`
+   - All previous `TOT - Landscape Patches` and `TOT - Cell Patches` have been removed/merged/replaced
 - Reinstalled [Keyword Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/92529) to add missing patches
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
 
