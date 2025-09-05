@@ -48,6 +48,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Alternate Perspective - Lux.esp`
    - `SOS - Alternate Perspective.esp`
    - `SOS - OCW Atlas Map Markers Patch`
+- Reinstalled [Keyword Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/92529) to add missing patches
 
 
 
