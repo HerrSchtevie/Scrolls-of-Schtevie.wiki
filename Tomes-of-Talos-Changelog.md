@@ -48,6 +48,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Alternate Perspective - Lux.esp`
    - `SOS - Alternate Perspective.esp`
    - `SOS - OCW Atlas Map Markers Patch`
+   - `TOT - Patch of Faith - Cell Patches.esp`
+   - `TOT - Patch of Faith - Landscape Patches.esp`
 - Reinstalled [Keyword Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/92529) to add missing patches
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
 
