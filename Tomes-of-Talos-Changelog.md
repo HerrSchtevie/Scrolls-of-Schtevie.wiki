@@ -35,6 +35,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Revamped Assets Skyrim](https://www.nexusmods.com/skyrim/mods/75380)  
 [NordWarUA's Vanilla Armor Replacers - 3BA HIMBO Bodyslide](https://www.nexusmods.com/skyrimspecialedition/mods/133420)  
 [NordwarUA's Vanilla Armor Replacers - HIMBO Bodyslide](https://www.nexusmods.com/skyrimspecialedition/mods/53414)  
+- All previous `TOT - Landscape Patches` and `TOT - Cell Patches` have been merged/replaced
 
 ---
 
