@@ -1,3 +1,57 @@
+# TOT 1.2.2 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+---
+
+[Simple Nail Polish](https://www.nexusmods.com/skyrimspecialedition/mods/108077)  
+[Gothic Makeup for RaceMenu](https://www.nexusmods.com/skyrimspecialedition/mods/49901)  
+[Obi's Tattoos 3BA 4K](https://www.nexusmods.com/skyrimspecialedition/mods/105109)  
+[Simply Order Summons - No Dialogue Menu Patch](https://www.nexusmods.com/skyrimspecialedition/mods/133420)  
+[Experience Quests Tweak](https://www.nexusmods.com/skyrimspecialedition/mods/57706)  
+[]()  
+[]()  
+
+---
+
+## Updates
+
+[Light Placer](https://www.nexusmods.com/skyrimspecialedition/mods/127557)  
+[Apocalypse - Magic of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/1090)  
+[Optimised Scripts for Apocalypse](https://www.nexusmods.com/skyrimspecialedition/mods/77161)  
+[]()  
+
+
+
+---
+
+## Removals 
+
+[Revamped Assets Skyrim](https://www.nexusmods.com/skyrim/mods/75380)  
+
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches
+   - `TOT - Mighty Greatsword Animation Fix`
+   - `TOT - Skyfall JK Blue Palace Patch`
+   - `TOT - Trained Fighter Perk Description`
+   - `TOT - Feris IFD Lydia voice patch`
+   - `SOS - Alternate Perspective - Lux.esp`
+   - `SOS - Alternate Perspective.esp`
+   - `SOS - OCW Atlas Map Markers Patch`
+
+
+
+---
+
 # TOT 1.2.1 (Updated - 08.30.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
