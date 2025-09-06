@@ -26,6 +26,12 @@
 - [📝 HOH Changelog](Hymns-of-Hircine-Changelog)  
 
 
+# 💜 Diaries of Dibella (DOD)
+- [📖 HOH Overview](Diaries-of-Dibella-Overview)  
+- [📘 HOH ReadMe](Diaries-of-Dibella-ReadMe)  
+- [📝 HOH Changelog](Diaries-of-Dibella-Changelog)  
+
+
 # 🏛️ Community
 - [Discord](https://discord.gg/scrollsofschtevie)
 - [Ko-fi Support](https://ko-fi.com/herrschtevie)
