@@ -37,6 +37,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [NordwarUA's Vanilla Armor Replacers - HIMBO Bodyslide](https://www.nexusmods.com/skyrimspecialedition/mods/53414)  
 [RMB SPIDified - NordwarUA Vanilla Armor Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/98876)  
 [Simple Archery Animations](https://www.nexusmods.com/skyrimspecialedition/mods/153153)  
+[Settling of Squad - Set Follower Home](https://www.nexusmods.com/skyrimspecialedition/mods/125471)  
 
 ---
 
