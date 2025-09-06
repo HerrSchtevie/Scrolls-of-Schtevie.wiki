@@ -36,6 +36,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [NordWarUA's Vanilla Armor Replacers - 3BA HIMBO Bodyslide](https://www.nexusmods.com/skyrimspecialedition/mods/133420)  
 [NordwarUA's Vanilla Armor Replacers - HIMBO Bodyslide](https://www.nexusmods.com/skyrimspecialedition/mods/53414)  
 [RMB SPIDified - NordwarUA Vanilla Armor Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/98876)  
+[Simple Archery Animations](https://www.nexusmods.com/skyrimspecialedition/mods/153153)  
 
 ---
 
