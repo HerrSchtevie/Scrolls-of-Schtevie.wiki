@@ -87,7 +87,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 ---
 
-## 💜 Diaries of Dibella (DOD) - Work in Progress
+## 🪻 Diaries of Dibella (DOD) - Work in Progress
 > *“By Her Grace, All Pleasures Bloom.”*
 
 <p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/pictures/DOD%20book.png" width="850"/> </p>
