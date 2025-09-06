@@ -87,6 +87,22 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 ---
 
+## 💜 Diaries of Dibella (DOD) - Work in Progress
+> *“By Her Grace, All Pleasures Bloom.”*
+
+<p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/HOH%20book.png" width="850"/> </p>
+
+- [📖 DOD Overview](Diaries-of-Dibella-Overview)  
+  Introduction to the list, its themes, audience, and major features.
+
+- [📘 DOD ReadMe](Diaries-of-Dibella-ReadMe)  
+  Full install guide, system requirements, and Wabbajack instructions.
+
+- [📝 DOD Changelog](Diaries-of-Dibella-Changelog)  
+  Version history and update log for Hymns of Hircine.
+
+---
+
 ## 🏛️ Community
 > *Get help, give feedback, or simply bask in divine Discord degeneracy.*
 
