@@ -31,6 +31,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [Revamped Assets Skyrim](https://www.nexusmods.com/skyrim/mods/75380)  
 [My Home is Your Home (MHiYH 2plus) - SSE](https://www.nexusmods.com/skyrimspecialedition/mods/20227)  
+[Simple Archery Animations](https://www.nexusmods.com/skyrimspecialedition/mods/153153)  
 
 ---
 
