@@ -11,7 +11,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [Simply Order Summons - No Dialogue Menu Patch](https://www.nexusmods.com/skyrimspecialedition/mods/133420)  
 [Experience Quests Tweak](https://www.nexusmods.com/skyrimspecialedition/mods/57706)  
-[]()  
+[Settling of Squad - Set Follower Home](https://www.nexusmods.com/skyrimspecialedition/mods/125471)  
 []()  
 
 ---
@@ -30,6 +30,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Removals 
 
 [Revamped Assets Skyrim](https://www.nexusmods.com/skyrim/mods/75380)  
+[My Home is Your Home (MHiYH 2plus) - SSE](https://www.nexusmods.com/skyrimspecialedition/mods/20227)  
 
 ---
 
