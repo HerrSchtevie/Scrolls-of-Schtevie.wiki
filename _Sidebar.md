@@ -26,7 +26,7 @@
 - [📝 HOH Changelog](Hymns-of-Hircine-Changelog)  
 
 
-# 💜 Diaries of Dibella (DOD)
+# 🪻 Diaries of Dibella (DOD)
 - [📖 HOH Overview](Diaries-of-Dibella-Overview)  
 - [📘 HOH ReadMe](Diaries-of-Dibella-ReadMe)  
 - [📝 HOH Changelog](Diaries-of-Dibella-Changelog)  
