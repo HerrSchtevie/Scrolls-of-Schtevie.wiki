@@ -52,6 +52,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Alternate Perspective - Lux.esp`
    - `SOS - Alternate Perspective.esp`
    - `SOS - OCW Atlas Map Markers Patch`
+   - `TOT - Landscape Patch - Riverwood Hill.esp`
+   - `TOT - Landscape Patch - Riverwood Tree.esp`
+   - `TOT - Levelers Tower Potion Fix.esp`
    - `TOT - Patch of Faith - Cell Patches.esp`
    - `TOT - Patch of Faith - Landscape Patches.esp`
    - All previous `TOT - Landscape Patches` and `TOT - Cell Patches` have been removed/merged/replaced
