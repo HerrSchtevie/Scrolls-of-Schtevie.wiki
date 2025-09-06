@@ -27,9 +27,9 @@
 
 
 # 🪻 Diaries of Dibella (DOD)
-- [📖 HOH Overview](Diaries-of-Dibella-Overview)  
-- [📘 HOH ReadMe](Diaries-of-Dibella-ReadMe)  
-- [📝 HOH Changelog](Diaries-of-Dibella-Changelog)  
+- [📖 DOD Overview](Diaries-of-Dibella-Overview)  
+- [📘 DOD ReadMe](Diaries-of-Dibella-ReadMe)  
+- [📝 DOD Changelog](Diaries-of-Dibella-Changelog)  
 
 
 # 🏛️ Community
