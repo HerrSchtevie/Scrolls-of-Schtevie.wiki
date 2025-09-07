@@ -6,6 +6,7 @@
 - [🎮 SOS Controller Guide](SOS-Controller-Guide)
 - [🧑‍🤝‍🧑 SOS Follower Guide](SOS-Follower-Guide)
 - [🏠 SOS Player Home Guide](SOS-Player-Home-Guide)
+- [🎭 SOS NPC Plugin Chooser 2 Guide](SOS-NPC-Plugin-Chooser-2-Guide)
 - [🧩 SOS Rule 11 Guide](SOS-Rule-11-Guide)
 
 
