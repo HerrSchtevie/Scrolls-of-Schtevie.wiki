@@ -174,7 +174,8 @@ Each **Journals of Jyggalag** profile uses a prebuilt Synthesis configuration.
 ### 🧭 Quick Setup Instructions
 
 1. In the Plugins pane, disable all plugins in the Outputs Group *except* `JOJ - NPC Merge.esp`. 
-!<img width="313" height="190" alt="image" src="https://github.com/user-attachments/assets/6ec85829-b3cb-4d39-8ada-00e76e1f4442" />
+
+![image](https://github.com/user-attachments/assets/066c8fc3-4dcc-4691-94ce-1bae5df2e58e)
 
 2. Open **Synthesis** from the MO2 dropdown.
 
