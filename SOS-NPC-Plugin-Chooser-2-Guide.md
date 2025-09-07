@@ -102,11 +102,17 @@ This site provides searchable previews for many NPC overhauls, which can help gu
 
 ---
 
-### 4) Booting NPC Plugin Chooser 2
+### 4) Booting NPC Plugin Chooser 2  
+
+Before booting NPC2, you must disable everything in the **Outputs** plugin group, otherwise NPC2 will try to incorporate things in this group. 
+
+![image](https://github.com/user-attachments/assets/3cc25878-a064-4a23-8cc8-428738eee9ac)  
+
 - Launch **NPC Plugin Chooser 2** from the MO2 dropdown menu.  
 - On first launch, you may see an error message about:  
   `RU_CityTreesSE.esm`  
   This can be **safely ignored**. Just click **OK** and NPC2 will continue to load as normal.  
+
 
 ![image](https://github.com/user-attachments/assets/bf37dd52-8a4d-4020-9dd1-53c312f476cd)  
 
