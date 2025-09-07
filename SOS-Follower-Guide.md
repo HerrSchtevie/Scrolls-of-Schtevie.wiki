@@ -1,6 +1,14 @@
-# 🧙‍♂️ Journals of Jyggalag - Follower Guide
+# 🧙‍♂️ Follower Guide - Scrolls of Schtevie Modlists
 
-Welcome to the official follower guide for the **Journals of Jyggalag (JOJ)** modlist. This list introduces a variety of fully voiced companions, quest-related allies, and modded improvements to existing vanilla characters. Whether you're looking for immersive roleplay, romance, humor, or just a great follower with custom dialogue, you'll find them here.
+---
+
+> **Disclaimer:**  
+> This guide was originally assembled using **Journals of Jyggalag** as the reference list.  
+> While the instructions apply across all **Scrolls of Schtevie** modlists, some screenshots, plugin orders, or plugin numbers may differ slightly between lists. The core process and steps remain the same.
+
+---
+
+Welcome to the official follower guide for the **Scrolls of Schtevie Modlists**. This list introduces a variety of fully voiced companions, quest-related allies, and modded improvements to existing vanilla characters. Whether you're looking for immersive roleplay, romance, humor, or just a great follower with custom dialogue, you'll find them here.
 
 This guide was written by **Tidal**, a true **Crusader of Order**. A massive thank you to him for compiling this information with care and clarity — give him your appreciation in the Discord!
 
