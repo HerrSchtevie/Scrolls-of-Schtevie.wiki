@@ -38,6 +38,20 @@ Whether you want to swap just a handful of characters or redesign every NPC, NPC
 
 ---
 
+### 0) Add Your NPC Replacers
+The only reason you’d be running NPC2 is because you downloaded some NPC replacers/overhauls that you’d like to use instead of my choices (how dare you — but I forgive you).  
+
+Before doing anything else, go ahead and **download the NPC replacers** you want, and place them into the `NPC Overhauls` separator in MO2.  
+
+⚠️ **Important Notes:**  
+- These mods do **not** need to be enabled. NPC2 automatically detects them, so you don’t have to enable them or touch their plugins.  
+- The replacer mods can be anywhere in the load order, as long as they remain disabled. For organization, I recommend placing them into the existing `NPC Overhauls separator 
+- The `NPC Resources` separator in MO2 has a note saying *“Always keep enabled”*. Do **not** disable or change anything in `NPC Resources`. Leave them alone.  
+
+![image](https://github.com/user-attachments/assets/c394c599-5af3-422d-b972-cc980495eeeb)  
+
+---
+
 ### 1) Prepare Your NPC Merge Mod
 Since the Scrolls of Schtevie modlists already come with a preconfigured `JOJ - NPC Merge` mod and plugin, you have two options:
 
