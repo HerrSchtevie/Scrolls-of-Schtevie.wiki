@@ -361,26 +361,26 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 For more information on controller support, NPC management, and running essential tools, check out the following:
 
-- 🎮 [Controller Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Controller-Guide)  
-  Step-by-step instructions for setting up controller support in JOJ.
+- [🧭 JOJ Gameplay Guide](JOJ-Gameplay-Guide)  
+  Explains key gameplay systems, progression, mechanics, and builds.  
 
-- 🧑‍🤝‍🧑 [Easy NPC Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-EasyNPC-Guide)  
-  A complete walkthrough on managing and customizing NPC appearances using EasyNPC.
+- [🛠️ SOS Tool Running Guide](SOS-Tool-Running-Guide)  
+  Covers when and how to safely run Pandora, Synthesis, ParallaxGen, xLODGen, TexGen, and DynDOLOD  
 
-- 🛠️ [Tool Running Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Tool-Running-Guide)  
-  Learn when and how to run tools like DynDOLOD, TexGen, xLODGen, and more.
+- [🎮 SOS Controller Setup Guide](SOS-Controller-Guide)  
+  How to enable and configure controller support  
 
-- ⚠️ [Rule 11 Modding Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Rule-11-Guide)  
-  A detailed breakdown of how to add your own mods. This falls under **Rule 11** — support is not guaranteed and you’re on your own.
+- [🧑‍🤝‍🧑 SOS Follower Guide](SOS-Follower-Guide)  
+  List of custom followers, where to find them, and compatibility notes.  
 
-- 🧭 [JOJ Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Gameplay-Guide)  
-  Tips, tricks, and detailed info on systems, progression, and mechanics unique to the modlist.
+- [🏠 SOS Player Home Guide](SOS-Player-Home-Guide)  
+  List of custom followers, where to find them, and compatibility notes.  
 
-- 🧙‍♂️ [JOJ Follower Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Follower-Guide)  
-  A full breakdown of included followers, their locations, compatibility notes, and roleplay relevance.
+- [🎭 SOS NPC Plugin Chooser 2 Guide](SOS-NPC-Plugin-Chooser-2-Guide)  
+  Managing and customizing NPC appearances  
 
-- 🏠 [JOJ Player Home Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Player-Home-Guide)  
-  Categorized listings of player homes with acquisition info, feature summaries, and locations.
+- [🧩 SOS Rule 11 Guide](SOS-Rule-11-Guide)  
+  Understanding list modifications and their risks  
 
 ---
 
