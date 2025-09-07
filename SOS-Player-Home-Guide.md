@@ -1,6 +1,6 @@
 # 🏠 Player Home Guide
 
-Welcome to the JOJ Player Home Guide — a categorized list of recommended houses ranging from immersive farmsteads and cheat lairs to simple vanilla+ retreats. Each entry includes acquisition instructions, highlights, and modpage links.
+Welcome to the SOS Player Home Guide — a categorized list of recommended houses ranging from immersive farmsteads and cheat lairs to simple vanilla+ retreats. Each entry includes acquisition instructions, highlights, and modpage links.
 
 ---
 
@@ -104,7 +104,7 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 
 ---
 
-## Bathing Beauties Luxury Suites
+## Bathing Beauties Luxury Suites - JOJ and HOH only
 
 <img src="https://github.com/user-attachments/assets/a844fd4f-d838-4830-a895-2ca275530883" alt="image" />
 
@@ -126,7 +126,7 @@ Welcome to the JOJ Player Home Guide — a categorized list of recommended house
 
 ---
 
-## Lair of the Succubi
+## Lair of the Succubi - JOJ and HOH only
 <img src="https://github.com/user-attachments/assets/41544085-6cce-494e-af88-df687adeea5f" alt="image" />
 
 **Location:** North of Solitude  
