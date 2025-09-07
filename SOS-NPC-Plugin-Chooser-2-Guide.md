@@ -1,17 +1,23 @@
 ## 🎭 Scrolls of Schtevie - NPC Plugin Chooser 2 (NPC2) Guide
 
 ### 📖 Introduction
-[**NPC Plugin Chooser 2**](https://github.com/Piranha91/NPC-Plugin-Chooser-2) is a utility created by [**Piranha91**](https://next.nexusmods.com/profile/Piranha91?gameId=1704), also available on [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/157055).
 
-⚠️ **Note**  
-This guide is meant as a quick overview to help you get started.  
-For a more detailed explanation of everything NPC Plugin Chooser 2 can do, I highly recommend Piranha91’s official guides. They are very high-quality, covering both basic and advanced usage, and explain the full capabilities of the tool.  
+**NPC Plugin Chooser 2** is a utility created by [**Piranha91**](https://next.nexusmods.com/profile/Piranha91?gameId=1704), available on [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/157055).
 
-🙏 **Special Thanks**  
-Huge thanks to [**Piranha91**](https://next.nexusmods.com/profile/Piranha91?gameId=1704) for creating such an incredible tool. NPC Plugin Chooser 2 has completely changed how we handle NPC overhauls, making what used to be a frustrating, error-prone process into something intuitive and reliable. This guide (and frankly, the stability of entire modlists) wouldn’t be possible without their work.    
+> ⚠️ **Before You Begin**  
+This guide is meant as a **quick overview** to help you get started.  
+For the full documentation — covering both basic and advanced usage — see the official GitHub guide:  
+👉 [**NPC Plugin Chooser 2 – GitHub Guide by Piranha91**](https://github.com/Piranha91/NPC-Plugin-Chooser-2)  
 
-This tool allows you to manage **which mod provides the appearance of each NPC** in Skyrim.  
-When multiple NPC overhauls are installed, they often conflict — leading to problems like mismatched faces, missing headparts, or the dreaded **dark face bug**.  
+🙏 **Acknowledgement**  
+Enormous thanks to [**Piranha91**](https://next.nexusmods.com/profile/Piranha91?gameId=1704) for developing such an amazing tool. NPC Plugin Chooser 2 has transformed how we handle NPC overhauls, turning what used to be a frustrating, error-prone process into something intuitive and reliable.  
+If this tool improves your game (and it will), please take a moment to **endorse Piranha’s work on Nexus Mods** — it’s the best way to support the author.  
+
+---
+
+NPC Plugin Chooser 2 allows you to control **which mod provides the appearance of each NPC** in Skyrim.  
+When multiple NPC overhauls are installed, they often conflict — leading to mismatched faces, missing headparts, or the dreaded **dark face bug**.  
+
 
 With NPC2, you can:
 - **Mix and match NPC overhauls** — choose your favorite appearance for each character from any installed mod  
