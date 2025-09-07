@@ -185,6 +185,8 @@ This is where you can scroll through NPC2 and **pick and choose the replacers yo
 - To select a face for an NPC, just click once on the mugshot (or box) you want.  
   - The box will turn **green** when selected — this means that appearance will be used for that NPC.  
 
+> ⚠️ **Note:** Watch out for NPCs with the *“shared with another NPC”* icon in the top-right corner of their mugshot. Choosing one of these will make them identical twins in your game — unless, of course, that’s what you want. 
+
 ![image](https://github.com/user-attachments/assets/a6cf2f15-a2e4-4196-b680-85bb55eb5a2f)  
 
 ---
