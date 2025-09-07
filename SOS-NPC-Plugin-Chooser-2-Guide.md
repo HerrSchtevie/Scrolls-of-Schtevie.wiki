@@ -142,11 +142,16 @@ The rest of the settings can be ignored.
 ---
 
 ### 6) Import Existing Choices
-Once NPC2 has fully loaded, I recommend importing the included choices file: `JOJ - NPC2 Choices.json`.  
+Once NPC2 has fully loaded, untick **“Show single option NPCs”** and **“Show unloaded NPCs”** to declutter the NPC tab. 
 
-This will automatically load all of my pre-selected NPC appearances, making it much easier if you only want to tweak a few NPCs. If you’d prefer to handpick **every single NPC appearance from scratch**, you can skip this step.
+![image](https://github.com/user-attachments/assets/86203f27-bfea-4024-ad49-041c3b497e97)  
 
-- Click **Import My Choices** in the top-right corner
+I recommend importing the included choices file: `JOJ - NPC2 Choices.json`.  
+
+This will automatically load all of my pre-selected NPC appearances, making it much easier if you only want to tweak a few NPCs. If you’d prefer to handpick **every single NPC appearance from scratch**, you can skip this step.  
+
+- Click **Import My Choices** in the top-right corner  
+
 
 ![image](https://github.com/user-attachments/assets/b99adc7a-9a59-4ee4-8732-4a01b9dbacf7)  
  
