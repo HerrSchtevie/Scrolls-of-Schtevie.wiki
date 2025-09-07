@@ -186,7 +186,7 @@ Before you begin, make sure you meet the following **hard requirements**:
    - Choose:
      - A **Download Location** – where Wabbajack will store mod archives. Select the `\downloaded mods` directory from step 3. 
        📦 Requires approximately **290 GB of free space**. 
-     - An **Installation Location** – where the modlist will be fully installed and run from. Create a `\JOJ` directory in the \modlists folder from step 3.
+     - An **Installation Location** – where the modlist will be fully installed and run from. Create a `\HOH` directory in the \modlists folder from step 3.
        💾 Requires approximately **572 GB of free space**.  
        ⚠️ **This must be on an SSD** for performance and stability.
           Note that SSDs perform *very poorly* when over 85-90% capacity. Don't try to cram this onto a drive where it will only barely fit.
@@ -364,9 +364,9 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 For more information on controller support, NPC management, and running essential tools, check out the following:
 
 - 🎮 [Controller Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Controller-Guide)  
-  Step-by-step instructions for setting up controller support in JOJ.
+  Step-by-step instructions for setting up controller support in HOH.
 
-- 🧑‍🤝‍🧑 [Easy NPC Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-EasyNPC-Guide)  
+- 🧑‍🤝‍🧑 [NPC Plugin Chooser 2]()  
   A complete walkthrough on managing and customizing NPC appearances using EasyNPC.
 
 - 🛠️ [Tool Running Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Tool-Running-Guide)  
