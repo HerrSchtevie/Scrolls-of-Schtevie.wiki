@@ -136,10 +136,35 @@ This will automatically load all of my pre-selected NPC appearances, making it m
 
 - Select `Open`
 
-- Click **Yes** on the **Confirm Import** popup *(screenshot)*  
+- Click **Yes** on the **Confirm Import** popup
 
 ![image](https://github.com/user-attachments/assets/005b44b6-c2d3-4e3c-be83-39718a8b5024)  
 
 - Click **OK** on the confirmation dialog  
 
 At this point, all of my previously selected NPC choices have been successfully loaded into NPC2.
+
+---
+
+### 6) Making NPC Selections
+This is where you can scroll through NPC2 and **pick and choose the replacers you want**. You can change just a follower or two, or overhaul every NPC in Skyrim.  
+
+**Tips:**  
+- You can search NPCs by **name** if you already know which ones you want to change.  
+- You can also search by **mod** to see which NPCs are affected by a specific overhaul.  
+- To select a face for an NPC, just click once on the mugshot (or box) you want.  
+  - The box will turn **green** when selected — this means that appearance will be used for that NPC.  
+
+![image](https://github.com/user-attachments/assets/a6cf2f15-a2e4-4196-b680-85bb55eb5a2f)  
+
+---
+
+### 7) Exporting Your Choices
+Once you’re happy with your selections, it’s a good idea to **save your own .json file**. This makes it easy to make minor edits later without having to reselect a bunch of NPCs from scratch.  
+
+- Click **Export My Choices** in the top-right corner *(screenshot)*  
+- Save the .json file wherever you like, with whatever name you prefer  
+- ✅ Recommended: Save it in the same location as the preconfigured file for organizational purposes:  
+  Journals of Jyggalag\tools\NPC Plugin Chooser\NPC Merge Profile\MyNpcChoices.json  
+
+
