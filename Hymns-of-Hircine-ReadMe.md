@@ -285,7 +285,7 @@ Hymns of Hircine includes full widescreen support with UI presets for all major 
   - `HOH - 21x9 UI Patch` → for ultrawide (21:9)
   - `HOH - 32x9 UI Patch` → for super ultrawide (32:9)
 
- ![image](https://github.com/user-attachments/assets/e7f5649a-6ba4-4567-9f4a-2fbdb0bc26f1)
+ ![image](https://github.com/user-attachments/assets/a3b222fc-89d1-4389-ad9e-c78e7cdf9b7f)
 
 
 > Do not enable multiple resolution patches. Choose the one that fits your monitor setup.
@@ -305,7 +305,7 @@ Controller support is fully integrated into HOH — but all related mods are **d
    - `Dragonborn - Wheeler Reskin Edge UI Colors`
    - `Complete Controller Setup`
   
-  ![image](https://github.com/user-attachments/assets/153398df-a8dc-4298-94c1-f47bcd1de232)
+  ![image](https://github.com/user-attachments/assets/338ebd7c-aaaa-47eb-8027-511d93fc80c1)
 
 3. In the **right-side plugin pane**, locate the following plugins and drag them into the correct plugin groups:
    - `Gamepad++` → move to the **User Interface** group
