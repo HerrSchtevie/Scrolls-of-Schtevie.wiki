@@ -5,7 +5,10 @@
 
 ⚠️ **Note**  
 This guide is meant as a quick overview to help you get started.  
-For a more detailed explanation of everything NPC Plugin Chooser 2 can do, I highly recommend Piranha91’s official guides. They are very high-quality, covering both basic and advanced usage, and explain the full capabilities of the tool.    
+For a more detailed explanation of everything NPC Plugin Chooser 2 can do, I highly recommend Piranha91’s official guides. They are very high-quality, covering both basic and advanced usage, and explain the full capabilities of the tool.  
+
+🙏 **Special Thanks**  
+Huge thanks to [**Piranha91**](https://next.nexusmods.com/profile/Piranha91?gameId=1704) for creating such an incredible tool. NPC Plugin Chooser 2 has completely changed how we handle NPC overhauls, making what used to be a frustrating, error-prone process into something intuitive and reliable. This guide (and frankly, the stability of entire modlists) wouldn’t be possible without their work.    
 
 This tool allows you to manage **which mod provides the appearance of each NPC** in Skyrim.  
 When multiple NPC overhauls are installed, they often conflict — leading to problems like mismatched faces, missing headparts, or the dreaded **dark face bug**.  
