@@ -265,20 +265,22 @@ If you choose to generate a **VRAMr Output**, refer to the official resources be
 In **Mod Organizer 2**, scroll to the bottom of the left panel and locate the `Outputs` separator.  
 **Disable** the following mods:
 
+- `JOJ - Grass Cache (Your Profile)`
+- `JOJ - xLODGen Output (Your Profile)`
+- `JOJ - TexGen Output (Your Profile)`
 - `JOJ - DynDOLOD Output (Your Profile)`
-- `JOJ - TexGen Output (Your Profile`
 
-![image](https://github.com/user-attachments/assets/f3d6e52f-ebdc-419a-b024-4886ec9ac6f5)
+![image](https://github.com/user-attachments/assets/48ff007c-b863-4c6f-ab28-b206206f74bb)
 
 
-✅ Keep these disabled for now, even after the ParallaxGen step is complete.
+✅ Keep `JOJ - TexGen Output (Your Profile)` and `JOJ - DynDOLOD Output (Your Profile)` disabled even after the ParallaxGen step is complete.
 
 ---
 
 ### 🧹 Clear Old Output Files
 
 1. **Delete the contents** of the existing output mod folder:
-- In MO2, right-click on `JOJ - ParallaxGen Output (Your Profile` and choose **Open in Explorer**
+- In MO2, right-click on `JOJ - ParallaxGen Output (Your Profile)` and choose **Open in Explorer**
 - Delete **all files inside** this folder
 
 ---
