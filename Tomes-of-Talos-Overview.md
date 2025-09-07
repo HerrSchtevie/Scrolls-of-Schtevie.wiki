@@ -70,7 +70,7 @@ Each quest is patched and rebalanced to blend seamlessly into Skyrim’s world.
 - A wide variety of armors and clothing — entirely **SFW** and lore-friendly  
 - All equipment is 3BA/HIMBO-compatible and dynamically distributed via SPID  
 - Expanded weapon selection: spears, halberds, katanas, javelins, and more  
-- Magic overhauls including: **Triumvirate**, **Odin**, **Mysticism**, **Apocalypse**, **Conduit**, and **Lost Grimoire**
+• Comprehensive magic overhaul featuring Triumvirate﻿, Darenii Spells﻿﻿, Mysticism﻿, Apocalypse﻿, Conduit﻿, and Lost Grimoire﻿  
 
 ---
 
