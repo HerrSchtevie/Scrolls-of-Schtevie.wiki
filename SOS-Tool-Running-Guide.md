@@ -522,9 +522,19 @@ To reduce crashing during the caching process (crashes are still expected):
    List worldspaces with grass
    ```
 
-5. Run the script. A popup with text will appear.  
+![image](https://github.com/user-attachments/assets/fd963b27-5442-40ff-b8c1-33891bdfb720)
+
+5. Run the script. A popup for debug files will appear, just click "OK". 
+
+![image](https://github.com/user-attachments/assets/1a8da4d1-7a36-443e-8e37-dc5ad3300763)
+
+Another popup with text will then appear.  
 - Copy **all** of the text (Ctrl+A > Ctrl+C).  
 - Paste into a Notepad file as a backup.  
+- Click "OK" to close the popup > Close xEdit
+
+![image](https://github.com/user-attachments/assets/82644fa9-c691-4ca8-8343-08675d6c38db)
+![image](https://github.com/user-attachments/assets/218bdef7-e38e-48c4-84e8-ef2454f6be52)
 
 ---
 
@@ -536,6 +546,7 @@ To reduce crashing during the caching process (crashes are still expected):
    ```
 
 *(Or double-click the mod in MO2 and use the INI Files tab)*
+
 2. Find the line:
 
    ```
@@ -544,6 +555,8 @@ To reduce crashing during the caching process (crashes are still expected):
 
 3. Paste the text you copied from xEdit into this line (usually around line 75).  
 4. Save and close the INI file.
+
+![image](https://github.com/user-attachments/assets/16dfe3d4-20e9-42b7-baa5-7251f85c7739)
 
 ---
 
@@ -556,6 +569,8 @@ To reduce crashing during the caching process (crashes are still expected):
 
 *(Located in the Outputs separator, above `JOJ - Grass Cache (Your Profile)`)*
 
+![image](https://github.com/user-attachments/assets/082fac49-7265-42f3-ae49-22856abc3306)
+
 ---
 
 ### ▶️ 6. Run the Precache Process
@@ -565,13 +580,19 @@ To reduce crashing during the caching process (crashes are still expected):
 
 ---
 
-### ⏳ 7. Wait for Completion
-- The game will now launch into a flashing screen.  
-- Crashing is normal — the process will auto-restart until finished.  
-- **Do not interact** — let it run.  
+### ⏳ 7. Wait Patiently During Grass Generation
+- Once you’ve confirmed that the modlist boots and the Grass Cache process has started, the **best thing you can do is walk away from your PC**.  
+- While the process runs, expect:
+  - A flashing screen (this is normal)  
+  - The game to crash repeatedly — **this is also normal**  
+  - Each time it crashes, the process will automatically restart and continue from where it left off  
+- On a fast, modern PC this usually takes **a little over an hour**. On slower systems it can take longer, but it should not drag on indefinitely.  
 
-💡 On a fast PC, this usually takes ~1 hour.  
-If it runs for several hours, something went wrong — delete the partially generated `grass` folder in your **Overwrite** and start over.
+⚠️ **Troubleshooting:**  
+- If it has been running for **several hours** with no sign of completion, you likely **skipped or misread a step** above.  
+- If you must start over:  
+  - First delete the partially generated `grass` folder found in your **Overwrite** directory  
+  - Then carefully repeat the steps from the beginning  
 
 ---
 
@@ -583,7 +604,7 @@ If it runs for several hours, something went wrong — delete the partially gene
 - The new cache will be in:
 
    ```
-   No Grass in Objects
+   Overwrite > grass
    ```
 
 - Cut (not copy) the entire `grass` folder and paste it into:
