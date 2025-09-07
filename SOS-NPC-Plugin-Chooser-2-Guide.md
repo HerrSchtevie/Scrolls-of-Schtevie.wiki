@@ -1,7 +1,11 @@
 ## 🎭 Scrolls of Schtevie - NPC Plugin Chooser 2 (NPC2) Guide
 
 ### 📖 Introduction
-[**NPC Plugin Chooser 2**](https://github.com/Piranha91/NPC-Plugin-Chooser-2) is a utility created by [**Piranha91**](https://next.nexusmods.com/profile/Piranha91?gameId=1704), also available on [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/157055).  
+[**NPC Plugin Chooser 2**](https://github.com/Piranha91/NPC-Plugin-Chooser-2) is a utility created by [**Piranha91**](https://next.nexusmods.com/profile/Piranha91?gameId=1704), also available on [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/157055).
+
+⚠️ **Note**  
+This guide is meant as a quick overview to help you get started.  
+For a more detailed explanation of everything NPC Plugin Chooser 2 can do, I highly recommend Piranha91’s official guides. They are very high-quality, covering both basic and advanced usage, and explain the full capabilities of the tool.    
 
 This tool allows you to manage **which mod provides the appearance of each NPC** in Skyrim.  
 When multiple NPC overhauls are installed, they often conflict — leading to problems like mismatched faces, missing headparts, or the dreaded **dark face bug**.  
