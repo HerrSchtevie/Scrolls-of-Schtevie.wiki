@@ -2,11 +2,11 @@
 - [Scrolls of Schtevie](Home)
 
 # 📚 Scrolls of Schtevie Guides (SOS)
+- [🛠️ SOS Tool Running Guide](SOS-Tool-Running-Guide)
 - [🎮 SOS Controller Guide](SOS-Controller-Guide)
 - [🧑‍🤝‍🧑 SOS Follower Guide](SOS-Follower-Guide)
 - [🏠 SOS Player Home Guide](SOS-Player-Home-Guide)
 - [🧩 SOS Rule 11 Guide](SOS-Rule-11-Guide)
-- [🛠️ SOS Tool Running Guide](SOS-Tool-Running-Guide)
 
 
 # 🛡️ Journals of Jyggalag (JOJ)
