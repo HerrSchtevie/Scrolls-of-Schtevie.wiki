@@ -67,6 +67,9 @@ Since the Scrolls of Schtevie modlists already come with a preconfigured `JOJ - 
    - Delete the contents of the previous output located in the `JOJ - NPC Merge` mod under the **Outputs** separator  
    - Build your own merge, making sure the **output path points back to that same mod folder**  
 
+> ⚠️ **Note:** As per our [Rule 11 Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-Rule-11-Guide), this approach is **not recommended**. Creating your own separate output is the preferred method to avoid overwriting core list outputs and to keep your changes isolated.  
+  
+
 2. **(Recommended) Create your own NPC Merge mod**  
    - Right-click the **Outputs** separator → **All Mods** → **Create empty mod inside**  
    - Name this new mod (for example: `My NPC2 Output`)  
