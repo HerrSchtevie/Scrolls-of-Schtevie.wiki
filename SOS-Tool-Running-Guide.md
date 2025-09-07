@@ -467,40 +467,135 @@ After the LOD levels have been generated, your files will be located in:
 ## 🌾 Step 3.5: Grass Cache (Optional / Advanced)
 
 This step is **optional** — JOJ includes pre-generated grass caches for both supported profiles.  
-You are free to use the existing `JOJ - Grass Cache (Your Profile)` mod **without doing anything further**.
+You may simply use the included `JOJ - Grass Cache (Your Profile)` mod without any extra work.
 
 However, you **should regenerate your own grass cache** if:
-
-- You’ve added or removed large worldspace/landscape mods (e.g. major quest mods or new land mods)
-- You’ve made significant terrain edits or changes to grass settings in INI files
+- You’ve added or removed **large worldspace/landscape mods** (e.g., major quest or new land mods)  
+- You’ve made **significant terrain edits** or changed **grass INI settings**
 
 ---
 
-### 🧠 How to Regenerate Grass Cache in JOJ
-
-If you choose to regenerate grass cache, **you're on your own for this part**.  
-But here’s what you need to know:
-
-1. Inside MO2, locate the mod:
+### 🧹 1. Clear Previous Grass Files
+- Navigate to:
 
     ```
     JOJ - Grass Cache (Your Profile)
     ```
-**Delete everything** inside this mod folder.  
-This is required before beginning step 2.3.1 of the guide below.
 
-2. **Read this guide** on Nexus by *infernalryan*:  
-   📘 [Grass LOD + Cache Guide](https://www.nexusmods.com/skyrimspecialedition/articles/6919)
+- **Delete only** the `grass` folder.  
+- ❌ Do **not** delete the `SKSE` folder unless you want to regenerate a fresh INI file.  
+> The provided INI is pre-configured — stick with it unless you know exactly what you’re doing.
+- Leave the mod **enabled** in MO2.
 
-3. Skip directly to **Step 2.3.1** in the Nexus guide.  
-All required plugins and mod files are already included in JOJ, so earlier steps can be ignored.
-
-> 🔔 **Note:** Grass caching can be time-consuming and performance-intensive.  
-> If you're unsure, it's perfectly fine to use the included cache.
+*(insert screenshot)*
 
 ---
 
-🎖️ Special thanks to [infernalryan](https://next.nexusmods.com/profile/infernalryan?gameId=1704) for creating the comprehensive grass caching guide.
+### 🚫 2. Disable Mods for Stability
+To reduce crashing during the caching process (crashes are still expected):
+- Disable:
+- `TrueHUD - HUD Additions` (UI Foundations separator)  
+- `Auto Parallax` (SKSE & Core DLL Mods separator)  
+
+*(insert screenshots)*
+
+---
+
+### 📖 3. Gather Worldspaces with Grass
+1. Open **xEdit** from MO2.  
+2. On the **Module Selection** popup, just click **OK** to load everything.  
+ - Loading may take several minutes (expect ~2–3 minutes).  
+ - Wait until you see:  
+
+   ```
+   Background Loader: finished
+   ```
+
+3. Once loaded:
+ - Click one plugin in the left panel  
+ - Press **Ctrl+A** to select all plugins  
+ - Right-click > **Apply Script...**
+4. Search for **“grass”** and select:  
+
+   ```
+   List worldspaces with grass
+   ```
+
+5. Run the script. A popup with text will appear.  
+- Copy **all** of the text (Ctrl+A > Ctrl+C).  
+- Paste into a Notepad file as a backup.  
+
+---
+
+### 📝 4. Update GrassControl.ini
+1. Open:
+
+   ```
+   JOJ - Grass Cache (Your Profile) > SKSE > Plugins > GrassControl.ini
+   ```
+
+*(Or double-click the mod in MO2 and use the INI Files tab)*
+2. Find the line:
+
+   ```
+   OnlyPregenerateWorldSpaces =
+   ```
+
+3. Paste the text you copied from xEdit into this line (usually around line 75).  
+4. Save and close the INI file.
+
+---
+
+### ✅ 5. Enable Required Mod
+- Enable the mod:
+
+   ```
+   No Grass in Objects
+   ```
+
+*(Located in the Outputs separator, above `JOJ - Grass Cache (Your Profile)`)*
+
+---
+
+### ▶️ 6. Run the Precache Process
+1. In **MO2**, go to:  
+ **Tools > Tool Plugins > Precache Grass**  
+2. Click **Yes** on the popup.
+
+---
+
+### ⏳ 7. Wait for Completion
+- The game will now launch into a flashing screen.  
+- Crashing is normal — the process will auto-restart until finished.  
+- **Do not interact** — let it run.  
+
+💡 On a fast PC, this usually takes ~1 hour.  
+If it runs for several hours, something went wrong — delete the partially generated `grass` folder in your **Overwrite** and start over.
+
+---
+
+### 🏁 8. Finalizing the Cache
+- When complete:
+- A popup will confirm **Grass Cache finished** → click **OK**  
+- The game will close automatically  
+- MO2 will display another popup → click **OK**
+- The new cache will be in:
+
+   ```
+   No Grass in Objects
+   ```
+
+- Cut (not copy) the entire `grass` folder and paste it into:
+
+   ```
+   JOJ - Grass Cache (Your Profile)
+   ```
+
+---
+
+### 🎉 Completion
+You have successfully generated a fresh Grass Cache!  
+This is often considered the **most tedious tool run**, but it ensures stable and consistent grass visuals across all worldspaces.
 
 ---
 
