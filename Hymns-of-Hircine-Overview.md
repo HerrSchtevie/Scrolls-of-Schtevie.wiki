@@ -59,11 +59,11 @@ From ancient Dwemer ruins to Daedric realms and underground cults, HOH includes 
 
 Combat is fast, fluid, and deadly — built to challenge every playstyle with modern animation and progression systems.  
 
-• For Honor in Skyrim﻿ via MCO﻿
+• For Honor in Skyrim﻿ via MCO﻿  
 • True directional movement﻿, stamina-based dodge rolling, full magic overhaul  
-Combat is fast, fluid, and deadly — built to challenge every playstyle with modern animation and progression systems.
-• Perk overhaul from Synergy - Skills and Perks Reimagined﻿
-with support from Mannaz﻿, Freyr﻿, Sacrilege﻿, Growl﻿, and Gods & Worship﻿.
+Combat is fast, fluid, and deadly — built to challenge every playstyle with modern animation and progression systems.  
+• Perk overhaul from Synergy - Skills and Perks Reimagined﻿  
+with support from Mannaz﻿, Freyr﻿, Sacrilege﻿, Growl﻿, and Gods & Worship﻿.  
 
 ---
 
@@ -71,10 +71,10 @@ with support from Mannaz﻿, Freyr﻿, Sacrilege﻿, Growl﻿, and Gods & Worshi
 
 This list makes survival a constant struggle, tying hunting, needs, and the elements directly into the gameplay loop.  
 
-• Survival overhauls — Last Seed﻿, Frostfall﻿, Campfire﻿, CACO﻿, Stress and Fear﻿, and Bathing in Skryim﻿ — add hunger, thirst, exhaustion, and harsh weather
-• Hunting overhauls — Hunterborn﻿, Carry Your Carcasses﻿ — turn every hunt into skinning, butchering, and hauling your spoils
-• Immersive progression systems make survival choices matter: when to camp, what to eat, and what to carry
-• Additional immersion mods ground every step of your journey in realism
+• Survival overhauls — Last Seed﻿, Frostfall﻿, Campfire﻿, CACO﻿, Stress and Fear﻿, and Bathing in Skryim﻿ — add hunger, thirst, exhaustion, and harsh weather  
+• Hunting overhauls — Hunterborn﻿, Carry Your Carcasses﻿ — turn every hunt into skinning, butchering, and hauling your spoils  
+• Immersive progression systems make survival choices matter: when to camp, what to eat, and what to carry  
+• Additional immersion mods ground every step of your journey in realism  
 
 ---
 
