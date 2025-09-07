@@ -1,5 +1,5 @@
 
-# Journals of Jyggalag
+# Scrolls of Schtevie
 # A Prepper’s Guide to Rule-11
 
 ---
@@ -7,6 +7,12 @@
 Written by Crusader of Order - **Aaronavich**
 
 Edits and additions by fellow Crusaders and Arbiters - **Rauty79**, **Guurzak**, **Juntii**, and **BackBeatN**
+
+---
+
+> **Disclaimer:**  
+> This guide was originally assembled using **Journals of Jyggalag** as the reference list.  
+> While the instructions apply across all **Scrolls of Schtevie** modlists, some screenshots, plugin orders, or plugin numbers may differ slightly between lists. The core process and steps remain the same.
 
 ---
 
