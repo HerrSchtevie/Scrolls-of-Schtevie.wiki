@@ -8,6 +8,26 @@ This guide walks you through **how to run all tools**, but not all of them need 
 
 ---
 
+<a id="top"></a>
+
+## 📚 Table of Contents
+
+- [⚠️ Disclaimer – Read This First](#disclaimer)
+- [🗂️ Summary of Tools](#summary)
+- [Step 0: Run Pandora](#pandora)
+- [Step 1: Run Synthesis](#synthesis)
+- [Step 1.5: Optional VRAMr Output](#vramr)
+- [Step 2: Run ParallaxGen](#parallaxgen)
+- [Step 3: Run xLODGen](#xlodgen)
+- [Step 3.5: Grass Cache (Optional / Advanced)](#grass)
+- [Step 4: Run TexGen](#texgen)
+- [Step 5: Run DynDOLOD](#dyndolod)
+- [Conclusion](#conclusion)
+- [Final Reminder](#final)
+
+---
+<a id="disclaimer"></a>
+
 ### ⚠️ DISCLAIMER – READ THIS FIRST
 
 > This guide was originally assembled using **Journals of Jyggalag** as the reference list.  
@@ -18,7 +38,7 @@ You are modifying the list **at your own risk**.
 
 While we’re happy to try and assist in the Discord, the team is **not obligated** to troubleshoot issues caused by your additions or changes.
 
-Journals of Jyggalag is a **complete modlist**.  
+The Scrolls of Schtevie Modlists are **complete modlists**.  
 By making alterations, you accept that:
 
 - Everything this guide explains is **not recommended** unless you have prior modding experience or are willing to experiment and learn on your own.
@@ -44,7 +64,6 @@ Proceed with caution. You have been warned.
 ### 🌄 xLODGen
   - **When to run:** After adding or removing worldspace-affecting mods (like new landmasses or city overhauls) or landscape textures.  
   - **What it does:** Generates the terrain LOD meshes and textures for worldspaces (LOD4, 8, 16, 32), allowing you to see distant terrain.
-
 
 ### 🧵 TexGen
   - **When to run:** After adding or removing any mod that affects landscape textures, tree models, lighting, weather, or object appearances **that you want represented in LODs**.  
