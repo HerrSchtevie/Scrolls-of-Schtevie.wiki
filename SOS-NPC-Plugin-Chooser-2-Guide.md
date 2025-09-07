@@ -1,4 +1,4 @@
-# 👥 NPC Plugin Chooser 2 Guide
+# 🎭 NPC Plugin Chooser 2 Guide
 
 This guide is currently **in development** and will be added to the Scrolls of Schtevie wiki soon.  
 
