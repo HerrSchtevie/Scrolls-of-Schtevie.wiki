@@ -38,7 +38,7 @@ Whether you want to swap just a handful of characters or redesign every NPC, NPC
 
 ---
 
-### 0) Add Your NPC Replacers
+### 1) Add Your NPC Replacers
 The only reason you’d be running NPC2 is because you downloaded some NPC replacers/overhauls that you’d like to use instead of my choices (how dare you — but I forgive you).  
 
 Before doing anything else, go ahead and **download the NPC replacers** you want, and place them into the `NPC Overhauls` separator in MO2.  
@@ -52,7 +52,7 @@ Before doing anything else, go ahead and **download the NPC replacers** you want
 
 ---
 
-### 1) Prepare Your NPC Merge Mod
+### 2) Prepare Your NPC Merge Mod
 Since the Scrolls of Schtevie modlists already come with a preconfigured `JOJ - NPC Merge` mod and plugin, you have two options:
 
 1. **Replace the existing merge**  
@@ -71,7 +71,7 @@ Since the Scrolls of Schtevie modlists already come with a preconfigured `JOJ - 
 
 ---
 
-### 2) Setup a Mugshots Folder
+### 3) Setup a Mugshots Folder
 Mugshots are preview images of NPCs that make it much easier to choose between different replacer options.  
 
 - You’ll need to collect mugshots for the NPC replacer mods you want to use.  
@@ -94,7 +94,7 @@ This site provides searchable previews for many NPC overhauls, which can help gu
 
 ---
 
-### 3) Booting NPC Plugin Chooser 2
+### 4) Booting NPC Plugin Chooser 2
 - Launch **NPC Plugin Chooser 2** from the MO2 dropdown menu.  
 - On first launch, you may see an error message about:  
   `RU_CityTreesSE.esm`  
@@ -104,7 +104,7 @@ This site provides searchable previews for many NPC overhauls, which can help gu
 
 ---
 
-### 4) Verify Settings and Paths
+### 5) Verify Settings and Paths
 After your first boot into NPC2, click the **Settings** tab in the top-left corner.  
 *(screenshot)*  
 
@@ -133,7 +133,7 @@ The rest of the settings can be ignored.
 
 ---
 
-### 5) Import Existing Choices
+### 6) Import Existing Choices
 Once NPC2 has fully loaded, I recommend importing the included choices file: `JOJ - NPC2 Choices.json`.  
 
 This will automatically load all of my pre-selected NPC appearances, making it much easier if you only want to tweak a few NPCs. If you’d prefer to handpick **every single NPC appearance from scratch**, you can skip this step.
@@ -160,7 +160,7 @@ At this point, all of my previously selected NPC choices have been successfully 
 
 ---
 
-### 6) Making NPC Selections
+### 7) Making NPC Selections
 This is where you can scroll through NPC2 and **pick and choose the replacers you want**. You can change just a follower or two, or overhaul every NPC in Skyrim.  
 
 **Tips:**  
@@ -173,7 +173,7 @@ This is where you can scroll through NPC2 and **pick and choose the replacers yo
 
 ---
 
-### 7) Exporting Your Choices
+### 8) Exporting Your Choices
 Once you’re happy with your selections, it’s a good idea to **save your own .json file**. This makes it easy to make minor edits later without having to reselect a bunch of NPCs from scratch.  
 
 - Click **Export My Choices** in the top-right corner
@@ -183,7 +183,7 @@ Once you’re happy with your selections, it’s a good idea to **save your own 
 
 ---
 
-### 8) Run NPC2
+### 9) Run NPC2
 Once you’ve made all of your choices and saved your .json file for future edits, all that’s left to do is **run the tool**.  
 
 - Go to the **Run** tab in the top-left corner  
