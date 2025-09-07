@@ -749,10 +749,13 @@ Make sure **all three are enabled**, then drag them into the correct plugin grou
 
 ## ✅ Conclusion
 
-You’ve now finished running all 5 major tools for **Journals of Jyggalag**:
+You’ve now finished running all 8 major tools for your **Scrolls of Schtevie Modlist**:
+- Pandora
 - Synthesis
+- VRAMr
 - ParallaxGen
 - xLODGen
+- Grass Cache
 - TexGen
 - DynDOLOD
 
