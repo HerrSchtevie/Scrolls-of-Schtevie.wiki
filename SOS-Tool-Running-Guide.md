@@ -497,7 +497,8 @@ To reduce crashing during the caching process (crashes are still expected):
 - `TrueHUD - HUD Additions` (UI Foundations separator)  
 - `Auto Parallax` (SKSE & Core DLL Mods separator)  
 
-![image](https://github.com/user-attachments/assets/9b849d81-ccb1-43d8-987d-c8d8a6aeb117)
+![image](https://github.com/user-attachments/assets/9b849d81-ccb1-43d8-987d-c8d8a6aeb117)  
+
 ![image](https://github.com/user-attachments/assets/112bbbdc-5326-4858-98cd-2a379a31b85a)
 
 ---
@@ -533,7 +534,8 @@ Another popup with text will then appear.
 - Paste into a Notepad file as a backup.  
 - Click "OK" to close the popup > Close xEdit
 
-![image](https://github.com/user-attachments/assets/82644fa9-c691-4ca8-8343-08675d6c38db)
+![image](https://github.com/user-attachments/assets/82644fa9-c691-4ca8-8343-08675d6c38db)  
+
 ![image](https://github.com/user-attachments/assets/218bdef7-e38e-48c4-84e8-ef2454f6be52)
 
 ---
@@ -553,7 +555,7 @@ Another popup with text will then appear.
    OnlyPregenerateWorldSpaces =
    ```
 
-3. Paste the text you copied from xEdit into this line (usually around line 75).  
+3. Paste the text you copied from xEdit into this line (usually around line 79).  
 4. Save and close the INI file.
 
 ![image](https://github.com/user-attachments/assets/16dfe3d4-20e9-42b7-baa5-7251f85c7739)
