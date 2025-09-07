@@ -115,7 +115,7 @@ Ensure the following (these values are preconfigured in the Scrolls of Schtevie 
 
 The rest of the settings can be ignored.  
 
-![image](https://github.com/user-attachments/assets/529ff2f5-aded-459f-8749-846ff32942a4)  
+![image](https://github.com/user-attachments/assets/341a2012-749d-44d7-b11c-17ba1e7c9340)  
 
 ---
 
@@ -162,9 +162,24 @@ This is where you can scroll through NPC2 and **pick and choose the replacers yo
 ### 7) Exporting Your Choices
 Once you’re happy with your selections, it’s a good idea to **save your own .json file**. This makes it easy to make minor edits later without having to reselect a bunch of NPCs from scratch.  
 
-- Click **Export My Choices** in the top-right corner *(screenshot)*  
+- Click **Export My Choices** in the top-right corner
 - Save the .json file wherever you like, with whatever name you prefer  
 - ✅ Recommended: Save it in the same location as the preconfigured file for organizational purposes:  
   Journals of Jyggalag\tools\NPC Plugin Chooser\NPC Merge Profile\MyNpcChoices.json  
 
+---
 
+### 8) Run NPC2
+Once you’ve made all of your choices and saved your .json file for future edits, all that’s left to do is **run the tool**.  
+
+- Go to the **Run** tab in the top-left corner  
+- Click **Run Patch Generation**
+
+![image](https://github.com/user-attachments/assets/c967c405-1edf-4770-9b46-3df61d983335)  
+ 
+- Wait for the process to complete — when it’s finished, you’ll see **“Finished”** at the bottom of the window  
+- You can now safely **close NPC2**  
+
+![image](https://github.com/user-attachments/assets/1541e8fd-327b-4285-9406-dc36a27ba17c)  
+
+---
