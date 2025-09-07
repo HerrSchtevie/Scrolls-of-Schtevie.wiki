@@ -52,7 +52,7 @@ Hymns of Hircine (HOH) is the immersive challenge modlist from the Scrolls of Sc
 - **Combat & Perks:**  
   For Honor in Skyrim via MCO
 , True directional movement﻿, stamina-based dodge rolling, full magic overhaul. Combat is fast, fluid, and deadly — built to challenge every playstyle with modern animation and progression systems.
-  Synergy - Skills and Perks Reimagined and Gods and Worship
+  Perk overhaul from Synergy - Skills and Perks Reimagined, with support from Mannaz, Freyr, Sacrilege, Growl, and Gods & Worship.
 
 - **City and World Overhauls:**  
   Fully integrated combinations of JK’s Skyrim, Cities of the North, and The Great Cities series — all patched for terrain, navmesh, AI paths, and visual consistency.
