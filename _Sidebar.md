@@ -2,16 +2,11 @@
 - [Scrolls of Schtevie](Home)
 
 # 🛡️ Scrolls of Schtevie Guides (SOS)
-- [JOJ Overview](Journals-of-Jyggalag-Overview)
-- [JOJ ReadMe](Journals-of-Jyggalag-ReadMe)
-- [JOJ Changelog](JOJ-Changelog)
-- [JOJ Controller Guide](JOJ-Controller-Guide)
-- [JOJ Gameplay Guide](JOJ-Gameplay-Guide)
-- [JOJ Follower Guide](JOJ-Follower-Guide)
-- [JOJ Player Home Guide](JOJ-Player-Home-Guide)
-- [JOJ Rule 11 Guide](JOJ-Rule-11-Guide)
-- [JOJ Tool Running Guide](JOJ-Tool-Running-Guide)
-- [JOJ Easy NPC Guide - OBSOLETE](JOJ-EasyNPC-Guide-Obsolete)
+- [SOS Controller Guide](JOJ-Controller-Guide)
+- [SOS Follower Guide](JOJ-Follower-Guide)
+- [SOS Player Home Guide](JOJ-Player-Home-Guide)
+- [SOS Rule 11 Guide](JOJ-Rule-11-Guide)
+- [SOS Tool Running Guide](JOJ-Tool-Running-Guide)
 
 
 # 🛡️ Journals of Jyggalag (JOJ)
