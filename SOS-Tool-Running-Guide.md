@@ -12,7 +12,6 @@ This guide walks you through **how to run all tools**, but not all of them need 
 
 ## 📚 Table of Contents
 
-## 📚 Table of Contents
 - ⚠️ [Disclaimer – Read This First](#disclaimer)
 - 🗂️ [Summary of Tools](#summary)
 - 🕺 [Step 0: Run Pandora](#pandora)
