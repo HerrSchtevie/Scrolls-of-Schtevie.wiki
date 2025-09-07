@@ -24,24 +24,24 @@ JOJ includes two profiles tailored to your system’s capabilities and gameplay 
 
 From ancient Dwemer ruins to Daedric realms and underground cults, JOJ includes dozens of fully integrated, lore-rich quests:
 
-- Legacy of the Dragonborn  
-- The Forgotten City  
-- VIGILANT  
-- Project AHO  
-- Wyrmstooth  
-- Glenmoril  
-- Unslaad  
-- The Tools of Kagrenac  
-- The Gray Cowl of Nocturnal  
-- Sirenroot  
-- Olenveld  
-- DAc0da  
-- Moon and Star  
-- Legends of Aetherium  
-- Heart of the Reach  
-- Ascend  
-- Sleepwalking into a Nightmare  
-- ... and many more
+- Legacy of the Dragonborn
+- DAc0da
+- Vigilant
+- Glenmoril
+- Unslaad
+- The Forgotten City
+- Project AHO
+- Wyrmstooth
+- The Tools of Kagrenac
+- The Gray Cowl of Nocturnal
+- Sirenroot
+- Olenveld
+- Moon and Star
+- Legends of Aetherium
+- Heart of the Reach
+- Ascend
+- Sleepwalking into a Nightmare
+- and many more
 
 All quests are patched and rebalanced to feel like natural parts of the game world.
 
