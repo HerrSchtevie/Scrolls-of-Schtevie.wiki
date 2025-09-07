@@ -1,7 +1,7 @@
 # Home
 - [Scrolls of Schtevie](Home)
 
-# 🛡️ Scrolls of Schtevie Guides (SOS)
+# 📚 Scrolls of Schtevie Guides (SOS)
 - [SOS Controller Guide](JOJ-Controller-Guide)
 - [SOS Follower Guide](JOJ-Follower-Guide)
 - [SOS Player Home Guide](JOJ-Player-Home-Guide)
