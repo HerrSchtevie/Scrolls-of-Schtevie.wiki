@@ -2,7 +2,7 @@
 
 ---
 
-**[Installation Guide](#)** • **[Load Order Library](#)** • **[Guides](#)** • **[Discord](#)**
+**[Installation Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Hymns-of-Hircine-ReadMe)** • **[Load Order Library](https://loadorderlibrary.com/lists/hymns-of-hircine)** • **[Guides](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki)** • **[Discord](https://discord.gg/scrollsofschtevie)**
 
 ---
 
@@ -150,8 +150,8 @@ These are **hard requirements**. The modlist will not function without them.
 
 HOH installs using **Wabbajack**, the automated modlist installer. No modding experience is required.  
 
-- [Installation Guide](#)  
-- [Load Order Library](#)  
+- [Installation Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Hymns-of-Hircine-ReadMe)  
+- [Load Order Library](https://loadorderlibrary.com/lists/hymns-of-hircine)  
 
 ---
 
@@ -161,4 +161,4 @@ Need help? Want to show off your build? Curious about upcoming patches or modlis
 
 Come join us on **Discord** — feedback and chaos always welcome.  
 
-💬 [Join the Discord Server](#)
+💬 [Join the Discord Server](https://discord.gg/scrollsofschtevie)
