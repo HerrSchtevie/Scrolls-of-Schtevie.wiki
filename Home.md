@@ -53,9 +53,6 @@ Use these alongside the list-specific guides for the best experience.
 - [📝 JOJ Changelog](JOJ-Changelog)  
   Detailed record of all version updates, hotfixes, and patches.
 
-- [🎮 JOJ Controller Guide](JOJ-Controller-Guide)  
-  Step-by-step guide to enabling and customizing controller support.
-
 - [🧭 JOJ Gameplay Guide](JOJ-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.
 
