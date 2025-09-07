@@ -90,7 +90,36 @@ This site provides searchable previews for many NPC overhauls, which can help gu
 
 ---
 
-### 4) Import Existing Choices
+### 4) Verify Settings and Paths
+After your first boot into NPC2, click the **Settings** tab in the top-left corner.  
+*(screenshot)*  
+
+Ensure the following (these values are preconfigured in the Scrolls of Schtevie modlists, but it’s always good to double check):  
+
+**Game Environment Section**  
+- **Skyrim Game Data Path:** `YourDrive:\Journals of Jyggalag\Stock Game\data`    
+- **Skyrim Version:** `Skyrim SE`    
+
+**Mod Environment Section**  
+- **Mods Folder:** `YourDrive:\Journals of Jyggalag\mods`    
+- **Mugshots Folder (Optional):** `A:\Mugshots`` 
+  *(Only needed if you’re using mugshots. Yours will differ depending on setup.)*  
+
+**Output Settings Section**  
+- **Output Mod Name:** `My NPC2 Output`   
+- **Output Plugin Name:** `My NPC2 Merge`   
+- **Patching Mode:** `CreateAndPatch`  
+- **Override Handling Mode:** `Ignore`  
+- ✅ Check the **Auto-ESLify** box  
+- ❌ Leave the other boxes unchecked  
+
+The rest of the settings can be ignored.  
+
+![image](https://github.com/user-attachments/assets/529ff2f5-aded-459f-8749-846ff32942a4)  
+
+---
+
+### 5) Import Existing Choices
 Once NPC2 has fully loaded, I recommend importing the included choices file: `JOJ - NPC2 Choices.json`.  
 
 This will automatically load all of my pre-selected NPC appearances, making it much easier if you only want to tweak a few NPCs. If you’d prefer to handpick **every single NPC appearance from scratch**, you can skip this step.
