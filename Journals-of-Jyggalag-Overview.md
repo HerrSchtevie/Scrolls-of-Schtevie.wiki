@@ -70,7 +70,7 @@ All quests are patched and rebalanced to feel like natural parts of the game wor
 - Huge collection of armors: a curated mix of **lore-friendly** and **NSFW** designs  
 - All outfits are HIMBO/3BA compatible and SPID-distributed  
 - Expanded weapon types: spears, halberds, katanas, javelins, shortswords  
-- Magic overhaul including: **Triumvirate**, **Odin**, **Mysticism**, **Apocalypse**, **Conduit**, **Lost Grimoire**
+• Comprehensive magic overhaul featuring Triumvirate﻿, Darenii Spells﻿﻿, Mysticism﻿, Apocalypse﻿, Conduit﻿, and Lost Grimoire﻿  
 
 ---
 
