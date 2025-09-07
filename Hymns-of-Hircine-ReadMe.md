@@ -94,7 +94,7 @@ High Graphics | Full Feature Set | Maximum Visuals
 | **Pagefile**  | 40GB                                                    | 40GB                                                 |
 | **Storage**   | SATA SSD                                                | NVMe M.2 SSD                                         |
 | **GPU**       | NVIDIA RTX 3060 Ti / AMD RX 6600 XT (8 GB VRAM)         | NVIDIA RTX 4070 Ti / AMD RX 7800 XT (16 GB VRAM)    |
-| **Disk Space**| ~322GB Download / ~618GB Installed / ~940GB Total       | ~322GB Download / ~618GB Installed / ~940GB Total  |
+| **Disk Space**| ~290GB Download / ~572GB Installed / ~862GB Total       | ~290GB Download / ~572GB Installed / ~862GB Total   |
 
 ---
 
@@ -109,7 +109,7 @@ Optimized for Lower-End Hardware | Reduced Visual Load
 | **Pagefile**  | 40GB                                                 | 40GB                                                 |
 | **Storage**   | SATA SSD                                             | NVMe M.2 SSD                                         |
 | **GPU**       | NVIDIA RTX 2060 (6 GB VRAM) / AMD RX 5600 XT         | NVIDIA RTX 3060 Ti / AMD RX 6600 XT (8 GB VRAM)     |
-| **Disk Space**| ~322GB Download / ~618GB Installed / ~940GB Total   | ~322GB Download / ~618GB Installed / ~940GB Total   |
+| **Disk Space**| ~290GB Download / ~572GB Installed / ~862GB Total    | ~290GB Download / ~572GB Installed / ~862GB Total    |
 
 ---
 
@@ -185,9 +185,9 @@ Before you begin, make sure you meet the following **hard requirements**:
    - Click on **Hymns of Hircine**.
    - Choose:
      - A **Download Location** – where Wabbajack will store mod archives. Select the `\downloaded mods` directory from step 3. 
-       📦 Requires approximately **322 GB of free space**.
+       📦 Requires approximately **290 GB of free space**. 
      - An **Installation Location** – where the modlist will be fully installed and run from. Create a `\JOJ` directory in the \modlists folder from step 3.
-       💾 Requires approximately **618 GB of free space**.  
+       💾 Requires approximately **572 GB of free space**.  
        ⚠️ **This must be on an SSD** for performance and stability.
           Note that SSDs perform *very poorly* when over 85-90% capacity. Don't try to cram this onto a drive where it will only barely fit.
 
