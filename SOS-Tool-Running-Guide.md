@@ -487,7 +487,7 @@ However, you **should regenerate your own grass cache** if:
 > The provided INI is pre-configured — stick with it unless you know exactly what you’re doing.
 - Leave the mod **enabled** in MO2.
 
-*(insert screenshot)*
+![image](https://github.com/user-attachments/assets/a32a27e6-3a0e-4c75-9934-5c52f7db13b3)
 
 ---
 
@@ -497,14 +497,15 @@ To reduce crashing during the caching process (crashes are still expected):
 - `TrueHUD - HUD Additions` (UI Foundations separator)  
 - `Auto Parallax` (SKSE & Core DLL Mods separator)  
 
-*(insert screenshots)*
+![image](https://github.com/user-attachments/assets/9b849d81-ccb1-43d8-987d-c8d8a6aeb117)
+![image](https://github.com/user-attachments/assets/112bbbdc-5326-4858-98cd-2a379a31b85a)
 
 ---
 
 ### 📖 3. Gather Worldspaces with Grass
 1. Open **xEdit** from MO2.  
 2. On the **Module Selection** popup, just click **OK** to load everything.  
- - Loading may take several minutes (expect ~2–3 minutes).  
+ - Loading may take several minutes (mine ~2–3 minutes, your mileage may vary depending on hardware).  
  - Wait until you see:  
 
    ```
@@ -590,6 +591,24 @@ If it runs for several hours, something went wrong — delete the partially gene
    ```
    JOJ - Grass Cache (Your Profile)
    ```
+
+---
+
+### 🔄 9. Restore Normal Mod Order
+1. **Re-enable** the following mods in MO2:
+ - `TrueHUD - HUD Additions`  
+ - `Auto Parallax`  
+2. **Disable**:
+ - `No Grass in Objects`  
+3. In the **Plugins tab**:
+ - Move `TrueHUD.esl` into the **Master Plugins** group  
+ - Place it **between**:
+   ```
+   SimpleChildren.esp
+   SmoothCam.esl
+   ```
+
+![image](https://github.com/user-attachments/assets/ec6b0294-86c1-4b54-b549-568a552f69b2)
 
 ---
 
