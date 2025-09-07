@@ -42,15 +42,18 @@ Whether you want to swap just a handful of characters or redesign every NPC, NPC
 
 ---
 
-### 1) Add Your NPC Replacers
-The only reason you’d be running NPC2 is because you downloaded some NPC replacers/overhauls that you’d like to use instead of my choices (how dare you — but I forgive you).  
+1) Add Your NPC Replacers  
+As per our [Rule 11 Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-Rule-11-Guide), you should always maintain your own separator in MO2 for personal mods. This includes NPC replacers and overhauls.
 
-Before doing anything else, go ahead and **download the NPC replacers** you want, and place them into the `NPC Overhauls` separator in MO2.  
+The only reason you’d be running NPC2 is because you downloaded some NPC replacers/overhauls that you’d like to use instead of my choices (how dare you — but I forgive you).
 
-⚠️ **Important Notes:**  
-- These mods do **not** need to be enabled. NPC2 automatically detects them, so you don’t have to enable them or touch their plugins.  
-- The replacer mods can be anywhere in the load order, as long as they remain disabled. For organization, I recommend placing them into the existing `NPC Overhauls separator 
-- The `NPC Resources` separator in MO2 has a note saying *“Always keep enabled”*. Do **not** disable or change anything in `NPC Resources`. Leave them alone.  
+Before doing anything else, download the NPC replacers you want and place them into **your own NPC Overhauls separator** in MO2. Do not put them into the main list’s separators.
+
+> ⚠️ **Important Notes:**
+> - These mods do **not** need to be enabled. NPC2 automatically detects them, so you don’t have to enable them or touch their plugins.  
+> - The replacer mods can sit anywhere in the load order, as long as they remain disabled. For proper organization, always keep them in your own NPC Overhauls separator, separate from the core list.  
+> - The **NPC Resources** separator in MO2 has a note saying *“Always keep enabled”*. Do not disable or change anything in NPC Resources — leave them alone.  
+
 
 ![image](https://github.com/user-attachments/assets/c394c599-5af3-422d-b972-cc980495eeeb)  
 
