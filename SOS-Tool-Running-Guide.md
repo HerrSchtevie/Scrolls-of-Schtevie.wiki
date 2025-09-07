@@ -12,18 +12,19 @@ This guide walks you through **how to run all tools**, but not all of them need 
 
 ## 📚 Table of Contents
 
-- [⚠️ Disclaimer – Read This First](#disclaimer)
-- [🗂️ Summary of Tools](#summary)
-- [Step 0: Run Pandora](#pandora)
-- [Step 1: Run Synthesis](#synthesis)
-- [Step 1.5: Optional VRAMr Output](#vramr)
-- [Step 2: Run ParallaxGen](#parallaxgen)
-- [Step 3: Run xLODGen](#xlodgen)
-- [Step 3.5: Grass Cache (Optional / Advanced)](#grass)
-- [Step 4: Run TexGen](#texgen)
-- [Step 5: Run DynDOLOD](#dyndolod)
-- [Conclusion](#conclusion)
-- [Final Reminder](#final)
+## 📚 Table of Contents
+- ⚠️ [Disclaimer – Read This First](#disclaimer)
+- 🗂️ [Summary of Tools](#summary)
+- 🕺 [Step 0: Run Pandora](#pandora)
+- ⚙️ [Step 1: Run Synthesis](#synthesis)
+- 🔧 [Step 1.5: Optional VRAMr Output](#vramr)
+- 🧱 [Step 2: Run ParallaxGen](#parallaxgen)
+- 🌄 [Step 3: Run xLODGen](#xlodgen)
+- 🌾 [Step 3.5: Grass Cache (Optional / Advanced)](#grass)
+- 🧵 [Step 4: Run TexGen](#texgen)
+- 🧠 [Step 5: Run DynDOLOD](#dyndolod)
+- ✅ [Conclusion](#conclusion)
+- 📜 [Final Reminder](#final)
 
 ---
 <a id="disclaimer"></a>
@@ -48,6 +49,7 @@ By making alterations, you accept that:
 Proceed with caution. You have been warned.
 
 ---
+<a id="summary"></a>
 
 ### 🕺 Pandora
   - **When to run:** After **adding or removing any animation mod** — including locomotion, idle, combat, OAR animations, or MCO/DAR-based behavior changes.  
@@ -89,6 +91,7 @@ This step is only required if you're **adding or removing animation mods** in JO
 If you haven’t changed any animations, you can **skip this step** and proceed directly to **Step 1: Synthesis**.
 
 ---
+<a id="pandora"></a>
 
 ### 🧹 1. Clear Old Pandora Output
 
@@ -148,6 +151,7 @@ You're good to **close Pandora** at this point.
 > 🔄 **Don't forget to refresh MO2** after closing Pandora so the output is recognized properly.
 
 ---
+<a id="synthesis"></a>
 
 ## ⚙️ Step 1: Run Synthesis
 
@@ -206,6 +210,7 @@ If you receive a **blocking error** when launching or running Synthesis:
 - Reboot your PC to clear temp/cache files and try again.
 
 ---
+<a id="vramr"></a>
 
 ## 🔧 Step 1.5: Optional VRAMr Output (Recommended for Performance Users)
 
@@ -238,6 +243,7 @@ If you choose to generate a **VRAMr Output**, refer to the official resources be
 ✅ If you're not generating a custom VRAMr output, skip this step and move on to **ParallaxGen**.
 
 ---
+<a id="parallaxgen"></a>
 
 ## 🏔️ Step 2: Run ParallaxGen
 
@@ -329,6 +335,7 @@ In the **right-side Plugins tab** of MO2:
 You're now ready to move on to the next tool!
 
 ---
+<a id="xlodgen"></a>
 
 ## 🌄 Step 3: Run xLODGen
 
@@ -444,6 +451,7 @@ After the LOD levels have been generated, your files will be located in:
 ✅ That’s it! You’re now ready to move on to **TexGen**.
 
 ---
+<a id="grass"></a>
 
 ## 🌾 Step 3.5: Grass Cache (Optional / Advanced)
 
@@ -488,6 +496,7 @@ All required plugins and mod files are already included in JOJ, so earlier steps
 ✅ Once finished (or skipped), you’re ready to move on to **TexGen**.
 
 ---
+<a id="texgen"></a>
 
 ## 🎨 Step 4: Run TexGen
 
@@ -569,6 +578,7 @@ Once TexGen completes, it will display a message and a **button to exit**:
 ✅ TexGen is now complete! You're ready for the final step: DynDOLOD.
 
 ---
+<a id="dyndolod"></a>
 
 ## 🏰 Step 5: Run DynDOLOD
 
@@ -724,6 +734,7 @@ Make sure **all three are enabled**, then drag them into the correct plugin grou
 > If you are using the **Performance** profiles and have a VRAMr Output, you must **re-enable** it.
 
 ---
+<a id="conclusion"></a>
 
 ## ✅ Conclusion
 
@@ -737,6 +748,7 @@ You’ve now finished running all 5 major tools for **Journals of Jyggalag**:
 If you’ve followed each step carefully, your modlist is now fully rebuilt with accurate terrain, texture, parallax, LOD, and worldspace data.
 
 ---
+<a id="final"></a>
 
 ### ⚠️ Final Reminder
 
