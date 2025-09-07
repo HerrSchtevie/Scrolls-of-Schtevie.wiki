@@ -8,7 +8,7 @@ This modlist comes preconfigured with a complete controller setup using a curate
 
 > ✅ **These mods are disabled by default in any Scrolls of Schtevie list.**
 
-![image](https://github.com/user-attachments/assets/6c14e1bf-cf4c-45a2-9378-6dccc1681f0b)
+![image](https://github.com/user-attachments/assets/20d6e360-5f30-40b5-83d4-60fc865f1a43)
 
 
 
