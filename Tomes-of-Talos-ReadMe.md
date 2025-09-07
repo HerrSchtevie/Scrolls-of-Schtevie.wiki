@@ -6,9 +6,9 @@
 
 ### 📎 Community
 
-| [Join our Discord](https://discord.gg/scrollsofschtevie) | [View on Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/154277) | [Support on Ko-fi](https://ko-fi.com/herrschtevie) | [Load Order Library](https://loadorderlibrary.com/lists/tomes-of-talos) | [Watch on Twitch](https://www.twitch.tv/herrschtevie) |
-|:--:|:--:|:--:|:--:|:--:|
-| Join the Community | View the Modlist | Buy Me a Coffee | View Full Load Order | Watch Live on Twitch |
+| [Join our Discord](https://discord.gg/scrollsofschtevie) | [View on Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/154277) | [View Changelog](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Tomes-of-Talos-Changelog) | [Support on Ko-fi](https://ko-fi.com/herrschtevie) | [Load Order Library](https://loadorderlibrary.com/lists/tomes-of-talos) | [Watch on Twitch](https://www.twitch.tv/herrschtevie) |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| Join the Community | View the Modlist | See Version History | Buy Me a Coffee | View Full Load Order | Watch Live on Twitch |
 
 ---
 
