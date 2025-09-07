@@ -44,7 +44,7 @@ Use these alongside the list-specific guides for the best experience.
   <img src="https://raw.githubusercontent.com/HerrSchtevie/Journals-of-Jyggalag/refs/heads/main/JOJ_dark_fantasy_splash.png" alt="JOJ Splash" width="800">
 </p>
 
-- [🧠 JOJ Overview](Journals-of-Jyggalag-Overview)  
+- [📖 JOJ Overview](Journals-of-Jyggalag-Overview)  
   High-level intro to the list, its themes, audience, and structure.
 
 - [📘 JOJ ReadMe](Journals-of-Jyggalag-ReadMe)  
