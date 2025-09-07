@@ -37,7 +37,7 @@ These resources cover universal tools, troubleshooting, and gameplay systems tha
 - [🧩 SOS Rule 11 Guide](SOS-Rule-11-Guide)  
   Understanding list modifications and their risks  
 - [🧑‍🎨 SOS EasyNPC Guide - OBSOLETE](SOS-EasyNPC-Guide-Obsolete)  
-  Instructions for editing NPC appearances using EasyNPC and mugshots. (SOS no longer uses EasyNPC, obsolete guide)
+  SOS lists no longer uses EasyNPC. This guide remains here only as a general reference for anyone who still wishes to use EasyNPC on their own.
 
 Use these alongside the list-specific guides for the best experience.  
 
