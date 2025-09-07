@@ -8,6 +8,7 @@
 - [🏠 SOS Player Home Guide](SOS-Player-Home-Guide)
 - [🎭 SOS NPC Plugin Chooser 2 Guide](SOS-NPC-Plugin-Chooser-2-Guide)
 - [🧩 SOS Rule 11 Guide](SOS-Rule-11-Guide)
+- [🧑‍🎨 SOS Easy NPC Guide - OBSOLETE](SOS-EasyNPC-Guide-Obsolete)
 
 
 # 🛡️ Journals of Jyggalag (JOJ)
@@ -15,7 +16,6 @@
 - [📘 JOJ ReadMe](Journals-of-Jyggalag-ReadMe)
 - [📝 JOJ Changelog](JOJ-Changelog)
 - [🧭 JOJ Gameplay Guide](JOJ-Gameplay-Guide)
-- [🧑‍🎨 JOJ Easy NPC Guide - OBSOLETE](JOJ-EasyNPC-Guide-Obsolete)
 
 
 # 🗡️ Tomes of Talos (TOT)
