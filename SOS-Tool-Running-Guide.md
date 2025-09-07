@@ -157,8 +157,10 @@ Each **Journals of Jyggalag** profile uses a prebuilt Synthesis configuration.
 
 ![image](https://github.com/user-attachments/assets/924a565a-6ee5-49c2-8c46-9c6a9a70d920)
 
-4. Once selected, click the **Run** button in the **bottom-left corner**.  
+4. Once you have selected your profile, click the left arrow at the top left of the screen to return to the main window, then click the **Run** button in the **bottom-left corner**.  
    Synthesis will now execute all patchers relevant to your chosen profile.
+<img width="1050" height="663" alt="image" src="https://github.com/user-attachments/assets/d25c391b-27cb-42ef-bbd2-40c7d0adaa64" />
+
 
 5. When complete, you’ll see **“Complete”** in purple text at the top-left corner.
 
