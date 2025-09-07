@@ -40,7 +40,6 @@ From ancient Dwemer ruins to Daedric realms and underground cults, HOH includes 
 - Wyrmstooth  
 - Glenmoril  
 - Unslaad  
-- Carved Brink  
 - The Tools of Kagrenac  
 - The Gray Cowl of Nocturnal  
 - Sirenroot  
