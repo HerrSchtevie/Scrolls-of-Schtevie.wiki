@@ -36,6 +36,8 @@ These resources cover universal tools, troubleshooting, and gameplay systems tha
   Managing and customizing NPC appearances  
 - [🧩 SOS Rule 11 Guide](SOS-Rule-11-Guide)  
   Understanding list modifications and their risks  
+- [🧑‍🎨 SOS EasyNPC Guide - OBSOLETE](SOS-EasyNPC-Guide-Obsolete)  
+  Instructions for editing NPC appearances using EasyNPC and mugshots. (SOS no longer uses EasyNPC, obsolete guide)
 
 Use these alongside the list-specific guides for the best experience.  
 
@@ -59,9 +61,6 @@ Use these alongside the list-specific guides for the best experience.
 
 - [🧭 JOJ Gameplay Guide](JOJ-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.
-
-- [🧑‍🎨 JOJ EasyNPC Guide - OBSOLETE](JOJ-EasyNPC-Guide-Obsolete)  
-  Instructions for editing NPC appearances using EasyNPC and mugshots.
 
 ---
 
