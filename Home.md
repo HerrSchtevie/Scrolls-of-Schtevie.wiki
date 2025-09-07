@@ -24,8 +24,10 @@ These resources cover universal tools, troubleshooting, and gameplay systems tha
   Covers when and how to safely run Pandora, Synthesis, ParallaxGen, xLODGen, TexGen, and DynDOLOD
 - [🎮 SOS Controller Setup Guide](SOS-Controller-Guide)  
   How to enable and configure controller support
-- [🧑‍🤝‍🧑 SOS NPC Plugin Chooser 2 Guide](#) – Managing and customizing NPC appearances  
-- [🧩 SOS Rule 11 Guide](#) – Understanding list modifications and their risks  
+- [🧑‍🤝‍🧑 SOS NPC Plugin Chooser 2 Guide](#)  
+  GUIDE COMING SOON - Managing and customizing NPC appearances  
+- [🧩 SOS Rule 11 Guide](SOS-Rule-11-Guide)  
+  Understanding list modifications and their risks  
 
 Use these alongside the list-specific guides for the best experience.  
 
