@@ -33,23 +33,23 @@ From ancient Dwemer ruins to Daedric realms and underground cults, HOH includes 
 
 **Major quests include:**  
 
-- Legacy of the Dragonborn  
-- The Forgotten City  
-- VIGILANT  
-- Project AHO  
-- Wyrmstooth  
-- Glenmoril  
-- Unslaad  
-- The Tools of Kagrenac  
-- The Gray Cowl of Nocturnal  
-- Sirenroot  
-- Olenveld  
-- DAc0da  
-- Moon and Star  
-- Legends of Aetherium  
-- Heart of the Reach  
-- Ascend  
-- Sleepwalking into a Nightmare  
+- Legacy of the Dragonborn
+- DAc0da
+- Vigilant
+- Glenmoril
+- Unslaad
+- The Forgotten City
+- Project AHO
+- Wyrmstooth
+- The Tools of Kagrenac
+- The Gray Cowl of Nocturnal
+- Sirenroot
+- Olenveld
+- Moon and Star
+- Legends of Aetherium
+- Heart of the Reach
+- Ascend
+- Sleepwalking into a Nightmare
 - *…and many more*   
 
 ---
