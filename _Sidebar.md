@@ -15,9 +15,6 @@
 - [📘 JOJ ReadMe](Journals-of-Jyggalag-ReadMe)
 - [📝 JOJ Changelog](JOJ-Changelog)
 - [🧭 JOJ Gameplay Guide](JOJ-Gameplay-Guide)
-- [JOJ Follower Guide](JOJ-Follower-Guide)
-- [JOJ Player Home Guide](JOJ-Player-Home-Guide)
-- [JOJ Rule 11 Guide](JOJ-Rule-11-Guide)
 - [JOJ Easy NPC Guide - OBSOLETE](JOJ-EasyNPC-Guide-Obsolete)
 
 
@@ -25,18 +22,21 @@
 - [📖 TOT Overview](Tomes-of-Talos-Overview)
 - [📘 TOT ReadMe](Tomes-of-Talos-ReadMe)
 - [📝 TOT Changelog](Tomes-of-Talos-Changelog)
+- [🧭 JOJ Gameplay Guide](TOT-Gameplay-Guide)
 
 
 # 🦌 Hymns of Hircine (HOH)
 - [📖 HOH Overview](Hymns-of-Hircine-Overview)  
 - [📘 HOH ReadMe](Hymns-of-Hircine-ReadMe)  
 - [📝 HOH Changelog](Hymns-of-Hircine-Changelog)  
+- [🧭 JOJ Gameplay Guide](HOH-Gameplay-Guide)
 
 
 # 🪻 Diaries of Dibella (DOD)
 - [📖 DOD Overview](Diaries-of-Dibella-Overview)  
 - [📘 DOD ReadMe](Diaries-of-Dibella-ReadMe)  
 - [📝 DOD Changelog](Diaries-of-Dibella-Changelog)  
+- [🧭 JOJ Gameplay Guide](DOD-Gameplay-Guide)
 
 
 # 🏛️ Community
