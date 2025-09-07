@@ -35,7 +35,7 @@ These resources cover universal tools, troubleshooting, and gameplay systems tha
 - [🧑‍🤝‍🧑 SOS Follower Guide](SOS-Follower-Guide)  
   List of custom followers, where to find them, and compatibility notes.
 - [🏠 SOS Player Home Guide](SOS-Player-Home-Guide)  
-  List of custom followers, where to find them, and compatibility notes.
+  Overview of player homes included in the lists, with details on features, acquisition methods, and location.
 - [🎭 SOS NPC Plugin Chooser 2 Guide](SOS-NPC-Plugin-Chooser-2-Guide)  
   Managing and customizing NPC appearances  
 - [🧩 SOS Rule 11 Guide](SOS-Rule-11-Guide)  
