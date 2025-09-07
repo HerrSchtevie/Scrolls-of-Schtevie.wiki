@@ -142,7 +142,7 @@ Ensure the following (these values are preconfigured in the Scrolls of Schtevie 
 
 **Mod Environment Section**  
 - **Mods Folder:** `YourDrive:\Journals of Jyggalag\mods`    
-- **Mugshots Folder (Optional):** `A:\Mugshots`` 
+- **Mugshots Folder (Optional):** `A:\Mugshots` 
   *(Only needed if you’re using mugshots. Yours will differ depending on setup.)*  
 
 **Output Settings Section**  
