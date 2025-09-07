@@ -43,6 +43,7 @@ Whether you want to swap just a handful of characters or redesign every NPC, NPC
 ---
 
 1) Add Your NPC Replacers  
+
 As per our [Rule 11 Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-Rule-11-Guide), you should always maintain your own separator in MO2 for personal mods. This includes NPC replacers and overhauls.
 
 The only reason you’d be running NPC2 is because you downloaded some NPC replacers/overhauls that you’d like to use instead of my choices (how dare you — but I forgive you).
