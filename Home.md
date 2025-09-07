@@ -5,7 +5,7 @@
   <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/pictures/SOS%20Scroll.png" alt="SOS Scroll" width="768"/>
 </p>
 
-Welcome to the official wiki for the Scrolls of Schtevie — the central archive for all modlists curated by Herr Schtevie.
+Welcome to the official wiki for the Scrolls of Schtevie — the central archive for all modlists curated by Herr Schtevie and the SOS Team.
 
 Each modlist has its own tailored installation guide, overview, and support resources. Choose your journey below:
 
