@@ -50,8 +50,8 @@ Hymns of Hircine (HOH) is the immersive challenge modlist from the Scrolls of Sc
   Legacy of the Dragonborn, The Forgotten City, VIGILANT, Project AHO, Wyrmstooth, Glenmoril, Unslaad, The Tools of Kagrenac, The Gray Cowl of Nocturnal, Sirenroot, Olenveld, DaCoda, Moon and Star, Legends of Aetherium, Heart of the Reach, Ascend, Sleepwalking into a Nightmare — and many more.
 
 - **Combat & Perks:**  
-  For Honor in Skyrim via MCO
-, True directional movement﻿, stamina-based dodge rolling, full magic overhaul. Combat is fast, fluid, and deadly — built to challenge every playstyle with modern animation and progression systems.
+  For Honor in Skyrim via MCO  
+True directional movement﻿, stamina-based dodge rolling, full magic overhaul. Combat is fast, fluid, and deadly — built to challenge every playstyle with modern animation and progression systems.  
   Perk overhaul from Synergy - Skills and Perks Reimagined, with support from Mannaz, Freyr, Sacrilege, Growl, and Gods & Worship.
 
 - **Survival and Needs:**  
