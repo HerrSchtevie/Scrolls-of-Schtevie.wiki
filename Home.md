@@ -29,17 +29,17 @@ These resources cover universal tools, troubleshooting, and gameplay systems tha
 > The steps and processes, however, remain the same across all **Scrolls of Schtevie** modlists.
 
 - [🛠️ SOS Tool Running Guide](SOS-Tool-Running-Guide)  
-  Covers when and how to safely run Pandora, Synthesis, ParallaxGen, xLODGen, TexGen, and DynDOLOD
+  Covers when and how to safely run Pandora, Synthesis, ParallaxGen, xLODGen, TexGen, and DynDOLOD.  
 - [🎮 SOS Controller Setup Guide](SOS-Controller-Guide)  
-  How to enable and configure controller support
+  How to enable and configure controller support.  
 - [🧑‍🤝‍🧑 SOS Follower Guide](SOS-Follower-Guide)  
-  List of custom followers, where to find them, and compatibility notes.
+  List of custom followers, where to find them, and compatibility notes.  
 - [🏠 SOS Player Home Guide](SOS-Player-Home-Guide)  
   Overview of player homes included in the lists, with details on features, acquisition methods, and location.
 - [🎭 SOS NPC Plugin Chooser 2 Guide](SOS-NPC-Plugin-Chooser-2-Guide)  
-  Managing and customizing NPC appearances  
+  Managing and customizing NPC appearances.  
 - [🧩 SOS Rule 11 Guide](SOS-Rule-11-Guide)  
-  Understanding list modifications and their risks  
+  Understanding list modifications and their risks.  
 - [🧑‍🎨 SOS EasyNPC Guide - OBSOLETE](SOS-EasyNPC-Guide-Obsolete)  
   SOS lists no longer uses EasyNPC. This guide remains here only as a general reference.
 
