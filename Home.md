@@ -15,7 +15,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 ---
 
-## 📚 Shared Guides
+## 📚 Scrolls of Schtevie Guides
 
 Some guides apply across **all four modlists** — whether you walk the path of Order, Faith, the Hunt, or Desire.  
 These resources cover universal tools, troubleshooting, and gameplay systems that every traveler will need.  
