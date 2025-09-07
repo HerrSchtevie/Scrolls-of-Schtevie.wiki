@@ -126,7 +126,7 @@ This will automatically load all of my pre-selected NPC appearances, making it m
 
 - Click **Import My Choices** in the top-right corner
 
-![image](https://github.com/user-attachments/assets/f277038d-8c82-41af-b5e2-746f34d861a3)  
+![image](https://github.com/user-attachments/assets/b99adc7a-9a59-4ee4-8732-4a01b9dbacf7)  
  
 - Navigate to:
 
@@ -138,7 +138,7 @@ This will automatically load all of my pre-selected NPC appearances, making it m
 
 - Click **Yes** on the **Confirm Import** popup *(screenshot)*  
 
-![image](https://github.com/user-attachments/assets/b99adc7a-9a59-4ee4-8732-4a01b9dbacf7)  
+![image](https://github.com/user-attachments/assets/005b44b6-c2d3-4e3c-be83-39718a8b5024)  
 
 - Click **OK** on the confirmation dialog  
 
