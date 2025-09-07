@@ -36,7 +36,28 @@ Whether you want to swap just a handful of characters or redesign every NPC, NPC
 
 ## 🚀 Getting Started
 
-### 1) Setup a Mugshots Folder
+---
+
+### 1) Prepare Your NPC Merge Mod
+Since the Scrolls of Schtevie modlists already come with a preconfigured `JOJ - NPC Merge` mod and plugin, you have two options:
+
+1. **Replace the existing merge**  
+   - Delete the contents of the previous output located in the `JOJ - NPC Merge` mod under the **Outputs** separator  
+   - Build your own merge, making sure the **output path points back to that same mod folder**  
+
+2. **(Recommended) Create your own NPC Merge mod**  
+   - Right-click the **Outputs** separator → **All Mods** → **Create empty mod inside**  
+   - Name this new mod (for example: `My NPC2 Output`)  
+   - Place your new mod directly **below** the existing `JOJ - NPC Merge` mod  
+   - Deactivate the original `JOJ - NPC Merge` mod  
+
+- This way you have a safe backup to revert to as well
+
+![image](https://github.com/user-attachments/assets/d98999e7-c90d-427f-85c1-f0bf4f7d6d8b)  
+
+---
+
+### 2) Setup a Mugshots Folder
 Mugshots are preview images of NPCs that make it much easier to choose between different replacer options.  
 
 - You’ll need to collect mugshots for the NPC replacer mods you want to use.  
@@ -59,7 +80,7 @@ This site provides searchable previews for many NPC overhauls, which can help gu
 
 ---
 
-### 2) Booting NPC Plugin Chooser 2
+### 3) Booting NPC Plugin Chooser 2
 - Launch **NPC Plugin Chooser 2** from the MO2 dropdown menu.  
 - On first launch, you may see an error message about:  
   `RU_CityTreesSE.esm`  
@@ -69,7 +90,7 @@ This site provides searchable previews for many NPC overhauls, which can help gu
 
 ---
 
-### 3) Import Existing Choices
+### 4) Import Existing Choices
 Once NPC2 has fully loaded, I recommend importing the included choices file: `JOJ - NPC2 Choices.json`.  
 
 This will automatically load all of my pre-selected NPC appearances, making it much easier if you only want to tweak a few NPCs. If you’d prefer to handpick **every single NPC appearance from scratch**, you can skip this step.
