@@ -202,7 +202,7 @@ Before you begin, make sure you meet the following **hard requirements**:
 
    > ⚠️ You **must be logged into LoversLab** to access the direct download link.
 
-   Once downloaded, **place the file into your `\downloaded mods` folder**.
+   Once downloaded, **place the file into your `\downloads` folder**.
 
    > ❌ **If you skip this step**, Wabbajack will **fail during installation** and display an error telling you to manually download this mod.  
    > ✅ Downloading and placing it correctly will allow the install to continue without errors.
@@ -276,14 +276,14 @@ Before diving into your playthrough, take a moment to configure the list to matc
 
 ### 🖥️ Widescreen & Resolution Support
 
-Journals of Jyggalag includes full widescreen support with UI presets for all major aspect ratios. These options are found near the **bottom of MO2** under the **`Resolution Presets`** separator (highlighted in blue).
+Hymns of Hircine includes full widescreen support with UI presets for all major aspect ratios. These options are found near the **bottom of MO2** under the **`Resolution Presets`** separator (highlighted in blue).
 
 - **✅ Always enabled:**
-  - `JOJ - Core UI`
+  - `HOH - Core UI`
 
 - **Choose one (and only one) based on your monitor:**
-  - `JOJ - 21x9 UI Patch` → for ultrawide (21:9)
-  - `JOJ - 32x9 UI Patch` → for super ultrawide (32:9)
+  - `HOH - 21x9 UI Patch` → for ultrawide (21:9)
+  - `HOH - 32x9 UI Patch` → for super ultrawide (32:9)
 
  ![image](https://github.com/user-attachments/assets/e7f5649a-6ba4-4567-9f4a-2fbdb0bc26f1)
 
@@ -294,7 +294,7 @@ Journals of Jyggalag includes full widescreen support with UI presets for all ma
 
 ### 🎮 Controller Support (Optional)
 
-Controller support is fully integrated into JOJ — but all related mods are **disabled by default** so players can opt in manually. To enable controller support:
+Controller support is fully integrated into HOH — but all related mods are **disabled by default** so players can opt in manually. To enable controller support:
 
 1. Scroll to the **`Controller Support`** separator in MO2 (highlighted in blue).
 2. **Enable all of the following mods**:
@@ -317,12 +317,12 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 ### 4. **Set the Executable and Launch the Game**
 
-- Ensure **`Journals of Jyggalag`** is selected as the modlist in the **top-right executable dropdown** in MO2.
+- Ensure **`Hymns of Hircine`** is selected as the modlist in the **top-right executable dropdown** in MO2.
 - Click **Run** to start the game.
 
 > ⚠️ **Important Warning: Never Click "Unlock" in MO2**
 >
-> Do **not** click **"Unlock"** in Mod Organizer 2 while Journals of Jyggalag is launching or running.
+> Do **not** click **"Unlock"** in Mod Organizer 2 while Hymns of Hircine is launching or running.
 >
 > **The game may take several minutes to launch depending on your system specs.**  
 > That’s normal. Be patient. If it’s taking forever, your PC might just be a potato in disguise. Don’t take it out on MO2.
@@ -375,7 +375,7 @@ For more information on controller support, NPC management, and running essentia
 - ⚠️ [Rule 11 Modding Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Rule-11-Guide)  
   A detailed breakdown of how to add your own mods. This falls under **Rule 11** — support is not guaranteed and you’re on your own.
 
-- 🧭 [JOJ Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Gameplay-Guide)  
+- 🧭 [HOH Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Gameplay-Guide)  
   Tips, tricks, and detailed info on systems, progression, and mechanics unique to the modlist.
 
 - 🧙‍♂️ [JOJ Follower Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Follower-Guide)  
@@ -421,10 +421,10 @@ If you encounter issues:
 
 ## 📸 Screenshots
 
-![Screenshot746](https://github.com/user-attachments/assets/24db3828-9f30-45d0-9bd5-7ce3261d65ad)
-![Screenshot746](https://github.com/user-attachments/assets/4a3131ff-cb3b-42fd-9441-7920610ad885)
-![SkyrimSE_2025-05-05_18-13-53](https://github.com/user-attachments/assets/9497cd29-0583-47ee-8844-59e180adce40)
-![Screenshot748](https://github.com/user-attachments/assets/961bed94-9a11-4bd9-ab82-a3d744678a5b)
+![Screenshot746](https://i.imgur.com/NmnkO8F.png)
+![Screenshot746](https://i.imgur.com/3sGi2aX.png)
+![SkyrimSE_2025-05-05_18-13-53](https://i.imgur.com/Q61TVTQ.jpeg)
+![Screenshot748](https://i.imgur.com/iwWGkH9.jpeg)
 ![image](https://github.com/user-attachments/assets/43647165-2094-4c42-a9c8-8cff2ada0c4a)
 
 
@@ -451,7 +451,7 @@ Whether you're here for the lore, the visuals, the chaos, or the adult content �
 
 If you enjoyed the list, consider joining the [Discord](https://discord.gg/8ZCa7w8BZQ), sharing your screenshots, and helping others in the community. Your feedback, bug reports, and kind words help keep this project alive and growing.
 
-May Order guide you, Champion.
+May Hircine’s blessing guide you, Hunter.
 
 ![Jyggalag_red_resized](https://github.com/user-attachments/assets/8af6f27c-fb04-41af-b6e8-7704127730ee)
 
