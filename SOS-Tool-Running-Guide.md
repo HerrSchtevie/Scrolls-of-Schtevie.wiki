@@ -1,8 +1,8 @@
-## 🛠️ Tool Running Guide – Journals of Jyggalag
+## 🛠️ Tool Running Guide – Scrolls of Schtevie Modlists
 
 ---
 
-This is the **complete guide** to running your tools on **Journals of Jyggalag**.
+This is the **complete guide** to running your tools on the **Scrolls of Schtevie** modlists.
 
 This guide walks you through **how to run all tools**, but not all of them need to be run **every time** you make changes. Below is a summary of when and why each tool should be run:
 
@@ -10,7 +10,10 @@ This guide walks you through **how to run all tools**, but not all of them need 
 
 ### ⚠️ DISCLAIMER – READ THIS FIRST
 
-Adding any mods to **Journals of Jyggalag** falls under **Rule 11**:  
+> This guide was originally assembled using **Journals of Jyggalag** as the reference list.  
+> While the instructions apply across all **Scrolls of Schtevie** modlists, some screenshots, plugin orders, or plugin numbers may differ slightly between lists. The core process and steps remain the same.
+
+Adding any mods to **Scrolls of Schtevie Modlists** falls under **Rule 11**:  
 You are modifying the list **at your own risk**.
 
 While we’re happy to try and assist in the Discord, the team is **not obligated** to troubleshoot issues caused by your additions or changes.
