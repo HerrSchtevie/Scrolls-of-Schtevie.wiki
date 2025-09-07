@@ -138,12 +138,9 @@ Ensure the following (these values are preconfigured in the Scrolls of Schtevie 
 - **Output Plugin Name:** `My NPC2 Merge`   
 - **Patching Mode:** `CreateAndPatch`  
 - **Override Handling Mode:** `Ignore`  
-- ✅ Check the **Auto-ESLify** box  
-- ❌ Leave the other boxes unchecked  
+- ❌ The rest of the settings can be ignored.  
 
-The rest of the settings can be ignored.  
-
-![image](https://github.com/user-attachments/assets/341a2012-749d-44d7-b11c-17ba1e7c9340)  
+![image](https://github.com/user-attachments/assets/d0d7eca2-222d-4b39-9d7d-6ff789bd811a)  
 
 ---
 
