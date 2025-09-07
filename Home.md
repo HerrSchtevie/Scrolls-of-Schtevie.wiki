@@ -20,6 +20,13 @@ Each modlist has its own tailored installation guide, overview, and support reso
 Some guides apply across **all four modlists** — whether you walk the path of Order, Faith, the Hunt, or Desire.  
 These resources cover universal tools, troubleshooting, and gameplay systems that every traveler will need.  
 
+Some guides apply across all four modlists — whether you walk the path of Order, Faith, the Hunt, or Desire.  
+These resources cover universal tools, troubleshooting, and gameplay systems that every traveler will need.  
+
+> **Disclaimer:**  
+> These guides were originally written for **Journals of Jyggalag**, so some screenshots, plugin orders, or examples may not be 100% accurate for the other lists.  
+> The steps and processes, however, remain the same across all **Scrolls of Schtevie** modlists.
+
 - [🛠️ SOS Tool Running Guide](SOS-Tool-Running-Guide)  
   Covers when and how to safely run Pandora, Synthesis, ParallaxGen, xLODGen, TexGen, and DynDOLOD
 - [🎮 SOS Controller Setup Guide](SOS-Controller-Guide)  
