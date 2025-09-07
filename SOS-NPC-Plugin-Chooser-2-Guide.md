@@ -267,4 +267,6 @@ If something breaks, crashes, or looks strange, support may be limited. The team
 
 That said — I hope you enjoy bringing your own vision of Skyrim’s characters to life. Thanks again for being part of this project and this community.  
 
+![image](https://github.com/user-attachments/assets/8c8a43ca-872d-42e2-a12e-54e7354669ce)  
+
 — Herr Schtevie  
