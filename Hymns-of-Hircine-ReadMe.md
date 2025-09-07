@@ -54,7 +54,7 @@ Hymns of Hircine (HOH) is the immersive challenge modlist from the Scrolls of Sc
 , True directional movement﻿, stamina-based dodge rolling, full magic overhaul. Combat is fast, fluid, and deadly — built to challenge every playstyle with modern animation and progression systems.
   Perk overhaul from Synergy - Skills and Perks Reimagined, with support from Mannaz, Freyr, Sacrilege, Growl, and Gods & Worship.
 
-- ** Survival and Needs:**
+- **Survival and Needs:**
    Last Seed, Frostfall, Campfire, Hunterborn, Stress and Fear, Bathing in Skyrim, and CACO all contribute to the immersion experience.
 
 - **City and World Overhauls:**  
