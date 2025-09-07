@@ -268,7 +268,7 @@ In **Mod Organizer 2**, scroll to the bottom of the left panel and locate the `O
 - `JOJ - DynDOLOD Output (Your Profile)`
 - `JOJ - TexGen Output (Your Profile`
 
-![image](https://github.com/user-attachments/assets/c9bae4d0-46c7-4ea3-85c1-c99f85048356)
+![image](https://github.com/user-attachments/assets/f3d6e52f-ebdc-419a-b024-4886ec9ac6f5)
 
 
 ✅ Keep these disabled for now, even after the ParallaxGen step is complete.
