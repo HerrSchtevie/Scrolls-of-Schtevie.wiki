@@ -132,8 +132,6 @@ This modlist includes several tools to help you tailor your controller experienc
 
 ⌨️ Keyboard and Mouse Mapping
 
-⌨️ Keyboard and Mouse Mapping
-
 For detailed keyboard and mouse mapping, press `F11` in-game to open the [Hotkey Reminder](https://www.nexusmods.com/skyrimspecialedition/mods/115853).  
 
 > ⚠️ Note: the controller layout shown on this reminder is **not accurate** — which is why this guide exists.  
