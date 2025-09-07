@@ -1,7 +1,95 @@
-# 🎭 NPC Plugin Chooser 2 Guide
+## 🎭 Scrolls of Schtevie - NPC Plugin Chooser 2 (NPC2) Guide
 
-This guide is currently **in development** and will be added to the Scrolls of Schtevie wiki soon.  
+### 📖 Introduction
+[**NPC Plugin Chooser 2**](https://github.com/Piranha91/NPC-Plugin-Chooser-2) is a utility created by [**Piranha91**](https://next.nexusmods.com/profile/Piranha91?gameId=1704), also available on [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/157055).  
 
-In the meantime, please refer to the **official README** from the author of NPC Plugin Chooser 2 for full instructions and usage details:  
+This tool allows you to manage **which mod provides the appearance of each NPC** in Skyrim.  
+When multiple NPC overhauls are installed, they often conflict — leading to problems like mismatched faces, missing headparts, or the dreaded **dark face bug**.  
 
-👉 [NPC Plugin Chooser 2 – Official README](https://github.com/Piranha91/NPC-Plugin-Chooser-2/blob/master/README.md)
+With NPC2, you can:
+- **Mix and match NPC overhauls** — choose your favorite appearance for each character from any installed mod  
+- **Avoid conflicts automatically** — NPC2 ensures only one appearance “wins” so your load order stays clean  
+- **Prevent dark face bugs** — by generating a single merged plugin, NPC2 keeps faces and headparts consistent  
+
+### 🎯 Why We Use It
+The Scrolls of Schtevie lists rely on many appearance overhauls to create a more immersive, visually appealing Skyrim.  
+Without a tool like NPC2, these mods would constantly overwrite each other and cause broken NPC visuals.  
+
+By running NPC2:
+- We keep the **best appearance options** from multiple mods  
+- We ensure NPC visuals remain **stable and consistent**  
+- We make the modlist easier to update and maintain without rebuilding merges manually  
+
+In short: **NPC2 is our safeguard against NPC conflicts**, and it allows for maximum flexibility while preserving stability.
+
+---
+
+### 🧑‍🤝‍🧑 NPC Overhauls in Scrolls of Schtevie
+All **Scrolls of Schtevie modlists** come preconfigured with the full set of NPC replacers we utilize.  
+This makes it much easier for users to:
+- **Mix and match NPC appearances** across different replacer mods  
+- **Customize or completely overhaul** all NPCs in the game with minimal effort  
+
+Whether you want to swap just a handful of characters or redesign every NPC, NPC2 streamlines the process.
+
+---
+
+## 🚀 Getting Started
+
+### 1) Setup a Mugshots Folder
+Mugshots are preview images of NPCs that make it much easier to choose between different replacer options.  
+
+- You’ll need to collect mugshots for the NPC replacer mods you want to use.  
+- Many of these are already available in **community mugshot packs** on Nexus:
+
+   - [SirLach's EasyNPC Mugshot Packs](https://www.nexusmods.com/skyrimspecialedition/mods/74398?tab=description)  
+     *Includes mugshots for many major NPC overhauls used in JOJ.*  
+
+   - [Natural Lighting Mugshots (for EasyNPC)](https://www.nexusmods.com/skyrimspecialedition/mods/97595)  
+     *Well-lit mugshots with a clean background for a wide variety of NPCs.*  
+
+> 📌 **Note:** Mugshots are optional.  
+> NPC2 will work fine without them, but having mugshots makes choosing between multiple NPC appearances **much easier and more user-friendly**.
+
+---
+
+### 🌐 Alternative: NPC Face Finder
+If you don’t want to download mugshot packs, you can simply use the website [**NPC Face Finder**](https://npcfacefinder.com/) side-by-side while running NPC2.  
+This site provides searchable previews for many NPC overhauls, which can help guide your choices without extra downloads.
+
+---
+
+### 2) Booting NPC Plugin Chooser 2
+- Launch **NPC Plugin Chooser 2** from the MO2 dropdown menu.  
+- On first launch, you may see an error message about:  
+  `RU_CityTreesSE.esm`  
+  This can be **safely ignored**. Just click **OK** and NPC2 will continue to load as normal.  
+
+![image](https://github.com/user-attachments/assets/bf37dd52-8a4d-4020-9dd1-53c312f476cd)  
+
+---
+
+### 3) Import Existing Choices
+Once NPC2 has fully loaded, I recommend importing the included choices file: `JOJ - NPC2 Choices.json`.  
+
+This will automatically load all of my pre-selected NPC appearances, making it much easier if you only want to tweak a few NPCs. If you’d prefer to handpick **every single NPC appearance from scratch**, you can skip this step.
+
+- Click **Import My Choices** in the top-right corner
+
+![image](https://github.com/user-attachments/assets/f277038d-8c82-41af-b5e2-746f34d861a3)  
+ 
+- Navigate to:
+
+   ```
+   Your Drive:\Journals of Jyggalag\tools\NPC Plugin Chooser\NPC Merge Profile\JOJ - NPC2 Choices.json
+   ```
+
+- Select `Open`
+
+- Click **Yes** on the **Confirm Import** popup *(screenshot)*  
+
+![image](https://github.com/user-attachments/assets/f28be917-911c-49e2-a7af-cad3ff2895ca)  
+
+- Click **OK** on the confirmation dialog  
+
+At this point, all of my previously selected NPC choices have been successfully loaded into NPC2.
