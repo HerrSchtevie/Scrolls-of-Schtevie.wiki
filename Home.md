@@ -20,8 +20,10 @@ Each modlist has its own tailored installation guide, overview, and support reso
 Some guides apply across **all four modlists** — whether you walk the path of Order, Faith, the Hunt, or Desire.  
 These resources cover universal tools, troubleshooting, and gameplay systems that every traveler will need.  
 
-- [🛠️ SOS Tool Running Guide](#) – Instructions for DynDOLOD, TexGen, xLODGen, and more  
-- [🎮 SOS Controller Setup Guide](#) – How to enable and configure controller support  
+- [🛠️ SOS Tool Running Guide](SOS-Tool-Running-Guide)  
+  Covers when and how to safely run Pandora, Synthesis, ParallaxGen, xLODGen, TexGen, and DynDOLOD
+- [🎮 SOS Controller Setup Guide](SOS-Controller-Guide)  
+  How to enable and configure controller support
 - [🧑‍🤝‍🧑 SOS NPC Plugin Chooser 2 Guide](#) – Managing and customizing NPC appearances  
 - [🧩 SOS Rule 11 Guide](#) – Understanding list modifications and their risks  
 
