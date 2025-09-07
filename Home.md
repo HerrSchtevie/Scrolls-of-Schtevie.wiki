@@ -5,9 +5,13 @@
   <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/pictures/SOS%20Scroll.png" alt="SOS Scroll" width="768"/>
 </p>
 
-Welcome to the official wiki for the Scrolls of Schtevie — the central archive for all modlists curated by Herr Schtevie.
+<div align="center">
 
-Each modlist has its own tailored installation guide, overview, and support resources. Choose your journey below:
+Welcome to the official wiki for the Scrolls of Schtevie — the central archive for all modlists curated by Herr Schtevie.  
+
+Each modlist has its own tailored installation guide, overview, and support resources. Choose your journey below:  
+
+</div>
 
 <p align="center">
   <a href="https://discord.gg/scrollsofschtevie"><strong>🧠 Join the Discord for support, updates, and madness</strong></a>
