@@ -283,7 +283,7 @@ Journals of Jyggalag includes full widescreen support with UI presets for all ma
   - `JOJ - 21x9 UI Patch` → for ultrawide (21:9)
   - `JOJ - 32x9 UI Patch` → for super ultrawide (32:9)
 
- ![image](https://github.com/user-attachments/assets/e7f5649a-6ba4-4567-9f4a-2fbdb0bc26f1)
+ ![image](https://github.com/user-attachments/assets/ff60a2cb-7e4e-4d2c-924f-cd0279052a10)
 
 
 > Do not enable multiple resolution patches. Choose the one that fits your monitor setup.
@@ -303,7 +303,7 @@ Controller support is fully integrated into JOJ — but all related mods are **d
    - `Dragonborn - Wheeler Reskin Edge UI Colors`
    - `Complete Controller Setup`
   
-  ![image](https://github.com/user-attachments/assets/153398df-a8dc-4298-94c1-f47bcd1de232)
+  ![image](https://github.com/user-attachments/assets/5fe209c6-c88c-4dfe-a55f-b239931c4e19)
 
 3. In the **right-side plugin pane**, locate the following plugins and drag them into the correct plugin groups:
    - `Gamepad++` → move to the **User Interface** group
