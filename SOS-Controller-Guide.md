@@ -1,8 +1,12 @@
-# 🎮 Controller Setup Guide – Journals of Jyggalag
+# 🎮 Controller Setup Guide – Scrolls of Schtevie Modlists
+
+> **Disclaimer:**  
+> This guide was originally assembled using **Journals of Jyggalag** as the reference list.  
+> While the instructions apply across all **Scrolls of Schtevie** modlists, some screenshots, plugin orders, or plugin numbers may differ slightly between lists. The core process and steps remain the same.
 
 This modlist comes preconfigured with a complete controller setup using a curated selection of mods — including **Layout 406**, **Wheeler**, **Gamepad++**, and others — to deliver a modern, responsive Skyrim controller experience.
 
-> ✅ **These mods are disabled by default in Journals of Jyggalag.**
+> ✅ **These mods are disabled by default in any Scrolls of Schtevie list.**
 
 ![image](https://github.com/user-attachments/assets/6c14e1bf-cf4c-45a2-9378-6dccc1681f0b)
 
