@@ -197,3 +197,44 @@ Once you’ve made all of your choices and saved your .json file for future edit
 ![image](https://github.com/user-attachments/assets/1541e8fd-327b-4285-9406-dc36a27ba17c)  
 
 ---
+
+### 10) Organize Your Plugins
+Once the merge has been run and you close out of NPC2, refresh MO2.  
+
+- You will now see your `My NPC Merge` plugin at the bottom of the Plugins panel  
+- Move this plugin to just **above** the `Lord's Vision (or Performance) - Synthesis Terrain` plugin 
+- ⚠️ Note: Your merge plugin may be named differently depending on what you called it  
+
+Additionally, the **Synthesis Character plugin** will most likely have shifted in load order.  
+- Move it back so it sits **between** the `Synthesis Terrain` plugin and the `Synthesis Gameplay` plugin
+
+![image](https://github.com/user-attachments/assets/88e397b4-ecd4-46e3-a963-d41fd42b5538)  
+
+---
+
+### 11) Rerun Synthesis
+After organizing the plugins, you must **rerun Synthesis** to ensure everything is patched correctly.  
+
+If you need help with this step, refer to the [SOS Tool Running Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-Tool-Running-Guide) for detailed instructions.  
+
+---
+
+### 12) 🎉 That’s It!
+You’re done!  
+Your NPC merge has been built, organized, and patched into your list. From here on out, Skyrim will run with your chosen NPC appearances without conflicts or dark face bugs.  
+
+Enjoy your new characters — whether you’ve tweaked just a few favorites or overhauled the entire game, your changes are now safely in place.  
+
+---
+
+## 🧑‍🤝‍🧑 A Note from Herr Schtevie
+
+Thank you for taking the time to follow this guide and make NPC Plugin Chooser 2 work for you.  
+This tool gives you the freedom to tailor Skyrim’s faces and personalities to your taste, while keeping the list stable and free from conflicts.  
+
+⚠️ **Rule 11 Reminder:** By adding your own replacers and generating your own merge, you are modifying the list at your own risk.  
+If something breaks, crashes, or looks strange, support may be limited. The team will always try to help, but you are ultimately responsible for maintaining your changes.  
+
+That said — I hope you enjoy bringing your own vision of Skyrim’s characters to life. Thanks again for being part of this project and this community.  
+
+— Herr Schtevie  
