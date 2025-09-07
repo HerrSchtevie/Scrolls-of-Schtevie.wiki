@@ -13,6 +13,19 @@ Each modlist has its own tailored installation guide, overview, and support reso
   <a href="https://discord.gg/scrollsofschtevie"><strong>🧠 Join the Discord for support, updates, and madness</strong></a>
 </p>
 
+---
+
+## 📚 Shared Guides
+
+Some guides apply across **all four modlists** — whether you walk the path of Order, Faith, the Hunt, or Desire.  
+These resources cover universal tools, troubleshooting, and gameplay systems that every traveler will need.  
+
+- [🛠️ SOS Tool Running Guide](#) – Instructions for DynDOLOD, TexGen, xLODGen, and more  
+- [🎮 SOS Controller Setup Guide](#) – How to enable and configure controller support  
+- [🧑‍🤝‍🧑 SOS NPC Plugin Chooser 2 Guide](#) – Managing and customizing NPC appearances  
+- [⚠️ SOS Rule 11 Guide](#) – Understanding list modifications and their risks  
+
+Use these alongside the list-specific guides for the best experience.  
 
 ---
 
