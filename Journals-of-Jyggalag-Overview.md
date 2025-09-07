@@ -41,7 +41,7 @@ From ancient Dwemer ruins to Daedric realms and underground cults, JOJ includes 
 - Heart of the Reach
 - Ascend
 - Sleepwalking into a Nightmare
-- and many more
+- *…and many more*   
 
 All quests are patched and rebalanced to feel like natural parts of the game world.
 
