@@ -15,7 +15,7 @@
 - [📘 JOJ ReadMe](Journals-of-Jyggalag-ReadMe)
 - [📝 JOJ Changelog](JOJ-Changelog)
 - [🧭 JOJ Gameplay Guide](JOJ-Gameplay-Guide)
-- [JOJ Easy NPC Guide - OBSOLETE](JOJ-EasyNPC-Guide-Obsolete)
+- [🧑‍🎨 JOJ Easy NPC Guide - OBSOLETE](JOJ-EasyNPC-Guide-Obsolete)
 
 
 # 🗡️ Tomes of Talos (TOT)
