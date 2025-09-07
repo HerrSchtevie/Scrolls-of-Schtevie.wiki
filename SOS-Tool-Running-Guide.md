@@ -712,7 +712,7 @@ Once you’ve copied the generated DynDOLOD files to the correct folder and enab
 - `DynDOLOD.esp`
 - `Occlusion.esp`
 
-![image](https://github.com/user-attachments/assets/b15c29b9-1d58-42ff-b0e8-f6ee24a806e7)
+![image](https://github.com/user-attachments/assets/1e53a9fd-3fe3-437b-ab85-29e11d7bcd15)
 
 ---
 
