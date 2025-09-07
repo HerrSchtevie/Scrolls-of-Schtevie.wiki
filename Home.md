@@ -56,20 +56,8 @@ Use these alongside the list-specific guides for the best experience.
 - [🎮 JOJ Controller Guide](JOJ-Controller-Guide)  
   Step-by-step guide to enabling and customizing controller support.
 
-- [🧪 JOJ Gameplay Guide](JOJ-Gameplay-Guide)  
+- [🧭 JOJ Gameplay Guide](JOJ-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.
-
-- [🏠 JOJ Player Home Guide](JOJ-Player-Home-Guide)  
-  Sorted list of homes by size, style, and features.
-
-- [🧑‍🤝‍🧑 JOJ Follower Guide](JOJ-Follower-Guide)  
-  List of custom followers, where to find them, and compatibility notes.
-
-- [⚖️ JOJ Rule 11 Guide](JOJ-Rule-11-Guide)  
-  Modding the list? This outlines what's allowed, what breaks support, and how to do it cleanly.
-
-- [🛠️ JOJ Tool Running Guide](JOJ-Tool-Running-Guide)  
-  Covers when and how to safely run Pandora, Synthesis, ParallaxGen, xLODGen, TexGen, and DynDOLOD
 
 - [🧑‍🎨 JOJ EasyNPC Guide - OBSOLETE](JOJ-EasyNPC-Guide-Obsolete)  
   Instructions for editing NPC appearances using EasyNPC and mugshots.
@@ -90,6 +78,9 @@ Use these alongside the list-specific guides for the best experience.
 - [📝 TOT Changelog](Tomes-of-Talos-Changelog)  
   Version history and update log for Tomes of Talos.
 
+- [🧭 TOT Gameplay Guide](TOT-Gameplay-Guide)  
+  Explains key gameplay systems, progression, mechanics, and builds.
+
 ---
 
 ## 🦌 Hymns of Hircine (HOH) - Work in Progress
@@ -106,6 +97,9 @@ Use these alongside the list-specific guides for the best experience.
 - [📝 HOH Changelog](Hymns-of-Hircine-Changelog)  
   Version history and update log for Hymns of Hircine.
 
+- [🧭 HOH Gameplay Guide](HOH-Gameplay-Guide)  
+  Explains key gameplay systems, progression, mechanics, and builds.
+
 ---
 
 ## 🪻 Diaries of Dibella (DOD) - Work in Progress
@@ -121,6 +115,9 @@ Use these alongside the list-specific guides for the best experience.
 
 - [📝 DOD Changelog](Diaries-of-Dibella-Changelog)  
   Version history and update log for Hymns of Hircine.
+
+- [🧭 DOD Gameplay Guide](DOD-Gameplay-Guide)  
+  Explains key gameplay systems, progression, mechanics, and builds.
 
 ---
 
