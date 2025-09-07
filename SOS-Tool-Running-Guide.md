@@ -339,7 +339,7 @@ In the **right-side Plugins tab** of MO2:
 - `ParallaxGen.esp`
 - `PG_1.esp`
 
-![image](https://github.com/user-attachments/assets/325d5f58-aec4-410c-8ec1-a4d5682a9a4e)
+![image](https://github.com/user-attachments/assets/26a8c87e-3a67-4fcc-b9ff-4df8d0b11d3f)
 
 You're now ready to move on to the next tool!
 
