@@ -37,6 +37,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [(NEW)Girls of Blood Esl](https://www.nexusmods.com/skyrimspecialedition/mods/154603)  
 [Girls of Stronghold SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/157854)  
 [ColdSun's Frea - A Visions NPC Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/134320)  
+[T.A.W.O.S.A. - Barkeeper Outfit - 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/158333)  
 
 
 ---
