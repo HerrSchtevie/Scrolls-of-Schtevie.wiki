@@ -124,7 +124,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [HFs - Diverse (BOS or Model Swapper) Inkwell and Quill](https://www.nexusmods.com/skyrimspecialedition/mods/132023)  
 [TB's HD Wicker Basket](https://www.nexusmods.com/skyrimspecialedition/mods/133863)  
 [4K Witcher Lute](https://www.nexusmods.com/skyrimspecialedition/mods/31968)  
-[Golden Order - DAWNBREAKER REPLACER](https://www.nexusmods.com/skyrimspecialedition/mods/139431)  
 []()  
   
 ---
