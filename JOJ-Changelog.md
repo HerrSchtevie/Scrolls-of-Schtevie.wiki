@@ -49,8 +49,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Object and Mesh Replacer Additions
 
----
-
 [HFs - Chests - remodel](https://www.nexusmods.com/skyrimspecialedition/mods/153839)  
 [HFs - Chests - My Snowy patch by Xtudo](https://www.nexusmods.com/skyrimspecialedition/mods/157685)  
 [HFs - StrongBox Diversification](https://www.nexusmods.com/skyrimspecialedition/mods/148254)  
