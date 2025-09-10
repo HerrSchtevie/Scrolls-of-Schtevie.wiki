@@ -118,8 +118,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Arc's Kettle REDUX 2k - 4k](https://www.nexusmods.com/skyrimspecialedition/mods/110929)  
 [HFs - Glazed Pottery - remodels](https://www.nexusmods.com/skyrimspecialedition/mods/152278)  
 [HFs - Bowls Redone](https://www.nexusmods.com/skyrimspecialedition/mods/155421)  
-[Vanilla Amulet textures Upscaled and added Env maps](https://www.nexusmods.com/skyrimspecialedition/mods/118202)  
-[DD - Jewelry Replacer by Vergi](https://www.nexusmods.com/skyrimspecialedition/mods/157252)  
 [HFs - Ruined Books](https://www.nexusmods.com/skyrimspecialedition/mods/132355)  
 [HFs - Some iron tools - remodel](https://www.nexusmods.com/skyrimspecialedition/mods/150910)  
 [HFs - Slightly HQ Keys - remodel](https://www.nexusmods.com/skyrimspecialedition/mods/140504)  
