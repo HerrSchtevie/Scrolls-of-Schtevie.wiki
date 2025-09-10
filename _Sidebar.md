@@ -1,5 +1,5 @@
 # Home
-- [Scrolls of Schtevie](Home)
+- [📜 Scrolls of Schtevie](Home)
 
 # 📚 Scrolls of Schtevie Guides (SOS)
 - [🛠️ SOS Tool Running Guide](SOS-Tool-Running-Guide)
