@@ -43,6 +43,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [The Restless Dead (A Draugr and Skeleton Overhaul)](https://www.nexusmods.com/skyrimspecialedition/mods/94100)  
 [The Restless Dead - Believable Weapons Patch](https://www.nexusmods.com/skyrimspecialedition/mods/112755)  
 [Modern Lighting Overhaul (MLO)](https://www.nexusmods.com/skyrimspecialedition/mods/132920)  
+[Smoking Torches and Candles](https://www.nexusmods.com/skyrimspecialedition/mods/8607)
 
 ---
 
