@@ -38,6 +38,10 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Girls of Stronghold SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/157854)  
 [ColdSun's Frea - A Visions NPC Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/134320)  
 [T.A.W.O.S.A. - Barkeeper Outfit - 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/158333)  
+[Perks of Valhalla - Block Skill Tree](https://www.nexusmods.com/skyrimspecialedition/mods/95559)  
+[Siga - Casting and Aiming Slow Down Actors Movement](https://www.nexusmods.com/skyrimspecialedition/mods/105487)  
+[The Restless Dead (A Draugr and Skeleton Overhaul)](https://www.nexusmods.com/skyrimspecialedition/mods/94100)  
+[The Restless Dead - Believable Weapons Patch](https://www.nexusmods.com/skyrimspecialedition/mods/112755)  
 
 
 ---
@@ -73,8 +77,10 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - OCW Atlas Map Markers Patch`
    - `JOJ - Landscape Patch - Riverwood Hill.esp`
    - `JOJ - Landscape Patch - Riverwood Tree.esp`
-   - `JOJ - Levelers Tower Potion Fix.esp`
+   - `JOJ - Levelers Tower Potion Fix.esp`  
    - `SOS - Skypatcher Fixes`  
+   - `JOJ - The Restless Dead Patches.esp`  
+   - `JOJ - SkyTactics - No Randomized Stagger.esp`  
 - Reinstalled [Keyword Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/92529) to add missing patches
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
 
