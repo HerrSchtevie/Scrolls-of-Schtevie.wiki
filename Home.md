@@ -41,7 +41,7 @@ These resources cover universal tools, troubleshooting, and gameplay systems tha
 - [🧩 SOS Rule 11 Guide](SOS-Rule-11-Guide)  
   Understanding list modifications and their risks.  
 - [🧑‍🎨 SOS EasyNPC Guide - OBSOLETE](SOS-EasyNPC-Guide-Obsolete)  
-  SOS lists no longer uses EasyNPC. This guide remains here only as a general reference.
+  SOS lists no longer use EasyNPC. This guide remains here only as a general reference.
 
 Use these alongside the list-specific guides for the best experience.  
 
