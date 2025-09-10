@@ -45,8 +45,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Modern Lighting Overhaul (MLO)](https://www.nexusmods.com/skyrimspecialedition/mods/132920)  
 [Smoking Torches and Candles](https://www.nexusmods.com/skyrimspecialedition/mods/8607)
 
----
-
 ## Object and Mesh Replacer Additions
 
 [HFs - Chests - remodel](https://www.nexusmods.com/skyrimspecialedition/mods/153839)  
