@@ -45,6 +45,11 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Modern Lighting Overhaul (MLO)](https://www.nexusmods.com/skyrimspecialedition/mods/132920)  
 [Smoking Torches and Candles](https://www.nexusmods.com/skyrimspecialedition/mods/8607)  
 [DAc0da - ElevenLabs Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/154663)  
+[Greatbows Collection SE-AE](https://www.nexusmods.com/skyrimspecialedition/mods/145949)  
+[(SE) Monster Hunter World Longsword Complete Collection 113 in One](https://www.nexusmods.com/skyrimspecialedition/mods/108679)  
+[(SE) Monster Hunter World Hammer Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111823)  
+[(SE) Monster Hunter World Greatsword Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111042)  
+[An uncreative name for more types of weapons](https://www.nexusmods.com/skyrimspecialedition/mods/142419)  
 
 ## Object and Mesh Replacer Additions
 
@@ -121,11 +126,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [HFs - Diverse (BOS or Model Swapper) Inkwell and Quill](https://www.nexusmods.com/skyrimspecialedition/mods/132023)  
 [TB's HD Wicker Basket](https://www.nexusmods.com/skyrimspecialedition/mods/133863)  
 [4K Witcher Lute](https://www.nexusmods.com/skyrimspecialedition/mods/31968)  
-[Greatbows Collection SE-AE](https://www.nexusmods.com/skyrimspecialedition/mods/145949)  
-[(SE) Monster Hunter World Longsword Complete Collection 113 in One](https://www.nexusmods.com/skyrimspecialedition/mods/108679)  
-[(SE) Monster Hunter World Hammer Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111823)  
-[(SE) Monster Hunter World Greatsword Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111042)  
-[An uncreative name for more types of weapons](https://www.nexusmods.com/skyrimspecialedition/mods/142419)  
   
 ---
 
