@@ -80,6 +80,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Miggyluv's Orsimer (Orc) Presets](https://www.nexusmods.com/skyrimspecialedition/mods/152007)  
 [Miggyluv's Altmer (High Elf) Presets](https://www.nexusmods.com/skyrimspecialedition/mods/151522)  
 [Miggyluv's Redguard Presets (Vol.1)](https://www.nexusmods.com/skyrimspecialedition/mods/126670)  
+[Miggyluv's Argonians Presets](https://www.nexusmods.com/skyrimspecialedition/mods/123331)  
 
 
 ## Object and Mesh Replacer Additions
