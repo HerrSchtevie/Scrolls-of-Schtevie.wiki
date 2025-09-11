@@ -215,6 +215,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Patch of Order 3.3.3.esp`
    - `SOS - Temple of Mara Fix.esp`
    - `SOS - No Trading with Summons.esp`
+   - `JOJ - Outfits,esp`
+   - `JOJ - Outfits Distribution,esp`
 - Reinstalled [Keyword Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/92529) to add missing patches
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
 
