@@ -72,6 +72,14 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [AURORA S.E.](https://www.nexusmods.com/skyrimspecialedition/mods/6021)  
 [NO STARS Texture Overhaul Sky Collection Stars of Nirn (Mid Fantasy) No Stars By CKW25-41260-1-1602375714.7z](https://www.nexusmods.com/skyrimspecialedition/mods/41260?tab=files&file_id=164891&nmm=1)  
 [Succubus Race - with horns and SMP tail](https://www.nexusmods.com/skyrimspecialedition/mods/80089)  
+[Miggyluv's Nord Presets (Vol.1)](https://www.nexusmods.com/skyrimspecialedition/mods/152348)  
+[Miggyluv's Breton Presets (Vol.1)](https://www.nexusmods.com/skyrimspecialedition/mods/153225)  
+[Miggyluv's Dunmer (Dark Elf) Presets](https://www.nexusmods.com/skyrimspecialedition/mods/151798)  
+[Miggyluv's Imperial Presets (Vol.1)](https://www.nexusmods.com/skyrimspecialedition/mods/153763)  
+[Miggyluv's Bosmer (Wood Elf) Presets](https://www.nexusmods.com/skyrimspecialedition/mods/152650)  
+[Miggyluv's Orsimer (Orc) Presets](https://www.nexusmods.com/skyrimspecialedition/mods/152007)  
+[Miggyluv's Altmer (High Elf) Presets](https://www.nexusmods.com/skyrimspecialedition/mods/151522)  
+[Miggyluv's Redguard Presets (Vol.1)](https://www.nexusmods.com/skyrimspecialedition/mods/126670)  
 
 
 ## Object and Mesh Replacer Additions
@@ -171,7 +179,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Simple Archery Animations](https://www.nexusmods.com/skyrimspecialedition/mods/153153)  
 [VioLens Compatibility Extension](https://www.nexusmods.com/skyrimspecialedition/mods/67973)  
 [Sacrilege - Minimalistic Vampires of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/42408)  
-[Praedy's Night Sky AIO - SE](https://www.nexusmods.com/skyrimspecialedition/mods/47530)
+[Praedy's Night Sky AIO - SE](https://www.nexusmods.com/skyrimspecialedition/mods/47530)  
+[Miggyluv's Presets - All-in-One](https://www.nexusmods.com/skyrimspecialedition/mods/89150)  
 
 ---
 
