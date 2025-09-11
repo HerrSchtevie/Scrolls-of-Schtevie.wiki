@@ -86,6 +86,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Miggyluv's Presets - Narahni (Khajiit)](https://www.nexusmods.com/skyrimspecialedition/mods/100944)  
 [Astra n Lilith - RaceMenu Presets](https://www.nexusmods.com/skyrimspecialedition/mods/134148)  
 [Daria- High Poly Succubus RaceMenu Preset](https://www.nexusmods.com/skyrimspecialedition/mods/105744)  
+[Succubus Races (Dremora Red and Gray) - Succubus Race Addon](https://www.nexusmods.com/skyrimspecialedition/mods/133590)  
 [BeastHHBB - Player Character only](https://www.nexusmods.com/skyrimspecialedition/mods/38480?tab=files&file_id=546514&nmm=1)  
 [Argonian and Khajiit Teeth FIx](https://www.nexusmods.com/skyrimspecialedition/mods/96952)  
 
