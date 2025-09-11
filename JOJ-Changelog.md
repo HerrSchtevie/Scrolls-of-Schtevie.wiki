@@ -51,6 +51,27 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [(SE) Monster Hunter World Greatsword Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111042)  
 [An uncreative name for more types of weapons](https://www.nexusmods.com/skyrimspecialedition/mods/142419)  
 [VioLens Compatibility Extension - Mod Creatures KillMove Compatible - SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/127117)  
+[DAC0DA - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/136031)  
+[Sacrosanct - Vampires of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/3928)  
+[Compatibility Patch for 'Half-Khajiit-Race (Ohmes-Raht)' and 'Sacrosanct - Vampires of Skyrim'](https://www.nexusmods.com/skyrimspecialedition/mods/63888)  
+[Sacrosanct - Custom I4 Icons](https://www.nexusmods.com/skyrimspecialedition/mods/105177)  
+[Improved Camera - Sacrosanct patch](https://www.nexusmods.com/skyrimspecialedition/mods/114274)  
+[Sacrosanct Rebalanced and Tweaked (ESL)](https://www.nexusmods.com/skyrimspecialedition/mods/72683)  
+[Vampire Lord Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/89538)  
+[New Vampire Lord Female SE](https://www.nexusmods.com/skyrimspecialedition/mods/76359)  
+[Vampire Robes Better Cleavage 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/103553)  
+[Unique Vampire Dens SSE](https://www.nexusmods.com/skyrimspecialedition/mods/14762)  
+[Penumbra -Vampire Lord Sounds Rework-](https://www.nexusmods.com/skyrimspecialedition/mods/49576)  
+[Blood And Alchemy - A Vampire Mod](https://www.nexusmods.com/skyrimspecialedition/mods/46187)  
+[Sacrosanct - Vampires of Skyrim - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/56758)  
+[Precision Trail Replacer - Simple](https://www.nexusmods.com/skyrimspecialedition/mods/83544)  
+[Precision - Enchanted Weapon Trails](https://www.nexusmods.com/skyrimspecialedition/mods/106358)  
+[Sky Reflection Fix for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/110604)  
+[Rainbows Remade](https://www.nexusmods.com/skyrimspecialedition/mods/88161?)  
+[Skyrim Textures Redone - Stars](https://www.nexusmods.com/skyrimspecialedition/mods/4931)  
+[AURORA S.E.](https://www.nexusmods.com/skyrimspecialedition/mods/6021)  
+[NO STARS Texture Overhaul Sky Collection Stars of Nirn (Mid Fantasy) No Stars By CKW25-41260-1-1602375714.7z](https://www.nexusmods.com/skyrimspecialedition/mods/41260?tab=files&file_id=164891&nmm=1)  
+
 
 ## Object and Mesh Replacer Additions
 
@@ -127,7 +148,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [HFs - Diverse (BOS or Model Swapper) Inkwell and Quill](https://www.nexusmods.com/skyrimspecialedition/mods/132023)  
 [TB's HD Wicker Basket](https://www.nexusmods.com/skyrimspecialedition/mods/133863)  
 [4K Witcher Lute](https://www.nexusmods.com/skyrimspecialedition/mods/31968)  
-[DAC0DA - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/136031)  
+[Northern Roads - Alternate PBR or Complex Parallax Textures](https://www.nexusmods.com/skyrimspecialedition/mods/144545)  
+
   
 ---
 
@@ -139,7 +161,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 []()  
 
 
-
 ---
 
 ## Removals 
@@ -148,6 +169,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [My Home is Your Home (MHiYH 2plus) - SSE](https://www.nexusmods.com/skyrimspecialedition/mods/20227)  
 [Simple Archery Animations](https://www.nexusmods.com/skyrimspecialedition/mods/153153)  
 [VioLens Compatibility Extension](https://www.nexusmods.com/skyrimspecialedition/mods/67973)  
+[Sacrilege - Minimalistic Vampires of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/42408)  
+[Praedy's Night Sky AIO - SE](https://www.nexusmods.com/skyrimspecialedition/mods/47530)
 
 ---
 
