@@ -72,7 +72,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [AURORA S.E.](https://www.nexusmods.com/skyrimspecialedition/mods/6021)  
 [NO STARS Texture Overhaul Sky Collection Stars of Nirn (Mid Fantasy) No Stars By CKW25-41260-1-1602375714.7z](https://www.nexusmods.com/skyrimspecialedition/mods/41260?tab=files&file_id=164891&nmm=1)  
 [Succubus Race - with horns and SMP tail](https://www.nexusmods.com/skyrimspecialedition/mods/80089)  
-[Half Dragon Race for SSE](https://www.nexusmods.com/skyrimspecialedition/mods/18268)  
 [Miggyluv's Nord Presets (Vol.1)](https://www.nexusmods.com/skyrimspecialedition/mods/152348)  
 [Miggyluv's Breton Presets (Vol.1)](https://www.nexusmods.com/skyrimspecialedition/mods/153225)  
 [Miggyluv's Dunmer (Dark Elf) Presets](https://www.nexusmods.com/skyrimspecialedition/mods/151798)  
