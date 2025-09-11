@@ -73,6 +73,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [NO STARS Texture Overhaul Sky Collection Stars of Nirn (Mid Fantasy) No Stars By CKW25-41260-1-1602375714.7z](https://www.nexusmods.com/skyrimspecialedition/mods/41260?tab=files&file_id=164891&nmm=1)  
 [Succubus Race - with horns and SMP tail](https://www.nexusmods.com/skyrimspecialedition/mods/80089)  
 [Praedyth Horns for Succubus Race](https://www.nexusmods.com/skyrimspecialedition/mods/80459)  
+[Dremora Vaginaless TRX](https://www.nexusmods.com/skyrimspecialedition/mods/150082)  
+[[TRX] Futanari addon for 3BA Vaginaless v2 2.1](https://www.loverslab.com/files/file/23553-trx-futanari-addon-for-3ba-vaginaless-v2/?do=download&r=1562519&confirm=1&t=1&csrfKey=e171733257c8b4ebc483d994b9f23ce9)  - LoverLab mod  
 [Miggyluv's Nord Presets (Vol.1)](https://www.nexusmods.com/skyrimspecialedition/mods/152348)  
 [Miggyluv's Breton Presets (Vol.1)](https://www.nexusmods.com/skyrimspecialedition/mods/153225)  
 [Miggyluv's Dunmer (Dark Elf) Presets](https://www.nexusmods.com/skyrimspecialedition/mods/151798)  
