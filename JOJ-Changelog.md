@@ -81,6 +81,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Miggyluv's Altmer (High Elf) Presets](https://www.nexusmods.com/skyrimspecialedition/mods/151522)  
 [Miggyluv's Redguard Presets (Vol.1)](https://www.nexusmods.com/skyrimspecialedition/mods/126670)  
 [Miggyluv's Argonians Presets](https://www.nexusmods.com/skyrimspecialedition/mods/123331)  
+[Miggyluv's Presets - R'zada (Khajiit)](https://www.nexusmods.com/skyrimspecialedition/mods/99712)  
 [BeastHHBB - Player Character only](https://www.nexusmods.com/skyrimspecialedition/mods/38480?tab=files&file_id=546514&nmm=1)  
 [Argonian and Khajiit Teeth FIx](https://www.nexusmods.com/skyrimspecialedition/mods/96952)  
 
