@@ -72,6 +72,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [AURORA S.E.](https://www.nexusmods.com/skyrimspecialedition/mods/6021)  
 [NO STARS Texture Overhaul Sky Collection Stars of Nirn (Mid Fantasy) No Stars By CKW25-41260-1-1602375714.7z](https://www.nexusmods.com/skyrimspecialedition/mods/41260?tab=files&file_id=164891&nmm=1)  
 [Succubus Race - with horns and SMP tail](https://www.nexusmods.com/skyrimspecialedition/mods/80089)  
+[Praedyth Horns for Succubus Race](https://www.nexusmods.com/skyrimspecialedition/mods/80459)  
 [Miggyluv's Nord Presets (Vol.1)](https://www.nexusmods.com/skyrimspecialedition/mods/152348)  
 [Miggyluv's Breton Presets (Vol.1)](https://www.nexusmods.com/skyrimspecialedition/mods/153225)  
 [Miggyluv's Dunmer (Dark Elf) Presets](https://www.nexusmods.com/skyrimspecialedition/mods/151798)  
@@ -84,6 +85,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Miggyluv's Presets - R'zada (Khajiit)](https://www.nexusmods.com/skyrimspecialedition/mods/99712)  
 [Miggyluv's Presets - Narahni (Khajiit)](https://www.nexusmods.com/skyrimspecialedition/mods/100944)  
 [Astra n Lilith - RaceMenu Presets](https://www.nexusmods.com/skyrimspecialedition/mods/134148)  
+[Daria- High Poly Succubus RaceMenu Preset](https://www.nexusmods.com/skyrimspecialedition/mods/105744)  
 [BeastHHBB - Player Character only](https://www.nexusmods.com/skyrimspecialedition/mods/38480?tab=files&file_id=546514&nmm=1)  
 [Argonian and Khajiit Teeth FIx](https://www.nexusmods.com/skyrimspecialedition/mods/96952)  
 
