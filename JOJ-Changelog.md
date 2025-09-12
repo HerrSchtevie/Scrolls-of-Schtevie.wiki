@@ -70,7 +70,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Rainbows Remade](https://www.nexusmods.com/skyrimspecialedition/mods/88161?)  
 [Skyrim Textures Redone - Stars](https://www.nexusmods.com/skyrimspecialedition/mods/4931)  
 [AURORA S.E.](https://www.nexusmods.com/skyrimspecialedition/mods/6021)  
-[NO STARS Texture Overhaul Sky Collection Stars of Nirn (Mid Fantasy) No Stars By CKW25-41260-1-1602375714.7z](https://www.nexusmods.com/skyrimspecialedition/mods/41260?tab=files&file_id=164891&nmm=1)  
+[NO STARS Texture Overhaul Sky Collection Stars of Nirn (Mid Fantasy) No Stars By CKW25](https://www.nexusmods.com/skyrimspecialedition/mods/41260?tab=files&file_id=164891&nmm=1)  
 [Succubus Race - with horns and SMP tail](https://www.nexusmods.com/skyrimspecialedition/mods/80089)  
 [Praedyth Horns for Succubus Race](https://www.nexusmods.com/skyrimspecialedition/mods/80459)  
 [Succubus Races (Dremora Red and Gray) - Succubus Race Addon](https://www.nexusmods.com/skyrimspecialedition/mods/133590)  
