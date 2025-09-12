@@ -169,7 +169,10 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [TB's HD Wicker Basket](https://www.nexusmods.com/skyrimspecialedition/mods/133863)  
 [4K Witcher Lute](https://www.nexusmods.com/skyrimspecialedition/mods/31968)  
 [Northern Roads - Alternate PBR or Complex Parallax Textures](https://www.nexusmods.com/skyrimspecialedition/mods/144545)  
-
+[Manguz Inn Resources](https://www.nexusmods.com/skyrimspecialedition/mods/96001)  
+[The Rift's Rest](https://www.nexusmods.com/skyrimspecialedition/mods/75649)  
+[The Naked Dragon](https://www.nexusmods.com/skyrimspecialedition/mods/94940)  
+[The Nasty Pine](https://www.nexusmods.com/skyrimspecialedition/mods/138504)  
   
 ---
 
