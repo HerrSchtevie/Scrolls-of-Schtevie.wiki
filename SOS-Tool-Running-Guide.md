@@ -600,9 +600,15 @@ Another popup with text will then appear.
 
 ### 🏁 8. Finalizing the Cache
 - When complete:
-- A popup will confirm **Grass Cache finished** → click **OK**  
+- A popup will confirm **Grass generation finished successfully!** → click **OK**  
+
+![image](https://github.com/user-attachments/assets/52452ba0-44f3-4e82-92c6-d59f6fe21496)  
+
 - The game will close automatically  
 - MO2 will display another popup → click **OK**
+
+![image](https://github.com/user-attachments/assets/28d7fb12-f316-46b6-909e-6d7b5f3fb827)  
+
 - The new cache will be in:
 
    ```
