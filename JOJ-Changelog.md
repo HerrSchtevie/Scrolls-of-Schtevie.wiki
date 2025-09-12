@@ -182,6 +182,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Apocalypse - Magic of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/1090)  
 [Optimised Scripts for Apocalypse](https://www.nexusmods.com/skyrimspecialedition/mods/77161)  
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
+[DAc0da](https://www.nexusmods.com/skyrimspecialedition/mods/134405)  
 
 
 ---
