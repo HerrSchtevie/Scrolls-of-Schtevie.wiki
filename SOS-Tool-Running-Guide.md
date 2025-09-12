@@ -686,6 +686,9 @@ Before running **TexGen**, you must temporarily **disable the following plugins*
 - `SOS - Alternate Perspective`  
   *(Also in the `Alternate Perspective` plugin group)*
 
+- `SOS - Alternate Perspective - Lux.esp`
+  *(Also in the `Alternate Perspective` plugin group)*
+
 These plugins should remain **disabled** until after both **TexGen** and **DynDOLOD** are complete.  
 Once all LOD tools are finished, you can safely re-enable them.
 
