@@ -90,6 +90,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Succubus Races (Dremora Red and Gray) - Succubus Race Addon](https://www.nexusmods.com/skyrimspecialedition/mods/133590)  
 [BeastHHBB - Player Character only](https://www.nexusmods.com/skyrimspecialedition/mods/38480?tab=files&file_id=546514&nmm=1)  
 [Argonian and Khajiit Teeth FIx](https://www.nexusmods.com/skyrimspecialedition/mods/96952)  
+[Cuyi's Bosmeri Antlers - Proper RaceMenu Integration](https://www.nexusmods.com/skyrimspecialedition/mods/126382)  
 [OWL Leveled List Additions - Synthesis Patcher](https://www.nexusmods.com/skyrimspecialedition/mods/90707)  
 
 ## Object and Mesh Replacer Additions
