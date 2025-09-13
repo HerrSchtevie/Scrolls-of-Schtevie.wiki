@@ -203,6 +203,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Tweaks
 
+- **Complete UI Overhaul**
 - Added/edited the following custom patches
    - `JOJ - Mighty Greatsword Animation Fix`
    - `JOJ - Skyfall JK Blue Palace Patch`
