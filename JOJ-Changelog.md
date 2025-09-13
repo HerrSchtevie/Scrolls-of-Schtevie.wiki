@@ -96,6 +96,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [The Rift's Rest](https://www.nexusmods.com/skyrimspecialedition/mods/75649)  
 [The Naked Dragon](https://www.nexusmods.com/skyrimspecialedition/mods/94940)  
 [The Nasty Pine](https://www.nexusmods.com/skyrimspecialedition/mods/138504)  
+[Cosplay Pack Casual - Winter (CBBE 3BA)](https://www.nexusmods.com/skyrimspecialedition/mods/158515)  
+[Floating Subtitles](https://www.nexusmods.com/skyrimspecialedition/mods/154424)   
 
 ## Object and Mesh Replacer Additions
 
