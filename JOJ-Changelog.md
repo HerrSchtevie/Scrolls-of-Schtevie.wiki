@@ -51,6 +51,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [(SE) Monster Hunter World Hammer Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111823)  
 [(SE) Monster Hunter World Greatsword Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111042)  
 [An uncreative name for more types of weapons](https://www.nexusmods.com/skyrimspecialedition/mods/142419)  
+[Thane Weapon Reforged - Legacy of the Dragonborn Edition](https://www.nexusmods.com/skyrimspecialedition/mods/99048?tab=description)  
 [VioLens Compatibility Extension - Mod Creatures KillMove Compatible - SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/127117)  
 [DAC0DA - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/136031)  
 [Sacrosanct - Vampires of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/3928)  
