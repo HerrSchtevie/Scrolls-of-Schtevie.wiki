@@ -80,7 +80,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Dragons (Actually) Fall Down](https://www.nexusmods.com/skyrimspecialedition/mods/156824)  
 [Infinite Dragon Variants](https://www.nexusmods.com/skyrimspecialedition/mods/74983)  
 
-## QoL
+## QoL and Immersion
 
 [Modern Lighting Overhaul (MLO)](https://www.nexusmods.com/skyrimspecialedition/mods/132920)  
 [Smoking Torches and Candles](https://www.nexusmods.com/skyrimspecialedition/mods/8607)  
