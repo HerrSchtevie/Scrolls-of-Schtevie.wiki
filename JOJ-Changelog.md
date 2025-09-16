@@ -90,13 +90,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Settling of Squad - Set Follower Home](https://www.nexusmods.com/skyrimspecialedition/mods/125471)  
 [NPC Dialogue Audio Enhancer](https://www.nexusmods.com/skyrimspecialedition/mods/40040)  
 
-## Armor
-
-[T.A.W.O.S.A. - Barkeeper Outfit - 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/158333)   
-[Unofficial DX Armor AIO - JK's Interiors Patches](https://www.nexusmods.com/skyrimspecialedition/mods/131105)  
-[Cosplay Pack Casual - Winter (CBBE 3BA)](https://www.nexusmods.com/skyrimspecialedition/mods/158515)  
-
-## Weapons
+## Weapons and Armor
 
 [Greatbows Collection SE-AE](https://www.nexusmods.com/skyrimspecialedition/mods/145949)  
 [(SE) Monster Hunter World Longsword Complete Collection 113 in One](https://www.nexusmods.com/skyrimspecialedition/mods/108679)  
@@ -104,7 +98,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [(SE) Monster Hunter World Greatsword Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111042)  
 [An uncreative name for more types of weapons](https://www.nexusmods.com/skyrimspecialedition/mods/142419)  
 [Thane Weapon Reforged - Legacy of the Dragonborn Edition](https://www.nexusmods.com/skyrimspecialedition/mods/99048?tab=description)  
-
+[T.A.W.O.S.A. - Barkeeper Outfit - 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/158333)   
+[Unofficial DX Armor AIO - JK's Interiors Patches](https://www.nexusmods.com/skyrimspecialedition/mods/131105)  
+[Cosplay Pack Casual - Winter (CBBE 3BA)](https://www.nexusmods.com/skyrimspecialedition/mods/158515)  
 
 ## RaceMenu
 
