@@ -242,6 +242,16 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Outfits,esp`
    - `JOJ - Outfits Distribution,esp`
    - `SOS - Immersive Wenches Outfit Distribution`
+   - `JOJ - Even More Special Randomized Loot.esp`
+   - `JOJ - Patch of Order - Landscape Patches.esp`
+   - `JOJ - Succubus Race - Race Compatability Patch.esp`
+   - `JOJ - Archivum Ultima.esp`
+   - `JOJ - Zephyr Patch.esp`
+   - `JOJ - Skymoji Patches.esp`
+   - `JOJ - Race Compatability patches.esp`
+   - `JOJ - ORomance - MaraAmulet - SDA Patch.esp`
+   - `JOJ - Ostim Camera Node Patch.esp`
+   - `JOJ - Nocturnal Torso Fix.esp`
 - Reinstalled all patch hubs to add missing patches/remove unnecessary ones
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
 
