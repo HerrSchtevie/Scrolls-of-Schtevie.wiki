@@ -188,6 +188,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [TB's HD Wicker Basket](https://www.nexusmods.com/skyrimspecialedition/mods/133863)  
 [4K Witcher Lute](https://www.nexusmods.com/skyrimspecialedition/mods/31968)  
 [Northern Roads - Alternate PBR or Complex Parallax Textures](https://www.nexusmods.com/skyrimspecialedition/mods/144545)  
+[HPP - My Fixes by Xtudo - AIO Vanilla](https://www.nexusmods.com/skyrimspecialedition/mods/63425?tab=files&file_id=333335&nmm=1)  
+[TB's 3D Driftwood Optimised Meshes](https://www.nexusmods.com/skyrimspecialedition/mods/80418)  
   
 ---
 
@@ -198,7 +200,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Optimised Scripts for Apocalypse](https://www.nexusmods.com/skyrimspecialedition/mods/77161)  
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
 [DAc0da](https://www.nexusmods.com/skyrimspecialedition/mods/134405)  
-
+[SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)  
+[Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869)  
+[SSE Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230)  
 
 ---
 
