@@ -50,10 +50,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Combat and Enemies
 
-[Simply Order Summons - No Dialogue Menu Patch](https://www.nexusmods.com/skyrimspecialedition/mods/133420)  
-[Experience Quests Tweak](https://www.nexusmods.com/skyrimspecialedition/mods/57706)  
-[Settling of Squad - Set Follower Home](https://www.nexusmods.com/skyrimspecialedition/mods/125471)  
-[NPC Dialogue Audio Enhancer](https://www.nexusmods.com/skyrimspecialedition/mods/40040)  
 [Perks of Valhalla - Block Skill Tree](https://www.nexusmods.com/skyrimspecialedition/mods/95559)  
 [Siga - Casting and Aiming Slow Down Actors Movement](https://www.nexusmods.com/skyrimspecialedition/mods/105487)  
 [The Restless Dead (A Draugr and Skeleton Overhaul)](https://www.nexusmods.com/skyrimspecialedition/mods/94100)  
@@ -89,6 +85,10 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Floating Subtitles](https://www.nexusmods.com/skyrimspecialedition/mods/154424)  
 [Immersive Interactions - Animated Actions](https://www.nexusmods.com/skyrimspecialedition/mods/47670)  
 [Immersive Interactions - Integration Patch](https://www.nexusmods.com/skyrimspecialedition/mods/76862)  
+[Simply Order Summons - No Dialogue Menu Patch](https://www.nexusmods.com/skyrimspecialedition/mods/133420)  
+[Experience Quests Tweak](https://www.nexusmods.com/skyrimspecialedition/mods/57706)  
+[Settling of Squad - Set Follower Home](https://www.nexusmods.com/skyrimspecialedition/mods/125471)  
+[NPC Dialogue Audio Enhancer](https://www.nexusmods.com/skyrimspecialedition/mods/40040)  
 
 ## Armor
 
