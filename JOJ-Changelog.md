@@ -72,7 +72,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Rainbows Remade](https://www.nexusmods.com/skyrimspecialedition/mods/88161?)  
 [Skyrim Textures Redone - Stars](https://www.nexusmods.com/skyrimspecialedition/mods/4931)  
 [AURORA S.E.](https://www.nexusmods.com/skyrimspecialedition/mods/6021)  
-[NO STARS Texture Overhaul Sky Collection Stars of Nirn (Mid Fantasy) No Stars By CKW25](https://www.nexusmods.com/skyrimspecialedition/mods/41260?tab=files&file_id=164891&nmm=1)  
+[NO STARS Texture Overhaul Sky Collection Stars of Nirn (High-Fantasy) Accretion Disc](https://www.nexusmods.com/skyrimspecialedition/mods/41260?tab=files&file_id=215999&nmm=1)  
 [Succubus Race - with horns and SMP tail](https://www.nexusmods.com/skyrimspecialedition/mods/80089)  
 [Praedyth Horns for Succubus Race](https://www.nexusmods.com/skyrimspecialedition/mods/80459)  
 [Succubus Races (Dremora Red and Gray) - Succubus Race Addon](https://www.nexusmods.com/skyrimspecialedition/mods/133590)  
@@ -98,7 +98,16 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [The Naked Dragon](https://www.nexusmods.com/skyrimspecialedition/mods/94940)  
 [The Nasty Pine](https://www.nexusmods.com/skyrimspecialedition/mods/138504)  
 [Cosplay Pack Casual - Winter (CBBE 3BA)](https://www.nexusmods.com/skyrimspecialedition/mods/158515)  
-[Floating Subtitles](https://www.nexusmods.com/skyrimspecialedition/mods/154424)   
+[Floating Subtitles](https://www.nexusmods.com/skyrimspecialedition/mods/154424)  
+[Dragon models modernized and redesigned](https://www.nexusmods.com/skyrimspecialedition/mods/122491)  
+[Majestic Dragons - Colossal](https://www.nexusmods.com/skyrimspecialedition/mods/120239)  
+[Fire And Blood - Legendary Dragon Combats](https://www.nexusmods.com/skyrimspecialedition/mods/156018)  
+[Talkative Dragons](https://www.nexusmods.com/skyrimspecialedition/mods/26955)  
+[Dragons (Actually) Fall Down](https://www.nexusmods.com/skyrimspecialedition/mods/156824)  
+[Infinite Dragon Variants](https://www.nexusmods.com/skyrimspecialedition/mods/74983)  
+[Unofficial DX Armor AIO - JK's Interiors Patches](https://www.nexusmods.com/skyrimspecialedition/mods/131105)  
+[]()  
+[]()  
 
 ## Object and Mesh Replacer Additions
 
@@ -199,6 +208,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Sacrilege - Minimalistic Vampires of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/42408)  
 [Praedy's Night Sky AIO - SE](https://www.nexusmods.com/skyrimspecialedition/mods/47530)  
 [Miggyluv's Presets - All-in-One](https://www.nexusmods.com/skyrimspecialedition/mods/89150)  
+[Broekn Horn for Paarthurnax](https://www.nexusmods.com/skyrimspecialedition/mods/140627)  
 
 ---
 
