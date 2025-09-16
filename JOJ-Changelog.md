@@ -106,6 +106,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Dragons (Actually) Fall Down](https://www.nexusmods.com/skyrimspecialedition/mods/156824)  
 [Infinite Dragon Variants](https://www.nexusmods.com/skyrimspecialedition/mods/74983)  
 [Unofficial DX Armor AIO - JK's Interiors Patches](https://www.nexusmods.com/skyrimspecialedition/mods/131105)  
+[Immersive Interactions - Animated Actions](https://www.nexusmods.com/skyrimspecialedition/mods/47670)  
+[Immersive Interactions - Integration Patch](https://www.nexusmods.com/skyrimspecialedition/mods/76862)  
 []()  
 []()  
 
@@ -156,6 +158,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Nocturnal Moths](https://www.nexusmods.com/skyrimspecialedition/mods/68288)  
 [Animated Ships](https://www.nexusmods.com/skyrimspecialedition/mods/110260)  
 [Valhalla Bridges](https://www.nexusmods.com/skyrimspecialedition/mods/157314)  
+[Valhalla Bridges - Addons Patches and Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/157804)  
 [Nordic Farmfield Stonewalls](https://www.nexusmods.com/skyrimspecialedition/mods/157788)  
 [HFs - Riften Plaza well 3D trellis](https://www.nexusmods.com/skyrimspecialedition/mods/126669)  
 [Dovahnique's Diverse Dark Elf Lanterns (BOS - ENB Lights - High Poly)](https://www.nexusmods.com/skyrimspecialedition/mods/78788)  
