@@ -108,8 +108,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Unofficial DX Armor AIO - JK's Interiors Patches](https://www.nexusmods.com/skyrimspecialedition/mods/131105)  
 [Immersive Interactions - Animated Actions](https://www.nexusmods.com/skyrimspecialedition/mods/47670)  
 [Immersive Interactions - Integration Patch](https://www.nexusmods.com/skyrimspecialedition/mods/76862)  
-[]()  
-[]()  
 
 ## Object and Mesh Replacer Additions
 
@@ -216,7 +214,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Sacrilege - Minimalistic Vampires of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/42408)  
 [Praedy's Night Sky AIO - SE](https://www.nexusmods.com/skyrimspecialedition/mods/47530)  
 [Miggyluv's Presets - All-in-One](https://www.nexusmods.com/skyrimspecialedition/mods/89150)  
-[Broekn Horn for Paarthurnax](https://www.nexusmods.com/skyrimspecialedition/mods/140627)  
+[Broken Horn for Paarthurnax](https://www.nexusmods.com/skyrimspecialedition/mods/140627)  
 
 ---
 
