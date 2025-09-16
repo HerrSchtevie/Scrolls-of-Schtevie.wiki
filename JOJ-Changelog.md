@@ -9,6 +9,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ---
 
+## NPC Overhaul
+
 [Nyr Follower Asset Pack](https://www.nexusmods.com/skyrimspecialedition/mods/81763)  
 [Nyrified Falkreath Hold](https://www.nexusmods.com/skyrimspecialedition/mods/114223)  
 [Nyrified Riverwood](https://www.nexusmods.com/skyrimspecialedition/mods/105215)  
@@ -45,26 +47,18 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Girls of Blood Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/154603)  
 [Girls of Stronghold Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/157854)  
 [ColdSun's Frea - A Visions NPC Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/134320)  
+
+## Combat and Enemies
+
 [Simply Order Summons - No Dialogue Menu Patch](https://www.nexusmods.com/skyrimspecialedition/mods/133420)  
 [Experience Quests Tweak](https://www.nexusmods.com/skyrimspecialedition/mods/57706)  
 [Settling of Squad - Set Follower Home](https://www.nexusmods.com/skyrimspecialedition/mods/125471)  
 [NPC Dialogue Audio Enhancer](https://www.nexusmods.com/skyrimspecialedition/mods/40040)  
-[T.A.W.O.S.A. - Barkeeper Outfit - 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/158333)  
 [Perks of Valhalla - Block Skill Tree](https://www.nexusmods.com/skyrimspecialedition/mods/95559)  
 [Siga - Casting and Aiming Slow Down Actors Movement](https://www.nexusmods.com/skyrimspecialedition/mods/105487)  
 [The Restless Dead (A Draugr and Skeleton Overhaul)](https://www.nexusmods.com/skyrimspecialedition/mods/94100)  
 [The Restless Dead - Believable Weapons Patch](https://www.nexusmods.com/skyrimspecialedition/mods/112755)  
-[Modern Lighting Overhaul (MLO)](https://www.nexusmods.com/skyrimspecialedition/mods/132920)  
-[Smoking Torches and Candles](https://www.nexusmods.com/skyrimspecialedition/mods/8607)  
-[DAc0da - ElevenLabs Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/154663)  
-[Greatbows Collection SE-AE](https://www.nexusmods.com/skyrimspecialedition/mods/145949)  
-[(SE) Monster Hunter World Longsword Complete Collection 113 in One](https://www.nexusmods.com/skyrimspecialedition/mods/108679)  
-[(SE) Monster Hunter World Hammer Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111823)  
-[(SE) Monster Hunter World Greatsword Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111042)  
-[An uncreative name for more types of weapons](https://www.nexusmods.com/skyrimspecialedition/mods/142419)  
-[Thane Weapon Reforged - Legacy of the Dragonborn Edition](https://www.nexusmods.com/skyrimspecialedition/mods/99048?tab=description)  
 [VioLens Compatibility Extension - Mod Creatures KillMove Compatible - SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/127117)  
-[DAC0DA - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/136031)  
 [Sacrosanct - Vampires of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/3928)  
 [Compatibility Patch for 'Half-Khajiit-Race (Ohmes-Raht)' and 'Sacrosanct - Vampires of Skyrim'](https://www.nexusmods.com/skyrimspecialedition/mods/63888)  
 [Sacrosanct - Custom I4 Icons](https://www.nexusmods.com/skyrimspecialedition/mods/105177)  
@@ -79,11 +73,41 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Sacrosanct - Vampires of Skyrim - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/56758)  
 [Precision Trail Replacer - Simple](https://www.nexusmods.com/skyrimspecialedition/mods/83544)  
 [Precision - Enchanted Weapon Trails](https://www.nexusmods.com/skyrimspecialedition/mods/106358)  
-[Sky Reflection Fix for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/110604)  
-[Rainbows Remade](https://www.nexusmods.com/skyrimspecialedition/mods/88161?)  
-[Skyrim Textures Redone - Stars](https://www.nexusmods.com/skyrimspecialedition/mods/4931)  
-[AURORA S.E.](https://www.nexusmods.com/skyrimspecialedition/mods/6021)  
-[NO STARS Texture Overhaul Sky Collection Stars of Nirn (High-Fantasy) Accretion Disc](https://www.nexusmods.com/skyrimspecialedition/mods/41260?tab=files&file_id=215999&nmm=1)  
+[Dragon models modernized and redesigned](https://www.nexusmods.com/skyrimspecialedition/mods/122491)  
+[Majestic Dragons - Colossal](https://www.nexusmods.com/skyrimspecialedition/mods/120239)  
+[Fire And Blood - Legendary Dragon Combats](https://www.nexusmods.com/skyrimspecialedition/mods/156018)  
+[Talkative Dragons](https://www.nexusmods.com/skyrimspecialedition/mods/26955)  
+[Dragons (Actually) Fall Down](https://www.nexusmods.com/skyrimspecialedition/mods/156824)  
+[Infinite Dragon Variants](https://www.nexusmods.com/skyrimspecialedition/mods/74983)  
+
+## QoL
+
+[Modern Lighting Overhaul (MLO)](https://www.nexusmods.com/skyrimspecialedition/mods/132920)  
+[Smoking Torches and Candles](https://www.nexusmods.com/skyrimspecialedition/mods/8607)  
+[DAc0da - ElevenLabs Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/154663)  
+[Floating Subtitles](https://www.nexusmods.com/skyrimspecialedition/mods/154424)  
+[DAC0DA - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/136031)  
+[Immersive Interactions - Animated Actions](https://www.nexusmods.com/skyrimspecialedition/mods/47670)  
+[Immersive Interactions - Integration Patch](https://www.nexusmods.com/skyrimspecialedition/mods/76862)  
+
+## Armor
+
+[T.A.W.O.S.A. - Barkeeper Outfit - 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/158333)   
+[Unofficial DX Armor AIO - JK's Interiors Patches](https://www.nexusmods.com/skyrimspecialedition/mods/131105)  
+[Cosplay Pack Casual - Winter (CBBE 3BA)](https://www.nexusmods.com/skyrimspecialedition/mods/158515)  
+
+## Weapons
+
+[Greatbows Collection SE-AE](https://www.nexusmods.com/skyrimspecialedition/mods/145949)  
+[(SE) Monster Hunter World Longsword Complete Collection 113 in One](https://www.nexusmods.com/skyrimspecialedition/mods/108679)  
+[(SE) Monster Hunter World Hammer Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111823)  
+[(SE) Monster Hunter World Greatsword Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111042)  
+[An uncreative name for more types of weapons](https://www.nexusmods.com/skyrimspecialedition/mods/142419)  
+[Thane Weapon Reforged - Legacy of the Dragonborn Edition](https://www.nexusmods.com/skyrimspecialedition/mods/99048?tab=description)  
+
+
+## RaceMenu
+
 [Succubus Race - with horns and SMP tail](https://www.nexusmods.com/skyrimspecialedition/mods/80089)  
 [Praedyth Horns for Succubus Race](https://www.nexusmods.com/skyrimspecialedition/mods/80459)  
 [Succubus Races (Dremora Red and Gray) - Succubus Race Addon](https://www.nexusmods.com/skyrimspecialedition/mods/133590)  
@@ -103,22 +127,13 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [BeastHHBB - Player Character only](https://www.nexusmods.com/skyrimspecialedition/mods/38480?tab=files&file_id=546514&nmm=1)  
 [Argonian and Khajiit Teeth FIx](https://www.nexusmods.com/skyrimspecialedition/mods/96952)  
 [Cuyi's Bosmeri Antlers - Proper RaceMenu Integration](https://www.nexusmods.com/skyrimspecialedition/mods/126382)  
-[OWL Leveled List Additions - Synthesis Patcher](https://www.nexusmods.com/skyrimspecialedition/mods/90707)  
+
+## Locations
+
 [Manguz Inn Resources](https://www.nexusmods.com/skyrimspecialedition/mods/96001)  
 [The Rift's Rest](https://www.nexusmods.com/skyrimspecialedition/mods/75649)  
 [The Naked Dragon](https://www.nexusmods.com/skyrimspecialedition/mods/94940)  
 [The Nasty Pine](https://www.nexusmods.com/skyrimspecialedition/mods/138504)  
-[Cosplay Pack Casual - Winter (CBBE 3BA)](https://www.nexusmods.com/skyrimspecialedition/mods/158515)  
-[Floating Subtitles](https://www.nexusmods.com/skyrimspecialedition/mods/154424)  
-[Dragon models modernized and redesigned](https://www.nexusmods.com/skyrimspecialedition/mods/122491)  
-[Majestic Dragons - Colossal](https://www.nexusmods.com/skyrimspecialedition/mods/120239)  
-[Fire And Blood - Legendary Dragon Combats](https://www.nexusmods.com/skyrimspecialedition/mods/156018)  
-[Talkative Dragons](https://www.nexusmods.com/skyrimspecialedition/mods/26955)  
-[Dragons (Actually) Fall Down](https://www.nexusmods.com/skyrimspecialedition/mods/156824)  
-[Infinite Dragon Variants](https://www.nexusmods.com/skyrimspecialedition/mods/74983)  
-[Unofficial DX Armor AIO - JK's Interiors Patches](https://www.nexusmods.com/skyrimspecialedition/mods/131105)  
-[Immersive Interactions - Animated Actions](https://www.nexusmods.com/skyrimspecialedition/mods/47670)  
-[Immersive Interactions - Integration Patch](https://www.nexusmods.com/skyrimspecialedition/mods/76862)  
 
 ## Object and Mesh Replacer Additions
 
@@ -199,6 +214,11 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Northern Roads - Alternate PBR or Complex Parallax Textures](https://www.nexusmods.com/skyrimspecialedition/mods/144545)  
 [HPP - My Fixes by Xtudo - AIO Vanilla](https://www.nexusmods.com/skyrimspecialedition/mods/63425?tab=files&file_id=333335&nmm=1)  
 [TB's 3D Driftwood Optimised Meshes](https://www.nexusmods.com/skyrimspecialedition/mods/80418)  
+[Sky Reflection Fix for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/110604)  
+[Rainbows Remade](https://www.nexusmods.com/skyrimspecialedition/mods/88161?)  
+[Skyrim Textures Redone - Stars](https://www.nexusmods.com/skyrimspecialedition/mods/4931)  
+[AURORA S.E.](https://www.nexusmods.com/skyrimspecialedition/mods/6021)  
+[NO STARS Texture Overhaul Sky Collection Stars of Nirn (High-Fantasy) Accretion Disc](https://www.nexusmods.com/skyrimspecialedition/mods/41260?tab=files&file_id=215999&nmm=1)  
   
 ---
 
