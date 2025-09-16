@@ -13,20 +13,17 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Experience Quests Tweak](https://www.nexusmods.com/skyrimspecialedition/mods/57706)  
 [Settling of Squad - Set Follower Home](https://www.nexusmods.com/skyrimspecialedition/mods/125471)  
 [NPC Dialogue Audio Enhancer](https://www.nexusmods.com/skyrimspecialedition/mods/40040)  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
-[]()  
+[Nyr Follower Asset Pack](https://www.nexusmods.com/skyrimspecialedition/mods/81763)  
+[Nyrified Falkreath Hold](https://www.nexusmods.com/skyrimspecialedition/mods/114223)  
+[Nyrified Riverwood](https://www.nexusmods.com/skyrimspecialedition/mods/105215)  
+[Nyrified The Reach Hold](https://www.nexusmods.com/skyrimspecialedition/mods/126819)  
+[Nyrified Whiterun Hold](https://www.nexusmods.com/skyrimspecialedition/mods/107779)  
+[Nyrified Winterhold Hold](https://www.nexusmods.com/skyrimspecialedition/mods/154231)  
+[Nyr Brelyna Maryon](https://www.nexusmods.com/skyrimspecialedition/mods/94118)  
+[Nyr Elisif Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/108466)  
+[Nyr Endarie Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/92143)  
+[Nyr Iona Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/93411)  
+[Nyr Saadia Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/67718)  
 [Northern Women](https://www.nexusmods.com/skyrimspecialedition/mods/155803)  
 [Argis of Markarth - SerketHetyt's Housecarls](https://www.nexusmods.com/skyrimspecialedition/mods/148108)  
 [Aela Replacer by AlenVex Your Textures](https://www.nexusmods.com/skyrimspecialedition/mods/143183)  
@@ -287,7 +284,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Race Compatability patches.esp`
    - `JOJ - ORomance - MaraAmulet - SDA Patch.esp`
    - `JOJ - Ostim Camera Node Patch.esp`
-   - `JOJ - Nocturnal Torso Fix.esp`
+   - `JOJ - Nocturnal Torso Fix.esp`  
+   - `JOJ - Landscape Patch - Falkreath Longhouse Exterior.esp`  
 - Reinstalled all patch hubs to add missing patches/remove unnecessary ones
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
 
