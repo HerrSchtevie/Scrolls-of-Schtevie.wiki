@@ -93,6 +93,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Song of the Green (Auri Follower) - Enhanced Voice Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/63787)  
 [Crafting Pulls Resources From Containers](https://www.nexusmods.com/skyrimspecialedition/mods/135613)  
 [Simple Cloud Storage](https://www.nexusmods.com/skyrimspecialedition/mods/59502)  
+[Kaidan Interact With Female Cicero patch - Modified Voice](https://www.nexusmods.com/skyrimspecialedition/mods/130022)  
 
 ## Weapons and Armor
 
