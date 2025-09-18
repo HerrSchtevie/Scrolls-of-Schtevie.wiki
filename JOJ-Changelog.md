@@ -89,6 +89,10 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Experience Quests Tweak](https://www.nexusmods.com/skyrimspecialedition/mods/57706)  
 [Settling of Squad - Set Follower Home](https://www.nexusmods.com/skyrimspecialedition/mods/125471)  
 [NPC Dialogue Audio Enhancer](https://www.nexusmods.com/skyrimspecialedition/mods/40040)  
+[Four Skull Lookout with iNPCs](https://www.nexusmods.com/skyrimspecialedition/mods/59255)  
+[Song of the Green (Auri Follower) - Enhanced Voice Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/63787)  
+[Crafting Pulls Resources From Containers](https://www.nexusmods.com/skyrimspecialedition/mods/135613)  
+[Simple Cloud Storage](https://www.nexusmods.com/skyrimspecialedition/mods/59502)  
 
 ## Weapons and Armor
 
@@ -301,6 +305,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Ostim Camera Node Patch.esp`
    - `JOJ - Nocturnal Torso Fix.esp`  
    - `JOJ - Landscape Patch - Falkreath Longhouse Exterior.esp`  
+   - `SOS There is no Umbra LWF patch.esp`  
+   - `SOS Ohmes-Raht Hair Color Vamp Fix.esp`  
 - Reinstalled all patch hubs to add missing patches/remove unnecessary ones
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
 
