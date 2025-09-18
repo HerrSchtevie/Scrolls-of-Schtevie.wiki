@@ -305,8 +305,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Ostim Camera Node Patch.esp`
    - `JOJ - Nocturnal Torso Fix.esp`  
    - `JOJ - Landscape Patch - Falkreath Longhouse Exterior.esp`  
-   - `SOS There is no Umbra LWF patch.esp`  
-   - `SOS Ohmes-Raht Hair Color Vamp Fix.esp`  
+   - `SOS - There is no Umbra LWF patch.esp`  
+   - `SOS - Ohmes-Raht Hair Color Vamp Fix.esp`  
 - Reinstalled all patch hubs to add missing patches/remove unnecessary ones
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
 
