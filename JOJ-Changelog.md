@@ -74,6 +74,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Dragons (Actually) Fall Down](https://www.nexusmods.com/skyrimspecialedition/mods/156824)  
 [Infinite Dragon Variants](https://www.nexusmods.com/skyrimspecialedition/mods/74983)  
 [Hand placed enemies - Light](https://www.nexusmods.com/skyrimspecialedition/mods/91290)  
+[Hokoron - Enemy Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/89212)  
 
 ## QoL and Immersion
 
@@ -312,6 +313,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Landscape Patch - Falkreath Longhouse Exterior.esp`  
    - `SOS - There is no Umbra LWF patch.esp`  
    - `SOS - Ohmes-Raht Hair Color Vamp Fix.esp`  
+   - `Hokoron Enemies LOTD Patch.esp`  
 - Reinstalled all patch hubs to add missing patches/remove unnecessary ones
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
 
