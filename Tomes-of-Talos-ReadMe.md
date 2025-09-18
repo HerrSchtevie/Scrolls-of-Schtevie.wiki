@@ -265,6 +265,14 @@ Tomes of Talos includes full widescreen support with UI presets for all major as
 
 ---
 
+### 🛠️ Performance Tuning (Optional)
+
+* We encourage users to run **VRAMr** unless you have at least 16 GB of VRAM. If you have 10 GB of VRAM or less, we consider it a functional *necessity*. 
+* We encourage users to install and run **Bethini PIE** to optimize Skyrim's ini files to suit your system.
+* Instructions for both tools and additional performance improvements can be found in the Tome section of our Discord.
+
+---
+
 ### 🎮 Controller Support (Optional)
 
 Controller support is fully integrated into TOT — but all related mods are **disabled by default** so players can opt in manually. To enable controller support:
