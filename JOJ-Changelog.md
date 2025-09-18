@@ -22,8 +22,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Nyr Endarie Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/92143)  
 [Nyr Iona Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/93411)  
 [Nyr Saadia Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/67718)  
-[Northern Women](https://www.nexusmods.com/skyrimspecialedition/mods/155803)  
-[Argis of Markarth - SerketHetyt's Housecarls](https://www.nexusmods.com/skyrimspecialedition/mods/148108)  
 [Aela Replacer by AlenVex Your Textures](https://www.nexusmods.com/skyrimspecialedition/mods/143183)  
 [Lydia Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/68871?tab=files)  
 [Jordis Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/67046)  
