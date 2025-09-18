@@ -73,6 +73,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Talkative Dragons](https://www.nexusmods.com/skyrimspecialedition/mods/26955)  
 [Dragons (Actually) Fall Down](https://www.nexusmods.com/skyrimspecialedition/mods/156824)  
 [Infinite Dragon Variants](https://www.nexusmods.com/skyrimspecialedition/mods/74983)  
+[Hand placed enemies - Light](https://www.nexusmods.com/skyrimspecialedition/mods/91290)  
 
 ## QoL and Immersion
 
