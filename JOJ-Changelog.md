@@ -109,21 +109,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## RaceMenu
 
-[Succubus Race - with horns and SMP tail](https://www.nexusmods.com/skyrimspecialedition/mods/80089)  
-[Praedyth Horns for Succubus Race](https://www.nexusmods.com/skyrimspecialedition/mods/80459)  
-[Succubus Races (Dremora Red and Gray) - Succubus Race Addon](https://www.nexusmods.com/skyrimspecialedition/mods/133590)  
-[Miggyluv's Nord Presets (Vol.1)](https://www.nexusmods.com/skyrimspecialedition/mods/152348)  
-[Miggyluv's Breton Presets (Vol.1)](https://www.nexusmods.com/skyrimspecialedition/mods/153225)  
-[Miggyluv's Dunmer (Dark Elf) Presets](https://www.nexusmods.com/skyrimspecialedition/mods/151798)  
-[Miggyluv's Imperial Presets (Vol.1)](https://www.nexusmods.com/skyrimspecialedition/mods/153763)  
-[Miggyluv's Bosmer (Wood Elf) Presets](https://www.nexusmods.com/skyrimspecialedition/mods/152650)  
-[Miggyluv's Orsimer (Orc) Presets](https://www.nexusmods.com/skyrimspecialedition/mods/152007)  
-[Miggyluv's Altmer (High Elf) Presets](https://www.nexusmods.com/skyrimspecialedition/mods/151522)  
-[Miggyluv's Redguard Presets (Vol.1)](https://www.nexusmods.com/skyrimspecialedition/mods/126670)  
-[Miggyluv's Argonians Presets](https://www.nexusmods.com/skyrimspecialedition/mods/123331)  
-[Miggyluv's Presets - R'zada (Khajiit)](https://www.nexusmods.com/skyrimspecialedition/mods/99712)  
-[Miggyluv's Presets - Narahni (Khajiit)](https://www.nexusmods.com/skyrimspecialedition/mods/100944)  
-[Astra n Lilith - RaceMenu Presets](https://www.nexusmods.com/skyrimspecialedition/mods/134148)  
 [BeastHHBB - Player Character only](https://www.nexusmods.com/skyrimspecialedition/mods/38480?tab=files&file_id=546514&nmm=1)  
 [Argonian and Khajiit Teeth FIx](https://www.nexusmods.com/skyrimspecialedition/mods/96952)  
 [Cuyi's Bosmeri Antlers - Proper RaceMenu Integration](https://www.nexusmods.com/skyrimspecialedition/mods/126382)  
