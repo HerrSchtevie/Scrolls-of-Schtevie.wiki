@@ -165,8 +165,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Diverse Hearthfire Ovens - Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/111376)    
 [Nocturnal Moths](https://www.nexusmods.com/skyrimspecialedition/mods/68288)  
 [Animated Ships](https://www.nexusmods.com/skyrimspecialedition/mods/110260)  
-[Valhalla Bridges](https://www.nexusmods.com/skyrimspecialedition/mods/157314)  
-[Valhalla Bridges - Addons Patches and Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/157804)  
 [Nordic Farmfield Stonewalls](https://www.nexusmods.com/skyrimspecialedition/mods/157788)  
 [HFs - Riften Plaza well 3D trellis](https://www.nexusmods.com/skyrimspecialedition/mods/126669)  
 [Dovahnique's Diverse Dark Elf Lanterns (BOS - ENB Lights - High Poly)](https://www.nexusmods.com/skyrimspecialedition/mods/78788)  
