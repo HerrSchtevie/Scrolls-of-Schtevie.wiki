@@ -273,6 +273,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Clothes Pack 2 by DonEb14n 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/121083)  
 [Clothes Pack 4 by DonEb14n SSE - CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/55632)  
 [Clothes Pack 6 by DonEb14n 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/100682)  
+[Bathing Beauties or Beefcake Luxury Suite (BBLS)](https://www.nexusmods.com/skyrimspecialedition/mods/95197)  
 
 ---
 
@@ -280,6 +281,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 - **Complete UI Overhaul**
 - **Complete NPC Overhaul**
+- Unmerged `JOJ - Patch of Order - Landscape Patches.esp` and `JOJ - Patch of Order - Cell Patches.esp` into individual patches
 - Added/edited the following custom patches
    - `JOJ - Mighty Greatsword Animation Fix`
    - `JOJ - Skyfall JK Blue Palace Patch`
@@ -297,8 +299,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Patch of Order 3.3.3.esp`
    - `SOS - Temple of Mara Fix.esp`
    - `SOS - No Trading with Summons.esp`
-   - `JOJ - Outfits,esp`
-   - `JOJ - Outfits Distribution,esp`
+   - `JOJ - Outfits Distribution`
    - `SOS - Immersive Wenches Outfit Distribution`
    - `JOJ - Even More Special Randomized Loot.esp`
    - `JOJ - Patch of Order - Landscape Patches.esp`
@@ -314,6 +315,13 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - There is no Umbra LWF patch.esp`  
    - `SOS - Ohmes-Raht Hair Color Vamp Fix.esp`  
    - `Hokoron Enemies LOTD Patch.esp`  
+   - `JOJ - Navmesh Patch - Skyfalls Blue Palace.esp`  
+   - `JOJ - Landscape Patch - Solitude Underwater.esp`  
+   - `JOJ - Skyfall BP - Immersive Wenches Patch.esp`  
+   - `JOJ - Water for ENB Patches.esp`  
+   - `JOJ - Vosis Mask Desc Fix.esp`  
+   - `SOS - CS Brightness Patch`  
+   - `JOJ - Sorcerer Patches.esp`  
 - Reinstalled all patch hubs to add missing patches/remove unnecessary ones
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
 
