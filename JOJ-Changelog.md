@@ -94,6 +94,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Crafting Pulls Resources From Containers](https://www.nexusmods.com/skyrimspecialedition/mods/135613)  
 [Simple Cloud Storage](https://www.nexusmods.com/skyrimspecialedition/mods/59502)  
 [Kaidan Interact With Female Cicero patch - Modified Voice](https://www.nexusmods.com/skyrimspecialedition/mods/130022)  
+[Follower Dialogue Expansion - Eola](https://www.nexusmods.com/skyrimspecialedition/mods/157012)  
 
 ## Weapons and Armor
 
