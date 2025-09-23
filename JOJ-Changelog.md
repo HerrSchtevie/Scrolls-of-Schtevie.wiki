@@ -301,7 +301,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Immersive Wenches Outfit Distribution`
    - `JOJ - Even More Special Randomized Loot.esp`
    - `JOJ - Chill AP Dragon.esp`
-   - `JOJ - Succubus Race - Race Compatability Patch.esp`
    - `JOJ - Archivum Ultima.esp`
    - `JOJ - Zephyr Patch.esp`
    - `JOJ - Skymoji Patches.esp`
