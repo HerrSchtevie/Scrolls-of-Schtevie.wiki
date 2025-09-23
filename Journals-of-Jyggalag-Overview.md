@@ -16,7 +16,7 @@ Built on the bones of NGVO, this is Skyrim reimagined — darker, deeper, and fa
 JOJ includes two profiles tailored to your system’s capabilities and gameplay preferences:
 
 - **Lord’s Vision** – Multiple ENB presets, full graphics, and all features enabled  
-- **Performance** – Community Shaders, reduced visuals for smoother play on mid-tier PCs
+- **Performance** – Community Shaders, optimized visuals for smoother play on mid-tier PCs
 
 ---
 
