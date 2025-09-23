@@ -23,7 +23,7 @@ Featuring full integration of adult content, complete visual overhauls, quest ex
 HOH offers two profiles tailored to your system’s capabilities and preferred experience:  
 
 - **Lord’s Vision** – Multiple ENB presets, full graphics, and all features enabled  
-- **Performance** – Community Shaders, same gameplay experience with reduced graphics for smoother play on lower-end systems  
+- **Performance** – Community Shaders, same gameplay experience with optimized graphics for smoother play on lower-end systems  
 
 ---
 
