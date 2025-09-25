@@ -200,7 +200,7 @@ Before you begin, make sure you meet the following **hard requirements**:
 
    > ⚠️ You **must be logged into LoversLab** to access the direct download link.
 
-   Once downloaded, **place the file into your `\downloaded mods` folder**.
+   Once downloaded, **place the zipped file archive into your `\downloaded mods` folder**.
 
    > ❌ **If you skip this step**, Wabbajack will **fail during installation** and display an error telling you to manually download this mod.  
    > ✅ Downloading and placing it correctly will allow the install to continue without errors.
