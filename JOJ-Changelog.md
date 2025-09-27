@@ -330,6 +330,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Landscape Patch - The Shadow Stone.esp`
    - `JOJ - Blood and Alchemy Patch.esp`
    - `JOJ - TRX BNP futanari textures patch for elves & orcs`
+   - `JOJ - Consistency Patch - Deadly Dragons.esp`
+   - `Deadly Dragons - Lux Patch.esp`
+   - `Deadly Dragons - Stormcrown Patch.esp`
 - Reinstalled all patch hubs to add missing patches/remove unnecessary ones
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
 
