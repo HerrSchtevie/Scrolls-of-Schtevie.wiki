@@ -69,7 +69,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Precision - Enchanted Weapon Trails](https://www.nexusmods.com/skyrimspecialedition/mods/106358)  
 [Dragon models modernized and redesigned](https://www.nexusmods.com/skyrimspecialedition/mods/122491)  
 [Majestic Dragons - Colossal](https://www.nexusmods.com/skyrimspecialedition/mods/120239)  
-[Fire And Blood - Legendary Dragon Combats](https://www.nexusmods.com/skyrimspecialedition/mods/156018)  
+[Deadly Dragons](https://www.nexusmods.com/skyrimspecialedition/mods/23723)  
 [Talkative Dragons](https://www.nexusmods.com/skyrimspecialedition/mods/26955)  
 [Dragons (Actually) Fall Down](https://www.nexusmods.com/skyrimspecialedition/mods/156824)  
 [Infinite Dragon Variants](https://www.nexusmods.com/skyrimspecialedition/mods/74983)  
@@ -78,7 +78,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## QoL and Immersion
 
-[Modern Lighting Overhaul (MLO)](https://www.nexusmods.com/skyrimspecialedition/mods/132920)  
 [Smoking Torches and Candles](https://www.nexusmods.com/skyrimspecialedition/mods/8607)  
 [DAc0da - ElevenLabs Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/154663)  
 [DAC0DA - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/136031)  
@@ -106,11 +105,12 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Thane Weapon Reforged - Legacy of the Dragonborn Edition](https://www.nexusmods.com/skyrimspecialedition/mods/99048?tab=description)  
 [T.A.W.O.S.A. - Barkeeper Outfit - 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/158333)   
 
-## RaceMenu
+## Character Visuals
 
 [BeastHHBB - Player Character only](https://www.nexusmods.com/skyrimspecialedition/mods/38480?tab=files&file_id=546514&nmm=1)  
 [Argonian and Khajiit Teeth FIx](https://www.nexusmods.com/skyrimspecialedition/mods/96952)  
 [Cuyi's Bosmeri Antlers - Proper RaceMenu Integration](https://www.nexusmods.com/skyrimspecialedition/mods/126382)  
+[TRX Futanari SOS addon BNP Moles Skin Patch](https://www.nexusmods.com/skyrimspecialedition/mods/136389)  
 
 ## Locations
 
@@ -201,6 +201,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Skyrim Textures Redone - Stars](https://www.nexusmods.com/skyrimspecialedition/mods/4931)  
 [AURORA S.E.](https://www.nexusmods.com/skyrimspecialedition/mods/6021)  
 [NO STARS Texture Overhaul Sky Collection Stars of Nirn (High-Fantasy) Accretion Disc](https://www.nexusmods.com/skyrimspecialedition/mods/41260?tab=files&file_id=215999&nmm=1)  
+[WEBS S.E.](https://www.nexusmods.com/skyrimspecialedition/mods/4873)  
   
 ---
 
@@ -218,6 +219,10 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [DynDOLOD](https://www.nexusmods.com/skyrimspecialedition/mods/68518)  
 [ORomance Plus - Multiple Marriage and Relationship System](https://www.nexusmods.com/skyrimspecialedition/mods/81635)  
 [Official ORomance Plus Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/135675)  
+[NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
+[CS Light](https://www.nexusmods.com/skyrimspecialedition/mods/138443)  
+[JK's Raven Rock](https://www.nexusmods.com/skyrimspecialedition/mods/141070)  
+[JK's Raven Rock Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/143840)  
 
 ---
 
@@ -272,6 +277,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Clothes Pack 4 by DonEb14n SSE - CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/55632)  
 [Clothes Pack 6 by DonEb14n 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/100682)  
 [Bathing Beauties or Beefcake Luxury Suite (BBLS)](https://www.nexusmods.com/skyrimspecialedition/mods/95197)  
+[Assorted Futanari Texture Patches - BnP TRX](https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/) - LoversLab link
+[Amorous Adventures Text and Player Dialogue Revision](https://www.nexusmods.com/skyrimspecialedition/mods/73249)  
 
 ---
 
@@ -300,7 +307,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Outfits Distribution`
    - `SOS - Immersive Wenches Outfit Distribution`
    - `JOJ - Even More Special Randomized Loot.esp`
-   - `JOJ - Chill AP Dragon.esp`
    - `JOJ - Archivum Ultima.esp`
    - `JOJ - Zephyr Patch.esp`
    - `JOJ - Skymoji Patches.esp`
@@ -319,10 +325,13 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Vosis Mask Desc Fix.esp`  
    - `SOS - CS Brightness Patch`  
    - `JOJ - Sorcerer Patches.esp`  
+   - `JOJ - NPC Patch.esp`
+   - `SOS - OCW Aggressive Ghost Fix.esp`
+   - `JOJ - Landscape Patch - The Shadow Stone.esp`
+   - `JOJ - Blood and Alchemy Patch.esp`
+   - `JOJ - TRX BNP futanari textures patch for elves & orcs`
 - Reinstalled all patch hubs to add missing patches/remove unnecessary ones
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
-
-
 
 ---
 
