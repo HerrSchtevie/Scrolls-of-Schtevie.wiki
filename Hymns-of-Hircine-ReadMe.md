@@ -6,7 +6,7 @@
 
 ### 📎 Community
 
-| [Join our Discord](https://discord.gg/scrollsofschtevie) | [View on Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/156686) | [View Changelog](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Hymns-of-Hircine-Changelog) | [Support on Ko-fi](https://ko-fi.com/herrschtevie) | [Load Order Library](https://loadorderlibrary.com/lists/hymns-of-hircine) | [Watch on Twitch](https://www.twitch.tv/herrschtevie) |
+| [Join our Discord](https://discord.gg/themoddingbordello) | [View on Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/156686) | [View Changelog](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Hymns-of-Hircine-Changelog) | [Support on Ko-fi](https://ko-fi.com/herrschtevie) | [Load Order Library](https://loadorderlibrary.com/lists/hymns-of-hircine) | [Watch on Twitch](https://www.twitch.tv/herrschtevie) |
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | Join the Community | View the Modlist | See Version History | Buy Me a Coffee | View Full Load Order | Watch Live on Twitch |
 
