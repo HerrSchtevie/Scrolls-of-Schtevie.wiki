@@ -2,7 +2,7 @@
 
 ---
 
-**[Installation Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Hymns-of-Hircine-ReadMe)** • **[Load Order Library](https://loadorderlibrary.com/lists/hymns-of-hircine)** • **[Guides](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki)** • **[Discord](https://discord.gg/scrollsofschtevie)**
+**[Installation Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Hymns-of-Hircine-ReadMe)** • **[Load Order Library](https://loadorderlibrary.com/lists/hymns-of-hircine)** • **[Guides](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki)** • **[Discord](https://discord.gg/themoddingbordello)**
 
 ---
 
