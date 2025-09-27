@@ -82,8 +82,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [DAc0da - ElevenLabs Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/154663)  
 [DAC0DA - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/136031)  
 [Floating Subtitles](https://www.nexusmods.com/skyrimspecialedition/mods/154424)  
-[Immersive Interactions - Animated Actions](https://www.nexusmods.com/skyrimspecialedition/mods/47670)  
-[Immersive Interactions - Integration Patch](https://www.nexusmods.com/skyrimspecialedition/mods/76862)  
 [Simply Order Summons - No Dialogue Menu Patch](https://www.nexusmods.com/skyrimspecialedition/mods/133420)  
 [Experience Quests Tweak](https://www.nexusmods.com/skyrimspecialedition/mods/57706)  
 [Settling of Squad - Set Follower Home](https://www.nexusmods.com/skyrimspecialedition/mods/125471)  
