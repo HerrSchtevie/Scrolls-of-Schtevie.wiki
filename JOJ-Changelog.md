@@ -68,7 +68,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Precision Trail Replacer - Simple](https://www.nexusmods.com/skyrimspecialedition/mods/83544)  
 [Precision - Enchanted Weapon Trails](https://www.nexusmods.com/skyrimspecialedition/mods/106358)  
 [Dragon models modernized and redesigned](https://www.nexusmods.com/skyrimspecialedition/mods/122491)  
-[Majestic Dragons - Colossal](https://www.nexusmods.com/skyrimspecialedition/mods/120239)  
+[Majestic Dragons - Gracile](https://www.nexusmods.com/skyrimspecialedition/mods/120239)  
 [Deadly Dragons](https://www.nexusmods.com/skyrimspecialedition/mods/23723)  
 [Talkative Dragons](https://www.nexusmods.com/skyrimspecialedition/mods/26955)  
 [Dragons (Actually) Fall Down](https://www.nexusmods.com/skyrimspecialedition/mods/156824)  
