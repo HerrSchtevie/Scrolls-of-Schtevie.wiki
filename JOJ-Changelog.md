@@ -75,6 +75,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Infinite Dragon Variants](https://www.nexusmods.com/skyrimspecialedition/mods/74983)  
 [Hand placed enemies - Light](https://www.nexusmods.com/skyrimspecialedition/mods/91290)  
 [Hokoron - Enemy Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/89212)  
+[For Honor in Skyrim BFCO animations](https://www.nexusmods.com/skyrimspecialedition/mods/160148)   
 
 ## QoL and Immersion
 
