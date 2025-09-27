@@ -1,6 +1,6 @@
 # 📖 Journals of Jyggalag (JOJ) – Modlist Overview
 
-[Installation Guide](JOJ-Install-Guide) • [Load Order Library](https://loadorderlibrary.com/lists/journals-of-jyggalag-2) • [Guides](JOJ-Customization) • [Discord](https://discord.gg/scrollsofschtevie)
+[Installation Guide](JOJ-Install-Guide) • [Load Order Library](https://loadorderlibrary.com/lists/journals-of-jyggalag-2) • [Guides](JOJ-Customization) • [Discord](https://discord.gg/themoddingbordello)
 
 ---
 
