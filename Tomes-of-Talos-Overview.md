@@ -1,6 +1,6 @@
 # 📖 Tomes of Talos (TOT) – Modlist Overview
 
-[Installation Guide](TOT-Install-Guide) • [Load Order Library](https://loadorderlibrary.com/lists/tomes-of-talos) • [Guides](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki) • [Discord](https://discord.gg/scrollsofschtevie)
+[Installation Guide](TOT-Install-Guide) • [Load Order Library](https://loadorderlibrary.com/lists/tomes-of-talos) • [Guides](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki) • [Discord](https://discord.gg/themoddingbordello)
 
 ---
 
