@@ -92,6 +92,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Simple Cloud Storage](https://www.nexusmods.com/skyrimspecialedition/mods/59502)  
 [Kaidan Interact With Female Cicero patch - Modified Voice](https://www.nexusmods.com/skyrimspecialedition/mods/130022)  
 [Follower Dialogue Expansion - Eola](https://www.nexusmods.com/skyrimspecialedition/mods/157012)  
+[Royal Armory - No Visible Quest and Experience Patch](https://www.nexusmods.com/skyrimspecialedition/mods/51901)  
 
 ## Weapons and Armor
 
@@ -221,6 +222,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [CS Light](https://www.nexusmods.com/skyrimspecialedition/mods/138443)  
 [JK's Raven Rock](https://www.nexusmods.com/skyrimspecialedition/mods/141070)  
 [JK's Raven Rock Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/143840)  
+[Lux CS](https://www.nexusmods.com/skyrimspecialedition/mods/153919)  
 
 ---
 
