@@ -51,6 +51,12 @@ Proceed with caution. You have been warned.
 ---
 <a id="summary"></a>
 
+### 🧵 BodySlide
+  - **When to run:** After adding or updating any **armor or clothing mod** (including replacers).  
+  - **What it does:** Builds the 3D meshes for armors and clothing based on your chosen body type and preset.  
+    - In any SOS list, you must use the **Zeroed Sliders preset** so OBody can apply morphs correctly.  
+    - Ensures male armors match the **HIMBO Body - SOS** and female armors match the **CBBE 3BBB Body Amazing**.  
+  - Without running BodySlide, newly added armors will appear **invisible in-game**.
 ### 🕺 Pandora
   - **When to run:** After **adding or removing any animation mod** — including locomotion, idle, combat, OAR animations, or MCO/DAR-based behavior changes.  
   - **What it does:** Compiles behavior data and animation bindings into a functioning output using OAR (Open Animation Replacer). Ensures animations play correctly in-game by linking conditions, behaviors, and transitions into a single cache.
