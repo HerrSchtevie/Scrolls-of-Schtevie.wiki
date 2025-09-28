@@ -342,14 +342,11 @@ If you receive a **blocking error** when launching or running Synthesis:
 
 ## 🔧 Step 1.5: Optional VRAMr Output (Recommended for Performance Users)
 
-This step is **optional** and intended for users running the **Performance** profile who want to optimize texture memory usage.
+This step is **optional** if you want to increase the overall performance of the list.  
+However, it is **absolutely mandatory** if your PC specs are **below the recommended minimum** listed in the Readme of whichever SOS list you are using.
 
-If you choose to generate a **VRAMr Output**, refer to the official resources below:
-
-- 📘 [VRAMr Nexus Page (Mod + Tutorials)](https://www.nexusmods.com/skyrimspecialedition/mods/90557)
-- 📜 Guurzak's detailed **VRAMr guide for JOJ** on the **Scrolls of Schtevie Discord**  
-  - 🧠 [Join Discord](https://discord.gg/scrollsofschtevie)  
-  - 📎 [Direct Guide Link](https://discord.com/channels/1355637388281385071/1380587127854862578)
+VRAMr generates optimized texture atlases to reduce VRAM usage, improve performance, and lower stutter.  
+If your specs meet or exceed the recommended, you can skip this step, but it will still help with performance regardless.
 
 ---
 
@@ -370,6 +367,122 @@ If you choose to generate a **VRAMr Output**, refer to the official resources be
 
 ✅ If you're not generating a custom VRAMr output, skip this step and move on to **ParallaxGen**.
 
+---
+
+### 📂 1. Select Profile in MO2
+
+- In **MO2**, make sure you have the correct **JOJ profile** selected before running VRAMr.
+
+---
+
+### ▶️ 2. Launch VRAMr
+
+- From the **MO2 executable dropdown**, select **VRAMr**.  
+- Click **Run**.
+
+---
+
+### 🅿️ 3. Choose Optimization Preset
+
+- When prompted, select the **`P` optimization preset**.  
+- This is the recommended setting for JOJ Performance.
+
+---
+
+### 💾 4. Select Temporary Working Drive
+
+- Choose a **drive root** (e.g., `D:\` or `E:\`) with **at least 250 GB of free space**.  
+  - ⚠️ Must be the **root of the drive**, not a subdirectory.  
+  - Space is only required during processing; the final output will be **15–30 GB**.
+
+💡 **Tip:** If you’re low on space, consider temporarily deleting your **Wabbajack Downloads** folder.
+
+---
+
+### 📁 5. Select Profile Directory
+
+- Point VRAMr to the **profile directory** of the JOJ profile you are running.
+
+---
+
+### ⏳ 6. Let It Run
+
+- **Do not use your PC while VRAMr is running.**  
+- Depending on your system, this may take several hours.  
+- Best practice: start it before bed and let it run overnight.  
+- Doing other tasks during the process can cause **corrupted output**.
+
+---
+
+### 🏁 7. Finish Process
+
+- Once VRAMr completes, it will prompt:  
+  > *Press any key to close…*  
+- Hit a key and the window will close.
+
+---
+
+### 📦 8. Prepare Output
+
+- Navigate to the **VRAMr folder** on the drive you specified.  
+- Rename the `dragndrop` folder to:  
+
+  ```
+  VRAMr Output
+  ```
+---
+
+### 📥 9. Add to MO2
+
+- Drag `VRAMr Output` into **MO2**.  
+- Place it in the **Outputs section**, just above `JOJ - ParallaxGen Output`.  
+- ✅ Check the box to enable it.
+
+---
+
+### 🔄 10. (Optional) Re-run Tool Stack
+
+- For the best visuals, you can now re-run the rest of the toolchain:  
+**ParallaxGen → xLODGen → TexGen → DynDOLOD**  
+- This will integrate VRAMr’s optimized textures fully into parallax and LODs.  
+- Not required — many of the SOS team skip this step.  
+
+📖 See: [Tool Running Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Tool-Running-Guide)
+
+---
+
+### ✅ VRAMr Completion
+
+- Once all tools are done, return the MO2 **application dropdown** to: 
+
+  ```
+  Journals of Jyggalag
+  ```
+
+- You’re ready to keep modding or jump into the game! 🎉
+
+---
+
+### 🛠️ Troubleshooting
+
+- If you encounter unexpected errors running VRAMr:  
+1. Open **Windows Terminal Settings**.  
+2. Ensure the **Default Terminal Application** is set to **Windows Console Host**. 
+
+---
+
+### 🎉 Done with VRAMr!
+
+That’s it — you’ve successfully optimized textures for better performance.  
+
+From here, you only need to **re-run VRAMr** if you:  
+- Update the list after a major update is published
+- Add a large number of **new texture-heavy mods** 🖼️  
+- Need to lower VRAM usage on a system below minimum specs 🖥️  
+
+Otherwise, you can safely move on to the next tool in the stack.  
+Your game should now run **smoother, with fewer stutters and lower VRAM load**. 🚀 
+ 
 ---
 <a id="parallaxgen"></a>
 
