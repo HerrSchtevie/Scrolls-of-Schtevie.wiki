@@ -120,6 +120,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [The Naked Dragon](https://www.nexusmods.com/skyrimspecialedition/mods/94940)  
 [The Nasty Pine](https://www.nexusmods.com/skyrimspecialedition/mods/138504)  
 [A Secret to Hide](https://www.nexusmods.com/skyrimspecialedition/mods/121215)  
+[The Unsatisfied Ghost](https://www.nexusmods.com/skyrimspecialedition/mods/87286)  
 
 ## Object and Mesh Replacer Additions
 
