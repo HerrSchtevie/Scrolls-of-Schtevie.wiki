@@ -380,28 +380,36 @@ If your specs meet or exceed the recommended, you can skip this step, but it wil
 - From the **MO2 executable dropdown**, select **VRAMr**.  
 - Click **Run**.
 
+![image](https://github.com/user-attachments/assets/cf8768dc-ad91-4f5c-aa10-b73c85a5c1af)  
+
 ---
 
 ### 🅿️ 3. Choose Optimization Preset
 
-- When prompted, select the **`P` optimization preset**.  
-- This is the recommended setting for JOJ Performance.
+- When prompted, type **`P` fpr Performance preset**.  
+- This is the recommended setting for JOJ Performance.  
+
+![image](https://github.com/user-attachments/assets/24248cb1-399e-4899-a43b-8fc45c948a7b)  
 
 ---
 
 ### 💾 4. Select Temporary Working Drive
 
-- Choose a **drive root** (e.g., `D:\` or `E:\`) with **at least 250 GB of free space**.  
+- Choose a **drive root** (e.g., `D:\` or `E:\`) with **at least 260 GB of free space**.  
   - ⚠️ Must be the **root of the drive**, not a subdirectory.  
   - Space is only required during processing; the final output will be **15–30 GB**.
 
 💡 **Tip:** If you’re low on space, consider temporarily deleting your **Wabbajack Downloads** folder.
+
+![image](https://github.com/user-attachments/assets/9ea9050c-9ff9-4143-a8c9-5789b91325b7)  
 
 ---
 
 ### 📁 5. Select Profile Directory
 
 - Point VRAMr to the **profile directory** of the JOJ profile you are running.
+
+![image](https://github.com/user-attachments/assets/d8004268-79fc-4c06-bf9c-f09b648eda01)  
 
 ---
 
@@ -430,6 +438,9 @@ If your specs meet or exceed the recommended, you can skip this step, but it wil
   ```
   VRAMr Output
   ```
+
+![image](https://github.com/user-attachments/assets/92e310c3-ee79-43ae-bc78-c713f98e3c2a)  
+
 ---
 
 ### 📥 9. Add to MO2
@@ -437,6 +448,8 @@ If your specs meet or exceed the recommended, you can skip this step, but it wil
 - Drag `VRAMr Output` into **MO2**.  
 - Place it in the **Outputs section**, just above `JOJ - ParallaxGen Output`.  
 - ✅ Check the box to enable it.
+
+![image](https://github.com/user-attachments/assets/ecfe29ab-6110-421b-9895-fe9ee969caca)  
 
 ---
 
@@ -447,7 +460,7 @@ If your specs meet or exceed the recommended, you can skip this step, but it wil
 - This will integrate VRAMr’s optimized textures fully into parallax and LODs.  
 - Not required — many of the SOS team skip this step.  
 
-📖 See: [Tool Running Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Tool-Running-Guide)
+📖 See: [SOS Tool Running Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-Tool-Running-Guide)
 
 ---
 
@@ -459,6 +472,8 @@ If your specs meet or exceed the recommended, you can skip this step, but it wil
   Journals of Jyggalag
   ```
 
+![image](https://github.com/user-attachments/assets/98466317-007a-497f-ad0c-d6c5633e8603)  
+
 - You’re ready to keep modding or jump into the game! 🎉
 
 ---
@@ -468,6 +483,8 @@ If your specs meet or exceed the recommended, you can skip this step, but it wil
 - If you encounter unexpected errors running VRAMr:  
 1. Open **Windows Terminal Settings**.  
 2. Ensure the **Default Terminal Application** is set to **Windows Console Host**. 
+
+![image](https://github.com/user-attachments/assets/a29a6499-7f06-4100-ba39-37cf5016f5cc)  
 
 ---
 
