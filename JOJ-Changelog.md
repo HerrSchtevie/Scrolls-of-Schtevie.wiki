@@ -114,7 +114,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Cuyi's Bosmeri Antlers - Proper RaceMenu Integration](https://www.nexusmods.com/skyrimspecialedition/mods/126382)  
 [TRX Futanari SOS addon BNP Moles Skin Patch](https://www.nexusmods.com/skyrimspecialedition/mods/136389)  
 
-## Locations
+## Locations and Quests
 
 [Manguz Inn Resources](https://www.nexusmods.com/skyrimspecialedition/mods/96001)  
 [The Rift's Rest](https://www.nexusmods.com/skyrimspecialedition/mods/75649)  
