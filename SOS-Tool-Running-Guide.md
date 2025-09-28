@@ -114,17 +114,19 @@ If you haven’t added any custom armors, you can **skip this step** and move on
 
 - Launch **BodySlide and Outfit Studio** from the **MO2 executable dropdown**.
 
+![image](https://github.com/user-attachments/assets/0aff9d36-4fd4-49ab-868b-6071a5fbce32)
+
 ---
 
 ### 🛠️ 2. Configure Output Path
 
-- In the top menu, click **Settings → Advanced**.
+- In the bottom right, click **Settings → Advanced**.
 - Set the **Output Path** to match the correct mod folder:  
 
   - `JOJ - BodySlide Output` *(default)*  
   - If you are following the **Rule 11 guide**, you should have created your **own BodySlide Output** folder to overwrite mine. Use that instead.
 
-📸 *[Insert screenshot of BodySlide settings here]*
+![image]https://github.com/user-attachments/assets/362d61df-6cfa-4ece-b31b-a35d9447118b)
 
 > 🔑 **Important:** If your output path is wrong, your armor will not show up in-game.
 
@@ -138,38 +140,46 @@ If you haven’t added any custom armors, you can **skip this step** and move on
 
 ### 🧍 4. Select the Correct Body
 
-- For **female armor**: choose `CBBE 3BBB Body Amazing`  
-- For **male armor**: choose `HIMBO - SOS`
+- For **female armor**: choose `CBBE 3BBB Body Amazing` for the Outfit/Body, and `- Zeroed Sliders -` for the Preset  
 
-📸 *[Insert screenshot of female body selection]*  
-📸 *[Insert screenshot of male body selection]*
+![image](https://github.com/user-attachments/assets/1cb617ed-96c8-48da-bfb6-42ff6660cc47)  
 
----
+- For **male armor**: choose `HIMBO Body - SOS` for the Outfit/Body, and `HIMBO Zero for OBody` for the Preset  
 
-### 🎚️ 5. Choose the Preset
+![image](https://github.com/user-attachments/assets/8ac8b671-d4de-4be0-b6a2-9cfa972ed53a)  
 
-- Set **Preset** to: `Zeroed Sliders`  
+- Why do we set the **Preset** to: `- Zeroed Sliders -` or `HIMBO Zero for OBody`  
 
-> 📝 This is **essential** for OBody to function correctly in JOJ.  
-> Do not use any other preset unless you know exactly what you’re doing.
+> 📝 This is **essential** for OBody to function correctly in any SOS list.  
+> Do not use any other preset unless you know exactly what you’re doing and are choosing not to use OBody.
 
 ---
 
-### 📂 6. Select Groups
+### 📂 5. Select Groups
 
-- Click the **Choose Groups** button (next to Outfit/Body selector).
+- Click the **Choose Groups** button (next to Outfit/Body selector). For this guide, I will be using the "Girl's Travel Outfit" as an example.  
+
+![image](https://github.com/user-attachments/assets/468002ad-b541-4711-8a68-d82a83ef7325)  
+
 - Check the boxes for any new outfits you added.  
+
+![image](https://github.com/user-attachments/assets/534e5b6f-45f8-4a1a-bab9-89f059c66453)  
+
 - If you can’t find them, use **Filter Outfits** and type part of the armor’s name.
 
+![image](https://github.com/user-attachments/assets/55f73637-4184-4f89-b123-b5df01ca6b68)    
+
 ---
 
-### 🏗️ 7. Batch Build
+### 🏗️ 6. Batch Build
 
 - Click **Batch Build**.
 - In the pop-up window:  
-  - ✅ Make sure **Build Morphs** is checked.  
-  - Right-click → **Select All**.  
-  - Click **OK**.
+  - ✅ Make sure **all the armors that you want to build** are checked.  
+  - Make sure the `meshes` box and the `Build Morphs` boxes are checked in the bottom left. 
+  - Click **Build**.
+
+![image](https://github.com/user-attachments/assets/019895ec-1383-4af4-96e0-13a92a3d996a)
 
 ---
 
@@ -178,7 +188,7 @@ If you haven’t added any custom armors, you can **skip this step** and move on
 Once finished, BodySlide will output meshes to your configured folder:  
 
 ```
-My BodySlide Output
+Custom - BodySlide Output
 ```
 
 *(or whatever you named your custom BodySlide output when following the Rule 11 guide).*
