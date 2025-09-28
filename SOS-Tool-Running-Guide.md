@@ -112,7 +112,7 @@ If you haven’t added any custom armors, you can **skip this step** and move on
 
 ### ⚙️ 1. Open BodySlide
 
-- Launch **BodySlide and Outfit Studio** from the **MO2 executable dropdown**.
+- Launch **BodySlide** from the **MO2 executable dropdown**.
 
 ![image](https://github.com/user-attachments/assets/0aff9d36-4fd4-49ab-868b-6071a5fbce32)
 
