@@ -14,7 +14,8 @@ This guide walks you through **how to run all tools**, but not all of them need 
 
 - ⚠️ [Disclaimer – Read This First](#disclaimer)
 - 🗂️ [Summary of Tools](#summary)
-- 🕺 [Step 0: Run Pandora](#pandora)
+- 🧵 [Step 0: Run BodySlide](#bodyslide)
+- 🕺 [Step 0.5: Run Pandora](#pandora)
 - ⚙️ [Step 1: Run Synthesis](#synthesis)
 - 🔧 [Step 1.5: Optional VRAMr Output](#vramr)
 - 🧱 [Step 2: Run ParallaxGen](#parallaxgen)
@@ -93,7 +94,109 @@ If you’re unsure, just follow the guide **step-by-step, top to bottom** — it
 
 ---
 
-## 🕺 Step 0: Run Pandora (Only if Using Animations)
+## 🧵 Step 0: Run BodySlide (Only if Using Custom Armors)
+
+This step is required if you’ve **added your own armor or clothing mods** to JOJ.  
+If you don’t build them in BodySlide, they will appear **invisible in-game**.  
+If you haven’t added any custom armors, you can **skip this step** and move on.
+
+---
+
+<a id="bodyslide"></a>
+
+### ⚙️ 1. Open BodySlide
+
+- Launch **BodySlide and Outfit Studio** from the **MO2 executable dropdown**.
+
+---
+
+### 🛠️ 2. Configure Output Path
+
+- In the top menu, click **Settings → Advanced**.
+- Set the **Output Path** to match the correct mod folder:  
+
+  - `JOJ - BodySlide Output` *(default)*  
+  - If you are following the **Rule 11 guide**, you should have created your **own BodySlide Output** folder to overwrite mine. Use that instead.
+
+📸 *[Insert screenshot of BodySlide settings here]*
+
+> 🔑 **Important:** If your output path is wrong, your armor will not show up in-game.
+
+---
+
+### 🔍 3. Clear Filters
+
+- In the **top-right corner**, remove any filters so all outfits are visible.
+
+---
+
+### 🧍 4. Select the Correct Body
+
+- For **female armor**: choose `CBBE 3BBB Body Amazing`  
+- For **male armor**: choose `HIMBO - SOS`
+
+📸 *[Insert screenshot of female body selection]*  
+📸 *[Insert screenshot of male body selection]*
+
+---
+
+### 🎚️ 5. Choose the Preset
+
+- Set **Preset** to: `Zeroed Sliders`  
+
+> 📝 This is **essential** for OBody to function correctly in JOJ.  
+> Do not use any other preset unless you know exactly what you’re doing.
+
+---
+
+### 📂 6. Select Groups
+
+- Click the **Choose Groups** button (next to Outfit/Body selector).
+- Check the boxes for any new outfits you added.  
+- If you can’t find them, use **Filter Outfits** and type part of the armor’s name.
+
+---
+
+### 🏗️ 7. Batch Build
+
+- Click **Batch Build**.
+- In the pop-up window:  
+  - ✅ Make sure **Build Morphs** is checked.  
+  - Right-click → **Select All**.  
+  - Click **OK**.
+
+---
+
+### ✅ BodySlide Completion
+
+Once finished, BodySlide will output meshes to your configured folder:  
+
+```
+My BodySlide Output
+```
+
+*(or whatever you named your custom BodySlide output when following the Rule 11 guide).*
+
+Your custom armor mods should now appear **properly in-game** — no more invisible armors! 🎉
+
+> 🔄 **Don’t forget to refresh MO2** after running BodySlide so the new output is recognized properly.
+
+---
+
+### 🎉 Done with BodySlide!
+
+That’s all there is to it — you’ve successfully built your custom armor and clothing into the game.  
+From here on, you only need to **re-run BodySlide** if you:
+
+- Add new armor/clothing mods 🛡️  
+- Update an existing armor/clothing mod 🔄   
+
+Otherwise, you can safely move on to the next tool in the guide.  
+Your characters are now fully dressed and ready for adventure! 🗡️👗
+
+---
+
+## 🕺 Step 0.5: Run Pandora (Only if Using Animations)
 
 This step is only required if you're **adding or removing animation mods** in JOJ — including OAR, MCO, DAR-based movement, combat, or idle animations.  
 If you haven’t changed any animations, you can **skip this step** and proceed directly to **Step 1: Synthesis**.
