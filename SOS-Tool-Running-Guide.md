@@ -453,14 +453,20 @@ If your specs meet or exceed the recommended, you can skip this step, but it wil
 
 ---
 
-### 🔄 10. (Optional) Re-run Tool Stack
+### 🔄 10. Tool Stack Integration (Optional)
 
-- For the best visuals, you can now re-run the rest of the toolchain:  
-**ParallaxGen → xLODGen → TexGen → DynDOLOD**  
-- This will integrate VRAMr’s optimized textures fully into parallax and LODs.  
-- Not required — many of the SOS team skip this step.  
+- **For best visuals**, you may re-run the rest of the toolchain after VRAMr:  
+  **ParallaxGen → xLODGen → TexGen → DynDOLOD**
 
-📖 See: [SOS Tool Running Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-Tool-Running-Guide)
+- While doing this, follow the activation rules:  
+  - ✅ **Enable VRAMr Output** when running:  
+    - ParallaxGen  
+    - xLODGen  
+  - ❌ **Disable VRAMr Output** when running:  
+    - TexGen  
+    - DynDOLOD  
+
+> 🔄 **Important:** Once DynDOLOD has finished, make sure to **re-enable the VRAMr Output** in MO2 before launching the game.
 
 ---
 
