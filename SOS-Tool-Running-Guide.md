@@ -173,7 +173,7 @@ If you haven’t added any custom armors, you can **skip this step** and move on
 
 ### 🏗️ 6. Batch Build
 
-- Click **Batch Build**.
+- Click **Batch Build** in the bottom left.
 - In the pop-up window:  
   - ✅ Make sure **all the armors that you want to build** are checked.  
   - Make sure the `meshes` box and the `Build Morphs` boxes are checked in the bottom left. 
