@@ -95,6 +95,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Kaidan Interact With Female Cicero patch - Modified Voice](https://www.nexusmods.com/skyrimspecialedition/mods/130022)  
 [Follower Dialogue Expansion - Eola](https://www.nexusmods.com/skyrimspecialedition/mods/157012)  
 [Royal Armory - No Visible Quest and Experience Patch](https://www.nexusmods.com/skyrimspecialedition/mods/51901)  
+[Survival Shrines - No Costs](https://www.nexusmods.com/skyrimspecialedition/mods/74367)  
 
 ## Weapons and Armor
 
