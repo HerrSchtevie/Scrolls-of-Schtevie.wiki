@@ -285,6 +285,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Assorted Futanari Texture Patches - BnP TRX](https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/) - LoversLab link  
 [Amorous Adventures Text and Player Dialogue Revision](https://www.nexusmods.com/skyrimspecialedition/mods/73249)  
 [BFCO - elden rim moveset collection (SCAR)](https://www.nexusmods.com/skyrimspecialedition/mods/119950)  
+[SoulCalibur VI Kilik I Quarterstaff moveset (MCO I SCAR I BFCO)](https://www.nexusmods.com/skyrimspecialedition/mods/112109)  
 
 ---
 
