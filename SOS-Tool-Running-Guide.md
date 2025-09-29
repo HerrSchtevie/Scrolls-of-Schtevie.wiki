@@ -1150,7 +1150,8 @@ Make sure **all three are enabled**, then drag them into the correct plugin grou
 
 ## ✅ Conclusion
 
-You’ve now finished running all 8 major tools for your **Scrolls of Schtevie Modlist**:
+You’ve now finished running all 9 major tools for your **Scrolls of Schtevie Modlist**:
+- BodySlide
 - Pandora
 - Synthesis
 - VRAMr
