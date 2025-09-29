@@ -386,7 +386,7 @@ If your specs meet or exceed the recommended, you can skip this step, but it wil
 
 ### 🅿️ 3. Choose Optimization Preset
 
-- When prompted, type **`P` fpr Performance preset**.  
+- When prompted, type **`P` for Performance preset**.  
 - This is the recommended setting for JOJ Performance.  
 
 ![image](https://github.com/user-attachments/assets/24248cb1-399e-4899-a43b-8fc45c948a7b)  
