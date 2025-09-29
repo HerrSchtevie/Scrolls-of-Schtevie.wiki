@@ -17,7 +17,7 @@ This guide walks you through **how to run all tools**, but not all of them need 
 - 🧵 [Step 0: Run BodySlide](#bodyslide)
 - 🕺 [Step 0.5: Run Pandora](#pandora)
 - ⚙️ [Step 1: Run Synthesis](#synthesis)
-- 🔧 [Step 1.5: Optional VRAMr Output](#vramr)
+- 🔧 [Step 1.5: VRAMr Output](#vramr)
 - 🧱 [Step 2: Run ParallaxGen](#parallaxgen)
 - 🌄 [Step 3: Run xLODGen](#xlodgen)
 - 🌾 [Step 3.5: Grass Cache (Optional / Advanced)](#grass)
@@ -340,7 +340,7 @@ If you receive a **blocking error** when launching or running Synthesis:
 ---
 <a id="vramr"></a>
 
-## 🔧 Step 1.5: Optional VRAMr Output (Recommended for Performance Users)
+## 🔧 Step 1.5: VRAMr Output (Recommended for Performance Users)
 
 This step is **optional** if you want to increase the overall performance of the list.  
 However, it is **absolutely mandatory** if your PC specs are **below the recommended minimum** listed in the Readme of whichever SOS list you are using.
