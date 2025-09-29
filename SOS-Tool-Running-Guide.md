@@ -1172,7 +1172,7 @@ If you’ve followed each step carefully, your modlist is now fully rebuilt with
 Adding any mods to Journals of Jyggalag falls under **Rule 11**:  
 > You are modifying the list at your own risk.
 
-While we’re happy to try and assist in the [Discord](https://discord.gg/8ZCa7w8BZQ), the team is **not obligated** to troubleshoot problems caused by your personal additions or changes.
+While we’re happy to try and assist in the [Discord](https://discord.gg/themoddingbordello), the team is **not obligated** to troubleshoot problems caused by your personal additions or changes.
 
 You are responsible for **everything you add or modify** after the Wabbajack install is complete.
 
