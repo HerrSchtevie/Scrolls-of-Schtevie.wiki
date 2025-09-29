@@ -108,7 +108,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [T.A.W.O.S.A. - Barkeeper Outfit - 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/158333)   
 [ELLE - Fawnia](https://www.nexusmods.com/skyrimspecialedition/mods/160044)  
 [Wine Duchess (3BA SMP)](https://www.nexusmods.com/skyrimspecialedition/mods/158632)  
-[Moonfeather Shaman BHUNPv4 SMP](https://www.nexusmods.com/skyrimspecialedition/mods/159523)  
+[Moonfeather Shaman](https://www.nexusmods.com/skyrimspecialedition/mods/159523)  
 [Speed Buster Heart Girl](https://www.nexusmods.com/skyrimspecialedition/mods/160108)  
 
 ## Character Visuals
