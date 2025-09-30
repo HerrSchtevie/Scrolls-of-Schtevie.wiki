@@ -215,7 +215,7 @@ Some may disagree with this, but I strongly recommend that you **Do Not Run Loot
 
 #### Official JOJ GitHub Guide on re-running Tools:
 
-[JOJ Tool Running Guide](https://github.com/HerrSchtevie/Journals-of-Jyggalag/blob/Guides/Tool%20Running%20Guide.md)
+[SOS Tool Running Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-Tool-Running-Guide)
 
 #### Bodyslide
 Armour / Clothing / equipment / hair / ‘attachment’ mods
