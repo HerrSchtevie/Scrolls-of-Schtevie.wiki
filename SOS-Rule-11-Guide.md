@@ -226,9 +226,9 @@ Anything that adds or changes animations. (OAR / DAR animations usually don’t 
 #### Synthesis
 Anytime you add/remove/replace a mod that contains a plugin
 
-#### EasyNPC
+#### NPC Plugin Chooser 2
 Anytime you add/remove/replace or make changes to NPC replacer mods
-[Easy NPC Guide](https://github.com/HerrSchtevie/Journals-of-Jyggalag/blob/Guides/Easy%20NPC%20Guide.md) 
+[NPC2 Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-NPC-Plugin-Chooser-2-Guide) 
 
 #### XLODGen / TexGen / DynDOLOD
 Mods that add or remove stuff to the exterior world space (Check in Xedit)
