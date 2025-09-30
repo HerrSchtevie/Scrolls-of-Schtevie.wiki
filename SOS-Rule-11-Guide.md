@@ -201,9 +201,14 @@ You can ask in Rule 11 chat and maybe a kind Crusader or Arbiter will give you a
 
 # Plugin Placement
 
-Some may disagree with this, but I strongly recommend that you **Do Not Run Loot** to sort your added plugins! Hand place your mod additions yourself instead!
+**Do Not Run Loot** to sort your added plugins! Hand place your mod additions yourself instead! Thie modlist has a carefully crafted plugin order which LOOT will dirupt.
 
-[Learn to use xEdit](https://www.youtube.com/watch?v=cKU_R1Hqa4o&ab_channel=Swissenergy). There are really no shortcuts here, if you want to be sure where your added plugins should go then you’ll need to learn to view conflicts in xEdit, but if you aren’t inclined to put the time in then use common sense and position the plugin similarly to where you’ve positioned the mod folder in the left pane.
+Unless you are making sweeping changes to the list, it will usually be best to keep your mods and their plugins in a dedicated My Mods group just above the Outputs section in both panes.
+<img width="1191" height="275" alt="image" src="https://github.com/user-attachments/assets/c439929e-9c8c-438b-932f-5e97dcf41c40" />
+
+The principal exception to this is **added NPC replacers** when you are *not* running NPC2, in which care your new mods and plugins should be placed in the Outputs section and sorted *below* the modlist NPC Output or NPC Merge, but *above* the Synthesis files.
+
+If you want to get more complicated than that, [learn to use xEdit](https://www.youtube.com/watch?v=cKU_R1Hqa4o&ab_channel=Swissenergy). There are really no shortcuts here, if you want to be sure where your added plugins should go then you’ll need to learn to view conflicts in xEdit, but if you aren’t inclined to put the time in then use common sense and position the plugin similarly to where you’ve positioned the mod folder in the left pane.
 
 #### There is so much more to cover here but the scope of this guide is limited so I’ll leave it there. To learn more, consult your friend- the interwebs.
 
