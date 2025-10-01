@@ -94,6 +94,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Follower Dialogue Expansion - Eola](https://www.nexusmods.com/skyrimspecialedition/mods/157012)  
 [Royal Armory - No Visible Quest and Experience Patch](https://www.nexusmods.com/skyrimspecialedition/mods/51901)  
 [Survival Shrines - No Costs](https://www.nexusmods.com/skyrimspecialedition/mods/74367)  
+[Death Idle Fix](https://www.nexusmods.com/skyrimspecialedition/mods/152344)  
+[Death Drop Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/151590)  
+[Inertia (Floating Gear Fix)](https://www.nexusmods.com/skyrimspecialedition/mods/148746)  
 
 ## Weapons and Armor
 
