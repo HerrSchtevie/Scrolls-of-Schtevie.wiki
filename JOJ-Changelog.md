@@ -346,6 +346,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `Deadly Dragons - Stormcrown Patch.esp`
    - `JOJ - Immersive Wenches Balance Patch.esp`
    - `JOJ - DX AIO Patch.esp`
+   - `JOJ - Modded Weapon Consistency Patch.esp`
 - Reinstalled all patch hubs to add missing patches/remove unnecessary ones
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
 
