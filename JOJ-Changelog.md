@@ -232,6 +232,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [JK's Raven Rock](https://www.nexusmods.com/skyrimspecialedition/mods/141070)  
 [JK's Raven Rock Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/143840)  
 [Lux CS](https://www.nexusmods.com/skyrimspecialedition/mods/153919)  
+[Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
 
 ---
 
@@ -343,11 +344,12 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Blood and Alchemy Patch.esp`
    - `JOJ - TRX BNP futanari textures patch for elves & orcs`
    - `JOJ - Consistency Patch - Deadly Dragons.esp`
-   - `Deadly Dragons - Lux Patch.esp`
-   - `Deadly Dragons - Stormcrown Patch.esp`
-   - `JOJ - Immersive Wenches Balance Patch.esp`
-   - `JOJ - DX AIO Patch.esp`
-   - `JOJ - Modded Weapon Consistency Patch.esp`
+   - `Deadly Dragons - Lux Patch.esp`  
+   - `Deadly Dragons - Stormcrown Patch.esp`  
+   - `JOJ - Immersive Wenches Balance Patch.esp`  
+   - `JOJ - DX AIO Patch.esp`  
+   - `JOJ - Modded Weapon Consistency Patch.esp`  
+   - `Talos' Tease Shop Patch`  
 - Reinstalled all patch hubs to add missing patches/remove unnecessary ones
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
 
