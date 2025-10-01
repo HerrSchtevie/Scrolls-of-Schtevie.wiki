@@ -22,7 +22,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Nyr Endarie Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/92143)  
 [Nyr Iona Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/93411)  
 [Nyr Saadia Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/67718)  
-[Aela Replacer by AlenVex Your Textures](https://www.nexusmods.com/skyrimspecialedition/mods/143183)  
 [Lydia Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/68871?tab=files)  
 [Jordis Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/67046)  
 [Mjoll Replacer by AlenVex](https://www.nexusmods.com/skyrimspecialedition/mods/142801)  
@@ -290,6 +289,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Amorous Adventures Text and Player Dialogue Revision](https://www.nexusmods.com/skyrimspecialedition/mods/73249)  
 [BFCO - elden rim moveset collection (SCAR)](https://www.nexusmods.com/skyrimspecialedition/mods/119950)  
 [SoulCalibur VI Kilik I Quarterstaff moveset (MCO I SCAR I BFCO)](https://www.nexusmods.com/skyrimspecialedition/mods/112109)  
+[Perk Distribution - NPCs Learn Skills](https://www.nexusmods.com/skyrimspecialedition/mods/129564?tab=files&file_id=592939&nmm=1)  
 
 ---
 
