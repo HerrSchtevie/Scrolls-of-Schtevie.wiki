@@ -36,7 +36,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Girls of Winterhold Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/151150)  
 [Girls of Dawnstar Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/151747)  
 [Girls of Morthal Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/151894)  
-[Shields Sister Npc Replacer (Aela Njada Ria)](https://www.nexusmods.com/skyrimspecialedition/mods/149650)  
 [Girls of Riften Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/152875)  
 [Girls of Small Towns and Around Skyrim Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/154030)  
 [Girls of Markarth Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/153173)  
