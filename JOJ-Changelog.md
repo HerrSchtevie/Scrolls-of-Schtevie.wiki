@@ -97,9 +97,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Death Drop Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/151590)  
 [Inertia (Floating Gear Fix)](https://www.nexusmods.com/skyrimspecialedition/mods/148746)  
 [AMON ENB REBORN for NAT 3 weathers and LUX](https://www.nexusmods.com/skyrimspecialedition/mods/99786)  
-[Female Clavicus Vile Voice](https://www.nexusmods.com/skyrimspecialedition/mods/69535)  
-[Female Malacath Voice](https://www.nexusmods.com/skyrimspecialedition/mods/64001)  
-[Female Mehrunes Dagon Voice](https://www.nexusmods.com/skyrimspecialedition/mods/66809)  
 
 ## Weapons and Armor
 
