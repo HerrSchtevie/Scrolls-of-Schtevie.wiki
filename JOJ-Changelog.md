@@ -11,6 +11,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## NPC Overhaul
 
+[ColdSun's Visions - NPC Replacers - Pack 1](https://www.nexusmods.com/skyrimspecialedition/mods/147136)  
+[ColdSun's Visions - NPC Replacers - Pack 2](https://www.nexusmods.com/skyrimspecialedition/mods/152524)    
 [Nyr Follower Asset Pack](https://www.nexusmods.com/skyrimspecialedition/mods/81763)  
 [Nyrified Falkreath Hold](https://www.nexusmods.com/skyrimspecialedition/mods/114223)  
 [Nyrified Riverwood](https://www.nexusmods.com/skyrimspecialedition/mods/105215)  
