@@ -117,6 +117,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Moonfeather Shaman](https://www.nexusmods.com/skyrimspecialedition/mods/159523)  
 [Speed Buster Heart Girl](https://www.nexusmods.com/skyrimspecialedition/mods/160108)  
 [Kanjs - Mace of Molag Bal Animated and Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/114698)  
+[Fashions of the Huntsmen - Some Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/139288)  
 
 ## Character Visuals
 
