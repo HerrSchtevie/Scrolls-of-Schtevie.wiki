@@ -110,6 +110,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Wine Duchess (3BA SMP)](https://www.nexusmods.com/skyrimspecialedition/mods/158632)  
 [Moonfeather Shaman](https://www.nexusmods.com/skyrimspecialedition/mods/159523)  
 [Speed Buster Heart Girl](https://www.nexusmods.com/skyrimspecialedition/mods/160108)  
+[Kanjs - Mace of Molag Bal Animated and Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/114698)  
 
 ## Character Visuals
 
