@@ -96,6 +96,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Death Idle Fix](https://www.nexusmods.com/skyrimspecialedition/mods/152344)  
 [Death Drop Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/151590)  
 [Inertia (Floating Gear Fix)](https://www.nexusmods.com/skyrimspecialedition/mods/148746)  
+[AMON ENB REBORN for NAT 3 weathers and LUX](https://www.nexusmods.com/skyrimspecialedition/mods/99786)  
 
 ## Weapons and Armor
 
@@ -111,7 +112,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Moonfeather Shaman](https://www.nexusmods.com/skyrimspecialedition/mods/159523)  
 [Speed Buster Heart Girl](https://www.nexusmods.com/skyrimspecialedition/mods/160108)  
 [Kanjs - Mace of Molag Bal Animated and Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/114698)  
-[AMON ENB REBORN for NAT 3 weathers and LUX](https://www.nexusmods.com/skyrimspecialedition/mods/99786)  
 
 ## Character Visuals
 
