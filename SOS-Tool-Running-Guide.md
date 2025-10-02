@@ -1074,10 +1074,10 @@ Once TexGen completes, it will display a message and a **button to exit**:
      - ✅ **Check the Grass LOD** box  
      - **Density**: `100%`  
      - **Mode**: `1`  
-     ![Lord's Vision Settings](https://github.com/user-attachments/assets/f34441f5-9b7c-4514-8b9f-f0ea4f68cfaf)  
+     ![Lord's Vision Settings](https://github.com/user-attachments/assets/abcd4db9-3f41-49ae-a9b7-d92756804767)  
 
    - **Performance** → Click **Medium**  
-     ![Performance Settings](https://github.com/user-attachments/assets/4a93bc38-6461-4cc2-955e-9f03d5438495)  
+     ![Performance Settings](https://github.com/user-attachments/assets/649b03e3-9c53-4f21-b4f2-7004c500f57f)  
 
 7. Allow DynDOLOD to run and complete.  
    ⏳ Be patient — this generally takes **at least an hour**, sometimes two depending on your PC specs.
