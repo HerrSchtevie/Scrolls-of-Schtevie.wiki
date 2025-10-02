@@ -111,6 +111,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Moonfeather Shaman](https://www.nexusmods.com/skyrimspecialedition/mods/159523)  
 [Speed Buster Heart Girl](https://www.nexusmods.com/skyrimspecialedition/mods/160108)  
 [Kanjs - Mace of Molag Bal Animated and Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/114698)  
+[AMON ENB REBORN for NAT 3 weathers and LUX](https://www.nexusmods.com/skyrimspecialedition/mods/99786)  
 
 ## Character Visuals
 
@@ -211,6 +212,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [AURORA S.E.](https://www.nexusmods.com/skyrimspecialedition/mods/6021)  
 [NO STARS Texture Overhaul Sky Collection Stars of Nirn (High-Fantasy) Accretion Disc](https://www.nexusmods.com/skyrimspecialedition/mods/41260?tab=files&file_id=215999&nmm=1)  
 [WEBS S.E.](https://www.nexusmods.com/skyrimspecialedition/mods/4873)  
+[Kanjs - Mace of Molag Bal Animated and Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/114698)  
   
 ---
 
