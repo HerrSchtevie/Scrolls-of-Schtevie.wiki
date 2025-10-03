@@ -45,7 +45,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Girls of Blood Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/154603)  
 [Girls of Stronghold Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/157854)  
 [ColdSun's Frea - A Visions NPC Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/134320)  
-[Nihility Series - Serana Visual Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/136381)  
 
 ## Combat and Enemies
 
@@ -316,7 +315,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [SoulCalibur VI Kilik I Quarterstaff moveset (MCO I SCAR I BFCO)](https://www.nexusmods.com/skyrimspecialedition/mods/112109)  
 [Perk Distribution - NPCs Learn Skills](https://www.nexusmods.com/skyrimspecialedition/mods/129564?tab=files&file_id=592939&nmm=1)  
 [Lair of Succubi](https://www.nexusmods.com/skyrimspecialedition/mods/83503)  
-[Pantheon - Serana - Dark All Day](https://www.nexusmods.com/skyrimspecialedition/mods/101922)  
 
 ---
 
