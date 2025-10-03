@@ -133,6 +133,12 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Cuyi's Bosmeri Antlers - Proper RaceMenu Integration](https://www.nexusmods.com/skyrimspecialedition/mods/126382)  
 [TRX Futanari SOS addon BNP Moles Skin Patch](https://www.nexusmods.com/skyrimspecialedition/mods/136389)  
 
+## Followers
+
+[The Goblin shortstack duo - Vibian](https://www.nexusmods.com/skyrimspecialedition/mods/105576)  
+[Roxie the Mad](https://www.nexusmods.com/skyrimspecialedition/mods/107606)  
+[Menace - Goblin Wildgirl](https://www.nexusmods.com/skyrimspecialedition/mods/146178)  
+
 ## Locations and Quests
 
 [Manguz Inn Resources](https://www.nexusmods.com/skyrimspecialedition/mods/96001)  
