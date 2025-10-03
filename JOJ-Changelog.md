@@ -103,6 +103,13 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Female Malacath Voice](https://www.nexusmods.com/skyrimspecialedition/mods/64001)  
 [Female Mehrunes Dagon Voice](https://www.nexusmods.com/skyrimspecialedition/mods/66809)  
 
+## User Interface
+
+[Reskin For Edge UI _ Project 1 - STB Widgets](https://www.nexusmods.com/skyrimspecialedition/mods/156574)   
+[Dragonborn Reskin - STB Widgets](https://www.nexusmods.com/skyrimspecialedition/mods/140283)   
+[Dragonborn Reskin - TrueHUD](https://www.nexusmods.com/skyrimspecialedition/mods/152796)   
+[Dragonborn Reskin - STB Active Effects](https://www.nexusmods.com/skyrimspecialedition/mods/149364)   
+
 ## Weapons and Armor
 
 [Greatbows Collection SE-AE](https://www.nexusmods.com/skyrimspecialedition/mods/145949)  
