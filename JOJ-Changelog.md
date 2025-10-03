@@ -314,6 +314,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [BFCO - elden rim moveset collection (SCAR)](https://www.nexusmods.com/skyrimspecialedition/mods/119950)  
 [SoulCalibur VI Kilik I Quarterstaff moveset (MCO I SCAR I BFCO)](https://www.nexusmods.com/skyrimspecialedition/mods/112109)  
 [Perk Distribution - NPCs Learn Skills](https://www.nexusmods.com/skyrimspecialedition/mods/129564?tab=files&file_id=592939&nmm=1)  
+[Lair of Succubi](https://www.nexusmods.com/skyrimspecialedition/mods/83503)  
 
 ---
 
