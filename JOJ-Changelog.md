@@ -116,7 +116,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [(SE) Monster Hunter World Longsword Complete Collection 113 in One](https://www.nexusmods.com/skyrimspecialedition/mods/108679)  
 [(SE) Monster Hunter World Hammer Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111823)  
 [(SE) Monster Hunter World Greatsword Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111042)  
-[An uncreative name for more types of weapons](https://www.nexusmods.com/skyrimspecialedition/mods/142419)  
 [Thane Weapon Reforged - Legacy of the Dragonborn Edition](https://www.nexusmods.com/skyrimspecialedition/mods/99048?tab=description)  
 [T.A.W.O.S.A. - Barkeeper Outfit - 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/158333)   
 [ELLE - Fawnia](https://www.nexusmods.com/skyrimspecialedition/mods/160044)  
