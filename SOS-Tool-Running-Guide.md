@@ -292,13 +292,11 @@ Each **Journals of Jyggalag** profile uses a prebuilt Synthesis configuration.
 
 ### 🧭 Quick Setup Instructions
 
-1. In the Plugins pane, disable all plugins in the Outputs Group *except* `JOJ - NPC Merge.esp`. 
+1. Open **Synthesis** from the MO2 dropdown.
 
-![image](https://github.com/user-attachments/assets/066c8fc3-4dcc-4691-94ce-1bae5df2e58e)
+![image](https://github.com/user-attachments/assets/8dd42abb-231d-4e96-8df9-77b02ab1ff24)
 
-2. Open **Synthesis** from the MO2 dropdown.
-
-3. In the **top-right corner**, click the **profile**.
+2. In the **top-right corner**, click the **profile**.
 
 ![image](https://github.com/user-attachments/assets/00fbcd9f-d797-4df3-9701-381cb96c6047)
 
@@ -308,20 +306,16 @@ Each **Journals of Jyggalag** profile uses a prebuilt Synthesis configuration.
 
 ![image](https://github.com/user-attachments/assets/924a565a-6ee5-49c2-8c46-9c6a9a70d920)
 
-4. Once you have selected your profile, click the left arrow at the top left of the screen to return to the main window, then click the **Run** button in the **bottom-left corner**.  
+3. Once you have selected your profile, click the left arrow at the top left of the screen to return to the main window, then click the **Run** button in the **bottom-left corner**.  
    Synthesis will now execute all patchers relevant to your chosen profile.
 <img width="1050" height="663" alt="image" src="https://github.com/user-attachments/assets/d25c391b-27cb-42ef-bbd2-40c7d0adaa64" />
 
 
-5. When complete, you’ll see **“Complete”** in purple text at the top-left corner.
+4. When complete, you’ll see **“Complete”** in purple text at the top-left corner.
 
 ![image](https://github.com/user-attachments/assets/95153c12-8ecf-4ffc-bd30-377fad04ffbf)
 
-6. You can now **close Synthesis**.
-
-7. Re-enable the plugins in the Outputs section.
-
-![image](https://github.com/user-attachments/assets/ed458e34-164d-494f-8223-09704c20952f)
+5. You can now **close Synthesis**.
 
 ---
 
