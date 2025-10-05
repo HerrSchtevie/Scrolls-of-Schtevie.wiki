@@ -141,7 +141,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Enyo( blue demon aria) follower](https://www.nexusmods.com/skyrimspecialedition/mods/60948)  
 [Aiko](https://www.nexusmods.com/skyrimspecialedition/mods/81062)  
 [Demon Frost](https://www.nexusmods.com/skyrimspecialedition/mods/143200)  
-[Evelynne NightFall (white haired version)](https://www.nexusmods.com/skyrimspecialedition/mods/125332)  
+[Evelynne NightFall](https://www.nexusmods.com/skyrimspecialedition/mods/125332)  
 [Demon Yoanna](https://www.nexusmods.com/skyrimspecialedition/mods/109140)  
 [Selene Variations](https://www.nexusmods.com/skyrimspecialedition/mods/80941)  
 [The Demonic Trio](https://www.nexusmods.com/skyrimspecialedition/mods/75112)  
