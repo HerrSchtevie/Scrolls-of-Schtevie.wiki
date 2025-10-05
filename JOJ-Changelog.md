@@ -147,6 +147,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [The Demonic Trio](https://www.nexusmods.com/skyrimspecialedition/mods/75112)  
 [Misalo variations](https://www.nexusmods.com/skyrimspecialedition/mods/68895)  
 
+All of these followers spawn at the new [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) location in Whiterun.
+
 ## Locations and Quests
 
 [Manguz Inn Resources](https://www.nexusmods.com/skyrimspecialedition/mods/96001)  
