@@ -136,6 +136,16 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [The Goblin shortstack duo - Vibian](https://www.nexusmods.com/skyrimspecialedition/mods/105576)  
 [Roxie the Mad](https://www.nexusmods.com/skyrimspecialedition/mods/107606)  
 [Menace - Goblin Wildgirl](https://www.nexusmods.com/skyrimspecialedition/mods/146178)  
+[Daedric Bitches 2024](https://www.nexusmods.com/skyrimspecialedition/mods/117528)  
+[Kitty Misa](https://www.nexusmods.com/skyrimspecialedition/mods/91375)  
+[Enyo( blue demon aria) follower](https://www.nexusmods.com/skyrimspecialedition/mods/60948)  
+[Aiko](https://www.nexusmods.com/skyrimspecialedition/mods/81062)  
+[Demon Frost](https://www.nexusmods.com/skyrimspecialedition/mods/143200)  
+[Evelynne NightFall (white haired version)](<https://www.nexusmods.com/skyrimspecialedition/mods/125332)  
+[Demon Yoanna](https://www.nexusmods.com/skyrimspecialedition/mods/109140)  
+[Selene Variations](https://www.nexusmods.com/skyrimspecialedition/mods/80941)  
+[The Demonic Trio](https://www.nexusmods.com/skyrimspecialedition/mods/75112)  
+[Misalo variations](https://www.nexusmods.com/skyrimspecialedition/mods/68895)  
 
 ## Locations and Quests
 
