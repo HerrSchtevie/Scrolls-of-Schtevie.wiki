@@ -40,6 +40,6 @@
 
 
 # 🏛️ Community
-- [Discord](https://discord.gg/scrollsofschtevie)
+- [Discord](https://discord.gg/themoddingbordello)
 - [Ko-fi Support](https://ko-fi.com/herrschtevie)
 - [Nexus Author Page](https://next.nexusmods.com/profile/HerrSchtevie)
