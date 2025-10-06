@@ -172,7 +172,7 @@ Before you begin, make sure you meet the following **hard requirements**:
    - Use the search bar to find **Tomes of Talos**.
 
 5. **Select the Modlist**
-   - Click on **Journals of Jyggalag**.
+   - Click on **Tomes of Talos**.
    - Choose:
      - A **Download Location** – where Wabbajack will store mod archives. Select the `\downloaded mods` directory from step 3. 
        📦 Requires approximately **245 GB of free space**.
