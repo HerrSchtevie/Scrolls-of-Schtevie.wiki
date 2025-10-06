@@ -241,7 +241,7 @@ You can select your profile from the **dropdown in the upper-left corner of MO2*
 
 ---
 
-### 3. **Configure JOJ to your preferences**
+### 3. **Configure TOT to your preferences**
 
 Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Tomes of Talos is built to adapt — but it expects you to pick your setup and stick with it.
 
@@ -328,7 +328,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 - Loading during play is even riskier than saving. When you reload mid-session, leftover data from the current session mixes with the new one; then, the next time you save, that bad data is baked into your save file from then on.
   -    Never quickload.
   -    Always exit to desktop and restart Skyrim before loading another save, including when reloading after death.
-  -    Again, this guidance applies to all Skyrim configurations, not just JOJ.
+  -    Again, this guidance applies to all Skyrim configurations, not just TOT.
 
 - To reduce the number of reloads you’ll need to perform, the list includes the Acheron death alternative mod. While it won’t prevent every death, it will minimize situations where you’re forced to reload. Feel free to use a different death alternative if you prefer.
   
