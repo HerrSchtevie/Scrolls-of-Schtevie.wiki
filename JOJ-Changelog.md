@@ -265,6 +265,7 @@ All of these followers spawn at the new [Talos' Tease](https://www.nexusmods.com
 [JK's Raven Rock Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/143840)  
 [Lux CS](https://www.nexusmods.com/skyrimspecialedition/mods/153919)  
 [Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
+[Kaidan](https://drive.google.com/file/d/1nzg89NjgrVppfdNP6eeQfAQRVHLRdn8T/view)  
 
 ---
 
