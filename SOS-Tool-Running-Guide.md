@@ -745,10 +745,13 @@ To reduce crashing during the caching process (crashes are still expected):
 - Disable:
 - `TrueHUD - HUD Additions` (UI Foundations separator)  
 - `Auto Parallax` (SKSE & Core DLL Mods separator)  
+- `Discord Rich Presence` (Mod Tools & Resources separator)
 
 ![image](https://github.com/user-attachments/assets/9b849d81-ccb1-43d8-987d-c8d8a6aeb117)  
 
-![image](https://github.com/user-attachments/assets/112bbbdc-5326-4858-98cd-2a379a31b85a)
+![image](https://github.com/user-attachments/assets/112bbbdc-5326-4858-98cd-2a379a31b85a)  
+
+![image](https://github.com/user-attachments/assets/a21f110e-b1e3-4104-a8f4-e1c620cfdff0)  
 
 ---
 
@@ -876,6 +879,7 @@ Another popup with text will then appear.
 1. **Re-enable** the following mods in MO2:
  - `TrueHUD - HUD Additions`  
  - `Auto Parallax`  
+ - `Discord Rich Presence`
 2. **Disable**:
  - `No Grass in Objects`  
 3. In the **Plugins tab**:
