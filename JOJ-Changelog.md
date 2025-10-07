@@ -101,6 +101,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Female Clavicus Vile Voice](https://www.nexusmods.com/skyrimspecialedition/mods/69535)  
 [Female Malacath Voice](https://www.nexusmods.com/skyrimspecialedition/mods/64001)  
 [Female Mehrunes Dagon Voice](https://www.nexusmods.com/skyrimspecialedition/mods/66809)  
+[Amorous Adventures for Ostim - Script Fix](https://www.nexusmods.com/skyrimspecialedition/mods/90570)  
 
 ## User Interface
 
