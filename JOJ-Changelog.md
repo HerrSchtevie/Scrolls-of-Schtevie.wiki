@@ -386,6 +386,7 @@ All of these followers spawn at the new [Talos' Tease](https://www.nexusmods.com
    - `Talos' Tease Shop Patch`  
    - `JOJ - Moveset Conditions`  
    - `JOJ - Landscape Patch - Whiterun Exterior Carriage.esp`  
+   - `JOJ - TRX Futanari BNP Frostnip textures`  
 - Reinstalled all patch hubs to add missing patches/remove unnecessary ones
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
 
