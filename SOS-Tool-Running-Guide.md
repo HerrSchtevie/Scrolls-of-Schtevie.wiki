@@ -981,7 +981,7 @@ Once TexGen completes, it will display a message and a **button to exit**:
 
 ---
 
-### ▶️ Run TexGen
+### ▶️ Run DynDOLOD
 
 1. Launch **DynDOLOD** from the MO2 dropdown menu  
 2. Allow it to fully load
