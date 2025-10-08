@@ -114,7 +114,7 @@ These are **hard requirements**. The modlist will not function correctly without
 - .NET SDK (both **.NET 8** and **.NET 9**)
 
 > ❗ Your **Windows language must be set to English**  
-> 💾 Disk space required: **~322GB download / 618GB installed / ~940GB total**
+> 💾 Disk space required: **~288GB download / ~579GB installed / ~867GB total**
 
 ---
 
