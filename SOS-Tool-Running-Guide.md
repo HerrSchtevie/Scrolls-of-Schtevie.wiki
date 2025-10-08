@@ -978,15 +978,8 @@ Once TexGen completes, it will display a message and a **button to exit**:
 1. In **MO2**, scroll to the `Outputs` separator
 2. **Double-click** `JOJ - DynDOLOD Output` and choose **Open in Explorer**
 3. **Delete all files** inside the folder
-
----
-
-### ▶️ Step 5: Run DynDOLOD
-
----
-
-1. Launch **DynDOLOD** from the MO2 dropdown menu  
-2. Allow it to fully load
+4. Launch **DynDOLOD** from the MO2 dropdown menu  
+5. Allow it to fully load
 
 > 📁 **Output Location Notice:**  
 > The output path for DynDOLOD is set **inside the initial DynDOLOD window**, at the top of the interface.  
