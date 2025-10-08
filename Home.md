@@ -14,7 +14,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
 </div>
 
 <p align="center">
-  <a href="https://discord.gg/scrollsofschtevie"><strong>🧠 Join the Discord for support, updates, and madness</strong></a>
+  <a href="https://discord.gg/themoddingbordello"><strong>🧠 Join the Discord for support, updates, and madness</strong></a>
 </p>
 
 ---
