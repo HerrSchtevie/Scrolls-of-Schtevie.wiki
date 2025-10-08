@@ -926,29 +926,6 @@ This is often considered the **most tedious tool run**, but it ensures stable an
 
 ---
 
-## 🚫 Disable Conflicting Plugins Before TexGen
-
-Before running **TexGen**, you must temporarily **disable the following plugins** in MO2. These can interfere with LOD generation:
-
-- `JOJ - Cell Patch - Lair of Succubi`  
-  *(Found in the `JOJ Custom Patches` plugin group)*
-
-- `SOS - Journal of Followers`  
-  *(Found in the `Alternate Perspective` plugin group)*
-
-- `SOS - Alternate Perspective`  
-  *(Also in the `Alternate Perspective` plugin group)*
-
-- `SOS - Alternate Perspective - Lux.esp`  
-  *(Also in the `Alternate Perspective` plugin group)*
-
-These plugins should remain **disabled** until after both **TexGen** and **DynDOLOD** are complete.  
-Once all LOD tools are finished, you can safely re-enable them.
-
-![image](https://github.com/user-attachments/assets/19b409f8-4e8a-4120-b5c6-ff401feb6e65)
-
----
-
 ### ▶️ Run TexGen
 
 1. Launch **TexGen** from the MO2 dropdown menu
@@ -1006,38 +983,7 @@ Once TexGen completes, it will display a message and a **button to exit**:
 
 ### ▶️ Step 5: Run DynDOLOD
 
-> ⚠️ **Before launching DynDOLOD, you must disable these specific plugins.**  
-> These will cause generation failures if left enabled.
-
 ---
-
-### 🔌 **Disable the following plugins in MO2:** (pictures are not accurate and will be updated soon, follow the list instead)
-
-#### 📂 From the `Embers XD` plugin group:
-- `JKs Castle Volkihar - Embers XD patch.esp`
-
-![image](https://github.com/user-attachments/assets/ad838833-9696-408e-9d19-564d6b369002)
-
-#### 🗺️ From the `World Map` plugin group:
-- `OCW_AMM-SE_FEPatch.esp`
-
-![image](https://github.com/user-attachments/assets/eb31b258-dd57-486d-89b4-37f7678f4805)
-
-#### 🧩 From the `JOJ Custom Patches` plugin group:
-- `JOJ - OCW Atlas Map Markers Fix.esp`
-
-![image](https://github.com/user-attachments/assets/e41a85ec-aae8-4d4a-bead-e1920e1f30c1)
-
-#### 🔄 From the `Alternate Perspective` plugin group:
-- `SOS - Alternate Perspective.esp`
-- `JOJ - Journal of Followers.esp`
-- `SOS - Alternate Perspective - Lux.esp`
-
-![image](https://github.com/user-attachments/assets/88dbf116-4262-4363-969f-b6a31e3f29ad)
-
----
-
-✅ Once all these plugins are disabled, you're ready to launch **DynDOLOD**.
 
 1. Launch **DynDOLOD** from the MO2 dropdown menu  
 2. Allow it to fully load
@@ -1122,23 +1068,6 @@ Make sure **all three are enabled**, then drag them into the correct plugin grou
 - Move `DynDOLOD.esm` into the `Master Plugins` plugin group
 - Move `DynDOLOD.esp` and `Occlusion.esp` into the `Outputs` plugin group
 - Ensure that **`DynDOLOD.esp` and `Occlusion.esp` are the final two entries** at the very bottom of your load order.
-  
-- Don't forget to **re-enable** the following plugins in MO2 from the steps above:
-
-#### 📂 From the `Embers XD` plugin group:
-- `JKs Castle Volkihar - Embers XD patch.esp`
-
-#### 🗺️ From the `World Map` plugin group:
-- `OCW_AMM-SE_FEPatch.esp`
-
-#### 🧩 From the `JOJ Custom Patches` plugin group:
-- `JOJ - Cell Patch - Lair of Succubi.esp`
-- `JOJ - City Patch - Markarth.esp`
-- `JOJ - OCW Atlas Map Markers Fix.esp`
-
-#### 🔄 From the `Alternate Perspective` plugin group:
-- `JOJ - Alternate Perspective.esp`
-- `JOJ - Journal of Followers.esp`
 
 > ⚠️ **Important for Performance Users:**  
 > If you are using the **Performance** profiles and have a VRAMr Output, you must **re-enable** it.
