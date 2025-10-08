@@ -148,6 +148,6 @@ No modding experience required — just follow the [JOJ Installation Guide](JOJ-
 ## 🤝 Join the Community
 
 Need help, want to show off your character, or looking to get involved in future patches?  
-Join the Scrolls of Schtevie Discord and be part of the chaos.
+Join the The Modding Bordello Discord and be part of the chaos.
 
-💬 [Join the Discord Server](https://discord.gg/scrollsofschtevie)
+💬 [Join the Discord Server](https://discord.gg/themoddingbordello)
