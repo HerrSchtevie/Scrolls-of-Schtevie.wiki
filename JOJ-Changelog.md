@@ -101,6 +101,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Female Clavicus Vile Voice](https://www.nexusmods.com/skyrimspecialedition/mods/69535)  
 [Female Malacath Voice](https://www.nexusmods.com/skyrimspecialedition/mods/64001)  
 [Female Mehrunes Dagon Voice](https://www.nexusmods.com/skyrimspecialedition/mods/66809)  
+[Skyrim freeze fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/160704)  
 
 ## User Interface
 
@@ -139,7 +140,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Daedric Bitches 2024](https://www.nexusmods.com/skyrimspecialedition/mods/117528)  
 [Kitty Misa](https://www.nexusmods.com/skyrimspecialedition/mods/91375)  
 [Enyo( blue demon aria) follower](https://www.nexusmods.com/skyrimspecialedition/mods/60948)  
-[Aiko](https://www.nexusmods.com/skyrimspecialedition/mods/81062)  
 [Demon Frost](https://www.nexusmods.com/skyrimspecialedition/mods/143200)  
 [Evelynne NightFall](https://www.nexusmods.com/skyrimspecialedition/mods/125332)  
 [Demon Yoanna](https://www.nexusmods.com/skyrimspecialedition/mods/109140)  
@@ -156,7 +156,7 @@ All of these followers spawn at the new [Talos' Tease](https://www.nexusmods.com
 [The Naked Dragon](https://www.nexusmods.com/skyrimspecialedition/mods/94940)  
 [The Nasty Pine](https://www.nexusmods.com/skyrimspecialedition/mods/138504)  
 [A Secret to Hide](https://www.nexusmods.com/skyrimspecialedition/mods/121215)  
-[Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) - Amazing work, [Juntii](https://next.nexusmods.com/profile/Juntii?gameId=1704)!!  
+[Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) - Amazing work, [Juntii](https://next.nexusmods.com/profile/Juntii?gameId=1704)!  
 
 ## Object and Mesh Replacer Additions
 
