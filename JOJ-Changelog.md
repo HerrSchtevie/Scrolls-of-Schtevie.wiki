@@ -267,6 +267,7 @@ All of these followers spawn at the new [Talos' Tease](https://www.nexusmods.com
 [Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
 [Kaidan](https://drive.google.com/file/d/1nzg89NjgrVppfdNP6eeQfAQRVHLRdn8T/view)  
 [Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869)  
+[Crash Logger SSE AE VR - PDB support](https://www.nexusmods.com/skyrimspecialedition/mods/59818)
 
 ---
 
