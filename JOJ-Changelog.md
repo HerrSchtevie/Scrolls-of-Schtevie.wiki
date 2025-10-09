@@ -1,4 +1,49 @@
-# JOJ 4.0.0 (WORK IN PROGRESS)
+# JOJ 4.0.1 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+---
+
+[TMI - Transcribe Mod INIs](https://www.nexusmods.com/skyrimspecialedition/mods/161043)  
+[]()
+
+---
+
+## Updates
+
+[]()  
+
+---
+
+## Removals 
+
+[Modular Mage Outfits Distribution - SPID](https://www.nexusmods.com/skyrimspecialedition/mods/119519)  
+[Modular Mage SPID and Enchanted Variants](https://www.nexusmods.com/skyrimspecialedition/mods/119784)  
+[Modular Mage SPID - Thaumaturgy](https://www.nexusmods.com/skyrimspecialedition/mods/119784)  
+[Priestess of Dibella with COCO Caress of Venus or Naked - SPID Distributor](https://www.nexusmods.com/skyrimspecialedition/mods/103345)  
+[]()  
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches
+   - `zElvenEnforcer_DISTR`  
+   - `SteelheartSPID_DISTR`  
+   - ``  
+   - ``  
+   - ``  
+- Rebuilt [Obi's Common Outfit](https://www.nexusmods.com/skyrimspecialedition/mods/110678) in BodySlide to resolve know clipping issue
+- Set `EnableDynamicCubemap` in `enbseries.ini` for all ENB presets to False
+
+---
+
+# JOJ 4.0.0 (Updated - 10.07.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
@@ -437,7 +482,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `TKDodgeNG - Settings Loader` custom made mod for fixing TK Dodge MCM Menu - Thanks, Heisen!
    - `JOJ - Alternate Perspective - Lux.esp`
 - Rebuilt `JOJ - NPC Merge.esp` to resolve issues with [CiceReal Placer - Cicero Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/35381) and [Immersive Wenches](https://www.nexusmods.com/skyrimspecialedition/mods/595)
-
 
 
 ---
