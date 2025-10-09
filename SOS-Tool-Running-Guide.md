@@ -804,7 +804,7 @@ Another popup with text will then appear.
 2. Find the line:
 
    ```
-   OnlyPregenerateWorldSpaces =
+   Only-pregenerate-world-spaces =
    ```
 
 3. Paste the text you copied from xEdit into this line (usually around line 79).  
