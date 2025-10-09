@@ -39,7 +39,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - ``  
    - ``  
 - Rebuilt [Obi's Common Outfit](https://www.nexusmods.com/skyrimspecialedition/mods/110678) in BodySlide to resolve know clipping issue
-- Set `EnableDynamicCubemap` in `enbseries.ini` for all ENB presets to False
+- Set `EnableDynamicCubemap` in `enbseries.ini` for all ENB presets to `False`
 
 ---
 
