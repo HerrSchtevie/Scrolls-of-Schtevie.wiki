@@ -16,7 +16,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Updates
 
-[placeholder]()  
+[Legacy of the Dragonborn - Alternate Perspective Patch](https://www.nexusmods.com/skyrimspecialedition/mods/58764)  
 
 ---
 
@@ -35,8 +35,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Added/edited the following custom patches
    - `zElvenEnforcer_DISTR`  
    - `SteelheartSPID_DISTR`  
-   - ``  
-   - ``  
+   - `SOS - Val Serano Room Fix.esp`  
+   - `JOJ - Moveset Conditions`  
    - ``  
 - Rebuilt [Obi's Common Outfit](https://www.nexusmods.com/skyrimspecialedition/mods/110678) in BodySlide to resolve know clipping issue
 - Set `EnableDynamicCubemap` in `enbseries.ini` for all ENB presets to `False`
