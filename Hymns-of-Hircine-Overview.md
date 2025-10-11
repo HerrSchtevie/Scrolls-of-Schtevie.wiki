@@ -70,8 +70,8 @@ with support from Mannaz﻿, Freyr﻿, Sacrilege﻿, Growl﻿, and Gods & Worshi
 
 This list makes survival a constant struggle, tying hunting, needs, and the elements directly into the gameplay loop.  
 
-• Survival overhauls — Last Seed﻿, Frostfall﻿, Campfire﻿, CACO﻿, Stress and Fear﻿, and Bathing in Skryim﻿ — add hunger, thirst, exhaustion, and harsh weather  
-• Hunting overhauls — Hunterborn﻿, Carry Your Carcasses﻿ — turn every hunt into skinning, butchering, and hauling your spoils  
+• Survival overhauls — Sunhelm﻿, Stress and Fear﻿, and Bathing in Skryim﻿ — add hunger, thirst, exhaustion, and harsh weather  
+• Hunting overhauls — Simple Hunting Overhaul, Hunters Loot, Carry Your Carcasses﻿ — turn every hunt into skinning, butchering, and hauling your spoils  
 • Immersive progression systems make survival choices matter: when to camp, what to eat, and what to carry  
 • Additional immersion mods ground every step of your journey in realism  
 
