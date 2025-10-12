@@ -10,6 +10,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ---
 
 [TMI - Transcribe Mod INIs](https://www.nexusmods.com/skyrimspecialedition/mods/161043)  
+[MXT's Resource Pool](https://www.nexusmods.com/skyrimspecialedition/mods/140608)  
 [MXT's Zora Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/142967)  
 
 ---
