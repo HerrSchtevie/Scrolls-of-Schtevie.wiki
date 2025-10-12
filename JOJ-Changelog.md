@@ -10,13 +10,15 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ---
 
 [TMI - Transcribe Mod INIs](https://www.nexusmods.com/skyrimspecialedition/mods/161043)  
-[]()
+[MXT's Zora Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/142967)  
 
 ---
 
 ## Updates
 
 [Legacy of the Dragonborn - Alternate Perspective Patch](https://www.nexusmods.com/skyrimspecialedition/mods/58764)  
+[NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
+[]()  
 
 ---
 
@@ -26,7 +28,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Modular Mage SPID and Enchanted Variants](https://www.nexusmods.com/skyrimspecialedition/mods/119784)  
 [Modular Mage SPID - Thaumaturgy](https://www.nexusmods.com/skyrimspecialedition/mods/119784)  
 [Priestess of Dibella with COCO Caress of Venus or Naked - SPID Distributor](https://www.nexusmods.com/skyrimspecialedition/mods/103345)  
-[]()  
+[XPMSSE Left Hand Sheath Rotation Fix](https://www.nexusmods.com/skyrimspecialedition/mods/50049?tab=files)  
+[Dynamic Interior Ambient Lighting (DIAL)](https://www.nexusmods.com/skyrimspecialedition/mods/149920)  
 
 ---
 
@@ -37,7 +40,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SteelheartSPID_DISTR`  
    - `SOS - Val Serano Room Fix.esp`  
    - `JOJ - Moveset Conditions`  
-   - ``  
+   - `JOJ - Cell Patch - Castle Dour.esp`  
+   - `JOJ - Falkreath Bathouse - SkyKing Signs Patch`  
 - Rebuilt [Obi's Common Outfit](https://www.nexusmods.com/skyrimspecialedition/mods/110678) in BodySlide to resolve know clipping issue
 - Set `EnableDynamicCubemap` in `enbseries.ini` for all ENB presets to `False`
 
