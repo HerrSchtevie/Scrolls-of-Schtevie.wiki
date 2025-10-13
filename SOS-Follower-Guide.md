@@ -352,14 +352,14 @@ The following vanilla followers are fully supported by FDE:
 | Lucien → Inigo                  | ~100+ lines               |
 | Lucien → Hoth                   | ~50+ lines                |
 | Xelzaz → Remiel                 | ~1150+ lines              |
-| Xelzaz → Redcap (3.3+)          | ~450 lines                |
-| Xelzaz → Redcap → Remiel (3.3+) | ~500 3-way lines          |
+| Xelzaz → Redcap                 | ~450 lines                |
+| Xelzaz → Redcap → Remiel        | ~500 3-way lines          |
 | Xelzaz → Lucien                 | ~110+ lines               |
-| Xelzaz → Thogra (3.3+)          | ~160 lines                |
+| Xelzaz → Thogra                 | ~160 lines                |
 | Remiel → Gore                   | ~350 lines                |
 | Remiel → Serana (SDA)           | ~200 lines                |
-| Remiel → Thogra (3.3+)          | ~150 lines                |
-| Remiel → Redcap (3.3+)          | ~400 lines                |
+| Remiel → Thogra                 | ~150 lines                |
+| Remiel → Redcap                 | ~400 lines                |
 | Remiel → Auri                   | ~250 lines                |
 
 > *Note: Most followers will have **incidental commentary** with IFD Lydia and SDA Serana via Vanilla Commentary Expansions, but these are often one-sided (i.e. no true banter response).*
@@ -374,7 +374,7 @@ The following vanilla followers are fully supported by FDE:
 - 🏹 Redcap (Ranged DPS)  
 - 🗡️ Remiel (Rogue/Ranged DPS)  
 - 🧙 Xelzaz (Caster)  
-- 🛡️ Thogra (3.3+) (Melee)
+- 🛡️ Thogra (Melee)
 
 > For more flavor but **less/no banter**, consider adding:  
 > - **Taliesin** (no banter, but humorous)  
@@ -401,7 +401,7 @@ The following vanilla followers are fully supported by FDE:
 - ➕ Add **Auri** or **Remiel** for more banter
 
 > For more flavor but **less/no banter**, consider adding:  
-> - **Maven**, **Elenwen**, or **Ingrid** (3.3+)
+> - **Maven**, **Elenwen**, or **Ingrid** 
 
 ---
 
@@ -434,10 +434,10 @@ The following vanilla followers are fully supported by FDE:
 #### **Vigilant**
 - 🛡️ Gore  
 - 🏹 Auri  
-- 🐾 Khajiit Will Follow (3.3+) – ~5500 lines!
+- 🐾 Khajiit Will Follow – ~5500 lines!
 
 #### **The Forgotten City**
-- 🐾 Khajiit Will Follow (3.3+) – ~1000 lines
+- 🐾 Khajiit Will Follow – ~1000 lines
 
 ---
 
