@@ -12,6 +12,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [TMI - Transcribe Mod INIs](https://www.nexusmods.com/skyrimspecialedition/mods/161043)  
 [MXT's Resource Pool](https://www.nexusmods.com/skyrimspecialedition/mods/140608)  
 [MXT's Zora Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/142967)  
+[Orc Strongholds - AIO - Patches Collection](https://www.nexusmods.com/skyrimspecialedition/mods/160944)  
+[Immersive Wenches SE 2 - Ostim Patch](https://www.nexusmods.com/skyrimspecialedition/mods/152991)  
 
 ---
 
@@ -19,7 +21,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [Legacy of the Dragonborn - Alternate Perspective Patch](https://www.nexusmods.com/skyrimspecialedition/mods/58764)  
 [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
-[]()  
+[Follower Dialogue Expansion - Jenassa](https://www.nexusmods.com/skyrimspecialedition/mods/120255)  
+[Synthesis](https://github.com/Mutagen-Modding/Synthesis)  
 
 ---
 
@@ -31,6 +34,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Priestess of Dibella with COCO Caress of Venus or Naked - SPID Distributor](https://www.nexusmods.com/skyrimspecialedition/mods/103345)  
 [XPMSSE Left Hand Sheath Rotation Fix](https://www.nexusmods.com/skyrimspecialedition/mods/50049?tab=files)  
 [Dynamic Interior Ambient Lighting (DIAL)](https://www.nexusmods.com/skyrimspecialedition/mods/149920)  
+[Immersive Wenches for OStim REDUX](https://www.nexusmods.com/skyrimspecialedition/mods/69419)  
 
 ---
 
@@ -43,8 +47,13 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Moveset Conditions`  
    - `JOJ - Cell Patch - Castle Dour.esp`  
    - `JOJ - Falkreath Bathouse - SkyKing Signs Patch`  
+   - `JOJ - Immersive Wenches T.N.G. Patch`  
+   - `JOJ - Outfit Distribution`
 - Rebuilt [Obi's Common Outfit](https://www.nexusmods.com/skyrimspecialedition/mods/110678) in BodySlide to resolve know clipping issue
 - Set `EnableDynamicCubemap` in `enbseries.ini` for all ENB presets to `False`
+- Adjusted OBody and TNG MCM Recorders to resolve OBody crashes
+- Rebuilt NPC2 Merge to fix M'aiq and update `JOJ - NPC2 Choices.json`
+- Adjusted `
 
 ---
 
