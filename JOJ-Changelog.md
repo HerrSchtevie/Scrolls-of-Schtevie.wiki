@@ -35,6 +35,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [XPMSSE Left Hand Sheath Rotation Fix](https://www.nexusmods.com/skyrimspecialedition/mods/50049?tab=files)  
 [Dynamic Interior Ambient Lighting (DIAL)](https://www.nexusmods.com/skyrimspecialedition/mods/149920)  
 [Immersive Wenches for OStim REDUX](https://www.nexusmods.com/skyrimspecialedition/mods/69419)  
+[Misalo RaceMenu Preset](https://www.nexusmods.com/skyrimspecialedition/mods/68895) - removed RaceMenu Preset only, follower still in place  
 
 ---
 
