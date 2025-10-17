@@ -1,4 +1,4 @@
-# TOT 1.3.0 (WORK IN PROGRESS)
+# TOT 2.0.0 (Work in Progress)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
@@ -9,14 +9,244 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ---
 
-[Simple Nail Polish](https://www.nexusmods.com/skyrimspecialedition/mods/108077)  
-[Gothic Makeup for RaceMenu](https://www.nexusmods.com/skyrimspecialedition/mods/49901)  
-[Obi's Tattoos 3BA 4K](https://www.nexusmods.com/skyrimspecialedition/mods/105109)  
+## NPC Overhaul
+
+[ColdSun's Visions - NPC Replacers - Pack 1](https://www.nexusmods.com/skyrimspecialedition/mods/147136)  
+[ColdSun's Visions - NPC Replacers - Pack 2](https://www.nexusmods.com/skyrimspecialedition/mods/152524)    
+[Nyr Follower Asset Pack](https://www.nexusmods.com/skyrimspecialedition/mods/81763)  
+[Nyrified Falkreath Hold](https://www.nexusmods.com/skyrimspecialedition/mods/114223)  
+[Nyrified Riverwood](https://www.nexusmods.com/skyrimspecialedition/mods/105215)  
+[Nyrified The Reach Hold](https://www.nexusmods.com/skyrimspecialedition/mods/126819)  
+[Nyrified Whiterun Hold](https://www.nexusmods.com/skyrimspecialedition/mods/107779)  
+[Nyrified Winterhold Hold](https://www.nexusmods.com/skyrimspecialedition/mods/154231)  
+[Nyr Brelyna Maryon](https://www.nexusmods.com/skyrimspecialedition/mods/94118)  
+[Nyr Elisif Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/108466)  
+[Nyr Endarie Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/92143)  
+[Nyr Iona Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/93411)  
+[Nyr Saadia Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/67718)  
+[Lydia Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/68871?tab=files)  
+[Jordis Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/67046)  
+[Mjoll Replacer by AlenVex](https://www.nexusmods.com/skyrimspecialedition/mods/142801)  
+[Thieves Guild - Vex Tonilia Sapphire Visual Replacer 3BA Standalone ESL](https://www.nexusmods.com/skyrimspecialedition/mods/143783)  
+[Pan's Nameless Vampires](https://www.nexusmods.com/skyrimspecialedition/mods/148741)  
+[Pan's Nameless Witches](https://www.nexusmods.com/skyrimspecialedition/mods/130245)  
+[Sanguis Noxius - SerketHetyt's Harkon and Valerica Overhaul *(only used for Harkon)*](https://www.nexusmods.com/skyrimspecialedition/mods/136184)  
+[Legacy of the Dragonborn Visual Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/64477)  
+[Girls of Whiterun Npc Replacers](https://www.nexusmods.com/skyrimspecialedition/mods/149960)  
+[Girls of Solitude Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/152264)  
+[Girls of Falkreath Npc Replacers](https://www.nexusmods.com/skyrimspecialedition/mods/150466)  
+[Girls of Winterhold Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/151150)  
+[Girls of Dawnstar Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/151747)  
+[Girls of Morthal Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/151894)  
+[Girls of Riften Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/152875)  
+[Girls of Small Towns and Around Skyrim Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/154030)  
+[Girls of Markarth Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/153173)  
+[Girls of Windhelm Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/153701)  
+[Girls of Blood Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/154603)  
+[Girls of Stronghold Npc Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/157854)  
+[ColdSun's Frea - A Visions NPC Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/134320)  
+[MXT's Resource Pool](https://www.nexusmods.com/skyrimspecialedition/mods/140608)  
+[MXT's Zora Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/142967)  
+
+## Combat and Enemies
+
+[Perks of Valhalla - Block Skill Tree](https://www.nexusmods.com/skyrimspecialedition/mods/95559)  
+[Siga NG - Casting and Aiming Slow Down Actors Movement](https://www.nexusmods.com/skyrimspecialedition/mods/161590)  
+[The Restless Dead (A Draugr and Skeleton Overhaul)](https://www.nexusmods.com/skyrimspecialedition/mods/94100)  
+[The Restless Dead - Believable Weapons Patch](https://www.nexusmods.com/skyrimspecialedition/mods/112755)  
+[VioLens Compatibility Extension - Mod Creatures KillMove Compatible - SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/127117)  
+[Sacrosanct - Vampires of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/3928)  
+[Compatibility Patch for 'Half-Khajiit-Race (Ohmes-Raht)' and 'Sacrosanct - Vampires of Skyrim'](https://www.nexusmods.com/skyrimspecialedition/mods/63888)  
+[Sacrosanct - Custom I4 Icons](https://www.nexusmods.com/skyrimspecialedition/mods/105177)  
+[Improved Camera - Sacrosanct patch](https://www.nexusmods.com/skyrimspecialedition/mods/114274)  
+[Sacrosanct Rebalanced and Tweaked (ESL)](https://www.nexusmods.com/skyrimspecialedition/mods/72683)  
+[Vampire Lord Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/89538)  
+[Vampire Robes Better Cleavage 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/103553)  
+[Unique Vampire Dens SSE](https://www.nexusmods.com/skyrimspecialedition/mods/14762)  
+[Penumbra -Vampire Lord Sounds Rework-](https://www.nexusmods.com/skyrimspecialedition/mods/49576)   
+[Sacrosanct - Vampires of Skyrim - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/56758)  
+[Precision Trail Replacer - Simple](https://www.nexusmods.com/skyrimspecialedition/mods/83544)  
+[Precision - Enchanted Weapon Trails](https://www.nexusmods.com/skyrimspecialedition/mods/106358)  
+[Dragon models modernized and redesigned](https://www.nexusmods.com/skyrimspecialedition/mods/122491)  
+[Majestic Dragons - Beauty](https://www.nexusmods.com/skyrimspecialedition/mods/120239?tab=files&file_id=665280&nmm=1)  
+[Deadly Dragons](https://www.nexusmods.com/skyrimspecialedition/mods/23723)  
+[Talkative Dragons](https://www.nexusmods.com/skyrimspecialedition/mods/26955)  
+[Dragons (Actually) Fall Down](https://www.nexusmods.com/skyrimspecialedition/mods/156824)  
+[Infinite Dragon Variants](https://www.nexusmods.com/skyrimspecialedition/mods/74983)  
+[Hand placed enemies - Light](https://www.nexusmods.com/skyrimspecialedition/mods/91290)  
+[Hokoron - Enemy Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/89212)  
+[For Honor in Skyrim BFCO animations](https://www.nexusmods.com/skyrimspecialedition/mods/160148)   
+[Daughter of Coldharbour - Reimplemented](https://www.nexusmods.com/skyrimspecialedition/mods/126846)  
+
+## QoL and Immersion
+
+[Smoking Torches and Candles](https://www.nexusmods.com/skyrimspecialedition/mods/8607)  
+[DAc0da - ElevenLabs Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/154663)  
+[DAC0DA - Delayed Start](https://www.nexusmods.com/skyrimspecialedition/mods/136031)  
+[Floating Subtitles](https://www.nexusmods.com/skyrimspecialedition/mods/154424)  
 [Simply Order Summons - No Dialogue Menu Patch](https://www.nexusmods.com/skyrimspecialedition/mods/133420)  
 [Experience Quests Tweak](https://www.nexusmods.com/skyrimspecialedition/mods/57706)  
 [Settling of Squad - Set Follower Home](https://www.nexusmods.com/skyrimspecialedition/mods/125471)  
-[]()  
+[NPC Dialogue Audio Enhancer](https://www.nexusmods.com/skyrimspecialedition/mods/40040)  
+[Four Skull Lookout with iNPCs](https://www.nexusmods.com/skyrimspecialedition/mods/59255)  
+[Song of the Green (Auri Follower) - Enhanced Voice Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/63787)  
+[Crafting Pulls Resources From Containers](https://www.nexusmods.com/skyrimspecialedition/mods/135613)  
+[Simple Cloud Storage](https://www.nexusmods.com/skyrimspecialedition/mods/59502)  
+[Kaidan Interact With Female Cicero patch - Modified Voice](https://www.nexusmods.com/skyrimspecialedition/mods/130022)  
+[Follower Dialogue Expansion - Eola](https://www.nexusmods.com/skyrimspecialedition/mods/157012)  
+[Royal Armory - No Visible Quest and Experience Patch](https://www.nexusmods.com/skyrimspecialedition/mods/51901)  
+[Survival Shrines - No Costs](https://www.nexusmods.com/skyrimspecialedition/mods/74367)  
+[Death Idle Fix](https://www.nexusmods.com/skyrimspecialedition/mods/152344)  
+[Death Drop Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/151590)  
+[Inertia (Floating Gear Fix)](https://www.nexusmods.com/skyrimspecialedition/mods/148746)  
+[AMON ENB REBORN for NAT 3 weathers and LUX](https://www.nexusmods.com/skyrimspecialedition/mods/99786)  
+[Female Clavicus Vile Voice](https://www.nexusmods.com/skyrimspecialedition/mods/69535)  
+[Female Malacath Voice](https://www.nexusmods.com/skyrimspecialedition/mods/64001)  
+[Female Mehrunes Dagon Voice](https://www.nexusmods.com/skyrimspecialedition/mods/66809)  
+[Skyrim freeze fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/160704)  
+[TMI - Transcribe Mod INIs](https://www.nexusmods.com/skyrimspecialedition/mods/161043)  
+[Orc Strongholds - AIO - Patches Collection](https://www.nexusmods.com/skyrimspecialedition/mods/160944)  
 
+## User Interface
+
+[Reskin For Edge UI _ Project 1 - STB Widgets](https://www.nexusmods.com/skyrimspecialedition/mods/156574)   
+[Dragonborn Reskin - STB Widgets](https://www.nexusmods.com/skyrimspecialedition/mods/140283)   
+[Dragonborn Reskin - TrueHUD](https://www.nexusmods.com/skyrimspecialedition/mods/152796)   
+[Dragonborn Reskin - STB Active Effects](https://www.nexusmods.com/skyrimspecialedition/mods/149364)   
+
+## Weapons and Armor
+
+[Greatbows Collection SE-AE](https://www.nexusmods.com/skyrimspecialedition/mods/145949)  
+[(SE) Monster Hunter World Longsword Complete Collection 113 in One](https://www.nexusmods.com/skyrimspecialedition/mods/108679)  
+[(SE) Monster Hunter World Hammer Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111823)  
+[(SE) Monster Hunter World Greatsword Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111042)  
+[Thane Weapon Reforged - Legacy of the Dragonborn Edition](https://www.nexusmods.com/skyrimspecialedition/mods/99048?tab=description)  
+[T.A.W.O.S.A. - Barkeeper Outfit - 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/158333)   
+[ELLE - Fawnia](https://www.nexusmods.com/skyrimspecialedition/mods/160044)  
+[Wine Duchess (3BA SMP)](https://www.nexusmods.com/skyrimspecialedition/mods/158632)  
+[Moonfeather Shaman](https://www.nexusmods.com/skyrimspecialedition/mods/159523)  
+[Speed Buster Heart Girl](https://www.nexusmods.com/skyrimspecialedition/mods/160108)  
+[Kanjs - Mace of Molag Bal Animated and Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/114698)  
+[Fashions of the Huntsmen - Some Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/139288)  
+
+## Character Visuals
+
+[BeastHHBB - Player Character only](https://www.nexusmods.com/skyrimspecialedition/mods/38480?tab=files&file_id=546514&nmm=1)  
+[Argonian and Khajiit Teeth FIx](https://www.nexusmods.com/skyrimspecialedition/mods/96952)  
+[Cuyi's Bosmeri Antlers - Proper RaceMenu Integration](https://www.nexusmods.com/skyrimspecialedition/mods/126382)  
+[TRX Futanari SOS addon BNP Moles Skin Patch](https://www.nexusmods.com/skyrimspecialedition/mods/136389)  
+
+## Followers
+
+[The Goblin shortstack duo - Vibian](https://www.nexusmods.com/skyrimspecialedition/mods/105576)  
+[Roxie the Mad](https://www.nexusmods.com/skyrimspecialedition/mods/107606)  
+[Menace - Goblin Wildgirl](https://www.nexusmods.com/skyrimspecialedition/mods/146178)  
+[Daedric Bitches 2024](https://www.nexusmods.com/skyrimspecialedition/mods/117528)  
+[Kitty Misa](https://www.nexusmods.com/skyrimspecialedition/mods/91375)  
+[Enyo( blue demon aria) follower](https://www.nexusmods.com/skyrimspecialedition/mods/60948)  
+[Demon Frost](https://www.nexusmods.com/skyrimspecialedition/mods/143200)  
+[Evelynne NightFall](https://www.nexusmods.com/skyrimspecialedition/mods/125332)  
+[Demon Yoanna](https://www.nexusmods.com/skyrimspecialedition/mods/109140)  
+[Selene Variations](https://www.nexusmods.com/skyrimspecialedition/mods/80941)  
+[The Demonic Trio](https://www.nexusmods.com/skyrimspecialedition/mods/75112)  
+[Misalo variations](https://www.nexusmods.com/skyrimspecialedition/mods/68895)  
+
+All of these followers spawn at the new [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) location in Whiterun.
+
+## Locations and Quests
+
+[Manguz Inn Resources](https://www.nexusmods.com/skyrimspecialedition/mods/96001)  
+[The Rift's Rest](https://www.nexusmods.com/skyrimspecialedition/mods/75649)  
+[The Naked Dragon](https://www.nexusmods.com/skyrimspecialedition/mods/94940)  
+[The Nasty Pine](https://www.nexusmods.com/skyrimspecialedition/mods/138504)  
+[A Secret to Hide](https://www.nexusmods.com/skyrimspecialedition/mods/121215)  
+[Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) - Amazing work, [Juntii](https://next.nexusmods.com/profile/Juntii?gameId=1704)!  
+
+## Object and Mesh Replacer Additions
+
+[HFs - Chests - remodel](https://www.nexusmods.com/skyrimspecialedition/mods/153839)  
+[HFs - Chests - My Snowy patch by Xtudo](https://www.nexusmods.com/skyrimspecialedition/mods/157685)  
+[HFs - StrongBox Diversification](https://www.nexusmods.com/skyrimspecialedition/mods/148254)  
+[HFs - Diverse (BOS or Model Swapper) Satchel](https://www.nexusmods.com/skyrimspecialedition/mods/131542)  
+[Cozy Cots - A Cot Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/134836)  
+[Bedroll Alternative](https://www.nexusmods.com/skyrimspecialedition/mods/132480)  
+[Dunmer Dreams - A Dark Elf Bed Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/131951)  
+[Deep Slumber - A Dwemer Bed Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/131560)  
+[Redoran Reverie - A Dunmer Bed Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/132997)  
+[Rustic Repose - A Common Bed Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/138889)  
+[Peasant Dreams - A Common Bed Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/130488)  
+[Sleipnir Beds - An Upper Class Bed Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/143168)  
+[HFs - Noble End Tables - Remodel](https://www.nexusmods.com/skyrimspecialedition/mods/148859)  
+[HFs - Upper Nightstand - Diverse BOS and Model Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/143254)  
+[HFs - Whiterun Temple bench - remodel](https://www.nexusmods.com/skyrimspecialedition/mods/143612)  
+[HFs - Buttocks rest (bar stool diverse BOS and Model Swapper)](https://www.nexusmods.com/skyrimspecialedition/mods/146910)  
+[Nordic Chair 2K-8K by iimlenny](https://www.nexusmods.com/skyrimspecialedition/mods/102400)  
+[Better Noble Chair](https://www.nexusmods.com/skyrimspecialedition/mods/73423)  
+[Reclusive Respite - A High Hrothgar Bed Chair and Bench Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/132811)  
+[Malacath's Chosen - An Orc Furniture Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/133717)  
+[Arc's Gem Holder Redux](https://www.nexusmods.com/skyrimspecialedition/mods/127973)  
+[ElSopa - Misc Ruins Redone](https://www.nexusmods.com/skyrimspecialedition/mods/153797)  
+[HFs - Horn candles - remodel](https://www.nexusmods.com/skyrimspecialedition/mods/156733)  
+[Diverse Candles - Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/94369)  
+[HFs - wooden box remodel (for custom player homes)](https://www.nexusmods.com/skyrimspecialedition/mods/154354)  
+[HFs - Practice Dummies - remodel](https://www.nexusmods.com/skyrimspecialedition/mods/150102)  
+[HFs - Archery target remodel - Diverse BOS or Model Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/138492)  
+[Diverse Archery Targets - Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/98142)  
+[HFs - Wall Shackle - Remodel](https://www.nexusmods.com/skyrimspecialedition/mods/147649)  
+[HFs - Wagon Wheel](https://www.nexusmods.com/skyrimspecialedition/mods/133124)  
+[HFs - Meadery Brewer - remodel](https://www.nexusmods.com/skyrimspecialedition/mods/142290)  
+[HFs - Riften market stall door 3D](https://www.nexusmods.com/skyrimspecialedition/mods/143027)  
+[HFs - Rolled Rugs](https://www.nexusmods.com/skyrimspecialedition/mods/132645)  
+[HFs - Barrels All-in-One](https://www.nexusmods.com/skyrimspecialedition/mods/137509)  
+[HFs - Trophy Pedestals - remodel](https://www.nexusmods.com/skyrimspecialedition/mods/142079)  
+[Cisterns of Skyrim - A Rain Barrel and Blood Barrel Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/155703)  
+[Diverse Campfires - Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/109731)  
+[slightly Better Bunting (aka those Solitude festival flags)](https://www.nexusmods.com/skyrimspecialedition/mods/142315)  
+[Festival Rings - Animated](https://www.nexusmods.com/skyrimspecialedition/mods/149031)  
+[Handcarts - Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/154085)  
+[Detailed Carriages 2.0](https://www.nexusmods.com/skyrimspecialedition/mods/89604)  
+[Diverse Hearthfire Ovens - Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/111376)    
+[Nocturnal Moths](https://www.nexusmods.com/skyrimspecialedition/mods/68288)  
+[Animated Ships](https://www.nexusmods.com/skyrimspecialedition/mods/110260)  
+[Nordic Farmfield Stonewalls](https://www.nexusmods.com/skyrimspecialedition/mods/157788)  
+[HFs - Riften Plaza well 3D trellis](https://www.nexusmods.com/skyrimspecialedition/mods/126669)  
+[Dovahnique's Diverse Dark Elf Lanterns (BOS - ENB Lights - High Poly)](https://www.nexusmods.com/skyrimspecialedition/mods/78788)  
+[Diverse Chicken Coops - Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/152612)  
+[Diverse Farm Fences - Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/104990)  
+[Somewhat Okay Snowdrifts](https://www.nexusmods.com/skyrimspecialedition/mods/157838)  
+[HFs - Whiterun bridges REDONE](https://www.nexusmods.com/skyrimspecialedition/mods/158471)  
+[Crystalline Soul Gems](https://www.nexusmods.com/skyrimspecialedition/mods/144743)  
+[Pearls and Clams - Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/129611)  
+[HFs - Tusks](https://www.nexusmods.com/skyrimspecialedition/mods/135738)  
+[Diverse Catches - Base Object Swapper Fish Racks](https://www.nexusmods.com/skyrimspecialedition/mods/98989)  
+[Catch of the Day - Fish Hang in Inns too - Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/103473)  
+[Skyrim Food Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/110935)  
+[slightly Better Honey in a Jar](https://www.nexusmods.com/skyrimspecialedition/mods/104496)  
+[Vergis wine collection](https://www.nexusmods.com/skyrimspecialedition/mods/152391)  
+[Vergis open bar](https://www.nexusmods.com/skyrimspecialedition/mods/153266)  
+[Halffaces - Dragonborn alcohol All-in-One](https://www.nexusmods.com/skyrimspecialedition/mods/115403)  
+[Halffaces - Milk Jug Diversification (BOS or Model Swapper)](https://www.nexusmods.com/skyrimspecialedition/mods/120643)  
+[HFs - Flagons (BOS and Model Swapper)](https://www.nexusmods.com/skyrimspecialedition/mods/145495)  
+[Arc's Kettle REDUX 2k - 4k](https://www.nexusmods.com/skyrimspecialedition/mods/110929)  
+[HFs - Glazed Pottery - remodels](https://www.nexusmods.com/skyrimspecialedition/mods/152278)  
+[HFs - Bowls Redone](https://www.nexusmods.com/skyrimspecialedition/mods/155421)  
+[HFs - Ruined Books](https://www.nexusmods.com/skyrimspecialedition/mods/132355)  
+[HFs - Some iron tools - remodel](https://www.nexusmods.com/skyrimspecialedition/mods/150910)  
+[HFs - Slightly HQ Keys - remodel](https://www.nexusmods.com/skyrimspecialedition/mods/140504)  
+[HFs - Diverse (BOS or Model Swapper) Inkwell and Quill](https://www.nexusmods.com/skyrimspecialedition/mods/132023)  
+[TB's HD Wicker Basket](https://www.nexusmods.com/skyrimspecialedition/mods/133863)  
+[4K Witcher Lute](https://www.nexusmods.com/skyrimspecialedition/mods/31968)  
+[Northern Roads - Alternate PBR or Complex Parallax Textures](https://www.nexusmods.com/skyrimspecialedition/mods/144545)  
+[HPP - My Fixes by Xtudo - AIO Vanilla](https://www.nexusmods.com/skyrimspecialedition/mods/63425?tab=files&file_id=333335&nmm=1)  
+[TB's 3D Driftwood Optimised Meshes](https://www.nexusmods.com/skyrimspecialedition/mods/80418)  
+[Sky Reflection Fix for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/110604)  
+[Rainbows Remade](https://www.nexusmods.com/skyrimspecialedition/mods/88161?)  
+[Skyrim Textures Redone - Stars](https://www.nexusmods.com/skyrimspecialedition/mods/4931)  
+[AURORA S.E.](https://www.nexusmods.com/skyrimspecialedition/mods/6021)  
+[NO STARS Texture Overhaul Sky Collection Stars of Nirn (High-Fantasy) Accretion Disc](https://www.nexusmods.com/skyrimspecialedition/mods/41260?tab=files&file_id=215999&nmm=1)  
+[WEBS S.E.](https://www.nexusmods.com/skyrimspecialedition/mods/4873)  
+[Kanjs - Mace of Molag Bal Animated and Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/114698)  
+  
 ---
 
 ## Updates
@@ -24,44 +254,180 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Light Placer](https://www.nexusmods.com/skyrimspecialedition/mods/127557)  
 [Apocalypse - Magic of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/1090)  
 [Optimised Scripts for Apocalypse](https://www.nexusmods.com/skyrimspecialedition/mods/77161)  
-[]()  
-
-
+[Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
+[DAc0da](https://www.nexusmods.com/skyrimspecialedition/mods/134405)  
+[SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)  
+[Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869)  
+[SSE Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230)  
+[No Grass In Objects](https://www.nexusmods.com/skyrimspecialedition/mods/42161)  
+[DynDOLOD](https://www.nexusmods.com/skyrimspecialedition/mods/68518)  
+[ORomance Plus - Multiple Marriage and Relationship System](https://www.nexusmods.com/skyrimspecialedition/mods/81635)  
+[Official ORomance Plus Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/135675)  
+[NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
+[CS Light](https://www.nexusmods.com/skyrimspecialedition/mods/138443)  
+[JK's Raven Rock](https://www.nexusmods.com/skyrimspecialedition/mods/141070)  
+[JK's Raven Rock Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/143840)  
+[Lux CS](https://www.nexusmods.com/skyrimspecialedition/mods/153919)  
+[Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
+[Kaidan](https://drive.google.com/file/d/1nzg89NjgrVppfdNP6eeQfAQRVHLRdn8T/view)  
+[Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869)  
+[Crash Logger SSE AE VR - PDB support](https://www.nexusmods.com/skyrimspecialedition/mods/59818)  
+[Legacy of the Dragonborn - Alternate Perspective Patch](https://www.nexusmods.com/skyrimspecialedition/mods/58764)  
+[NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
+[Follower Dialogue Expansion - Jenassa](https://www.nexusmods.com/skyrimspecialedition/mods/120255)  
+[Synthesis](https://github.com/Mutagen-Modding/Synthesis)  
+[Water for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/37061)  
 
 ---
 
 ## Removals 
 
 [Revamped Assets Skyrim](https://www.nexusmods.com/skyrim/mods/75380)  
-[NordWarUA's Vanilla Armor Replacers - 3BA HIMBO Bodyslide](https://www.nexusmods.com/skyrimspecialedition/mods/133420)  
-[NordwarUA's Vanilla Armor Replacers - HIMBO Bodyslide](https://www.nexusmods.com/skyrimspecialedition/mods/53414)  
-[RMB SPIDified - NordwarUA Vanilla Armor Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/98876)  
+[My Home is Your Home (MHiYH 2plus) - SSE](https://www.nexusmods.com/skyrimspecialedition/mods/20227)  
 [Simple Archery Animations](https://www.nexusmods.com/skyrimspecialedition/mods/153153)  
+[VioLens Compatibility Extension](https://www.nexusmods.com/skyrimspecialedition/mods/67973)  
+[Sacrilege - Minimalistic Vampires of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/42408)  
+[Praedy's Night Sky AIO - SE](https://www.nexusmods.com/skyrimspecialedition/mods/47530)  
+[Miggyluv's Presets - All-in-One](https://www.nexusmods.com/skyrimspecialedition/mods/89150)  
+[Broken Horn for Paarthurnax](https://www.nexusmods.com/skyrimspecialedition/mods/140627)  
+[Esl Vadsi follower Aranea replacer](https://www.nexusmods.com/skyrimspecialedition/mods/115818)  
+[Esl Lea’Saa follower Jenassa replacer](https://www.nexusmods.com/skyrimspecialedition/mods/81759)  
+[Esl Leoni follower Lydia replacer](https://www.nexusmods.com/skyrimspecialedition/mods/86958)  
+[Esl Ember follower Iona replacer](https://www.nexusmods.com/skyrimspecialedition/mods/98364)    
+[Esl Elin follower Ysolda replacer](https://www.nexusmods.com/skyrimspecialedition/mods/87763)    
+[Esl Juliette follower Jordis replacer](https://www.nexusmods.com/skyrimspecialedition/mods/120220)    
+[Syloh Delphine replacer](https://www.nexusmods.com/skyrimspecialedition/mods/117256)    
+[Esl Alika follower Olfina replacer](https://www.nexusmods.com/skyrimspecialedition/mods/109954)    
+[Esl Bea follower Carlotta replacer](https://www.nexusmods.com/skyrimspecialedition/mods/103919)    
+[Esl Mei follower Illia replacer](https://www.nexusmods.com/skyrimspecialedition/mods/112787)    
+[Esl Elise 2.0 follower Sapphire replacer](https://www.nexusmods.com/skyrimspecialedition/mods/89925)    
+[Esl Nathalie follower Saadia replacer](https://www.nexusmods.com/skyrimspecialedition/mods/110702)    
+[Esl Scarlett follower Elisif replacer](https://www.nexusmods.com/skyrimspecialedition/mods/102984)    
+[Valejka Frea replacer](https://www.nexusmods.com/skyrimspecialedition/mods/116707)    
+[Esl Alice follower Camilla replacer](https://www.nexusmods.com/skyrimspecialedition/mods/99898)    
+[Esl Amy follower Mjoll replacer](https://www.nexusmods.com/skyrimspecialedition/mods/87546)    
+[Esl Queen Ayrenn follower Elenwen replacer](https://www.nexusmods.com/skyrimspecialedition/mods/83271)    
+[Esl pretty redhead follower Uthgerd replacer](https://www.nexusmods.com/skyrimspecialedition/mods/86474)    
+[Esl Nicki follower Anneke replacer](https://www.nexusmods.com/skyrimspecialedition/mods/78480)    
+[Esl Kyaru follower Grelka replacer](https://www.nexusmods.com/skyrimspecialedition/mods/103424)    
+[Monique Karita replacer](https://www.nexusmods.com/skyrimspecialedition/mods/117847)  
+[Pandorable's NPCs](https://www.nexusmods.com/skyrimspecialedition/mods/19012)  
+[Pandorable's NPCs - Dawnguard](https://www.nexusmods.com/skyrimspecialedition/mods/24135)  
+[Pandorable's NPCs - Dragonborn](https://www.nexusmods.com/skyrimspecialedition/mods/30680)  
+[Pandorable's Initiates](https://www.nexusmods.com/skyrimspecialedition/mods/30665)  
+[Lore-Friendly Load Screen Compendium (21-9) (4K)](https://www.nexusmods.com/skyrimspecialedition/mods/138294?tab=files&file_id=625091&nmm=1)  
+[DD - Legend Iron Armor CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/130184)  
+[Red Riding Hood (3BA SMP)](https://www.nexusmods.com/skyrimspecialedition/mods/155314)  
+[Deadly Wenches](https://www.nexusmods.com/skyrimspecialedition/mods/599)  
+[Vigilant Armors and Weapons Retexture SE](https://www.nexusmods.com/skyrimspecialedition/mods/45735)  
+[Glenmoril Armors and Weapons Retexture SE](https://www.nexusmods.com/skyrimspecialedition/mods/72784)  
+[Unslaad Weapons and Armors Retexture SE](https://www.nexusmods.com/skyrimspecialedition/mods/68526)  
+[Common Clothing Retexture SE](https://www.nexusmods.com/skyrimspecialedition/mods/142188)  
+[Cosplay Pack - hdt SMP (CBBE 3BA)](https://www.nexusmods.com/skyrimspecialedition/mods/90892)  
+[Cosplay Pack Gala - hdt SMP (CBBE 3BA)](https://www.nexusmods.com/skyrimspecialedition/mods/156015)  
+[Lein's Wenches Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/93016)  
+[Clothes Pack 1 by DonEb14n 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/111991)  
+[Clothes Pack 2 by DonEb14n 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/121083)  
+[Clothes Pack 4 by DonEb14n SSE - CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/55632)  
+[Clothes Pack 6 by DonEb14n 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/100682)  
+[Bathing Beauties or Beefcake Luxury Suite (BBLS)](https://www.nexusmods.com/skyrimspecialedition/mods/95197)  
+[Assorted Futanari Texture Patches - BnP TRX](https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/) - LoversLab link  
+[Amorous Adventures Text and Player Dialogue Revision](https://www.nexusmods.com/skyrimspecialedition/mods/73249)  
+[BFCO - elden rim moveset collection (SCAR)](https://www.nexusmods.com/skyrimspecialedition/mods/119950)  
+[SoulCalibur VI Kilik I Quarterstaff moveset (MCO I SCAR I BFCO)](https://www.nexusmods.com/skyrimspecialedition/mods/112109)  
+[Perk Distribution - NPCs Learn Skills](https://www.nexusmods.com/skyrimspecialedition/mods/129564?tab=files&file_id=592939&nmm=1)  
+[Lair of Succubi](https://www.nexusmods.com/skyrimspecialedition/mods/83503)  
+[Modular Mage Outfits Distribution - SPID](https://www.nexusmods.com/skyrimspecialedition/mods/119519)  
+[Modular Mage SPID and Enchanted Variants](https://www.nexusmods.com/skyrimspecialedition/mods/119784)  
+[Modular Mage SPID - Thaumaturgy](https://www.nexusmods.com/skyrimspecialedition/mods/119784)  
+[Priestess of Dibella with COCO Caress of Venus or Naked - SPID Distributor](https://www.nexusmods.com/skyrimspecialedition/mods/103345)  
+[XPMSSE Left Hand Sheath Rotation Fix](https://www.nexusmods.com/skyrimspecialedition/mods/50049?tab=files)  
+[Dynamic Interior Ambient Lighting (DIAL)](https://www.nexusmods.com/skyrimspecialedition/mods/149920)  
+[Immersive Wenches for OStim REDUX](https://www.nexusmods.com/skyrimspecialedition/mods/69419)  
+[Misalo RaceMenu Preset](https://www.nexusmods.com/skyrimspecialedition/mods/68895) - removed RaceMenu Preset only, follower still in place  
+[Majestic Dragons - Gracile](https://www.nexusmods.com/skyrimspecialedition/mods/120239?tab=files&file_id=665278&nmm=1)  
+[Siga - Casting and Aiming Slow Down Actors Movement](https://www.nexusmods.com/skyrimspecialedition/mods/105487)  
+[Capture Warmer for ENB (Dynamic Cubemaps)](https://www.nexusmods.com/skyrimspecialedition/mods/103900)  
 
 ---
 
 ## Tweaks
 
+- **Complete UI Overhaul**
+- **Complete NPC Overhaul**
+- Unmerged `JOJ - Patch of Order - Landscape Patches.esp` and `JOJ - Patch of Order - Cell Patches.esp` into individual patches
 - Added/edited the following custom patches
-   - `TOT - Patch of Faith - Cell Patch.esp` replaced other `TOT - Cell Patches`
-   - `TOT - Patch of Faith - Landscape Patch.esp` replaced other `TOT - Landscape Patches`
-   - `TOT - Mighty Greatsword Animation Fix`
-   - `TOT - Skyfall JK Blue Palace Patch`
-   - `TOT - Trained Fighter Perk Description`
-   - `TOT - Feris IFD Lydia voice patch`
+   - `JOJ - Mighty Greatsword Animation Fix`
+   - `JOJ - Skyfall JK Blue Palace Patch`
+   - `JOJ - Trained Fighter Perk Description`
+   - `JOJ - Feris IFD Lydia voice patch`
    - `SOS - Alternate Perspective - Lux.esp`
    - `SOS - Alternate Perspective.esp`
    - `SOS - OCW Atlas Map Markers Patch`
-   - `TOT - Landscape Patch - Riverwood Hill.esp`
-   - `TOT - Landscape Patch - Riverwood Tree.esp`
-   - `TOT - Levelers Tower Potion Fix.esp`
-   - `TOT - Patch of Faith - Cell Patches.esp`
-   - `TOT - Patch of Faith - Landscape Patches.esp`
-   - All previous `TOT - Landscape Patches` and `TOT - Cell Patches` have been removed/merged/replaced
-- Reinstalled [Keyword Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/92529) to add missing patches
+   - `JOJ - Landscape Patch - Riverwood Hill.esp`
+   - `JOJ - Landscape Patch - Riverwood Tree.esp`
+   - `JOJ - Levelers Tower Potion Fix.esp`  
+   - `SOS - Skypatcher Fixes`  
+   - `JOJ - The Restless Dead Patches.esp`  
+   - `JOJ - SkyTactics - No Randomized Stagger.esp`  
+   - `JOJ - Patch of Order 3.3.3.esp`
+   - `SOS - Temple of Mara Fix.esp`
+   - `SOS - No Trading with Summons.esp`
+   - `JOJ - Outfits Distribution`
+   - `SOS - Immersive Wenches Outfit Distribution`
+   - `JOJ - Even More Special Randomized Loot.esp`
+   - `JOJ - Archivum Ultima.esp`
+   - `JOJ - Zephyr Patch.esp`
+   - `JOJ - Skymoji Patches.esp`
+   - `JOJ - Race Compatability patches.esp`
+   - `JOJ - ORomance - MaraAmulet - SDA Patch.esp`
+   - `JOJ - Ostim Camera Node Patch.esp`
+   - `JOJ - Nocturnal Torso Fix.esp`  
+   - `JOJ - Landscape Patch - Falkreath Longhouse Exterior.esp`  
+   - `SOS - There is no Umbra LWF patch.esp`  
+   - `SOS - Ohmes-Raht Hair Color Vamp Fix.esp`  
+   - `Hokoron Enemies LOTD Patch.esp`  
+   - `JOJ - Navmesh Patch - Skyfalls Blue Palace.esp`  
+   - `JOJ - Landscape Patch - Solitude Underwater.esp`  
+   - `JOJ - Skyfall BP - Immersive Wenches Patch.esp`  
+   - `JOJ - Water for ENB Patches.esp`  
+   - `JOJ - Vosis Mask Desc Fix.esp`  
+   - `SOS - CS Brightness Patch`  
+   - `JOJ - Sorcerer Patches.esp`  
+   - `JOJ - NPC Patch.esp`
+   - `SOS - OCW Aggressive Ghost Fix.esp`
+   - `JOJ - Landscape Patch - The Shadow Stone.esp`
+   - `JOJ - TRX BNP futanari textures patch for elves & orcs`
+   - `JOJ - Consistency Patch - Deadly Dragons.esp`
+   - `Deadly Dragons - Lux Patch.esp`  
+   - `Deadly Dragons - Stormcrown Patch.esp`  
+   - `JOJ - Immersive Wenches Balance Patch.esp`  
+   - `JOJ - DX AIO Patch.esp`  
+   - `JOJ - Modded Weapon Consistency Patch.esp`  
+   - `Talos' Tease Shop Patch`  
+   - `JOJ - Moveset Conditions`  
+   - `JOJ - Landscape Patch - Whiterun Exterior Carriage.esp`  
+   - `JOJ - TRX Futanari BNP Frostnip textures`  
+   - `zElvenEnforcer_DISTR`  
+   - `SteelheartSPID_DISTR`  
+   - `SOS - Val Serano Room Fix.esp`  
+   - `JOJ - Moveset Conditions`  
+   - `JOJ - Cell Patch - Castle Dour.esp`  
+   - `JOJ - Falkreath Bathouse - SkyKing Signs Patch`  
+   - `JOJ - Immersive Wenches T.N.G. Patch`  
+   - `JOJ - Outfit Distribution`
+   - `JOJ - Cell Patch - JK's Castle Volkihar.esp`
+   - `EldenParry.ini`
+   - `ChocolatePoise.ini`
+   - `ValhallaCombat.ini`
+   - `SOS - Alternate Perspective - Lux.esp`  
+   - `SOS - Lux for Cell Patches.esp`  
+- Reinstalled all patch hubs to add missing patches/remove unnecessary ones
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
-
-
+- Rebuilt several outfits/armors in BodySlide to resolve know clipping issue
+- Set `EnableDynamicCubemap` in `enbseries.ini` for all ENB presets to `False`
+- Adjusted OBody and TNG MCM Recorders to resolve OBody crashes
+- Rebuilt NPC2 Merge to fix M'aiq and update `JOJ - NPC2 Choices.json`
 
 ---
 
