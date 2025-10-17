@@ -15,6 +15,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Orc Strongholds - AIO - Patches Collection](https://www.nexusmods.com/skyrimspecialedition/mods/160944)  
 [Immersive Wenches SE 2 - Ostim Patch](https://www.nexusmods.com/skyrimspecialedition/mods/152991)  
 [Majestic Dragons - Beauty](https://www.nexusmods.com/skyrimspecialedition/mods/120239?tab=files&file_id=665280&nmm=1)  
+[Siga NG - Casting and Aiming Slow Down Actors Movement](https://www.nexusmods.com/skyrimspecialedition/mods/161590)  
 
 ---
 
@@ -24,6 +25,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
 [Follower Dialogue Expansion - Jenassa](https://www.nexusmods.com/skyrimspecialedition/mods/120255)  
 [Synthesis](https://github.com/Mutagen-Modding/Synthesis)  
+[Water for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/37061)  
 
 ---
 
@@ -38,6 +40,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Immersive Wenches for OStim REDUX](https://www.nexusmods.com/skyrimspecialedition/mods/69419)  
 [Misalo RaceMenu Preset](https://www.nexusmods.com/skyrimspecialedition/mods/68895) - removed RaceMenu Preset only, follower still in place  
 [Majestic Dragons - Gracile](https://www.nexusmods.com/skyrimspecialedition/mods/120239?tab=files&file_id=665278&nmm=1)  
+[Siga - Casting and Aiming Slow Down Actors Movement](https://www.nexusmods.com/skyrimspecialedition/mods/105487)  
+[Capture Warmer for ENB (Dynamic Cubemaps)](https://www.nexusmods.com/skyrimspecialedition/mods/103900)  
 
 ---
 
@@ -52,6 +56,12 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Falkreath Bathouse - SkyKing Signs Patch`  
    - `JOJ - Immersive Wenches T.N.G. Patch`  
    - `JOJ - Outfit Distribution`
+   - `JOJ - Cell Patch - JK's Castle Volkihar.esp`
+   - `EldenParry.ini`
+   - `ChocolatePoise.ini`
+   - `ValhallaCombat.ini`
+   - `SOS - Alternate Perspective - Lux.esp`  
+   - `SOS - Lux for Cell Patches.esp`  
 - Rebuilt [Obi's Common Outfit](https://www.nexusmods.com/skyrimspecialedition/mods/110678) in BodySlide to resolve know clipping issue
 - Set `EnableDynamicCubemap` in `enbseries.ini` for all ENB presets to `False`
 - Adjusted OBody and TNG MCM Recorders to resolve OBody crashes
