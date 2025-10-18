@@ -16,6 +16,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Immersive Wenches SE 2 - Ostim Patch](https://www.nexusmods.com/skyrimspecialedition/mods/152991)  
 [Majestic Dragons - Beauty](https://www.nexusmods.com/skyrimspecialedition/mods/120239?tab=files&file_id=665280&nmm=1)  
 [Siga NG - Casting and Aiming Slow Down Actors Movement](https://www.nexusmods.com/skyrimspecialedition/mods/161590)  
+[Vayne Remastered - OStim] - Thank you [ColdSun](https://next.nexusmods.com/profile/coldsun1187?gameId=1704)!  
 
 ---
 
@@ -42,6 +43,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Majestic Dragons - Gracile](https://www.nexusmods.com/skyrimspecialedition/mods/120239?tab=files&file_id=665278&nmm=1)  
 [Siga - Casting and Aiming Slow Down Actors Movement](https://www.nexusmods.com/skyrimspecialedition/mods/105487)  
 [Capture Warmer for ENB (Dynamic Cubemaps)](https://www.nexusmods.com/skyrimspecialedition/mods/103900)  
+[ColdSun's Visions - Vayne - The Dunmer Spy](https://www.nexusmods.com/skyrimspecialedition/mods/111833)  
 
 ---
 
