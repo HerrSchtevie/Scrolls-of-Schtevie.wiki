@@ -49,7 +49,7 @@ All quests are patched and rebalanced to feel like natural parts of the game wor
 
 ## ⚔️ Combat, Animations & Gameplay
 
-- **Elden Rim movesets** via BFCO  
+- **For Honor in Skyrim** movesets via BFCO  
 - **Optional Wolong movesets** through a custom ring system  
 - True directional movement + stamina-based dodge roll  
 - Full magic overhaul with modern Pandora animations  
