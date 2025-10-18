@@ -16,7 +16,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Immersive Wenches SE 2 - Ostim Patch](https://www.nexusmods.com/skyrimspecialedition/mods/152991)  
 [Majestic Dragons - Beauty](https://www.nexusmods.com/skyrimspecialedition/mods/120239?tab=files&file_id=665280&nmm=1)  
 [Siga NG - Casting and Aiming Slow Down Actors Movement](https://www.nexusmods.com/skyrimspecialedition/mods/161590)  
-[Vayne Remastered - OStim](https://www.nexusmods.com/skyrimspecialedition/mods/157005)   - Thank you [ColdSun](https://next.nexusmods.com/profile/coldsun1187?gameId=1704)!  
+[Vayne Remastered - OStim](https://www.patreon.com/posts/vayne-remastered-141314449)   - Thank you [ColdSun](https://next.nexusmods.com/profile/coldsun1187?gameId=1704)!  
+   - Available on [ColdSun's Patreon](https://www.patreon.com/cw/coldsun1187) as well as an exclusive to the SOS lists
 
 ---
 
