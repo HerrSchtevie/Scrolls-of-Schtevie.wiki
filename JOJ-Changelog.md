@@ -65,7 +65,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `ValhallaCombat.ini`
    - `SOS - Alternate Perspective - Lux.esp`  
    - `SOS - Lux for Cell Patches.esp`  
-- Rebuilt several outfits/armors in BodySlide to resolve know clipping issue
+- Rebuilt several outfits/armors in BodySlide to resolve know clipping issues
 - Set `EnableDynamicCubemap` in `enbseries.ini` for all ENB presets to `False`
 - Adjusted OBody and TNG MCM Recorders to resolve OBody crashes
 - Rebuilt NPC2 Merge to fix M'aiq and update `JOJ - NPC2 Choices.json`
