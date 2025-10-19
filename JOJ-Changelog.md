@@ -17,6 +17,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Majestic Dragons - Beauty](https://www.nexusmods.com/skyrimspecialedition/mods/120239?tab=files&file_id=665280&nmm=1)  
 [Siga NG - Casting and Aiming Slow Down Actors Movement](https://www.nexusmods.com/skyrimspecialedition/mods/161590)  
 [Showcases of Skyrim - A Display Case Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/160620)  
+[Menu Maid 2 - MCM manager](https://www.nexusmods.com/skyrimspecialedition/mods/67556)  
+[MCM Recorder - Menu Maid 2 Integration](https://www.nexusmods.com/skyrimspecialedition/mods/161425)  
 [Vayne Remastered - OStim](https://www.patreon.com/posts/vayne-remastered-141314449)   - Thank you, [ColdSun](https://next.nexusmods.com/profile/coldsun1187?gameId=1704)!  
    - Available on [ColdSun's Patreon](https://www.patreon.com/cw/coldsun1187) as well as an exclusive to the SOS lists
 
@@ -69,7 +71,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Rebuilt several outfits/armors in BodySlide to resolve know clipping issues
 - Set `EnableDynamicCubemap` in `enbseries.ini` for all ENB presets to `False`
 - Adjusted OBody and TNG MCM Recorders to resolve OBody crashes
-- Rebuilt NPC2 Merge to fix M'aiq and update `JOJ - NPC2 Choices.json`
+- Rebuilt NPC2 Merge to fix M'aiq and update `JOJ - NPC2 Choices.json`  
+- Enable Helmet Toggle 2 for followers by default  
 
 ---
 
