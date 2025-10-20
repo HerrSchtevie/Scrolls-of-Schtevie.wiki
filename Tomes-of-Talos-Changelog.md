@@ -99,10 +99,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Death Idle Fix](https://www.nexusmods.com/skyrimspecialedition/mods/152344)  
 [Death Drop Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/151590)  
 [Inertia (Floating Gear Fix)](https://www.nexusmods.com/skyrimspecialedition/mods/148746)  
-[AMON ENB REBORN for NAT 3 weathers and LUX](https://www.nexusmods.com/skyrimspecialedition/mods/99786)  
-[Female Clavicus Vile Voice](https://www.nexusmods.com/skyrimspecialedition/mods/69535)  
-[Female Malacath Voice](https://www.nexusmods.com/skyrimspecialedition/mods/64001)  
-[Female Mehrunes Dagon Voice](https://www.nexusmods.com/skyrimspecialedition/mods/66809)  
+[AMON ENB REBORN for NAT 3 weathers and LUX](https://www.nexusmods.com/skyrimspecialedition/mods/99786)    
 [Skyrim freeze fix NG](https://www.nexusmods.com/skyrimspecialedition/mods/160704)  
 [TMI - Transcribe Mod INIs](https://www.nexusmods.com/skyrimspecialedition/mods/161043)  
 [Orc Strongholds - AIO - Patches Collection](https://www.nexusmods.com/skyrimspecialedition/mods/160944)  
@@ -121,11 +118,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [(SE) Monster Hunter World Hammer Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111823)  
 [(SE) Monster Hunter World Greatsword Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111042)  
 [Thane Weapon Reforged - Legacy of the Dragonborn Edition](https://www.nexusmods.com/skyrimspecialedition/mods/99048?tab=description)  
-[T.A.W.O.S.A. - Barkeeper Outfit - 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/158333)   
-[ELLE - Fawnia](https://www.nexusmods.com/skyrimspecialedition/mods/160044)  
-[Wine Duchess (3BA SMP)](https://www.nexusmods.com/skyrimspecialedition/mods/158632)  
-[Moonfeather Shaman](https://www.nexusmods.com/skyrimspecialedition/mods/159523)  
-[Speed Buster Heart Girl](https://www.nexusmods.com/skyrimspecialedition/mods/160108)  
 [Kanjs - Mace of Molag Bal Animated and Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/114698)  
 [Fashions of the Huntsmen - Some Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/139288)  
 
@@ -134,33 +126,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [BeastHHBB - Player Character only](https://www.nexusmods.com/skyrimspecialedition/mods/38480?tab=files&file_id=546514&nmm=1)  
 [Argonian and Khajiit Teeth FIx](https://www.nexusmods.com/skyrimspecialedition/mods/96952)  
 [Cuyi's Bosmeri Antlers - Proper RaceMenu Integration](https://www.nexusmods.com/skyrimspecialedition/mods/126382)  
-[TRX Futanari SOS addon BNP Moles Skin Patch](https://www.nexusmods.com/skyrimspecialedition/mods/136389)  
-
-## Followers
-
-[The Goblin shortstack duo - Vibian](https://www.nexusmods.com/skyrimspecialedition/mods/105576)  
-[Roxie the Mad](https://www.nexusmods.com/skyrimspecialedition/mods/107606)  
-[Menace - Goblin Wildgirl](https://www.nexusmods.com/skyrimspecialedition/mods/146178)  
-[Daedric Bitches 2024](https://www.nexusmods.com/skyrimspecialedition/mods/117528)  
-[Kitty Misa](https://www.nexusmods.com/skyrimspecialedition/mods/91375)  
-[Enyo( blue demon aria) follower](https://www.nexusmods.com/skyrimspecialedition/mods/60948)  
-[Demon Frost](https://www.nexusmods.com/skyrimspecialedition/mods/143200)  
-[Evelynne NightFall](https://www.nexusmods.com/skyrimspecialedition/mods/125332)  
-[Demon Yoanna](https://www.nexusmods.com/skyrimspecialedition/mods/109140)  
-[Selene Variations](https://www.nexusmods.com/skyrimspecialedition/mods/80941)  
-[The Demonic Trio](https://www.nexusmods.com/skyrimspecialedition/mods/75112)  
-[Misalo variations](https://www.nexusmods.com/skyrimspecialedition/mods/68895)  
-
-All of these followers spawn at the new [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) location in Whiterun.
-
-## Locations and Quests
-
-[Manguz Inn Resources](https://www.nexusmods.com/skyrimspecialedition/mods/96001)  
-[The Rift's Rest](https://www.nexusmods.com/skyrimspecialedition/mods/75649)  
-[The Naked Dragon](https://www.nexusmods.com/skyrimspecialedition/mods/94940)  
-[The Nasty Pine](https://www.nexusmods.com/skyrimspecialedition/mods/138504)  
-[A Secret to Hide](https://www.nexusmods.com/skyrimspecialedition/mods/121215)  
-[Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) - Amazing work, [Juntii](https://next.nexusmods.com/profile/Juntii?gameId=1704)!  
 
 ## Object and Mesh Replacer Additions
 
@@ -261,8 +226,6 @@ All of these followers spawn at the new [Talos' Tease](https://www.nexusmods.com
 [SSE Engine Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/17230)  
 [No Grass In Objects](https://www.nexusmods.com/skyrimspecialedition/mods/42161)  
 [DynDOLOD](https://www.nexusmods.com/skyrimspecialedition/mods/68518)  
-[ORomance Plus - Multiple Marriage and Relationship System](https://www.nexusmods.com/skyrimspecialedition/mods/81635)  
-[Official ORomance Plus Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/135675)  
 [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
 [CS Light](https://www.nexusmods.com/skyrimspecialedition/mods/138443)  
 [JK's Raven Rock](https://www.nexusmods.com/skyrimspecialedition/mods/141070)  
@@ -318,33 +281,15 @@ All of these followers spawn at the new [Talos' Tease](https://www.nexusmods.com
 [Lore-Friendly Load Screen Compendium (21-9) (4K)](https://www.nexusmods.com/skyrimspecialedition/mods/138294?tab=files&file_id=625091&nmm=1)  
 [DD - Legend Iron Armor CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/130184)  
 [Red Riding Hood (3BA SMP)](https://www.nexusmods.com/skyrimspecialedition/mods/155314)  
-[Deadly Wenches](https://www.nexusmods.com/skyrimspecialedition/mods/599)  
 [Vigilant Armors and Weapons Retexture SE](https://www.nexusmods.com/skyrimspecialedition/mods/45735)  
 [Glenmoril Armors and Weapons Retexture SE](https://www.nexusmods.com/skyrimspecialedition/mods/72784)  
 [Unslaad Weapons and Armors Retexture SE](https://www.nexusmods.com/skyrimspecialedition/mods/68526)  
 [Common Clothing Retexture SE](https://www.nexusmods.com/skyrimspecialedition/mods/142188)  
-[Cosplay Pack - hdt SMP (CBBE 3BA)](https://www.nexusmods.com/skyrimspecialedition/mods/90892)  
-[Cosplay Pack Gala - hdt SMP (CBBE 3BA)](https://www.nexusmods.com/skyrimspecialedition/mods/156015)  
-[Lein's Wenches Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/93016)  
-[Clothes Pack 1 by DonEb14n 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/111991)  
-[Clothes Pack 2 by DonEb14n 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/121083)  
-[Clothes Pack 4 by DonEb14n SSE - CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/55632)  
-[Clothes Pack 6 by DonEb14n 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/100682)  
-[Bathing Beauties or Beefcake Luxury Suite (BBLS)](https://www.nexusmods.com/skyrimspecialedition/mods/95197)  
-[Assorted Futanari Texture Patches - BnP TRX](https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/) - LoversLab link  
-[Amorous Adventures Text and Player Dialogue Revision](https://www.nexusmods.com/skyrimspecialedition/mods/73249)  
 [BFCO - elden rim moveset collection (SCAR)](https://www.nexusmods.com/skyrimspecialedition/mods/119950)  
 [SoulCalibur VI Kilik I Quarterstaff moveset (MCO I SCAR I BFCO)](https://www.nexusmods.com/skyrimspecialedition/mods/112109)  
 [Perk Distribution - NPCs Learn Skills](https://www.nexusmods.com/skyrimspecialedition/mods/129564?tab=files&file_id=592939&nmm=1)  
-[Lair of Succubi](https://www.nexusmods.com/skyrimspecialedition/mods/83503)  
-[Modular Mage Outfits Distribution - SPID](https://www.nexusmods.com/skyrimspecialedition/mods/119519)  
-[Modular Mage SPID and Enchanted Variants](https://www.nexusmods.com/skyrimspecialedition/mods/119784)  
-[Modular Mage SPID - Thaumaturgy](https://www.nexusmods.com/skyrimspecialedition/mods/119784)  
-[Priestess of Dibella with COCO Caress of Venus or Naked - SPID Distributor](https://www.nexusmods.com/skyrimspecialedition/mods/103345)  
 [XPMSSE Left Hand Sheath Rotation Fix](https://www.nexusmods.com/skyrimspecialedition/mods/50049?tab=files)  
 [Dynamic Interior Ambient Lighting (DIAL)](https://www.nexusmods.com/skyrimspecialedition/mods/149920)  
-[Immersive Wenches for OStim REDUX](https://www.nexusmods.com/skyrimspecialedition/mods/69419)  
-[Misalo RaceMenu Preset](https://www.nexusmods.com/skyrimspecialedition/mods/68895) - removed RaceMenu Preset only, follower still in place  
 [Majestic Dragons - Gracile](https://www.nexusmods.com/skyrimspecialedition/mods/120239?tab=files&file_id=665278&nmm=1)  
 [Siga - Casting and Aiming Slow Down Actors Movement](https://www.nexusmods.com/skyrimspecialedition/mods/105487)  
 [Capture Warmer for ENB (Dynamic Cubemaps)](https://www.nexusmods.com/skyrimspecialedition/mods/103900)  
@@ -357,66 +302,55 @@ All of these followers spawn at the new [Talos' Tease](https://www.nexusmods.com
 - **Complete NPC Overhaul**
 - Unmerged `JOJ - Patch of Order - Landscape Patches.esp` and `JOJ - Patch of Order - Cell Patches.esp` into individual patches
 - Added/edited the following custom patches
-   - `JOJ - Mighty Greatsword Animation Fix`
-   - `JOJ - Skyfall JK Blue Palace Patch`
-   - `JOJ - Trained Fighter Perk Description`
-   - `JOJ - Feris IFD Lydia voice patch`
+   - `TOT - Mighty Greatsword Animation Fix`
+   - `TOT - Skyfall JK Blue Palace Patch`
+   - `TOT - Trained Fighter Perk Description`
+   - `TOT - Feris IFD Lydia voice patch`
    - `SOS - Alternate Perspective - Lux.esp`
    - `SOS - Alternate Perspective.esp`
    - `SOS - OCW Atlas Map Markers Patch`
-   - `JOJ - Landscape Patch - Riverwood Hill.esp`
-   - `JOJ - Landscape Patch - Riverwood Tree.esp`
-   - `JOJ - Levelers Tower Potion Fix.esp`  
+   - `TOT - Landscape Patch - Riverwood Hill.esp`
+   - `TOT - Landscape Patch - Riverwood Tree.esp`
+   - `TOT - Levelers Tower Potion Fix.esp`  
    - `SOS - Skypatcher Fixes`  
-   - `JOJ - The Restless Dead Patches.esp`  
-   - `JOJ - SkyTactics - No Randomized Stagger.esp`  
-   - `JOJ - Patch of Order 3.3.3.esp`
+   - `TOT - The Restless Dead Patches.esp`  
+   - `TOT - SkyTactics - No Randomized Stagger.esp`  
+   - `TOT - Patch of Faith 2.0.0.esp`
    - `SOS - Temple of Mara Fix.esp`
    - `SOS - No Trading with Summons.esp`
-   - `JOJ - Outfits Distribution`
-   - `SOS - Immersive Wenches Outfit Distribution`
-   - `JOJ - Even More Special Randomized Loot.esp`
-   - `JOJ - Archivum Ultima.esp`
-   - `JOJ - Zephyr Patch.esp`
-   - `JOJ - Skymoji Patches.esp`
-   - `JOJ - Race Compatability patches.esp`
-   - `JOJ - ORomance - MaraAmulet - SDA Patch.esp`
-   - `JOJ - Ostim Camera Node Patch.esp`
-   - `JOJ - Nocturnal Torso Fix.esp`  
-   - `JOJ - Landscape Patch - Falkreath Longhouse Exterior.esp`  
+   - `TOT - Even More Special Randomized Loot.esp`
+   - `TOT - Archivum Ultima.esp`
+   - `TOT - Zephyr Patch.esp`
+   - `TOT - Skymoji Patches.esp`
+   - `TOT - Race Compatability patches.esp`
+   - `TOT - Nocturnal Torso Fix.esp`  
+   - `TOT - Landscape Patch - Falkreath Longhouse Exterior.esp`  
    - `SOS - There is no Umbra LWF patch.esp`  
    - `SOS - Ohmes-Raht Hair Color Vamp Fix.esp`  
    - `Hokoron Enemies LOTD Patch.esp`  
-   - `JOJ - Navmesh Patch - Skyfalls Blue Palace.esp`  
-   - `JOJ - Landscape Patch - Solitude Underwater.esp`  
-   - `JOJ - Skyfall BP - Immersive Wenches Patch.esp`  
-   - `JOJ - Water for ENB Patches.esp`  
-   - `JOJ - Vosis Mask Desc Fix.esp`  
+   - `TOT - Navmesh Patch - Skyfalls Blue Palace.esp`  
+   - `TOT - Landscape Patch - Solitude Underwater.esp`  
+   - `TOT - Skyfall BP - Immersive Wenches Patch.esp`  
+   - `TOT - Water for ENB Patches.esp`  
+   - `TOT - Vosis Mask Desc Fix.esp`  
    - `SOS - CS Brightness Patch`  
-   - `JOJ - Sorcerer Patches.esp`  
-   - `JOJ - NPC Patch.esp`
+   - `TOT - Sorcerer Patches.esp`  
+   - `TOT - NPC Patch.esp`
    - `SOS - OCW Aggressive Ghost Fix.esp`
-   - `JOJ - Landscape Patch - The Shadow Stone.esp`
-   - `JOJ - TRX BNP futanari textures patch for elves & orcs`
-   - `JOJ - Consistency Patch - Deadly Dragons.esp`
+   - `TOT - Landscape Patch - The Shadow Stone.esp`
+   - `TOT - Consistency Patch - Deadly Dragons.esp`
    - `Deadly Dragons - Lux Patch.esp`  
    - `Deadly Dragons - Stormcrown Patch.esp`  
-   - `JOJ - Immersive Wenches Balance Patch.esp`  
-   - `JOJ - DX AIO Patch.esp`  
-   - `JOJ - Modded Weapon Consistency Patch.esp`  
-   - `Talos' Tease Shop Patch`  
-   - `JOJ - Moveset Conditions`  
-   - `JOJ - Landscape Patch - Whiterun Exterior Carriage.esp`  
-   - `JOJ - TRX Futanari BNP Frostnip textures`  
+   - `TOT - Modded Weapon Consistency Patch.esp`  
+   - `TOT - Moveset Conditions`  
+   - `TOT - Landscape Patch - Whiterun Exterior Carriage.esp`  
    - `zElvenEnforcer_DISTR`  
    - `SteelheartSPID_DISTR`  
    - `SOS - Val Serano Room Fix.esp`  
-   - `JOJ - Moveset Conditions`  
-   - `JOJ - Cell Patch - Castle Dour.esp`  
-   - `JOJ - Falkreath Bathouse - SkyKing Signs Patch`  
-   - `JOJ - Immersive Wenches T.N.G. Patch`  
-   - `JOJ - Outfit Distribution`
-   - `JOJ - Cell Patch - JK's Castle Volkihar.esp`
+   - `TOT - Moveset Conditions`  
+   - `TOT - Cell Patch - Castle Dour.esp`  
+   - `TOT - Falkreath Bathouse - SkyKing Signs Patch`  
+   - `TOT - Cell Patch - JK's Castle Volkihar.esp`
    - `EldenParry.ini`
    - `ChocolatePoise.ini`
    - `ValhallaCombat.ini`
@@ -424,10 +358,8 @@ All of these followers spawn at the new [Talos' Tease](https://www.nexusmods.com
    - `SOS - Lux for Cell Patches.esp`  
 - Reinstalled all patch hubs to add missing patches/remove unnecessary ones
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
-- Rebuilt several outfits/armors in BodySlide to resolve know clipping issue
 - Set `EnableDynamicCubemap` in `enbseries.ini` for all ENB presets to `False`
-- Adjusted OBody and TNG MCM Recorders to resolve OBody crashes
-- Rebuilt NPC2 Merge to fix M'aiq and update `JOJ - NPC2 Choices.json`
+- Adjusted OBody MCM Recorder to resolve OBody crashes
 
 ---
 
