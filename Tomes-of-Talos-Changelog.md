@@ -300,7 +300,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 - **Complete UI Overhaul**
 - **Complete NPC Overhaul**
-- Unmerged `JOJ - Patch of Order - Landscape Patches.esp` and `JOJ - Patch of Order - Cell Patches.esp` into individual patches
+- Unmerged `TOT - Patch of Faith - Landscape Patches.esp` and `TOT - Patch of Faith - Cell Patches.esp` into individual patches
 - Added/edited the following custom patches
    - `TOT - Mighty Greatsword Animation Fix`
    - `TOT - Skyfall JK Blue Palace Patch`
