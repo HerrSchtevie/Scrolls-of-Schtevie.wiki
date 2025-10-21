@@ -61,7 +61,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Improved Camera - Sacrosanct patch](https://www.nexusmods.com/skyrimspecialedition/mods/114274)  
 [Sacrosanct Rebalanced and Tweaked (ESL)](https://www.nexusmods.com/skyrimspecialedition/mods/72683)  
 [Vampire Lord Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/89538)  
-[Vampire Robes Better Cleavage 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/103553)  
 [Unique Vampire Dens SSE](https://www.nexusmods.com/skyrimspecialedition/mods/14762)  
 [Penumbra -Vampire Lord Sounds Rework-](https://www.nexusmods.com/skyrimspecialedition/mods/49576)   
 [Sacrosanct - Vampires of Skyrim - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/56758)  
