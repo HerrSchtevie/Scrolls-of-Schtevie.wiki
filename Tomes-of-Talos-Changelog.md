@@ -359,6 +359,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Fixed DynDOLOD errors so users no longer have to disable any plugins before running tools
 - Set `EnableDynamicCubemap` in `enbseries.ini` for all ENB presets to `False`
 - Adjusted OBody MCM Recorder to resolve OBody crashes
+- Removed `Wintersun - Faiths of Skyrim.ini` from `JOJ - MCM and INI Settings` to improve deity favor gain
 
 ---
 
