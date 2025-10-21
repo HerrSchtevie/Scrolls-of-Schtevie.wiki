@@ -240,6 +240,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Follower Dialogue Expansion - Jenassa](https://www.nexusmods.com/skyrimspecialedition/mods/120255)  
 [Synthesis](https://github.com/Mutagen-Modding/Synthesis)  
 [Water for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/37061)  
+[Gore - A Companion Mod](https://www.nexusmods.com/skyrimspecialedition/mods/85298)  
 
 ---
 
