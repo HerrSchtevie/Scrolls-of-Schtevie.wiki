@@ -30,7 +30,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Tweaks
 
 - Added/edited the following custom patches
-   - `placeholder.esp`  
+   - `SOS - Val Serano Room Fix.esp`  
 - Removed `Wintersun - Faiths of Skyrim.ini` from `JOJ - MCM and INI Settings` to improve deity favor gain
 - Minor edit to `CSV_Vayne.esp` to ensure DynDOLOD does not throw errors
 
