@@ -1,3 +1,41 @@
+# JOJ 4.1.1 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+---
+
+[placeholder]()  
+
+---
+
+## Updates
+
+[Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869)  
+[Siga NG - Casting and Aiming Slow down Actors Movement](https://www.nexusmods.com/skyrimspecialedition/mods/161590)  
+[Gore - A Companion Mod](https://www.nexusmods.com/skyrimspecialedition/mods/85298)  
+
+---
+
+## Removals 
+
+[placeholder]()  
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches
+   - `.esp`  
+- Removed `Wintersun - Faiths of Skyrim.ini` from `JOJ - MCM and INI Settings` to improve deity favor gain
+- Minor edit to `CSV_Vayne.esp` to ensure DynDOLOD does not throw errors
+
+---
+
 # JOJ 4.1.0 (Updated - 10.19.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
