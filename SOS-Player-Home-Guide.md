@@ -104,51 +104,25 @@ Welcome to the SOS Player Home Guide — a categorized list of recommended house
 
 ---
 
-## Bathing Beauties Luxury Suites - JOJ and HOH only
+## Talos' Tease - JOJ and HOH only
 
-<img src="https://github.com/user-attachments/assets/a844fd4f-d838-4830-a895-2ca275530883" alt="image" />
+<img alt="Talos' Tease" src="https://github.com/user-attachments/assets/56dd63fc-a1fc-4439-b690-262f4a642d78" />
 
-**Location:** Just outside Whiterun, road to Riverwood  
-**Acquisition:** Buy deed from NPC inside  
-**Vibe:** NSFW adult resort
+**Location:** Inside Whiterun; the entrance is in the city wall behind Heimskr's shack  
+**Acquisition:** Speak to the proprietress  
+**Vibe:** Classy NSFW bordello and player home... with secrets
 
 **Special Features:**
-- Invite system with AI behavior
-- MCM job management and bed-sharing
-- Crafting and teleport convenience
-- NSFW dialogue support for certain followers
+- Lots of room for follower housing
+- Convenient location
+- Demons?
 
 **Pros:**
 - Best adult-themed home
-- Highly interactive NPC management
+- Gorgeous architecture and design
+- Home to a large selection of recruitable followers
 
-**Modpage:** https://www.nexusmods.com/skyrimspecialedition/mods/95197
-
----
-
-## Lair of the Succubi - JOJ and HOH only
-<img src="https://github.com/user-attachments/assets/41544085-6cce-494e-af88-df687adeea5f" alt="image" />
-
-**Location:** North of Solitude  
-**Acquisition:** Kill Dremora Valkynaz guarding the door, loot his body for the key
-**Vibe:** NSFW dungeon
-
-**Special Features:**
-- Three custom demonic female NPCs
-- Sacrifice/Throne room, Bath/Bar, Smelting/Cage room 
-- 4 follower beds and a Master Bedroom with bath
-- All included demoness followers spawn here
-   - [Daedric Descendants](https://www.nexusmods.com/skyrimspecialedition/mods/66330)
-   - [Demon Kali](https://www.nexusmods.com/skyrimspecialedition/mods/115290)
-   - [Laufey the Tiefling](https://www.nexusmods.com/skyrimspecialedition/mods/115821)
-   - [Selene Variations](https://www.nexusmods.com/skyrimspecialedition/mods/80941)
-   - [Vermillion](https://www.nexusmods.com/skyrimspecialedition/mods/143914)
-
-**Pros:**
-- Teleport spell book on Master Bedroom table
-- Ultimate NSFW home
-
-**Modpage:** https://www.nexusmods.com/skyrimspecialedition/mods/83503
+**Modpage:** https://www.nexusmods.com/skyrimspecialedition/mods/160241
 
 ---
 
