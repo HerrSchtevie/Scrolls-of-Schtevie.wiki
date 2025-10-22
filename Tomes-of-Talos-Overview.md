@@ -105,7 +105,7 @@ TOT has strict requirements to ensure smooth performance and visual fidelity.
 - .NET SDK – both **.NET 8** and **.NET 9**
 
 > 💾 **Storage Required:**  
-> 237GB download • 451GB installed • ~688GB total
+> 252GB download • 452GB installed • ~704GB total
 
 > 🗣️ **Language Note:** Skyrim and Windows **must be set to English**
 
@@ -142,6 +142,6 @@ No prior modding experience required — just follow the [TOT Installation Guide
 
 Need help? Want to show off your build? Curious about upcoming patches or future forks?
 
-Join the Scrolls of Schtevie Discord — feedback, memes, and chaos always welcome.
+Join The Modding Bordello Discord — feedback, memes, and chaos always welcome.
 
-💬 [Join the Discord Server](https://discord.gg/scrollsofschtevie)
+💬 [Join the Discord Server](https://discord.gg/themoddingbordello)
