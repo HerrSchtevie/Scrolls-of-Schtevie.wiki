@@ -1,4 +1,37 @@
-# TOT 2.0.0 (WORK IN PROGRESS)
+# TOT 2.0.1 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+---
+
+NONE
+
+---
+
+## Updates
+
+NONE
+
+---
+
+## Removals 
+
+NONE
+
+---
+
+## Tweaks
+
+- Rebuilt a handful of bodyslide files to fix SFW issues
+
+---
+
+# TOT 2.0.0 (Updated - 10.21.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
