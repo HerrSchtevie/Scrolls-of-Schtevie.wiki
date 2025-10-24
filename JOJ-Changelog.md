@@ -9,7 +9,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ---
 
-[placeholder]()  
+[Northbourne NPCs of the Rift](https://www.nexusmods.com/skyrimspecialedition/mods/42349) - For Guurzak's Sinister Seven customization  
 
 ---
 
@@ -18,6 +18,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869)  
 [Siga NG - Casting and Aiming Slow down Actors Movement](https://www.nexusmods.com/skyrimspecialedition/mods/161590)  
 [Gore - A Companion Mod](https://www.nexusmods.com/skyrimspecialedition/mods/85298)  
+[MCM Recorder - Menu Maid 2 Integration](https://www.nexusmods.com/skyrimspecialedition/mods/161425)  
 
 ---
 
@@ -31,6 +32,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 - Added/edited the following custom patches
    - `SOS - Val Serano Room Fix.esp`  
+   - `SOS - S7 Customization.esp`  
+   - `JOJ - Immersive Wenches T.N.G. Patch`  
 - Removed `Wintersun - Faiths of Skyrim.ini` from `JOJ - MCM and INI Settings` to improve deity favor gain
 - Minor edit to `CSV_Vayne.esp` to ensure DynDOLOD does not throw errors
 
