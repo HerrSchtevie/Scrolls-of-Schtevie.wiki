@@ -10,6 +10,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ---
 
 [Northbourne NPCs of the Rift](https://www.nexusmods.com/skyrimspecialedition/mods/42349) - For Guurzak's Sinister Seven customization  
+[Less Visually Obtrusive Cloak Spell Effects](https://www.nexusmods.com/skyrimspecialedition/mods/16964)  
 
 ---
 
