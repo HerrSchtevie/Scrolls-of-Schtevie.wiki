@@ -15,7 +15,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Updates
 
-[MCM Recorder - Menu Maid 2 Integration](https://www.nexusmods.com/skyrimspecialedition/mods/161425)  
+NONE
 
 ---
 
