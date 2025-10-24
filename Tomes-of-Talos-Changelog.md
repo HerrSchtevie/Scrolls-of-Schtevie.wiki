@@ -9,13 +9,13 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ---
 
-NONE
+[Northbourne NPCs of the Rift](https://www.nexusmods.com/skyrimspecialedition/mods/42349) - For Guurzak's Sinister Seven customization  
 
 ---
 
 ## Updates
 
-NONE
+[MCM Recorder - Menu Maid 2 Integration](https://www.nexusmods.com/skyrimspecialedition/mods/161425)  
 
 ---
 
@@ -27,7 +27,8 @@ NONE
 
 ## Tweaks
 
-- 
+- Added/edited the following custom patches
+   - `SOS - S7 Customization.esp`  
 
 ---
 
