@@ -18,7 +18,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869)  
 [Siga NG - Casting and Aiming Slow down Actors Movement](https://www.nexusmods.com/skyrimspecialedition/mods/161590)  
 [Gore - A Companion Mod](https://www.nexusmods.com/skyrimspecialedition/mods/85298)  
-[MCM Recorder - Menu Maid 2 Integration](https://www.nexusmods.com/skyrimspecialedition/mods/161425)  
 
 ---
 
