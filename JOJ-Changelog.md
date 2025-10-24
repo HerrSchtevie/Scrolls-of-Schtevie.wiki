@@ -12,6 +12,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Northbourne NPCs of the Rift](https://www.nexusmods.com/skyrimspecialedition/mods/42349) - For Guurzak's Sinister Seven customization  
 [Less Visually Obtrusive Cloak Spell Effects](https://www.nexusmods.com/skyrimspecialedition/mods/16964)  
 [Bethini Pie (Performance INI Editor)](https://www.nexusmods.com/site/mods/631)  
+[Umgak's Vokrii Compatibility Patch Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/26278)  
 
 ---
 
