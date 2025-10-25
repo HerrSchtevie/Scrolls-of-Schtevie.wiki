@@ -31,6 +31,7 @@ NONE
 
 - Added/edited the following custom patches
    - `SOS - S7 Customization.esp`  
+   - `SOS - No Free Conjurings Patch.esp`  
 
 ---
 
