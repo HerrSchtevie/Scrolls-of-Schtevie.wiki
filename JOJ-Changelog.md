@@ -35,6 +35,7 @@ NONE
    - `SOS - Val Serano Room Fix.esp`  
    - `SOS - S7 Customization.esp`  
    - `JOJ - Immersive Wenches T.N.G. Patch`  
+   - `SOS - No Free Conjurings Patch.esp`  
 - Removed `Wintersun - Faiths of Skyrim.ini` from `JOJ - MCM and INI Settings` to improve deity favor gain
 - Minor edit to `CSV_Vayne.esp` to ensure DynDOLOD does not throw errors
 
