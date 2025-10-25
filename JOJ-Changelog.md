@@ -37,7 +37,7 @@ NONE
    - `JOJ - Immersive Wenches T.N.G. Patch`  
    - `SOS - No Free Conjurings Patch.esp`  
 - Removed `Wintersun - Faiths of Skyrim.ini` from `JOJ - MCM and INI Settings` to improve deity favor gain
-- Minor edit to `CSV_Vayne.esp` to ensure DynDOLOD does not throw errors
+- Minor edit to `CSV_Vayne.esp` to ensure TexGen and DynDOLOD do not throw errors
 
 ---
 
