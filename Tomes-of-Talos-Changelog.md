@@ -17,7 +17,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Updates
 
-NONE
+[Siga NG - Casting and Aiming Slow down Actors Movement](https://www.nexusmods.com/skyrimspecialedition/mods/161590)  
 
 ---
 
