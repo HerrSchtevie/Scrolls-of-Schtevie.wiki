@@ -1,3 +1,40 @@
+# JOJ 4.1.2 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+---
+
+[Immersive Equipment Displays - Unequip When Nude - By Radish Cat](https://www.nexusmods.com/skyrimspecialedition/mods/133473)  
+
+
+---
+
+## Updates
+
+[placeholder]()  
+
+
+---
+
+## Removals 
+
+[Immersive Equipment Displays - unequip when nude](https://www.nexusmods.com/skyrimspecialedition/mods/71625)  
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches
+   - `SOS - Greatbows Rebalanced.esp`  
+- 
+
+---
+
 # JOJ 4.1.1 (Updated - 10.24.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
