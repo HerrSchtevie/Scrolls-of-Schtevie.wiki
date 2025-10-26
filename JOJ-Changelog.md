@@ -9,7 +9,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ---
 
-[placeholder]()  
+[Immersive Equipment Displays - Unequip When Nude - By Radish Cat](https://www.nexusmods.com/skyrimspecialedition/mods/133473)  
 
 
 ---
@@ -23,7 +23,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Removals 
 
-[placeholder]()  
+[Immersive Equipment Displays - unequip when nude](https://www.nexusmods.com/skyrimspecialedition/mods/71625)  
 
 ---
 
