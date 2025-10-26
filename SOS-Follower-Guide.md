@@ -275,13 +275,13 @@ From *Skyrim Guard Tales*, Jesper is a bard-like Whiterun guard with custom voic
 
 ---
 
-### Vayne – The Dunmer Spy *NFF Compatible*
-[Coldsun’s Vayne](https://www.nexusmods.com/skyrimspecialedition/mods/111833)  
+### Vayne – The Dunmer Spy
+[Coldsun’s Vayne Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/157005)  
 A seductive and dangerous Dunmer voiced by Alexia Renaldis (Lily from *Subverse*). Vayne is mature, mysterious, and not afraid to get her hands dirty. Contains adult themes and hidden depth.
 
 **Location:** Mistveil Keep, Riften
 
-![image](https://github.com/user-attachments/assets/12197371-15d3-4c4b-9f12-dbbaa82460fd)
+![image](https://github.com/user-attachments/assets/876e7703-a1b2-49ab-b06f-f988b3ad02dd)
 
 ---
 
