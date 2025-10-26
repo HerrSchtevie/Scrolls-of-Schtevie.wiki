@@ -26,7 +26,7 @@ This guide was written by **Tidal**, a true **Crusader of Order**. A massive tha
 - [Xelzaz – Telvanni Argonian Follower](#xelzaz--telvanni-argonian-follower)
 - [Katana, Megara & Shale](#katana-megara--shale)
 - [Taliesin – Thalmor in Shadow](#taliesin--thalmor-in-shadow)
-- [[M'rissi's Tails of Troubles](https://www.nexusmods.com/skyrimspecialedition/mods/9666)](#mrissi)
+- [M'rissi's Tails of Troubles](https://www.nexusmods.com/skyrimspecialedition/mods/9666)](#mrissi)
 - [Thogra gra-Mugur](#thogra-gra-mugur)
 - [Redcap the Riekling](#redcap-the-riekling)
 - [Khajiit Will Follow](#khajiit-will-follow)
