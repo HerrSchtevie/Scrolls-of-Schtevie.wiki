@@ -26,7 +26,7 @@ This guide was written by **Tidal**, a true **Crusader of Order**. A massive tha
 - [Xelzaz – Telvanni Argonian Follower](#xelzaz--telvanni-argonian-follower)
 - [Katana, Megara & Shale](#katana-megara--shale)
 - [Taliesin – Thalmor in Shadow](#taliesin--thalmor-in-shadow)
-- [M'rissi](#mrissi)
+- [[M'rissi's Tails of Troubles](https://www.nexusmods.com/skyrimspecialedition/mods/9666)](#mrissi)
 - [Thogra gra-Mugur](#thogra-gra-mugur)
 - [Redcap the Riekling](#redcap-the-riekling)
 - [Khajiit Will Follow](#khajiit-will-follow)
@@ -43,7 +43,7 @@ This guide was written by **Tidal**, a true **Crusader of Order**. A massive tha
 - [Inigo – The Loyal Khajiit](#inigo--the-loyal-khajiit)
 - [Gore – Soldier of Sorrow](#gore--soldier-of-sorrow)
 - [Jesper the Guard](#jesper-the-guard)
-- [Vayne – The Dunmer Spy *NFF Compatible*](#vayne--the-dunmer-spy-nff-compatible)
+- [Vayne – The Dunmer Spy](#vayne--the-dunmer-spy)
 
 ### 🏰 Vanilla Expansion Mods
 - [Serana Dialogue Add-On *NFF Compatible*](#serana-dialogue-add-on-nff-compatible)
