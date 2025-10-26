@@ -16,7 +16,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Updates
 
-[placeholder]()  
+[Swiftly Order Squad - Follower Commands UI](https://www.nexusmods.com/skyrimspecialedition/mods/63259)  
 
 
 ---
@@ -31,7 +31,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 - Added/edited the following custom patches
    - `SOS - Greatbows Rebalanced.esp`  
-- 
+- Added `Water for ENB (Performance)` with different FOMOD selections for Performance profile  
 
 ---
 
