@@ -30,17 +30,6 @@ Let Hircine’s call shape your steps.
 
 ## 🧙 Character Creation and Progression
 
-### Race Selection
-- Your choice of race determines:
-  - Racial bonuses
-  - Standing Stone bonuses
-  - Available deities for worship
-- Recommended reading before character creation:
-  - [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219) Integrated Races of Skyrim
-  - [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043) Integrated Standing Stones of Skyrim
-  - [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506) Faiths of Skyrim
-- **Do not** use console commands to change your race after creation.
-
 ---
 
 ### OBody and Character Appearance
@@ -55,76 +44,92 @@ Let Hircine’s call shape your steps.
 
 ---
 
-### Starting Room Behavior
+# 🩸 **Hymns of Hircine: Overview and Gameplay Guide**
 
-- Once you enter the game:
-  - Your character will load into a small setup room.
-  - A **JOJ Welcome message** will pop up immediately — this explains that the list is performing initial setup in the background and that **you must wait**.
-  - It is OK to select your pronouns immediately.
-  - Wait to press "Commence" until the initial stream of notifications has ended, i.e. after the Honed Metal message fades.
-  - After pressing "Commence", walk away from your keyboard, let everything initialize, and wait for the final confirmation message.
-  - Once you see the popup that says **“Museum is done setting up,”** it’s safe to proceed.
+**Hymns of Hircine** is the *immersive challenge* modlist from the **Scrolls of Schtevie** team.  
+It aims to provide a far more demanding exploration and combat experience for players who find vanilla Skyrim dull and typical power-fantasy modlists unfulfilling.  
+
+While **HOH** does *not* use Requiem, it delivers a similarly challenging experience using **newer, more flexible systems** that maintain compatibility with modern gameplay frameworks.
 
 ---
 
-### Starting Tools and Options
-- Items found in the starting room:
-  - A copy of **The Firmament**: lets you choose any Standing Stone.
-  - A **Vanity Mirror**: lets you change your appearance at any time. (Hotkey the Vanity Mirror to use it; using it directly from inventory will cause blur.)
-  - A custom **Wolong Ring** in a jewelry chest, when equipped, your moveset will switch to [Wolong movesets](https://next.nexusmods.com/profile/black364/mods?gameId=1704) by default.
-  - A wide variety of starting weapons, armor, and spells
-  - A **Hookshot** to make climbing and traversal easier
-  - Some starting supplies, consumables, and funding
-- Exit options:
-  - Speak to the dragon to choose an **alternate start**.
-  - Exit the door to begin in Helgen as a **spectator** to the execution. (NOT RECOMMENDED)
-  - Press the **hidden button behind the table** to begin just after Helgen.
+## ⚔️ **Character Creation and Progression**
+
+### 🔹 Read First
+Before creating your character, please review the following mod pages carefully:
+
+- [Mannaz — Integrated Races of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/87219)  
+- [Freyr — Integrated Standing Stones of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/88043)  
+- [Synergy — Skills and Perks Reimagined](https://www.nexusmods.com/skyrimspecialedition/mods/72352)
+
+Your **choice of race** determines not only your starting bonuses, but also grants access to a **unique set of Standing Stone powers** per race.  
+Your race selection will shape your playthrough far more strongly than in most modlists.
 
 ---
 
-### Leveling and Experience System
-- Vanilla leveling has been **replaced** with:
-  - **Experience** (XP gained from exploration, combat, and quests)
-  - **Static Skill Leveling** (skill points spent manually at level-up)
-- This means:
-  - No more grinding skills like smithing or lockpicking.
-  - You're free to play naturally without being penalized for your actions.
+### 📜 **Skill Unlocks and Perk Progression**
 
-#### Recommended early-game skill strategy:
-- Choose:
-  - 1 offensive skill
-  - 1 defensive skill
-  - 1 crafting or utility skill
-- Expand to additional skills as you gain more points through leveling.
+**Synergy** completely redefines Skyrim’s skill and perk system.  
+You can **only use**, **gain experience in**, or **spend perks** on skill trees you have **unlocked**.
 
----
+- You may unlock **up to three skills** during character setup.  
+- Unlocking additional skills later requires:
+  - Spending **one perk point**, *and*  
+  - Obtaining the **corresponding skill book** (the standard skill-granting books already in Skyrim).  
+  - In certain cases, **special training** can replace the book requirement.
 
-### Skyshards and Destiny Points
+This system makes each perk point a meaningful decision.  
+Should you enhance your primary combat skill, or is it time to unlock **Speechcraft**, **Lockpicking**, or another utility tree?
 
-- **Boss chests** may contain **Skyshards**:  
-  - Use them from your inventory to **gain extra XP**.
-
-- You can also encounter **glowing Skyshards** while exploring the world:  
-  - Touching **three** of these will grant you **one perk point**.
-
-- **Destiny Points**:  
-  - Awarded at **character creation** and **milestone levels**  
-  - Activate the **“Destiny” power** in your powers menu to access a unique progression tree
+Occasionally, **boss chests** may reward you with a **Skyshard**, granting a free perk point — but these are rare. Expect to make **tough choices** about progression throughout your journey.
 
 ---
 
-### Difficulty Notes
-- **Combat is intentionally difficult** at low levels.
-- Suggested approach:
-  - Use a follower early on.
-  - Explore and level up before entering dungeons or bandit caves.
-- Enemy scaling examples:
-  - Bandit zones: minimum level 5
-  - Draugr zones: minimum level 10
-- The list has two mods for *very difficult* enemy encounters intended to challenge your combat preparation and skill: Sinister Seven, and Moonlight Tales.
-  - One or more of The Sinister Seven will seek you out every few levels starting at 12. If you're able to kill one, you should read the notes they carry, and consider those notes carefully as you prepare for the next attack. 
-  - Moonlight Werewolves are less predictable and might be encountered almost anywhere, mostly at night time. Running from them is an option... if you start early. 
-  - If you are certain that you prefer not to be surprised with boss-tier encounters during your Skyrim play, you have the option to disable Werewolf encounters in the Moonlight Tales MCM, and to change the S7 trigger levels to an arbitrarily high value in that MCM. We encourage you not to do this, though; the most memorable gaming moments are often from surprises.
+> ⚠️ **Important:**  
+> Be sure to **unlock your starting skills before leaving the shack.**
+
+---
+
+### ⛪ **Religion**
+
+If you intend to engage with the religion system, please review:  
+[Gods and Worship](https://www.nexusmods.com/skyrimspecialedition/mods/45011)
+
+Choosing and glorifying a deity is optional, but offers both **mechanical and narrative rewards**.  
+If you wish to begin your devotion immediately, read the **book in your inventory** after character creation.
+
+---
+
+### 🧭 **Leveling Up**
+
+Skyrim has two related leveling systems: **character leveling** and **skill leveling**.  
+In the vanilla game, you gain character levels by gaining skill levels, and skills level up through use.
+
+In **Hymns of Hircine**, this relationship is modified:
+
+- You gain **character levels** by **exploring**, **defeating enemies**, and **completing quests**.  
+- You gain **skill levels** by using those skills — but only **up to a cap** based on your current character level.  
+
+This encourages a balanced approach between **adventuring** and **practice**.  
+You can’t grind a skill to 100 without venturing into the world, but over-leveling your character without improving your combat skills can be dangerous.
+
+For detailed information, see:  
+[Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751)
+
+> ⚠️ Remember: You cannot gain skill levels in any skill you have not yet unlocked.
+
+---
+
+### 🌕 **Monster Curses**
+
+Hymns of Hircine enhances vampirism and lycanthropy through the following mods:
+
+- [Sacrilege — Minimalistic Vampires of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/42408)  
+- [Growl — Werebeasts of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/31245)  
+- [Moonlight Tales Mini — Highly Compatible Werewolf and Werebear Addon](https://www.nexusmods.com/skyrimspecialedition/mods/85234)
+
+These provide a **more immersive, balanced, and rewarding** experience for players embracing a cursed path.  
+Use **Moonlight Tales Mini** to further customize your werewolf’s appearance.
  
 ---
 
