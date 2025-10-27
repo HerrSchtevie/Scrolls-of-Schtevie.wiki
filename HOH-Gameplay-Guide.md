@@ -29,8 +29,10 @@ Let Hircine’s call shape your steps.
 11. 🗡️ [Attacking Innocents](#attacking-innocents)
 12. ✅ [Conclusion](#conclusion)
 
+
 ---
 
+<a id="character-creation-and-progression"></a>
 ## 🧙 Character Creation and Progression
 
 ---
@@ -126,6 +128,7 @@ Use **Moonlight Tales Mini** to further customize your werewolf’s appearance.
 
 ---
 
+<a id="skyrim-save-system-overhaul-3"></a>
 ## 💾 Skyrim Save System Overhaul 3
 
 ---
@@ -166,6 +169,7 @@ You're done! The new save system is now active and tailored to your character.
 
 ---
 
+<a id="encounter-levels-and-game-difficulty"></a>
 ## ⚖️ Encounter Levels and Game Difficulty
 
 ---
@@ -210,7 +214,10 @@ If you wish to fine-tune your experience — whether to make the game more punis
 
 ---
 
+<a id="survival-suite"></a>
 ## ⛺ Survival Suite
+
+---
 
 HOH utilizes the following survival mods — please see their modpages for details:
 
@@ -224,7 +231,10 @@ HOH utilizes the following survival mods — please see their modpages for detai
 
 ---
 
+<a id="combat"></a>
 ## ⚔️ Combat
+
+---
 
 HOH utilizes the following combat mods — please see their modpages for details:
 
@@ -237,7 +247,10 @@ HOH utilizes the following combat mods — please see their modpages for details
 
 ---
 
+<a id="questing"></a>
 ## 🧭 Questing
+
+---
 
 This list includes expansions of many vanilla quests as well as quite a few new ones. Most of these can be explored simply by encountering them through normal gameplay, or you can check the quest list in **Mod Organizer** to see if there's something you want to make a point of seeking out.
 
@@ -298,7 +311,10 @@ These quests are large, story-rich expansions with unique environments and mecha
 
 ---
 
+<a id="face--appearance-issues"></a>
 ## 🧑‍🎨 Face & Appearance Issues
+
+---
 
 ### Problem: Black Face or Unexpected Tattoos
 
@@ -338,7 +354,10 @@ Using `showlimitedracemenu` ensures your character’s appearance is refreshed w
 
 ---
 
+<a id="map-marker-issues"></a>
 ## 🗺️ Map Marker Issues
+
+---
 
 ### Problem: “I’m at a map marker, but there’s nothing here!”
 
@@ -357,7 +376,10 @@ This will remove the “?” markers from your world map and prevent confusion w
 
 ---
 
+<a id="change-dodge-key"></a>
 ## 🏃 Change Dodge Key
+
+---
 
 By default, dodging is triggered by tapping your Sprint key. If you want to change this behavior, you’ll need to manually edit the TK Dodge configuration file.
 
@@ -376,7 +398,10 @@ Make sure to replace `[your desired key's scancode]` with the actual scancode of
 
 ---
 
+<a id="shadow-of-skyrim-death-alternative"></a>
 ## 💀 Shadow of Skyrim Death Alternative
+
+---
 
 **Hymns of Hircine** uses **[Shadow of Skyrim - Nemesis and Alternative Death System](https://www.nexusmods.com/skyrimspecialedition/mods/65136)** by default.
 
@@ -392,13 +417,19 @@ Designed for deep integration, this system synergizes beautifully with other mod
 
 ---
 
+<a id="attacking-innocents"></a>
 ## 🗡️ Attacking Innocents
+
+---
 
 We use **Simple Offense Suppression** to ensure that you don't accidentally hurt innocent NPCs during chaotic brawls with Miraak cultists or the Sinister Seven. We understand that this can be frustrating when you want to just murder your favorite drinking buddy or send Nazeem to the actual Cloud District; for such moments, just use the **SOS MCM** to toggle NPC protection off.
 
 ---
 
+<a id="conclusion"></a>
 ## ✅ Conclusion
+
+---
 
 **Hymns of Hircine** is crafted to deliver an **immersive, challenging, and deeply rewarding** experience right from the first hunt. You don’t need to study every page of this guide to enjoy the list — it exists to help you understand the systems at play, avoid early frustrations, and fully embrace the spirit of the Hunt.
 
