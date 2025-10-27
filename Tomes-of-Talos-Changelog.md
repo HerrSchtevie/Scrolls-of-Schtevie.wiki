@@ -17,13 +17,14 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Updates
 
 [Swiftly Order Squad - Follower Commands UI](https://www.nexusmods.com/skyrimspecialedition/mods/63259)  
+[Smooth Moveset - OAR](https://www.nexusmods.com/skyrimspecialedition/mods/149713)  
 
 
 ---
 
 ## Removals 
 
-[placeholder]()  
+No Ugly Skinny Offset for Males (and small edit for muscular offset)
 
 ---
 
