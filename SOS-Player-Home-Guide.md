@@ -10,8 +10,7 @@ Welcome to the SOS Player Home Guide — a categorized list of recommended house
 - [Elysium Estate](#elysium-estate)
 - [Legacy of the Dragonborn Safehouse](#legacy-of-the-dragonborn-safehouse)
 - [Aemers Refuge](#aemers-refuge)
-- [Bathing Beauties Luxury Suites](#bathing-beauties-luxury-suites)
-- [Lair of the Succubi](#lair-of-the-succubi)
+- [Talos' Tease](#talos-tease)
 
 ### 🛖 Small to Mid-Size Homes
 - [Mirele Bismath](#mirele-bismath)
