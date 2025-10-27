@@ -44,17 +44,6 @@ Let Hircine’s call shape your steps.
 
 ---
 
-# 🩸 **Hymns of Hircine: Overview and Gameplay Guide**
-
-**Hymns of Hircine** is the *immersive challenge* modlist from the **Scrolls of Schtevie** team.  
-It aims to provide a far more demanding exploration and combat experience for players who find vanilla Skyrim dull and typical power-fantasy modlists unfulfilling.  
-
-While **HOH** does *not* use Requiem, it delivers a similarly challenging experience using **newer, more flexible systems** that maintain compatibility with modern gameplay frameworks.
-
----
-
-## ⚔️ **Character Creation and Progression**
-
 ### 🔹 Read First
 Before creating your character, please review the following mod pages carefully:
 
