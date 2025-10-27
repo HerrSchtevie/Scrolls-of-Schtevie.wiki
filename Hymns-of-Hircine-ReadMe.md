@@ -54,7 +54,7 @@ Hymns of Hircine (HOH) is the immersive challenge modlist from the Scrolls of Sc
   Perk overhaul from Synergy - Skills and Perks Reimagined, with support from Mannaz, Freyr, Sacrilege, Growl, and Gods & Worship.
 
 - **Survival and Needs:**  
-   Last Seed, Frostfall, Campfire, Hunterborn, Stress and Fear, Bathing in Skyrim, and CACO all contribute to the immersion experience.
+   Last Seed, Frostfall, Campfire, Skills of the Wild, Carry Your Carcasses, Hunters Loot, Stress and Fear, Bathing in Skyrim, and CACO all contribute to the immersion experience.
 
 - **City and World Overhauls:**  
   Fully integrated combinations of JK’s Skyrim, Cities of the North, and The Great Cities series — all patched for terrain, navmesh, AI paths, and visual consistency.
