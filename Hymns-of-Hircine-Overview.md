@@ -58,19 +58,30 @@ This list makes survival a constant struggle, tying hunting, needs, and the elem
 
 ---
 
+ ## ☠️ Deleveled World
+
+This list removes level-scaling, grounding Skyrim in a harsh, static danger curve where strength must be earned.
+
+• [MorrowLoot Ultimate](https://www.nexusmods.com/skyrimspecialedition/mods/3058)﻿ and [SkyValor](https://www.nexusmods.com/skyrimspecialedition/mods/106240)﻿ create a fixed-zone progression with no mercy for the unprepared  
+• Low-level areas remain approachable, while high-level regions demand caution and preparation  
+• Powerful gear is placed in dangerous locations, rewarding exploration and risk-taking  
+• Every step into the wild feels like trespassing into a predator’s domain  
+
+---
+
 ## 🌄 Visuals, Atmosphere & World Overhaul
 
-- Complete city and terrain overhauls via *JK’s Skyrim, Cities of the North, The Great Cities*  
-- Enhanced lighting and weather using *Lux, EmbersXD, Obsidian Weathers*, and more  
-- High-res textures, ENB support, lush foliage, dense forests, and region-specific landscapes  
+• Complete city and terrain overhauls via [JK’s Skyrim](https://next.nexusmods.com/profile/jkrojmal/mods?gameId=1704)﻿, [Cities of the North](https://next.nexusmods.com/profile/JPSteel2/mods?gameId=1704)﻿, and [The Great Cities](https://next.nexusmods.com/profile/Archinatic/mods?gameId=1704)﻿   
+• Enhanced lighting and weather using [Lux](https://www.nexusmods.com/skyrimspecialedition/mods/43158)﻿, [EmbersXD](https://www.nexusmods.com/skyrimspecialedition/mods/37085)﻿, [Obsidian Weathers](https://www.nexusmods.com/skyrimspecialedition/mods/12125)﻿, and more    
+• High-res textures, handpicked ENB support, lush foliage, dense forests, and region-specific landscapes
 
 ---
 
 ## 🧙‍♂️ Armors, Magic, & Loot
 
-- Massive collection of armors and clothing — a curated blend of lore-friendly and NSFW styles — fully integrated for 3BA, HIMBO, and dynamic in-game distribution  
-- Expanded weapon variety including spears, halberds, katanas, javelins, shortswords, and more  
-- Comprehensive magic overhaul featuring *Odin, Darenii Spells, Apocalypse, Conduit, Lost Grimoire*  
+• Massive collection of armors and clothing — a curated blend of lore-friendly and NSFW styles — fully integrated for 3BA, HIMBO, and dynamic in-game distribution  
+• Expanded weapon variety including spears, halberds, katanas, javelins, shortswords, and more   
+• Comprehensive magic overhaul featuring [Odin - Skyrim Magic Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/46000)﻿, [Darenii Spells](https://www.nexusmods.com/skyrimspecialedition/mods/122932)﻿﻿﻿, [Apocalypse](https://www.nexusmods.com/skyrimspecialedition/mods/1090)﻿, [Conduit](https://www.nexusmods.com/skyrimspecialedition/mods/58023)﻿, and [Lost Grimoire](https://www.nexusmods.com/skyrimspecialedition/mods/4455)  
 
 ---
 
@@ -78,20 +89,20 @@ This list makes survival a constant struggle, tying hunting, needs, and the elem
 
 HOH fully integrates adult content in a way that enhances immersion — without spam or forced encounters.  
 
-- *OStim Standalone, OBody, 3BA, HIMBO, Amorous Adventures for OStim* support  
-- Every scene and animation is optional  
-- No defeat mods, no bloat — just smooth, balanced, immersive NSFW gameplay  
-- All NSFW elements are within the player’s control — nothing “in your face”  
+• [OStim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/98163)﻿, [OBody](https://www.nexusmods.com/skyrimspecialedition/mods/77016)﻿, [3BA](https://www.nexusmods.com/skyrimspecialedition/mods/30174)﻿, [HIMBO](https://www.nexusmods.com/skyrimspecialedition/mods/46311)﻿, and [Amorous Adventures for OStim](https://www.nexusmods.com/skyrimspecialedition/mods/48912)﻿ support  
+• Every scene and animation is optional  
+• No defeat mods, no bloat — just smooth, balanced, immersive NSFW gameplay  
+• All NSFW elements are within the player’s control — nothing “in your face”
 
 ---
 
 ## 🧑‍🤝‍🧑 NPC & Follower Overhauls
 
-- Every named NPC and follower has been visually enhanced using a custom **NPC Plugin Chooser 2** merge  
-- Full compatibility with *AI Overhaul, Follower Dialogue Expansion, 3DNPC,* and more  
-- Dynamic outfits, follower support for OStim, and consistent visual tone across regions  
-- Includes fully-voiced followers like *Kaidan, Remiel, Auri, Xelzaz, Lucien, Inigo, Hoth, Jesper, Taliesin, Gore, Caesia, Lyssia, M’rissi, Katana, Redcap, Thogra, Merlin, Khajiit Will Follow*, and many more  
-- For details on how to find and recruit followers, see the **Follower Guide**  
+• Every named NPC and follower has been visually enhanced using a custom [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)﻿ merge  
+• Full compatibility with [AI Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/173?tab=description)﻿, [Follower Dialogue Expansion](https://next.nexusmods.com/profile/anbeegod/mods?gameId=1704)﻿, [3DNPC](https://www.nexusmods.com/skyrimspecialedition/mods/29194)﻿, and more  
+• Dynamic outfits, follower support for OStim, and consistent visual tone across regions  
+• Includes fully-voiced followers like: [Kaidan](https://www.nexusmods.com/skyrimspecialedition/mods/19075)﻿, [Remiel](https://www.nexusmods.com/skyrimspecialedition/mods/51874)﻿, [Auri](https://www.nexusmods.com/skyrimspecialedition/mods/11278)﻿, [Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893)﻿, [Lucien](https://www.nexusmods.com/skyrimspecialedition/mods/20035)﻿, [Inigo](https://www.nexusmods.com/skyrimspecialedition/mods/1461)﻿, [Hoth](https://www.nexusmods.com/skyrimspecialedition/mods/16137)﻿, [Jesper](https://www.nexusmods.com/skyrimspecialedition/mods/132362)﻿, [Taliesin](https://www.nexusmods.com/skyrimspecialedition/mods/93413)﻿, [Gore](https://www.nexusmods.com/skyrimspecialedition/mods/85298)﻿, [Caesia](https://www.nexusmods.com/skyrimspecialedition/mods/13389)﻿, [Lyssia](https://www.nexusmods.com/skyrimspecialedition/mods/92898)﻿, [M'rissi](https://www.nexusmods.com/skyrimspecialedition/mods/9666)﻿, [Katana](https://www.nexusmods.com/skyrimspecialedition/mods/69622)﻿, [Redcap](https://www.nexusmods.com/skyrimspecialedition/mods/73441)﻿, [Thogra](https://www.nexusmods.com/skyrimspecialedition/mods/120007)﻿, [Merlin](https://www.nexusmods.com/skyrimspecialedition/mods/56433)﻿, [Khajiit Will Follow](https://www.nexusmods.com/skyrimspecialedition/mods/2227)﻿, and many more  
+• For details on how to find and recruit followers, see the [SOS Follower Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-Follower-Guide)  
 
 ---
 
