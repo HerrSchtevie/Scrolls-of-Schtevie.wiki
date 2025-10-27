@@ -238,6 +238,8 @@ Once Wabbajack finishes, you're not quite ready to jump in yet — follow these 
 
 ---
 
+### 0. **READ THE [HOH GAMEPLAY GUIDE](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/HOH-Gameplay-Guide)**!
+
 ### 1. **Open MO2**
 
 - Navigate to your **Hymns of Hircine installation folder**.  
