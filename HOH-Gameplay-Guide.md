@@ -18,14 +18,15 @@ Let Hircine’s call shape your steps.
 
 1. 🧙 [Character Creation and Progression](#-character-creation-and-progression)
 2. 💾 [Skyrim Save System Overhaul 3](#-skyrim-save-system-overhaul-3)
-3. 🧭 [Questing](#-questing)
-4. 🧑‍🎨 [Face & Appearance Issues](#-face--appearance-issues)
-5. 🗺️ [Map Marker Issues](#-map-marker-issues)
-6. 🏃 [Change Dodge Key](#-change-dodge-key)
-7. 🏠 [Player Homes](#-player-homes)
-8. 💀 [Acheron Death Alternative](#-acheron-death-alternatives)
-9. 🗡️ [Attacking Innocents](#-attacking-innocents)
-10. ✅ [Conclusion](#-conclusion)
+3. ⚖️ [Encounter Levels and Game Difficulty](#encounter-levels-and-game-difficulty)
+4. 🧭 [Questing](#-questing)
+5. 🧑‍🎨 [Face & Appearance Issues](#-face--appearance-issues)
+6. 🗺️ [Map Marker Issues](#-map-marker-issues)
+7. 🏃 [Change Dodge Key](#-change-dodge-key)
+8. 🏠 [Player Homes](#-player-homes)
+9. 💀 [Acheron Death Alternative](#-acheron-death-alternatives)
+10. 🗡️ [Attacking Innocents](#-attacking-innocents)
+11. ✅ [Conclusion](#-conclusion)
 
 
 ## 🧙 Character Creation and Progression
@@ -164,6 +165,48 @@ You're done! The new save system is now active and tailored to your character.
   - In the main Skyrim Controls interface, remap **vanilla quicksave** to any unused key
   - In the SSSO3 MCM, set **Save Shortcut** to `F5`
   - Do not use either the vanilla or SSSO3 quickload option. If you must reload your game, exit to desktop first and restart Skyrim.
+
+---
+
+## ⚖️ Encounter Levels and Game Difficulty
+
+**Hymns of Hircine** uses **Morrowloot Ultimate (MLU)** to overhaul the game’s level-scaling system.  
+At low levels, you’ll find that many dungeons are **too difficult to complete** — the world will *not* scale down to match your level as it does in vanilla Skyrim.  
+
+MLU also changes how individual enemies are leveled relative to the zone, meaning even “easy” enemies will hit harder.  
+Enemy **density** has been increased throughout the game, making encounters more intense and tactically demanding.
+
+---
+
+### 🩸 **Quest and Zone Scaling**
+
+Major questlines will scale in difficulty **much faster than your character levels**.  
+You may complete the early stages of a quest series only to find the next part too difficult until you’ve leveled further.
+
+The recommended approach is to **pursue multiple questlines in parallel**, returning to each as your power grows.
+
+**Example:**  
+- *Bleak Falls Barrow* now has a **minimum level of 10** (up from 6). Attempting it at level 2 will be punishing, and even at level 10 it remains tougher than before.  
+- *Ustengrav*, the next main quest dungeon, has a **minimum level of 18** — so you’ll likely need to gain more experience before progressing.
+
+If you need lighter challenges or a break from major questlines, check the **Missives boards** throughout Skyrim for smaller jobs and quick experience boosts.
+
+---
+
+### 🛡️ **Balancing Difficulty**
+
+Hymns of Hircine is intended to be:
+
+- **Very challenging** when playing solo  
+- **Moderately challenging** when traveling with a single follower  
+
+If you wish to fine-tune your experience — whether to make the game more punishing or balance it for multiple companions — consider these options:
+
+- Increase the **game difficulty slider** in the Skyrim **Gameplay Settings**  
+- In the **SkyValor MCM**, raise the follower damage reduction from **25% → 50%**, or up to **62.5%** by checking both boxes  
+- Install and configure **Dynamic Follower Weakening** to fine-tune follower strength even further
+
+> 🦌 *The Hunt favors the strong — tread carefully, Hunter.*
 
 ---
 
