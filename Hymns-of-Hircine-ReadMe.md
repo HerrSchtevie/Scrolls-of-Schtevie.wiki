@@ -451,7 +451,7 @@ If you encounter issues:
   A: **Anniversary Edition (AE) and Creation Kit are hard requirements.** This modlist will not work correctly with Standard Skyrim Special Edition (SSE), and will not download correctly without Creation Kit.
 
 - **Q: Where do I go for support?**  
-  A: Visit the Wabbajack Discord or Scrolls of Schtevie Discord for assistance.
+  A: Visit the Wabbajack Discord or [The Modding Bordello](https://discord.gg/themoddingbordello) for assistance.
 
 ---
 
@@ -461,7 +461,7 @@ Thank you for taking the time to install and experience **Hymns of Hircine**. Th
 
 Whether you're here for the lore, the visuals, the chaos, or the adult content — I truly appreciate you choosing JOJ as your journey through Skyrim.
 
-If you enjoyed the list, consider joining the [Discord](https://discord.gg/8ZCa7w8BZQ), sharing your screenshots, and helping others in the community. Your feedback, bug reports, and kind words help keep this project alive and growing.
+If you enjoyed the list, consider joining the [Discord](https://discord.gg/themoddingbordello), sharing your screenshots, and helping others in the community. Your feedback, bug reports, and kind words help keep this project alive and growing.
 
 May Hircine’s blessing guide you, Hunter.
 
