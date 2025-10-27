@@ -176,10 +176,7 @@ To restore your backup choices:
 
 ![image](https://github.com/user-attachments/assets/b99adc7a-9a59-4ee4-8732-4a01b9dbacf7)  
 
-- Select `Open`.  
-- Click **Yes** on the **Confirm Import** popup.  
-
-Once complete, all of my previous NPC appearance selections will be successfully restored in NPC2.
+- Select `Open`.    
 
 ![image](https://github.com/user-attachments/assets/005b44b6-c2d3-4e3c-be83-39718a8b5024)  
 
