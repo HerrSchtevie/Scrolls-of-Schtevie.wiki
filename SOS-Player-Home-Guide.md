@@ -104,7 +104,7 @@ Welcome to the SOS Player Home Guide — a categorized list of recommended house
 ---
 
 ## Talos' Tease
-# JOJ and HOH only
+## JOJ and HOH only
 
 <img alt="Talos' Tease" src="https://github.com/user-attachments/assets/56dd63fc-a1fc-4439-b690-262f4a642d78" />
 
