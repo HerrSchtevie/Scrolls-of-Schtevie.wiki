@@ -18,7 +18,7 @@ Let Hircine’s call shape your steps.
 
 1. 🧙 [Character Creation and Progression](#-character-creation-and-progression)
 2. 💾 [Skyrim Save System Overhaul 3](#-skyrim-save-system-overhaul-3)
-3. ⚖️ [Encounter Levels and Game Difficulty](#encounter-levels-and-game-difficulty)
+3. ⚖️ [Encounter Levels and Game Difficulty](#-encounter-levels-and-game-difficulty)
 4. 🧭 [Questing](#-questing)
 5. 🧑‍🎨 [Face & Appearance Issues](#-face--appearance-issues)
 6. 🗺️ [Map Marker Issues](#-map-marker-issues)
