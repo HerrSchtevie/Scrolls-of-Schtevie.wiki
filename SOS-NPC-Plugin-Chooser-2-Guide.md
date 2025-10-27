@@ -167,8 +167,8 @@ However, if you’d like to **revert to your old setup** or simply keep a **back
 
 To restore your backup choices:  
 
-1. Click **Import My Choices** in the top-right corner of NPC2.  
-2. Navigate to:  
+- Click **Import My Choices** in the top-right corner of NPC2.  
+- Navigate to:  
 
    ```
    Your Drive:\Journals of Jyggalag\tools\NPC Plugin Chooser\NPC Merge Profile\JOJ - NPC2 Choices.json
@@ -176,15 +176,14 @@ To restore your backup choices:
 
 ![image](https://github.com/user-attachments/assets/b99adc7a-9a59-4ee4-8732-4a01b9dbacf7)  
 
-3. Select `Open`.  
-4. Click **Yes** on the **Confirm Import** popup.  
-5. Click **OK** on the confirmation dialog.  
+- Select `Open`.  
+- Click **Yes** on the **Confirm Import** popup.  
 
 Once complete, all of my previous NPC appearance selections will be successfully restored in NPC2.
 
 ![image](https://github.com/user-attachments/assets/005b44b6-c2d3-4e3c-be83-39718a8b5024)  
 
-- Click **OK** on the confirmation dialog  
+- Click **OK** on the confirmation dialog.  
 
 At this point, all of my previously selected NPC choices have been successfully loaded into NPC2.
 
