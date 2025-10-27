@@ -59,7 +59,7 @@ From ancient Dwemer ruins to Daedric realms and underground cults, HOH includes 
 Combat is fast, fluid, and deadly — built to challenge every playstyle with modern animation and progression systems.  
 
 • For Honor in Skyrim﻿ via MCO﻿  
-• True directional movement﻿, stamina-based dodge rolling, full magic overhaul  
+• The Last Breath - Combat Overhaul, True directional movement﻿, stamina-based dodge rolling, full magic overhaul  
 Combat is fast, fluid, and deadly — built to challenge every playstyle with modern animation and progression systems.  
 • Perk overhaul from Synergy - Skills and Perks Reimagined﻿  
 with support from Mannaz﻿, Freyr﻿, Sacrilege﻿, Growl﻿, and Gods & Worship﻿.  
@@ -70,10 +70,10 @@ with support from Mannaz﻿, Freyr﻿, Sacrilege﻿, Growl﻿, and Gods & Worshi
 
 This list makes survival a constant struggle, tying hunting, needs, and the elements directly into the gameplay loop.  
 
-• Survival overhauls — Sunhelm﻿, Stress and Fear﻿, and Bathing in Skryim﻿ — add hunger, thirst, exhaustion, and harsh weather  
-• Hunting overhauls — Simple Hunting Overhaul, Hunters Loot, Carry Your Carcasses﻿ — turn every hunt into skinning, butchering, and hauling your spoils  
-• Immersive progression systems make survival choices matter: when to camp, what to eat, and what to carry  
-• Additional immersion mods ground every step of your journey in realism  
+• Survival overhauls — [Last Seed](https://www.nexusmods.com/skyrimspecialedition/mods/56393)﻿, [Frostfall](https://www.nexusmods.com/skyrimspecialedition/mods/671)﻿, [Campfire](https://www.nexusmods.com/skyrimspecialedition/mods/667)﻿, [Stress and Fear](https://www.nexusmods.com/skyrimspecialedition/mods/116522)﻿, and [Bathing in Skryim](https://www.nexusmods.com/skyrimspecialedition/mods/135288)﻿ — add hunger, thirst, exhaustion, fear, etc.
+• Hunting overhauls — [Simple Hunting Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/95943)﻿, [Hunters Loot](https://www.nexusmods.com/skyrimspecialedition/mods/119348)﻿﻿, [Carry Your Carcasses](https://www.nexusmods.com/skyrimspecialedition/mods/62628)﻿ — turn every hunt into skinning, butchering, and hauling your spoils
+• Immersive progression systems make survival choices matter: when to camp, what to eat, and what to carry
+• Additional immersion mods ground every step of your journey in realism
 
 ---
 
@@ -126,7 +126,7 @@ These are **hard requirements**. The modlist will not function without them.
 - .NET Framework  
 - .NET SDK – both .NET 8 and .NET 9 required  
 
-**Disk Space:** 322GB download • 618GB installed • ~940GB total  
+**Disk Space:** 276GB download • 576GB installed • ~852GB total  
 **Windows language:** must be set to English  
 
 ---
