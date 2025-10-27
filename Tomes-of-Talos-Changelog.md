@@ -25,7 +25,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Removals 
 
-No Ugly Skinny Offset for Males (and small edit for muscular offset)
+[No Ugly Skinny Offset for Males (and small edit for muscular offset)](https://www.nexusmods.com/skyrimspecialedition/mods/138362)  
 
 ---
 
