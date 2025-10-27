@@ -8,7 +8,7 @@ This guide is your comprehensive companion to the **Hymns of Hircine** modlist f
 
 Whether you are a first-time player or a returning champion of Tamriel, this guide covers everything from character creation and combat mechanics to questing and troubleshooting. It is strongly recommended that you read through at least the **Character Creation and Progression** section before starting your journey.
 
-All information here is accurate to the latest release of the modlist and assumes no additional modifications. For additional support, updates, and discussion, please join the official **Scrolls of Schtevie Discord Server**.
+All information here is accurate to the latest release of the modlist and assumes no additional modifications. For additional support, updates, and discussion, please join **[The Modding Bordello Discord Server](discord.gg/themoddingbordello)**.
 
 Let Hircine’s call shape your steps.
 
