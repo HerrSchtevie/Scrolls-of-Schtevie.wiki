@@ -170,6 +170,8 @@ You're done! The new save system is now active and tailored to your character.
 
 ## ⚖️ Encounter Levels and Game Difficulty
 
+---
+
 **Hymns of Hircine** uses **Morrowloot Ultimate (MLU)** to overhaul the game’s level-scaling system.  
 At low levels, you’ll find that many dungeons are **too difficult to complete** — the world will *not* scale down to match your level as it does in vanilla Skyrim.  
 
