@@ -229,7 +229,7 @@ If Wabbajack is refusing to download or install the modlist, double-check the fo
 - 🌐 Are you **logged into NexusMods** with a **Premium membership**?
 - 🔁 Have you retried the download at least **3 times**? Sometimes Wabbajack errors are temporary and resolve on their own.
 
-> If you’ve gone through the full checklist and are still stuck, feel free to ask for help in the [Scrolls of Schtevie Discord](https://discord.gg/WuJe7CXpCZ)
+> If you’ve gone through the full checklist and are still stuck, feel free to ask for help in [The Modding Bordello Discord](https://discord.gg/WuJe7CXpCZ)
 
 
 ## ✅ Post-Installation Steps
