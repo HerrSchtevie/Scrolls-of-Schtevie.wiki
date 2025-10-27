@@ -56,13 +56,13 @@ From ancient Dwemer ruins to Daedric realms and underground cults, HOH includes 
 
 ## ⚔️ Combat and Skill Progression
 
-Combat is fast, fluid, and deadly — built to challenge every playstyle with modern animation and progression systems.  
+Combat is brutal, punishing, and designed to test both your skill and your determination with modern animation and progression systems. 
 
-• For Honor in Skyrim﻿ via MCO﻿  
-• The Last Breath - Combat Overhaul, True directional movement﻿, stamina-based dodge rolling, full magic overhaul  
-Combat is fast, fluid, and deadly — built to challenge every playstyle with modern animation and progression systems.  
-• Perk overhaul from Synergy - Skills and Perks Reimagined﻿  
-with support from Mannaz﻿, Freyr﻿, Sacrilege﻿, Growl﻿, and Gods & Worship﻿.  
+• [MCO](https://www.distaranimation.com/mods/attack)﻿ combat featuring [For Honor in Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/151478)﻿.  
+• [The Last Breath - Combat Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/162646)﻿, made exclusively for HOH by [Heisen](https://next.nexusmods.com/profile/drheisen?gameId=1704)﻿.﻿  
+• [True directional movement](https://www.nexusmods.com/skyrimspecialedition/mods/51614)﻿, stamina-based dodge rolling.  
+• Perk overhaul from [Synergy - Skills and Perks Reimagined](https://www.nexusmods.com/skyrimspecialedition/mods/72352)﻿
+with support from [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219)﻿, [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043)﻿, [Sacrilege](https://www.nexusmods.com/skyrimspecialedition/mods/42408)﻿, [Growl](https://www.nexusmods.com/skyrimspecialedition/mods/31245)﻿, and [Gods & Worship](https://www.nexusmods.com/skyrimspecialedition/mods/45011)﻿.  
 
 ---
 
