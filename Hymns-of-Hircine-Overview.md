@@ -29,28 +29,9 @@ HOH offers two profiles tailored to your system’s capabilities and preferred e
 
 ## 🔮 Quests, Lore & Exploration
 
-From ancient Dwemer ruins to Daedric realms and underground cults, HOH includes dozens of lore-rich quests that expand Skyrim’s world in meaningful and mysterious ways. All quests are patched and rebalanced to fit seamlessly into your journey.  
+From ancient Dwemer ruins to Daedric realms and underground cults, HOH includes dozens of lore-rich quests that expand Skyrim’s world in meaningful and mysterious ways.
 
-**Major quests include:**  
-
-- Legacy of the Dragonborn
-- DAc0da
-- Vigilant
-- Glenmoril
-- Unslaad
-- The Forgotten City
-- Project AHO
-- Wyrmstooth
-- The Tools of Kagrenac
-- The Gray Cowl of Nocturnal
-- Sirenroot
-- Olenveld
-- Moon and Star
-- Legends of Aetherium
-- Heart of the Reach
-- Ascend
-- Sleepwalking into a Nightmare
-- *…and many more*   
+Major quests include [Legacy of the Dragonborn](https://www.nexusmods.com/skyrimspecialedition/mods/11802)﻿, [The Forgotten City](https://www.nexusmods.com/skyrimspecialedition/mods/1179)﻿, [VIGILANT](https://www.nexusmods.com/skyrimspecialedition/mods/11849)﻿, [Project AHO](https://www.nexusmods.com/skyrimspecialedition/mods/15996)﻿, [Wyrmstooth](https://www.nexusmods.com/skyrimspecialedition/mods/45565)﻿, [GLEN-MORIL](https://www.nexusmods.com/skyrimspecialedition/mods/32998)﻿, [Unslaad](https://www.nexusmods.com/skyrimspecialedition/mods/11789)﻿, [Carved Brink](https://www.nexusmods.com/skyrimspecialedition/mods/24351)﻿, [The Tools of Kagrenac](https://www.nexusmods.com/skyrimspecialedition/mods/14168)﻿, [The Gray Cowl of Nocturnal](https://www.nexusmods.com/skyrimspecialedition/mods/4509)﻿, [Sirenroot](https://www.nexusmods.com/skyrimspecialedition/mods/70917)﻿, [Olenveld](https://www.nexusmods.com/skyrimspecialedition/mods/133579)﻿, [DAc0da](https://www.nexusmods.com/skyrimspecialedition/mods/134405)﻿, [Moon and Star](https://www.nexusmods.com/skyrimspecialedition/mods/4301)﻿, [Legends of Aetherium](https://www.nexusmods.com/skyrimspecialedition/mods/69807)﻿, [Heart of the Reach](https://www.nexusmods.com/skyrimspecialedition/mods/76494)﻿, [Ascend](https://www.nexusmods.com/skyrimspecialedition/mods/120802)﻿, [Sleepwalking into a Nightmare](https://www.nexusmods.com/skyrimspecialedition/mods/141047)﻿, and many more — all patched and rebalanced to fit seamlessly into your journey.
 
 ---
 
