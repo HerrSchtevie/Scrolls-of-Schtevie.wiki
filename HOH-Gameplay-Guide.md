@@ -8,7 +8,7 @@ This guide is your comprehensive companion to the **Hymns of Hircine** modlist f
 
 Whether you are a first-time player or a returning champion of Tamriel, this guide covers everything from character creation and combat mechanics to questing and troubleshooting. It is strongly recommended that you read through at least the **Character Creation and Progression** section before starting your journey.
 
-All information here is accurate to the latest release of the modlist and assumes no additional modifications. For additional support, updates, and discussion, please join **[The Modding Bordello Discord Server](discord.gg/themoddingbordello)**.
+All information here is accurate to the latest release of the modlist and assumes no additional modifications. For additional support, updates, and discussion, please join **[The Modding Bordello Discord Server](https://discord.gg/themoddingbordello)**.
 
 Let Hircine’s call shape your steps.
 
@@ -16,36 +16,27 @@ Let Hircine’s call shape your steps.
 
 ## 📚 Table of Contents
 
-1. 🧙 [Character Creation and Progression](#-character-creation-and-progression)
-2. 💾 [Skyrim Save System Overhaul 3](#-skyrim-save-system-overhaul-3)
+1. 🧙 [Character Creation and Progression](#character-creation-and-progression)
+2. 💾 [Skyrim Save System Overhaul 3](#skyrim-save-system-overhaul-3)
 3. ⚖️ [Encounter Levels and Game Difficulty](#encounter-levels-and-game-difficulty)
-4. 🧭 [Questing](#-questing)
-5. 🧑‍🎨 [Face & Appearance Issues](#-face--appearance-issues)
-6. 🗺️ [Map Marker Issues](#-map-marker-issues)
-7. 🏃 [Change Dodge Key](#-change-dodge-key)
-8. 🏠 [Player Homes](#-player-homes)
-9. 💀 [Acheron Death Alternative](#-acheron-death-alternatives)
-10. 🗡️ [Attacking Innocents](#-attacking-innocents)
-11. ✅ [Conclusion](#-conclusion)
+4. ⛺ [Survival Suite](#survival-suite)
+5. ⚔️ [Combat](#combat)
+6. 🧭 [Questing](#questing)
+7. 🧑‍🎨 [Face & Appearance Issues](#face--appearance-issues)
+8. 🗺️ [Map Marker Issues](#map-marker-issues)
+9. 🏃 [Change Dodge Key](#change-dodge-key)
+10. 💀 [Shadow of Skyrim Death Alternative](#shadow-of-skyrim-death-alternative)
+11. 🗡️ [Attacking Innocents](#attacking-innocents)
+12. ✅ [Conclusion](#conclusion)
 
+---
 
 ## 🧙 Character Creation and Progression
 
 ---
 
-### OBody and Character Appearance
-- Your character may appear **distorted or incorrect** in RaceMenu. This is expected. Finalizing your character and then reopening Racemenu via the Vanity Mirror should resolve most such issues. 
-- **Do not** attempt to adjust body morphs in RaceMenu — the list uses **OBody**.
-- After finalizing your character:
-  - Before selecting a body, use The Firmament book to select a starting standing stone if you intend to. (This avoids a menuing bug that arises if you use OBody before reading The Firmament.) 
-  - Press `O` (default hotkey) to bring up the **OBody** BodySlide preset selector.
-    - If you're **not targeting** anything, the preset will apply to **your player character**.
-    - If you're **targeting an NPC**, the preset will apply to **that NPC**.
-- This system ensures correct body shapes and is preferred over manual RaceMenu edits.
-
----
-
 ### 🔹 Read First
+
 Before creating your character, please review the following mod pages carefully:
 
 - [Mannaz — Integrated Races of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/87219)  
@@ -120,7 +111,19 @@ Hymns of Hircine enhances vampirism and lycanthropy through the following mods:
 
 These provide a **more immersive, balanced, and rewarding** experience for players embracing a cursed path.  
 Use **Moonlight Tales Mini** to further customize your werewolf’s appearance.
- 
+
+---
+
+### OBody and Character Appearance
+
+- Your character may appear **distorted or incorrect** in RaceMenu. This is expected. Finalizing your character and then reopening RaceMenu via the Vanity Mirror should resolve most such issues. 
+- **Do not** attempt to adjust body morphs in RaceMenu — the list uses **OBody**.
+- After finalizing your character:
+  - Press `O` (default hotkey) to bring up the **OBody** BodySlide preset selector.
+    - If you're **not targeting** anything, the preset will apply to **your player character**.
+    - If you're **targeting an NPC**, the preset will apply to **that NPC**.
+- This system ensures correct body shapes and is preferred over manual RaceMenu edits.
+
 ---
 
 ## 💾 Skyrim Save System Overhaul 3
@@ -128,9 +131,6 @@ Use **Moonlight Tales Mini** to further customize your werewolf’s appearance.
 ---
 
 **SSSO3** is a powerful utility mod that replaces the vanilla autosave, save, and load system with more stable and customizable tools. However, it does require a small amount of manual configuration per character.
-
----
-
 
 ---
 
@@ -148,20 +148,18 @@ You're done! The new save system is now active and tailored to your character.
 
 ---
 
-⚙️ Recommended settings:
+**⚙️ Recommended settings:**
 - 🕔 Enable Timed Save: **enabled**
 - 🕔 Autosave every: **5 minutes**
 - ⏳ Force autosave every: **15 minutes**
 - ♻️ Rotate autosaves after: **5 copies**
 - 📦 Rotate manual saves after: **5 copies**  
 - 🛡️ In the **Save Shield** section, check the boxes for:
-  
   - ✅ Combat State
   - ✅ Riding
   - ✅ High Speed
 
 - 🎮 Controls:
-  
   - In the main Skyrim Controls interface, remap **vanilla quicksave** to any unused key
   - In the SSSO3 MCM, set **Save Shortcut** to `F5`
   - Do not use either the vanilla or SSSO3 quickload option. If you must reload your game, exit to desktop first and restart Skyrim.
@@ -212,11 +210,39 @@ If you wish to fine-tune your experience — whether to make the game more punis
 
 ---
 
+## ⛺ Survival Suite
+
+HOH utilizes the following survival mods — please see their modpages for details:
+
+- [Last Seed - Survival Needs and Diseases](https://www.nexusmods.com/skyrimspecialedition/mods/56393)
+- [Simple Hunting Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/95943)
+- [Carry Your Carcasses](https://www.nexusmods.com/skyrimspecialedition/mods/62628)
+- [Campfire - Complete Camping System](https://www.nexusmods.com/skyrimspecialedition/mods/667)
+- [Frostfall - Hypothermia Camping Survival](https://www.nexusmods.com/skyrimspecialedition/mods/671)
+- [Skills of the Wild - New Campfire Survival Skill Trees](https://www.nexusmods.com/skyrimspecialedition/mods/37693)
+- [Hunters Loot](https://www.nexusmods.com/skyrimspecialedition/mods/119348)
+
+---
+
+## ⚔️ Combat
+
+HOH utilizes the following combat mods — please see their modpages for details:
+
+- [MCO](https://www.distaranimation.com/mods/attack)
+- [For Honor in Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/151478)
+- [TK Dodge Suite](https://www.nexusmods.com/skyrimspecialedition/mods/115408)
+- [SkyValor](https://www.nexusmods.com/skyrimspecialedition/mods/106240)
+- [SIGA NG](https://www.nexusmods.com/skyrimspecialedition/mods/161590)
+- [The Last Breath - Combat Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/162646)
+
+---
+
 ## 🧭 Questing
 
 This list includes expansions of many vanilla quests as well as quite a few new ones. Most of these can be explored simply by encountering them through normal gameplay, or you can check the quest list in **Mod Organizer** to see if there's something you want to make a point of seeking out.
 
 ### General Advice
+
 - Many new quests will activate **organically** during exploration.
 - For guidance or spoilers, you can:
   - Check the installed mod list in MO2
@@ -290,10 +316,10 @@ These are usually caused by:
 
 If you received the **Vanity Mirror** in the starting room:
 
-1. Open your **Inventory**
-2. Click on the **Vanity Mirror**
-3. This will open **Limited RaceMenu**
-4. Press `R` to finalize and confirm your appearance
+1. Open your **Inventory**  
+2. Click on the **Vanity Mirror**  
+3. This will open **Limited RaceMenu**  
+4. Press `R` to finalize and confirm your appearance  
 5. Your character’s face should now display correctly
 
 ---
@@ -322,9 +348,9 @@ This is a known issue caused by **Soul Cairn markers** from the Atlas MCM.
 
 ### Solution: Disable Soul Cairn Markers
 
-1. Open the **Mod Configuration Menu (MCM)**
-2. Navigate to the **Atlas** settings
-3. Go to the **Vanilla** section
+1. Open the **Mod Configuration Menu (MCM)**  
+2. Navigate to the **Atlas** settings  
+3. Go to the **Vanilla** section  
 4. **Disable** the set of markers for the **Soul Cairn**
 
 This will remove the “?” markers from your world map and prevent confusion while exploring.
@@ -339,72 +365,45 @@ To do this, open Mod Organizer 2, go to the right-hand pane, and navigate to the
 
 Inside the file, change the following lines:
 
-`EnableSprintKeyDodge = false`
-`Dodge hotkey = [your desired key's scancode]`
+EnableSprintKeyDodge = `false`
+Dodge hotkey = [your desired key's scancode]
 
 
-Make sure to replace `[your desired key's scancode]` with the actual scancode of the key you want to assign. Note that the scancode link provided in the `.ini` file is outdated. For an accurate list, refer to: https://ck.uesp.net/wiki/Input_Script
+Make sure to replace `[your desired key's scancode]` with the actual scancode of the key you want to assign.  
+> The scancode link provided in the `.ini` file is outdated. For an accurate list, refer to: https://ck.uesp.net/wiki/Input_Script
 
 **Important:** Do not enable `StepDodge`. It is not compatible with the combat systems used in this modlist and will break functionality.
 
 ---
 
-## 🏠 Player Homes
+## 💀 Shadow of Skyrim Death Alternative
 
-In addition to the Vanilla and AE homes included in the base game, this list adds the following custom housing locations:
+**Hymns of Hircine** uses **[Shadow of Skyrim - Nemesis and Alternative Death System](https://www.nexusmods.com/skyrimspecialedition/mods/65136)** by default.
 
-- [LOTD Safehouse](https://www.nexusmods.com/skyrimspecialedition/mods/11802)  
-- [Aemer's Refuge](https://www.nexusmods.com/skyrimspecialedition/mods/4751)
-- [Mirele Bismath](https://www.nexusmods.com/skyrimspecialedition/mods/93817) 
-- [BBLS](https://www.nexusmods.com/skyrimspecialedition/mods/95197)
-- [The Interdimensional Chambers](https://www.nexusmods.com/skyrimspecialedition/mods/47778)  
-- [Leveler's Tower](https://www.nexusmods.com/skyrimspecialedition/mods/2692)
-    
-- **Breaking Dawn**, **New Moon**, and **Eclipse Cottages** from **Cities of the North**
+This mod introduces a dynamic Nemesis system that turns any enemy who defeats you into a unique, persistent rival. When you’re defeated in combat, that foe becomes your Nemesis — gaining a unique name, improved stats, and a thematic buff. For example, an Argonian vampire might become *Breaks-Many-Shields*, empowered with a special **“Shield-Breaker”** ability.
 
-These homes vary in style and function, from immersive lore-friendly dwellings to utility-packed player bases. All are fully compatible with the modlist and available once discovered in-game.
+Upon defeat, your character suffers a situational or random debuff such as being unable to use shields. Your Nemesis may also loot and equip your gear, meaning that when you cross paths again, you might find them wearing your stolen armor or wielding your favorite weapon.
 
----
+Rather than forcing you to reload, the mod keeps gameplay continuous by respawning you in a fitting location — such as a vampire lair if your Nemesis was a vampire. You’ll also receive a quest with immersive directions to help you track down your Nemesis or recover your lost belongings.
 
-## 💀 Acheron Death Alternative
+Defeating your Nemesis later will remove your debuff and may grant a permanent reward buff tied to their theme, creating a satisfying arc of defeat and redemption.
 
-**Journals of Jyggalag** uses **[Acheron – A Combat Death Alternative Framework](https://www.nexusmods.com/skyrimspecialedition/mods/108159)** by default.
-
-Acheron enhances hostile encounters by introducing a **Defeat State** system rather than relying on traditional death. This only applies to **combat scenarios**—non-hostile damage (e.g. falling, traps, or scripted kills) and executions (like killmoves) **can still result in true death**.
-
-Rather than forcing a player to reload every time they're downed, Acheron provides a flexible way to manage defeat, allowing for greater immersion, challenge, and narrative flexibility.
-
----
-
-#### ⚙️ Acheron Defeat Triggers
-
-Acheron uses multiple configurable systems to determine when the player (or NPCs) should be defeated instead of dying:
-
-- **Lethal Trigger**  
-  Prevents a lethal hit from killing you outright. Instead, you're defeated and enter a downed state. This can be customized separately for the player and NPCs.
-
-- **Trauma Trigger**  
-  Calculates stagger potency and attack direction to simulate being overwhelmed or knocked out, even before reaching 0 HP. Factors like perks, blocking, and stagger multipliers are fully considered. Not enabled by default.
-
-- **Exposed Trigger**  
-  Based on how much armor you're wearing. Less armor increases the chance of being defeated. Ideal for users with **Armor Break** or **strip-based mods**, though Acheron includes a minimal armor-stripping feature for everyone. Not enabled by default.
+Designed for deep integration, this system synergizes beautifully with other mods that expand Skyrim’s enemies, locations, and abilities — turning every loss into a story-driven opportunity for revenge and progression.
 
 ---
 
 ## 🗡️ Attacking Innocents
 
-We use Simple Offense Suppression to ensure that you don't accidentally hurt innocent NPCs during chaotic brawls with Miraak cultists or the Sinister Seven. We understand that this can be frustrating when you want to just murder your favorite drinking buddy or send Nazeem to the actual Cloud District; for such moments, just use the SOS MCM to toggle NPC protection off.
+We use **Simple Offense Suppression** to ensure that you don't accidentally hurt innocent NPCs during chaotic brawls with Miraak cultists or the Sinister Seven. We understand that this can be frustrating when you want to just murder your favorite drinking buddy or send Nazeem to the actual Cloud District; for such moments, just use the **SOS MCM** to toggle NPC protection off.
 
 ---
 
 ## ✅ Conclusion
 
-Journals of Jyggalag is built to be a user-friendly and immersive experience right out of the box. You don’t need to read this entire guide to enjoy the list — it’s here to help answer common questions, smooth out any confusion, and give you a bit of extra insight into how everything works under the hood.
+**Hymns of Hircine** is crafted to deliver an **immersive, challenging, and deeply rewarding** experience right from the first hunt. You don’t need to study every page of this guide to enjoy the list — it exists to help you understand the systems at play, avoid early frustrations, and fully embrace the spirit of the Hunt.
 
-Whether you're a seasoned modlist veteran or totally new to modern Skyrim overhauls, JOJ is designed to feel intuitive, stable, and rewarding from the very first load screen.
+Whether you’re a hardened survivor or a newcomer answering Hircine’s call for the first time, **HOH** is built to feel **intuitive, atmospheric, and brutally fair** — a world that rewards preparation, punishes recklessness, and celebrates resilience.
 
-If you ever get stuck, want to learn more, or just feel like sharing your adventures, hop into our Discord — we’re always happy to help.
+If you ever need guidance, encounter an issue, or simply wish to share your triumphs and tales from the wild, join our Discord — the pack is always ready to lend a hand.
 
-Enjoy your journey, and may your path be clear and orderly.
-
----
+**Step lightly, Hunter. The chase begins — and only the worthy shall endure.**
