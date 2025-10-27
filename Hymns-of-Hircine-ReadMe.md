@@ -238,7 +238,9 @@ Once Wabbajack finishes, you're not quite ready to jump in yet — follow these 
 
 ---
 
-### 0. **READ THE [HOH GAMEPLAY GUIDE](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/HOH-Gameplay-Guide)**!
+### 0. **Seriously, read the [HOH Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/HOH-Gameplay-Guide) first**!
+
+---
 
 ### 1. **Open MO2**
 
