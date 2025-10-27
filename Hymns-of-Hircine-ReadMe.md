@@ -240,11 +240,21 @@ If Wabbajack is refusing to download or install the modlist, double-check the fo
 
 Once Wabbajack finishes, you're not quite ready to jump in yet — follow these steps carefully to finalize your setup.
 
+> ⚠️ **Important Notice — Read Before You Begin**  
+>  
+> **Hymns of Hircine** is *not* like the other Scrolls of Schtevie lists.  
+> While it may have been forked from them, it shares only **visual similarities**.  
+> This list is built around **hardcore survival and punishing gameplay mechanics** that demand preparation, patience, and awareness.  
+>  
+> It is **absolutely essential** that you read the full **[Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/HOH-Gameplay-Guide)** before beginning your journey — especially if you are new to survival-focused modlists.  
+>  
+> Proceeding without doing so will almost certainly result in frustration and confusion. You have been warned, Hunter.
+
 ---
 
 ### 1. **Open MO2**
 
-- Navigate to your **Hymns of Hircine installation folder**.
+- Navigate to your **Hymns of Hircine installation folder**.  
 - Launch **ModOrganizer.exe** (MO2) from that directory.
 
 ---
