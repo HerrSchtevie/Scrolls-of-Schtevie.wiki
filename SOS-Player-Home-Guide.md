@@ -246,7 +246,7 @@ Welcome to the SOS Player Home Guide — a categorized list of recommended house
 
 ## Levelers Tower
 
-Not available in HOH
+## Not available in HOH
 
 <img src="https://github.com/user-attachments/assets/1beecf4f-32b5-403a-8482-05590e36051a" alt="image" />
 
