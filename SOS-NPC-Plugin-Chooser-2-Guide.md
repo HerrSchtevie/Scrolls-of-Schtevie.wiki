@@ -156,29 +156,31 @@ Ensure the following (these values are preconfigured in the Scrolls of Schtevie 
 
 ---
 
-### 6) Import Existing Choices
+### 6) Backup & Restore Choices
 Once NPC2 has fully loaded, untick **“Show single option NPCs”** and **“Show unloaded NPCs”** to declutter the NPC tab. 
 
 ![image](https://github.com/user-attachments/assets/86203f27-bfea-4024-ad49-041c3b497e97)  
 
-I recommend importing the included choices file: `JOJ - NPC2 Choices.json`.  
+My previous selections will **automatically load** in NPC Plugin Chooser 2 — there’s no need to import them manually.  
 
-This will automatically load all of my pre-selected NPC appearances, making it much easier if you only want to tweak a few NPCs. If you’d prefer to handpick **every single NPC appearance from scratch**, you can skip this step.  
+However, if you’d like to **revert to your old setup** or simply keep a **backup copy** of your selections, a ready-to-use file has been included for you.  
 
-- Click **Import My Choices** in the top-right corner  
+To restore your backup choices:  
 
-
-![image](https://github.com/user-attachments/assets/b99adc7a-9a59-4ee4-8732-4a01b9dbacf7)  
- 
-- Navigate to:
+1. Click **Import My Choices** in the top-right corner of NPC2.  
+2. Navigate to:  
 
    ```
    Your Drive:\Journals of Jyggalag\tools\NPC Plugin Chooser\NPC Merge Profile\JOJ - NPC2 Choices.json
    ```
 
-- Select `Open`
+![image](https://github.com/user-attachments/assets/b99adc7a-9a59-4ee4-8732-4a01b9dbacf7)  
 
-- Click **Yes** on the **Confirm Import** popup
+3. Select `Open`.  
+4. Click **Yes** on the **Confirm Import** popup.  
+5. Click **OK** on the confirmation dialog.  
+
+Once complete, all of my previous NPC appearance selections will be successfully restored in NPC2.
 
 ![image](https://github.com/user-attachments/assets/005b44b6-c2d3-4e3c-be83-39718a8b5024)  
 
