@@ -193,35 +193,31 @@ Before you begin, make sure you meet the following **hard requirements**:
        ⚠️ **This must be on an SSD** for performance and stability.
           Note that SSDs perform *very poorly* when over 85-90% capacity. Don't try to cram this onto a drive where it will only barely fit.
 
-6. **Manually Download the LoversLab Mod**  
-   One required mod **must be downloaded manually** from LoversLab:
-
-   - **Mod Page:**  
-     [Assorted Futanari Texture Patches - BnP TRX](https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/)
-
-   - **Direct Download (if logged in):**  
-     [Click here to download](https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/?do=download&r=2003334&confirm=1&t=1&csrfKey=3dfd07c673775819fc8095aeec12e2ad)
-
-   > ⚠️ You **must be logged into LoversLab** to access the direct download link.
-
-   Once downloaded, **place the zipped file archive into your `\downloaded mods` folder**.
-
-   > ❌ **If you skip this step**, Wabbajack will **fail during installation** and display an error telling you to manually download this mod.  
-   > ✅ Downloading and placing it correctly will allow the install to continue without errors.
-
-7. **Start Installation**
+4. **Start Installation**
    - Click **Start** to begin the automated installation.
    - Wabbajack will handle the process automatically. If any files fail to download (e.g., Nexus permissions), Wabbajack will prompt you to log in or download manually.
 
    > 📺 *Optional:* [Watch Biggie’s Wabbajack Install Guide](https://www.youtube.com/watch?v=nApuOZWp12c&ab_channel=biggie_boss)
 
-8. **While Wabbajack is running:**
-   - Join the [Discord server](https://discord.gg/8ZCa7w8BZQ) and ask any questions you might have.
-   - Review the mod pages for [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219), [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043), and [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506) and start planning your character build.
+5. **While Wabbajack is running:**
+   - Join the [Discord server](https://discord.gg/themoddingbordello) and ask any questions you might have.
+   - Review the mod pages for [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219), [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043), [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506), and [Synergy](https://www.nexusmods.com/skyrimspecialedition/mods/72352) and start planning your character build.
+
+> ⚠️ **Important Notice — Read Before You Begin**  
+>  
+> **Hymns of Hircine** is *not* like the other Scrolls of Schtevie lists.  
+> While it may have been forked from them, it shares only **visual similarities**.  
+> This list is built around **hardcore survival and punishing gameplay mechanics** that demand preparation, patience, and awareness.  
+>  
+> It is **absolutely essential** that you read the full **[Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/HOH-Gameplay-Guide)** before beginning your journey — especially if you are new to survival-focused modlists.  
+>  
+> Proceeding without doing so will almost certainly result in frustration and confusion. You have been warned, Hunter.
 
 ---
 
-9. **Having Issues? Run Through This Checklist First**  
+---
+
+6. **Having Issues? Run Through This Checklist First**  
 If Wabbajack is refusing to download or install the modlist, double-check the following **before requesting support**:
 
 - ❓ Did you completely clean your system of all traces of Skyrim before beginning?
@@ -239,16 +235,6 @@ If Wabbajack is refusing to download or install the modlist, double-check the fo
 ## ✅ Post-Installation Steps
 
 Once Wabbajack finishes, you're not quite ready to jump in yet — follow these steps carefully to finalize your setup.
-
-> ⚠️ **Important Notice — Read Before You Begin**  
->  
-> **Hymns of Hircine** is *not* like the other Scrolls of Schtevie lists.  
-> While it may have been forked from them, it shares only **visual similarities**.  
-> This list is built around **hardcore survival and punishing gameplay mechanics** that demand preparation, patience, and awareness.  
->  
-> It is **absolutely essential** that you read the full **[Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/HOH-Gameplay-Guide)** before beginning your journey — especially if you are new to survival-focused modlists.  
->  
-> Proceeding without doing so will almost certainly result in frustration and confusion. You have been warned, Hunter.
 
 ---
 
