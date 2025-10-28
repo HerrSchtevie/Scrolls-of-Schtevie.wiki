@@ -201,7 +201,7 @@ Before you begin, make sure you meet the following **hard requirements**:
 
 5. **While Wabbajack is running:**
    - Join the [Discord server](https://discord.gg/themoddingbordello) and ask any questions you might have.
-   - Review the mod pages for [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219), [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043), [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506), and [Synergy](https://www.nexusmods.com/skyrimspecialedition/mods/72352) and start planning your character build.
+   - Review the mod pages for [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219), [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043), and [Synergy](https://www.nexusmods.com/skyrimspecialedition/mods/72352) and start planning your character build.
 
 > ⚠️ **Important Notice — Read Before You Begin**  
 >  
