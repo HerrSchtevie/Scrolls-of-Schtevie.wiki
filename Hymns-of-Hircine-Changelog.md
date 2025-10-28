@@ -1,4 +1,4 @@
-# HOH 1.0.0 (WORK IN PROGRESS)
+# HOH 0.9.1 (WORK IN PROGRESS)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
@@ -15,13 +15,14 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Updates
 
-[placeholder]()  
+[OBody Next Generation](https://www.nexusmods.com/skyrimspecialedition/mods/77016)  
 
 ---
 
 ## Removals 
 
 [placeholder]()  
+- Removed the Assorted Futa Textures mod from downloads folder so list installs cleanly from Nexus only downloads
 
 ---
 
