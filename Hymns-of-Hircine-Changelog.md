@@ -14,7 +14,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Updates
 
 [The Last Breath - Combat Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/162646)  
-[MCM Recorder - Menu Maid 2 Integration](https://www.nexusmods.com/skyrimspecialedition/mods/161425)
+[MCM Recorder - Menu Maid 2 Integration](https://www.nexusmods.com/skyrimspecialedition/mods/161425)  
 
 ---
 
