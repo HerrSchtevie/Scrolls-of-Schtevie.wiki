@@ -21,7 +21,7 @@ NONE
 
 ## Removals 
 
-- Removed the Assorted Futa Textures mod from downloads folder so list installs cleanly from Nexus only downloads
+- Removed the [Assorted Futanari Texture Patches](https://www.loverslab.com/files/file/31870-assorted-futanari-texture-patches/) mod from downloads folder so list installs cleanly from Nexus only downloads
 
 ---
 
