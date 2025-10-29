@@ -7,6 +7,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
+[Immersive Equipment Displays - Unequip When Nude - By Radish Cat](https://www.nexusmods.com/skyrimspecialedition/mods/133473)   
+
 ---
 
 [placeholder]()  
@@ -27,6 +29,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Removals 
 
+[Immersive Equipment Displays - unequip when nude](https://www.nexusmods.com/skyrimspecialedition/mods/71625)  
 [No Ugly Skinny Offset for Males (and small edit for muscular offset)](https://www.nexusmods.com/skyrimspecialedition/mods/138362)  
 
 ---
