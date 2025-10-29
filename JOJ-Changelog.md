@@ -19,7 +19,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Swiftly Order Squad - Follower Commands UI](https://www.nexusmods.com/skyrimspecialedition/mods/63259)  
 [Smooth Moveset - OAR](https://www.nexusmods.com/skyrimspecialedition/mods/149713)  
 [Papyrus Tweaks NG](https://www.nexusmods.com/skyrimspecialedition/mods/77779)  
-
+[MCM Recorder - Menu Maid 2 Integration](https://www.nexusmods.com/skyrimspecialedition/mods/161425)  
 
 ---
 
