@@ -9,7 +9,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ---
 
-[placeholder]()  
+NONE
 
 ---
 
@@ -21,16 +21,12 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Removals 
 
-[placeholder]()  
 - Removed the Assorted Futa Textures mod from downloads folder so list installs cleanly from Nexus only downloads
 
 ---
 
 ## Tweaks
 
-- Added/edited the following custom patches
-   - `SOS - .esp`  
-- 
-- 
+NONE
 
 ---
