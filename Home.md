@@ -87,7 +87,7 @@ Use these alongside the list-specific guides for the best experience.
 
 ---
 
-## 🦌 Hymns of Hircine (HOH) - Work in Progress
+## 🦌 Hymns of Hircine (HOH)
 > *"In the Name of the Hunter, Let None Escape."*
 
 <p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/HOH%20book.png" width="850"/> </p>
@@ -121,6 +121,25 @@ Use these alongside the list-specific guides for the best experience.
   Version history and update log for Hymns of Hircine.
 
 - [🧭 DOD Gameplay Guide](DOD-Gameplay-Guide)  
+  Explains key gameplay systems, progression, mechanics, and builds.
+
+---
+
+## 💫 Mantras of Mara (MOM) - Work in Progress
+> *“Whispered Words Become Eternal Bonds.”*
+
+<p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/pictures/MOM%20book.png" width="850"/> </p>
+
+- [📖 MOM Overview](Mantras-of-Mara-Overview)  
+  Introduction to the list, its themes, audience, and major features.
+
+- [📘 MOM ReadMe](Mantras-of-Mara-ReadMe)  
+  Full install guide, system requirements, and Wabbajack instructions.
+
+- [📝 MOM Changelog](Mantras-of-Mara-Changelog)  
+  Version history and update log for Hymns of Hircine.
+
+- [🧭 MOM Gameplay Guide](MOM-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.
 
 ---
