@@ -1,0 +1,1 @@
+The Lord of Order yields to Mara’s touch, shaping the sanctuary of devotion to come. Soon, the hush will break, and love shall awaken.
