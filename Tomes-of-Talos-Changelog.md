@@ -1,4 +1,4 @@
-# TOT 2.0.3 (WORK IN PROGRESS)
+# TOT 2.0.3 (Updated 10.29.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
@@ -8,11 +8,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Additions
 
 [Immersive Equipment Displays - Unequip When Nude - By Radish Cat](https://www.nexusmods.com/skyrimspecialedition/mods/133473)   
-
----
-
-[placeholder]()  
-
 
 ---
 
