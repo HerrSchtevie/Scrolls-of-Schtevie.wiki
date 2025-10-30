@@ -7,10 +7,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
----
-
 [Immersive Equipment Displays - Unequip When Nude - By Radish Cat](https://www.nexusmods.com/skyrimspecialedition/mods/133473)   
-
 
 ---
 
@@ -48,8 +45,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ---
 
 ## Additions
-
----
 
 [Northbourne NPCs of the Rift](https://www.nexusmods.com/skyrimspecialedition/mods/42349) - For Guurzak's Sinister Seven customization  
 [Less Visually Obtrusive Cloak Spell Effects](https://www.nexusmods.com/skyrimspecialedition/mods/16964)  
@@ -91,8 +86,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ---
 
 ## Additions
-
----
 
 [TMI - Transcribe Mod INIs](https://www.nexusmods.com/skyrimspecialedition/mods/161043)  
 [MXT's Resource Pool](https://www.nexusmods.com/skyrimspecialedition/mods/140608)  
@@ -169,8 +162,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ---
 
 ## Additions
-
----
 
 ## NPC Overhaul
 
@@ -563,8 +554,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ---
 
 ## Additions
-
----
 
 [Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks a bunch, [Kyler45](https://next.nexusmods.com/profile/Kyler45?gameId=1704)!  
 [The Great Village of Mixwater Mill SSE](https://www.nexusmods.com/skyrimspecialedition/mods/36350?tab=files&file_id=143875&nmm=1) 3DNPC Patch
