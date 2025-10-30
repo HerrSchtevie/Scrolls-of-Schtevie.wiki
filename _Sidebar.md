@@ -39,6 +39,13 @@
 - [🧭 DOD Gameplay Guide](DOD-Gameplay-Guide)
 
 
+# 💫 Mantras of Mara (MOM)
+- [📖 MOM Overview](Mantras-of-Mara-Overview)  
+- [📘 MOM ReadMe](Mantras-of-Mara-ReadMe)  
+- [📝 MOM Changelog](Mantras-of-Mara-Changelog)  
+- [🧭 MOM Gameplay Guide](MOM-Gameplay-Guide)
+
+
 # 🏛️ Community
 - [Discord](https://discord.gg/themoddingbordello)
 - [Ko-fi Support](https://ko-fi.com/herrschtevie)
