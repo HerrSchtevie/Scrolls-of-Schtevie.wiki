@@ -14,7 +14,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Updates
 
 [Kaidan AIO](https://kaidanmod.com/all-in-one-installer/) - Thanks, [Han](https://next.nexusmods.com/profile/hanshotfirst01?gameId=1704)!  
-[Serana Dialogue Add-On](https://www.nexusmods.com/skyrimspecialedition/mods/32161)  
 
 ---
 
