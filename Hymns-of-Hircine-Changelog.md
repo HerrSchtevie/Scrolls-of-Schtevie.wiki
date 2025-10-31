@@ -9,6 +9,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [Missives - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/69617)   
 [OBody Next Generation - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/77336)  
+[Wintersun - Faiths of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/22506) and **all** relevant dependencies and patches  
 
 ---
 
@@ -22,6 +23,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [Serana's Hood Fix](https://www.nexusmods.com/skyrimspecialedition/mods/20243)  
 [Powers Keyring](https://www.nexusmods.com/skyrimspecialedition/mods/42949)  
+[Gods And Worship](https://www.nexusmods.com/skyrimspecialedition/mods/45011) and **all** relevant dependencies and patches  
 
 
 ---
