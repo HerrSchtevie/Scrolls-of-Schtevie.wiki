@@ -7,7 +7,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-[placeholder]()   
+[Missives - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/69617)   
+[OBody Next Generation - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/77336)  
 
 ---
 
@@ -20,14 +21,21 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Removals 
 
 [Serana's Hood Fix](https://www.nexusmods.com/skyrimspecialedition/mods/20243)  
+[Powers Keyring](https://www.nexusmods.com/skyrimspecialedition/mods/42949)  
 
 
 ---
 
 ## Tweaks
 
+- Added/edited the following custom patches
+   - `HOH - GMST Tweaks.esp`  
+   - `HOH - AP Missile - No Locked Doors.esp`  
+   - `HOH - Starting Choices Tweak.esp`  
+      - Added shields and animated armory weapons, removed extra health potions
 - Removed redundant `HOH - DX Crimson Blood Armor Patch`
 - Updated a few Synthesis patchers
+- Tweaked 'Experience.ini' for more forgiving early game level ups
 
 ---
 
