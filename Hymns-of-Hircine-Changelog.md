@@ -31,11 +31,12 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Added/edited the following custom patches
    - `HOH - GMST Tweaks.esp`  
    - `HOH - AP Missile - No Locked Doors.esp`  
+   - `HOH - Landscape Patch - Chillfurrow Farm.esp`
    - `HOH - Starting Choices Tweak.esp`  
       - Added shields and animated armory weapons, removed extra health potions
 - Removed redundant `HOH - DX Crimson Blood Armor Patch`
 - Updated a few Synthesis patchers
-- Tweaked 'Experience.ini' for more forgiving early game level ups
+- Tweaked `Experience.ini` for more forgiving early game level ups
 
 ---
 
