@@ -34,8 +34,12 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `HOH - Landscape Patch - Chillfurrow Farm.esp`
    - `HOH - Starting Choices Tweak.esp`  
       - Added shields and animated armory weapons, removed extra health potions
+- Removed the following custom patches
+   - `HOH - Water for ENB patches.esp`
+   - `HOH - Levelup Tweak.esp`
 - Removed redundant `HOH - DX Crimson Blood Armor Patch`
 - Updated a few Synthesis patchers
+- Replaced ExperienceMutagenPatcher with Requiem - Experience patcher in Synthesis Output
 - Tweaked `Experience.ini` for more forgiving early game level ups
 
 ---
