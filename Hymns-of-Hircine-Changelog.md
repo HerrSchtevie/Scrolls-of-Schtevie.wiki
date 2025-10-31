@@ -9,6 +9,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [Missives - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/69617)   
 [OBody Next Generation - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/77336)  
+[Immersive Spell Learning - DESTified](https://www.nexusmods.com/skyrimspecialedition/mods/45514)  
 [Wintersun - Faiths of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/22506) and **all** relevant dependencies and patches  
 
 ---
