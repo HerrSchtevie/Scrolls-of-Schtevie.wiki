@@ -28,8 +28,6 @@ NONE
 
 ## Tweaks
 
-- Added/edited the following custom patches
-   - `SOS - .esp`  
 - Updated a few Synthesis patchers
 
 ---
