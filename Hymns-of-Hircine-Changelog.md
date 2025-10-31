@@ -1,3 +1,38 @@
+# HOH 0.9.3 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+[Immersive Equipment Displays - Unequip When Nude - By Radish Cat](https://www.nexusmods.com/skyrimspecialedition/mods/133473)   
+
+---
+
+## Updates
+
+[Kaidan AIO](https://kaidanmod.com/all-in-one-installer/) - Thanks, [Han](https://next.nexusmods.com/profile/hanshotfirst01?gameId=1704)!  
+[Serana Dialogue Add-On](https://www.nexusmods.com/skyrimspecialedition/mods/32161)  
+
+---
+
+## Removals 
+
+[Serana's Hood Fix](https://www.nexusmods.com/skyrimspecialedition/mods/20243)  
+
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches
+   - `SOS - .esp`  
+- 
+
+---
+
 # HOH 0.9.2 (Updated - 10.29.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
