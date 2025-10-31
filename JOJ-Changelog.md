@@ -28,8 +28,6 @@ NONE
 
 ## Tweaks
 
-- Added/edited the following custom patches
-   - `SOS - .esp`  
 - Removed redundant `JOJ - DX Crimson Blood Armor Patch`
 - Updated a few Synthesis patchers
 
