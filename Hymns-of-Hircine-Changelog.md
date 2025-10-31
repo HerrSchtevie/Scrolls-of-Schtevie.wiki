@@ -29,6 +29,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Added/edited the following custom patches
    - `SOS - .esp`  
 - Removed redundant `HOH - DX Crimson Blood Armor Patch`
+- Updated a few Synthesis patchers
 
 ---
 
