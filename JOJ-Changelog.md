@@ -7,7 +7,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-[Immersive Equipment Displays - Unequip When Nude - By Radish Cat](https://www.nexusmods.com/skyrimspecialedition/mods/133473)   
+[placeholder]()   
 
 ---
 
@@ -28,9 +28,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Tweaks
 
 - Added/edited the following custom patches
-   - `SOS - Greatbows Rebalanced.esp`  
-- Added `Water for ENB (Performance)` with different FOMOD selections for Performance profile
-- Made adjustments to `PapyrusTweaks.ini` to speed up script heavy processes
+   - `SOS - .esp`  
+- Removed redundant `JOJ - DX Crimson Blood Armor Patch`
 
 ---
 
