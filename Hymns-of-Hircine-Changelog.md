@@ -17,6 +17,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Updates
 
 [Kaidan AIO](https://kaidanmod.com/all-in-one-installer/) - Thanks, [Han](https://next.nexusmods.com/profile/hanshotfirst01?gameId=1704)!  
+[Vayne Remastered - OStim](https://www.patreon.com/posts/vayne-remastered-141314449)   - Thanks, [ColdSun](https://next.nexusmods.com/profile/coldsun1187?gameId=1704)!  
 
 ---
 
