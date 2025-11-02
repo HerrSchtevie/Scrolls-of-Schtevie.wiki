@@ -23,6 +23,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [SkyParkour v3 - Procedural Parkour and Climbing Framework (SPPF)](https://www.nexusmods.com/skyrimspecialedition/mods/132292)  
 [Synthesis](https://github.com/Mutagen-Modding/Synthesis/releases)  
 [Pandora Behaviour Engine Plus](https://www.nexusmods.com/skyrimspecialedition/mods/133232)  
+[OBody Next Generation](https://www.nexusmods.com/skyrimspecialedition/mods/77016)  
 
 ---
 
