@@ -19,7 +19,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [Kaidan AIO](https://kaidanmod.com/all-in-one-installer/) - Thanks, [Han](https://next.nexusmods.com/profile/hanshotfirst01?gameId=1704)!  
 [Vayne Remastered - OStim](https://www.patreon.com/posts/vayne-remastered-141314449)   - Thanks, [ColdSun](https://next.nexusmods.com/profile/coldsun1187?gameId=1704)!  
-[Improved Camera 2.0.0.905](https://discord.com/channels/1074109591966732328/1074110209397641217/1416985704944373791) - Discord link. Thanks, [ArranzCNL](https://next.nexusmods.com/profile/ArranzCNL?gameId=1704)    
+[Improved Camera 2.0.0.905](https://discord.com/channels/1074109591966732328/1074110209397641217/1416985704944373791) - Discord link. Thanks, [ArranzCNL](https://next.nexusmods.com/profile/ArranzCNL?gameId=1704)!      
 [SkyParkour v3 - Procedural Parkour and Climbing Framework (SPPF)](https://www.nexusmods.com/skyrimspecialedition/mods/132292)  
 [Synthesis](https://github.com/Mutagen-Modding/Synthesis/releases)  
 
