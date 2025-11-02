@@ -12,7 +12,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Immersive Spell Learning - DESTified](https://www.nexusmods.com/skyrimspecialedition/mods/45514)  
 [Wintersun - Faiths of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/22506) and **all** relevant dependencies and patches  
 [At Your Own Pace - Main Quest](https://www.nexusmods.com/skyrimspecialedition/mods/52704)  
-[Synthesis](https://github.com/Mutagen-Modding/Synthesis/releases)  
 
 ---
 
@@ -22,6 +21,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Vayne Remastered - OStim](https://www.patreon.com/posts/vayne-remastered-141314449)   - Thanks, [ColdSun](https://next.nexusmods.com/profile/coldsun1187?gameId=1704)!  
 [Improved Camera 2.0.0.905](https://discord.com/channels/1074109591966732328/1074110209397641217/1416985704944373791) - Discord link  
 [SkyParkour v3 - Procedural Parkour and Climbing Framework (SPPF)](https://www.nexusmods.com/skyrimspecialedition/mods/132292)  
+[Synthesis](https://github.com/Mutagen-Modding/Synthesis/releases)  
 
 ---
 
