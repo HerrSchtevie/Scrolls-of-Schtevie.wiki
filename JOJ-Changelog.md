@@ -1,4 +1,4 @@
-# JOJ 4.1.3 (WORK IN PROGRESS)
+# JOJ 4.2.0 (WORK IN PROGRESS)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
@@ -17,6 +17,11 @@ NONE
 [Serana Dialogue Add-On](https://www.nexusmods.com/skyrimspecialedition/mods/32161)  
 [Serana Dialogue Add-On Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/70782)  
 [Vayne Remastered - OStim](https://www.patreon.com/posts/vayne-remastered-141314449)   - Thanks, [ColdSun](https://next.nexusmods.com/profile/coldsun1187?gameId=1704)!  
+[Improved Camera 2.0.0.905](https://discord.com/channels/1074109591966732328/1074110209397641217/1416985704944373791) - Discord link. Thanks, [ArranzCNL](https://next.nexusmods.com/profile/ArranzCNL?gameId=1704)!      
+[SkyParkour v3 - Procedural Parkour and Climbing Framework (SPPF)](https://www.nexusmods.com/skyrimspecialedition/mods/132292)  
+[Synthesis](https://github.com/Mutagen-Modding/Synthesis/releases)  
+[Pandora Behaviour Engine Plus](https://www.nexusmods.com/skyrimspecialedition/mods/133232)  
+[OBody Next Generation](https://www.nexusmods.com/skyrimspecialedition/mods/77016)  
 
 ---
 
