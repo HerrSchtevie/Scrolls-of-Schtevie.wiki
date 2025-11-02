@@ -50,6 +50,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Updated a few Synthesis patchers
 - Replaced ExperienceMutagenPatcher with Requiem - Experience patcher in Synthesis Output
 - Tweaked `Experience.ini` for more forgiving early game level ups
+- Tweaked a few MCM Recordings to adjust keybinds
 
 ---
 
