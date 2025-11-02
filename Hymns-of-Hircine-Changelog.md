@@ -11,6 +11,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [OBody Next Generation - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/77336)  
 [Immersive Spell Learning - DESTified](https://www.nexusmods.com/skyrimspecialedition/mods/45514)  
 [Wintersun - Faiths of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/22506) and **all** relevant dependencies and patches  
+[At Your Own Pace - Main Quest](https://www.nexusmods.com/skyrimspecialedition/mods/52704)  
 
 ---
 
@@ -38,6 +39,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `HOH - GMST Tweaks.esp`  
    - `HOH - AP Missile - No Locked Doors.esp`  
    - `HOH - Landscape Patch - Chillfurrow Farm.esp`
+   - `HOH - At Your Own Pace.esp`
    - `HOH - Starting Choices Tweak.esp`  
       - Added shields and animated armory weapons, removed extra health potions
 - Removed the following custom patches
