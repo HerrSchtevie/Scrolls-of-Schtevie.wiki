@@ -12,6 +12,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Immersive Spell Learning - DESTified](https://www.nexusmods.com/skyrimspecialedition/mods/45514)  
 [Wintersun - Faiths of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/22506) and **all** relevant dependencies and patches  
 [At Your Own Pace - Main Quest](https://www.nexusmods.com/skyrimspecialedition/mods/52704)  
+[Synthesis](https://github.com/Mutagen-Modding/Synthesis/releases)  
 
 ---
 
