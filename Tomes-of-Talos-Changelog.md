@@ -1,4 +1,4 @@
-# TOT 2.0.4 (WORK IN PROGRESS)
+# TOT 2.0.4 (Updated - 11.03.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
