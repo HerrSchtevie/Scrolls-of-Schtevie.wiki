@@ -118,7 +118,7 @@ Use these alongside the list-specific guides for the best experience.
   Full install guide, system requirements, and Wabbajack instructions.
 
 - [📝 DOD Changelog](Diaries-of-Dibella-Changelog)  
-  Version history and update log for Hymns of Hircine.
+  Version history and update log for Diaries of Dibella.
 
 - [🧭 DOD Gameplay Guide](DOD-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.
