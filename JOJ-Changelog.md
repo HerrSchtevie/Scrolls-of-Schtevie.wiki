@@ -28,7 +28,7 @@ NONE
 ## Removals 
 
 [Serana's Hood Fix](https://www.nexusmods.com/skyrimspecialedition/mods/20243)  
-
+[OStim Standalone Improved Camera Configuration](https://www.nexusmods.com/skyrimspecialedition/mods/118089)  
 
 ---
 
