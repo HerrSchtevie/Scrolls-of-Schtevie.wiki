@@ -54,6 +54,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Replaced ExperienceMutagenPatcher with Requiem - Experience patcher in Synthesis Output
 - Tweaked `Experience.ini` for more forgiving early game level ups
 - Tweaked a few MCM Recordings to adjust keybinds
+- Moved [Vampire Lord Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/89538) under [XP32 Maximum Skeleton Special Extended - XPMSSE](https://www.nexusmods.com/skyrimspecialedition/mods/1988) in load order
 
 ---
 
