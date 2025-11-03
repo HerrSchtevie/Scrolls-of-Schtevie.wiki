@@ -36,6 +36,7 @@ NONE
 
 - Removed redundant `JOJ - DX Crimson Blood Armor Patch`
 - Updated a few Synthesis patchers
+- Moved [Vampire Lord Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/89538) under [XP32 Maximum Skeleton Special Extended - XPMSSE](https://www.nexusmods.com/skyrimspecialedition/mods/1988) in load order
 
 ---
 
