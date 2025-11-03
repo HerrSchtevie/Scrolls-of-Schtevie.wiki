@@ -43,7 +43,7 @@ Combat is brutal, punishing, and designed to test both your skill and your deter
 • [The Last Breath - Combat Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/162646)﻿, made exclusively for HOH by [Heisen](https://next.nexusmods.com/profile/drheisen?gameId=1704)﻿.﻿  
 • [True directional movement](https://www.nexusmods.com/skyrimspecialedition/mods/51614)﻿, stamina-based dodge rolling.  
 • Perk overhaul from [Synergy - Skills and Perks Reimagined](https://www.nexusmods.com/skyrimspecialedition/mods/72352)﻿
-with support from [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219)﻿, [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043)﻿, [Sacrilege](https://www.nexusmods.com/skyrimspecialedition/mods/42408)﻿, [Growl](https://www.nexusmods.com/skyrimspecialedition/mods/31245)﻿, and [Gods & Worship](https://www.nexusmods.com/skyrimspecialedition/mods/45011)﻿.  
+with support from [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219)﻿, [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043)﻿, [Sacrilege](https://www.nexusmods.com/skyrimspecialedition/mods/42408)﻿, [Growl](https://www.nexusmods.com/skyrimspecialedition/mods/31245)﻿, and [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506)﻿.  
 
 ---
 
