@@ -137,7 +137,7 @@ Use these alongside the list-specific guides for the best experience.
   Full install guide, system requirements, and Wabbajack instructions.
 
 - [📝 MOM Changelog](Mantras-of-Mara-Changelog)  
-  Version history and update log for Hymns of Hircine.
+  Version history and update log for Mantras of Mara.
 
 - [🧭 MOM Gameplay Guide](MOM-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.
