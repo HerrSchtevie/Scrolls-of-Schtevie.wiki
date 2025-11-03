@@ -76,7 +76,8 @@ Occasionally, **boss chests** may reward you with a **Skyshard**, granting a fre
 ### ⛪ **Religion**
 
 If you intend to engage with the religion system, please review:  
-[Gods and Worship](https://www.nexusmods.com/skyrimspecialedition/mods/45011)
+
+[Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506)  
 
 Choosing and glorifying a deity is optional, but offers both **mechanical and narrative rewards**.  
 If you wish to begin your devotion immediately, read the **book in your inventory** after character creation.
