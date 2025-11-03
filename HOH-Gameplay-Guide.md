@@ -98,7 +98,8 @@ This encourages a balanced approach between **adventuring** and **practice**.
 You can’t grind a skill to 100 without venturing into the world, but over-leveling your character without improving your combat skills can be dangerous.
 
 For detailed information, see:  
-[Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751)
+
+[Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751)  
 
 > ⚠️ Remember: You cannot gain skill levels in any skill you have not yet unlocked.
 
