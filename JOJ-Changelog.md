@@ -1,3 +1,35 @@
+# JOJ 4.1.4 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+Added back [OStim Standalone Improved Camera Configuration](https://www.nexusmods.com/skyrimspecialedition/mods/118089)  
+
+---
+
+## Updates
+
+NONE
+
+---
+
+## Removals 
+
+NONE
+
+---
+
+## Tweaks
+
+- Reverted [SkyParkour v3 - Procedural Parkour and Climbing Framework (SPPF)](https://www.nexusmods.com/skyrimspecialedition/mods/132292) to previously used version
+- Reverted [Improved Camera SE](https://www.nexusmods.com/skyrimspecialedition/mods/93962) to previously used version
+
+---
+
 # JOJ 4.1.3 (Updated - 11.03.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
