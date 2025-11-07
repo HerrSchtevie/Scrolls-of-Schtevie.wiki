@@ -81,7 +81,7 @@ We need to change the path to our new ones.
 5. Click apply.
 
 *** Some of the empty mod folders you have made do not have corresponding tools.
-The main ones you need to set the path for are: BodySlide, Pandora, Synthesis & Easy NPC. ***
+The main ones you need to set the path for are: BodySlide, Pandora, Synthesis, and NPC2. ***
 
 6. Close the executables window and run BodySlide.
 
