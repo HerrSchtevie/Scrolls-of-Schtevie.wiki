@@ -1,3 +1,43 @@
+# HOH 1.1.0 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+[Simple CC Backpack Rebalance](https://www.nexusmods.com/skyrimspecialedition/mods/70628)  
+[Elsopa - Big Backpack HD](https://www.nexusmods.com/skyrimspecialedition/mods/36445)  
+[HDT-SMP Creation Backpacks](https://www.nexusmods.com/skyrimspecialedition/mods/154157?tab=files&file_id=647641)  
+[Campfire - Rebalanced Backpacks](https://www.nexusmods.com/skyrimspecialedition/mods/66487)  
+[Sunhelm and Campfire Balance Tweaks - Unyielding and Backpacks Nerf - CCOR Support](https://www.nexusmods.com/skyrimspecialedition/mods/125362)  
+
+---
+
+## Updates
+
+NONE
+
+---
+
+## Removals 
+
+[Arclight](https://www.nexusmods.com/skyrimspecialedition/mods/90405)  
+[Prevent Overabundance Of Plunder](https://www.nexusmods.com/skyrimspecialedition/mods/160397)  
+[Backpack Repositioner - Immersive Equipment Displays](https://www.nexusmods.com/skyrimspecialedition/mods/100113)  
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches
+   - `HOH - Moon and Star Rebalanced.esp`  
+- Changed 3BA FOMOD Settings to `Lite` and rebuilt bodyslides
+
+
+---
+
 # HOH 1.0.1 (Updated - 11.04.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
