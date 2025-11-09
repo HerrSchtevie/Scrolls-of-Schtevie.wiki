@@ -33,7 +33,14 @@ NONE
 
 - Added/edited the following custom patches
    - `HOH - Moon and Star Rebalanced.esp`  
-- Changed 3BA FOMOD Settings to `Lite` and rebuilt bodyslides
+- Changed 3BA FOMOD Settings to `Lite` and rebuilt bodyslides  
+- Included custom IED Preset to include unequiping when naked, helmet on back and showing in hands when equipping, items on horses, misc quest items, backpacks, headhunter, and carcasses
+- Adjusted/fixes MCM Recorders for Shadows of Skyrim and Deadly Dragons  
+- Fixed keymapping for Quick Follower Commands
+- Made adjustments to the following ini/json files:
+   - QuickLoot IE
+   - Immersive Spell Learning
+   - Immersive Hunting
 
 
 ---
