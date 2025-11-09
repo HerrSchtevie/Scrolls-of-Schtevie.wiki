@@ -80,7 +80,7 @@ If you intend to engage with the religion system, please review:
 [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506)  
 
 Choosing and glorifying a deity is optional, but offers both **mechanical and narrative rewards**.  
-If you wish to begin your devotion immediately, read the **book in your inventory** after character creation.
+You may select a deity shortly after character creation, or through gameplay as your character progresses.
 
 ---
 
@@ -114,7 +114,7 @@ Hymns of Hircine enhances vampirism and lycanthropy through the following mods:
 - [Moonlight Tales Mini — Highly Compatible Werewolf and Werebear Addon](https://www.nexusmods.com/skyrimspecialedition/mods/85234)
 
 These provide a **more immersive, balanced, and rewarding** experience for players embracing a cursed path.  
-Use **Moonlight Tales Mini** to further customize your werewolf’s appearance.
+Use the **Moonlight Tales Mini ** MCM to further customize your werewolf’s appearance.
 
 ---
 
@@ -294,20 +294,10 @@ Penitus Oculatus
 The **Vicn series of quests** require more specific preparation and progression. To access this interconnected storyline, follow these steps:
 
 #### Prerequisites:
-1. Begin the **main quest** and learn all three words of **Unrelenting Force**.
-2. Become the **Archmage of Winterhold**.
-3. Complete **Arniel's Endeavors** and find the **Tools of Kagrenac**.
-4. Acquire the **Oghma Infinium** and the **Wabbajack**.
-5. Claim the **Helm of Yngol** from Yngol Barrow.
-6. Obtain the **Staff of Worms** from Gallows Hall.
-
-#### Once completed:
-- You will encounter strange events near **Solitude**.
-- This will begin the first Vicn quest mod: **Dac0da**.
-- Completing Dac0da plus **Dawnguard** and **House of Horrors** will unlock:
-  - **Vigilant**
-  - **Glenmoril**
-  - **Unslaad**
+* To begin DAc0da, you must first reach level 25 and explore Yngol's Barrow.
+* To begin Vigilant, you must first reach level 25 and complete House of Horrors.
+* To begin Glenmoril, you must complete Vigilant and Discerning the Transmundane
+* To begin Unslaad, you must complete all prior Vicn quests and the vanilla main and DLC quests.
 
 These quests are large, story-rich expansions with unique environments and mechanics. Approach them when you are ready for long-form, high-difficulty content.
 
