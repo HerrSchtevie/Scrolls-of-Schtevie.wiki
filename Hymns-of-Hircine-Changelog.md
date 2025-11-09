@@ -38,9 +38,9 @@ NONE
 - Adjusted/fixes MCM Recorders for Shadows of Skyrim and Deadly Dragons  
 - Fixed keymapping for Quick Follower Commands
 - Made adjustments to the following ini/json files:
-   - QuickLoot IE
-   - Immersive Spell Learning
-   - Immersive Hunting
+   - [QuickLoot IE](https://www.nexusmods.com/skyrimspecialedition/mods/120075)  
+   - [Immersive Spell Learning - DESTified](https://www.nexusmods.com/skyrimspecialedition/mods/45514)  
+   - [Immersive Hunting Animations](https://www.nexusmods.com/skyrimspecialedition/mods/96961)  
 
 
 ---
