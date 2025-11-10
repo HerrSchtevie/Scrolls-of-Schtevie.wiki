@@ -1,3 +1,36 @@
+# TOT 2.0.6 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+NONE
+
+---
+
+## Updates
+
+NONE
+
+---
+
+## Removals 
+
+NONE
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches
+   - `TOT - .esp`   
+- Fixed keymapping for Quick Follower Commands
+
+---
+
 # TOT 2.0.5 (Updated - 11.04.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
