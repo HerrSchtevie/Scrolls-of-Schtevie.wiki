@@ -28,6 +28,7 @@ NONE
 - Added/edited the following custom patches
    - `TOT - .esp`   
 - Fixed keymapping for Quick Follower Commands
+- Changed 3BA FOMOD Settings to `Lite` and rebuilt bodyslides 
 
 ---
 
