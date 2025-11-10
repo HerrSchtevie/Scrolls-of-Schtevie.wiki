@@ -27,8 +27,10 @@ NONE
 
 - Added/edited the following custom patches
    - `JOJ - .esp`   
+   - `OBody_presetDistributionConfig.json` to blacklist certain problematic mods/presets
 - Fixed keymapping for Quick Follower Commands
 - Changed 3BA FOMOD Settings to `Lite` and rebuilt bodyslides 
+
 
 ---
 
