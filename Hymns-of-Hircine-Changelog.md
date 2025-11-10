@@ -27,6 +27,7 @@ NONE
 
 - Added/edited the following custom patches
    - `HOH - .esp`  
+   - `OBody_presetDistributionConfig.json` to blacklist certain problematic mods/presets
 
 ---
 
