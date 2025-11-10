@@ -42,7 +42,6 @@ NONE
    - [Immersive Spell Learning - DESTified](https://www.nexusmods.com/skyrimspecialedition/mods/45514)  
    - [Immersive Hunting Animations](https://www.nexusmods.com/skyrimspecialedition/mods/96961)  
 
-
 ---
 
 # HOH 1.0.1 (Updated - 11.04.2025)
