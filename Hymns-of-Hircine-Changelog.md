@@ -1,3 +1,36 @@
+# HOH 1.1.1 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+NONE
+
+---
+
+## Updates
+
+NONE
+
+---
+
+## Removals 
+
+[Mortal Vitality - A Player Health Regen Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/143365)  
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches
+   - `HOH - .esp`  
+
+---
+
+
 # HOH 1.1.0 (Updated - 11.09.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
