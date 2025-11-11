@@ -19,7 +19,7 @@ NONE
 
 ## Removals 
 
-NONE
+[Wintersun Skillrate Alternative}(https://www.nexusmods.com/skyrimspecialedition/mods/60409)  
 
 ---
 
