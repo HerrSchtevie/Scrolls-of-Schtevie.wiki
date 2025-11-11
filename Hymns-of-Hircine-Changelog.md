@@ -19,7 +19,7 @@ NONE
 
 ## Removals 
 
-[Mortal Vitality - A Player Health Regen Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/143365)  
+NONE
 
 ---
 
