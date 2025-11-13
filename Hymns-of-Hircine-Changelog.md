@@ -20,6 +20,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Removals 
 
 [Wintersun Skillrate Alternative](https://www.nexusmods.com/skyrimspecialedition/mods/60409)   
+[Rest By Campfire - Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/96202)  
+[Rest by Campfire BOS and Frostfall Compatibility Patch](https://www.nexusmods.com/skyrimspecialedition/mods/159978)  
 
 ---
 
