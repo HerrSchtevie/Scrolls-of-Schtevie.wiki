@@ -28,6 +28,7 @@ NONE
 - Added/edited the following custom patches
    - `HOH - .esp`  
    - `OBody_presetDistributionConfig.json` to blacklist certain problematic mods/presets
+- Swapped out [Go To Bed - DAR-OAR and Vanilla patch by Xtudo - Sleeping Animations](<https://www.nexusmods.com/skyrimspecialedition/mods/43714>) with correct version to fix randomized sleeping animations
 
 ---
 
