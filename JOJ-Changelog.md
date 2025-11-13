@@ -30,6 +30,7 @@ NONE
 - Fixed keymapping for Quick Follower Commands
 - Changed 3BA FOMOD Settings to `Lite` and rebuilt bodyslides 
 - Swapped out [Go To Bed - DAR-OAR and Vanilla patch by Xtudo - Sleeping Animations](<https://www.nexusmods.com/skyrimspecialedition/mods/43714>) with correct version to fix randomized sleeping animations
+- Added `CraftingPullFromContainers.ini` to MCM and INI Settings to enable automatic access to your cloud storage from any crafting station
 
 
 ---
