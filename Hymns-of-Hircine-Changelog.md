@@ -32,6 +32,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Added `CraftingPullFromContainers.ini` to MCM and INI Settings to enable automatic access to your cloud storage from any crafting station
 - Removed Dawnguard Amor Distribution from Custom Outfit Distribution
 - Adjusted `SkyrimUncapper.ini` to buff XP for spells
+- Added another MCM Recording for Last Seed on top of the existing to resolve issues with recordings on new game
 
 ---
 
