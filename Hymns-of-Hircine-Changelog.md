@@ -13,7 +13,7 @@ NONE
 
 ## Updates
 
-NONE
+[Crash Logger SSE AE VR - PDB support](https://www.nexusmods.com/skyrimspecialedition/mods/59818)  
 
 ---
 
