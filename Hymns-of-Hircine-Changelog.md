@@ -16,7 +16,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Updates
 
 [Crash Logger SSE AE VR - PDB support](https://www.nexusmods.com/skyrimspecialedition/mods/59818)  
-[Fire and Blood - Deadly Dragons Patch](https://www.nexusmods.com/skyrimspecialedition/mods/156018?tab=files&file_id=686443&nmm=1)  
 
 ---
 
@@ -25,7 +24,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Wintersun Skillrate Alternative](https://www.nexusmods.com/skyrimspecialedition/mods/60409)   
 [Rest By Campfire - Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/96202)  
 [Rest by Campfire BOS and Frostfall Compatibility Patch](https://www.nexusmods.com/skyrimspecialedition/mods/159978)  
-[Fire and Blood - INSANE ESL](https://www.nexusmods.com/skyrimspecialedition/mods/156018?tab=files&file_id=680626&nmm=1)  
+[Fire And Blood - Legendary Dragon Combats](https://www.nexusmods.com/skyrimspecialedition/mods/156018)  
 
 ---
 
