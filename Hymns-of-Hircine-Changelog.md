@@ -8,6 +8,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Additions
 
 [Vayne Remastered - OStim Addon](https://www.patreon.com/posts/vayne-remastered-141314449)   - Thanks, [ColdSun](https://next.nexusmods.com/profile/coldsun1187?gameId=1704)!  
+[Fire and Blood Story Mode ESL](https://www.nexusmods.com/skyrimspecialedition/mods/156018?tab=files&file_id=680641&nmm=1)  
 
 ---
 
@@ -22,6 +23,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Wintersun Skillrate Alternative](https://www.nexusmods.com/skyrimspecialedition/mods/60409)   
 [Rest By Campfire - Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/96202)  
 [Rest by Campfire BOS and Frostfall Compatibility Patch](https://www.nexusmods.com/skyrimspecialedition/mods/159978)  
+[Fire and Blood - INSANE ESL](https://www.nexusmods.com/skyrimspecialedition/mods/156018?tab=files&file_id=680626&nmm=1)  
 
 ---
 
