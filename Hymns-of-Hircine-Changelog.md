@@ -8,7 +8,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Additions
 
 [Vayne Remastered - OStim Addon](https://www.patreon.com/posts/vayne-remastered-141314449)   - Thanks, [ColdSun](https://next.nexusmods.com/profile/coldsun1187?gameId=1704)!  
-[Fire and Blood Story Mode ESL](https://www.nexusmods.com/skyrimspecialedition/mods/156018?tab=files&file_id=680641&nmm=1)  
 [iWant Frostfall Widgets](https://www.nexusmods.com/skyrimspecialedition/mods/35714)  
 
 ---
