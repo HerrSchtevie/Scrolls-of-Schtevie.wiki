@@ -9,6 +9,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [Vayne Remastered - OStim Addon](https://www.patreon.com/posts/vayne-remastered-141314449)   - Thanks, [ColdSun](https://next.nexusmods.com/profile/coldsun1187?gameId=1704)!  
 [iWant Frostfall Widgets](https://www.nexusmods.com/skyrimspecialedition/mods/35714)  
+[Kykvendi - Nerfed HP Regen for trolls](https://www.nexusmods.com/skyrimspecialedition/mods/135751?tab=files&file_id=604742&nmm=1)  
 
 ---
 
