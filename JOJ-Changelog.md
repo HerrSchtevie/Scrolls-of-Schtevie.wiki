@@ -32,6 +32,7 @@ NONE
 - Swapped out [Go To Bed - DAR-OAR and Vanilla patch by Xtudo - Sleeping Animations](<https://www.nexusmods.com/skyrimspecialedition/mods/43714>) with correct version to fix randomized sleeping animations
 - Added `CraftingPullFromContainers.ini` to MCM and INI Settings to enable automatic access to your cloud storage from any crafting station
 - Removed Dawnguard Amor Distribution from Custom Outfit Distribution
+- Fixed CTD issues with Immersive Wenches Outifts - Thanks, Rynfri!
 
 
 ---
