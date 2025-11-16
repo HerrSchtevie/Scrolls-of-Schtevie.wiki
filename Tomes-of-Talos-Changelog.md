@@ -7,7 +7,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-NONE
+[Battle Scythe Unique SPID](https://www.nexusmods.com/skyrimspecialedition/mods/112141?tab=files&file_id=532340&nmm=1)  
+[Yoana the Wanderer](https://www.nexusmods.com/skyrimspecialedition/mods/164506) - Thanks, [bridgeburnerr](https://next.nexusmods.com/profile/bridgeburnerr?gameId=1704)!   
 
 ---
 
@@ -19,13 +20,16 @@ NONE
 
 ## Removals 
 
-NONE
+[Battle Scythe - SPID](https://www.nexusmods.com/skyrimspecialedition/mods/135837)  
+[Spear of Skyrim - SPID](https://www.nexusmods.com/skyrimspecialedition/mods/136083)  
 
 ---
 
 ## Tweaks
 
 - Added/edited the following custom patches
+   - `SpearofSkyrim_DISTR.ini`  
+   - `BattleScythe_DISTR.ini`  
    - `OBody_presetDistributionConfig.json` to blacklist certain problematic mods/presets
 - Fixed keymapping for Quick Follower Commands
 - Changed 3BA FOMOD Settings to `Lite` and rebuilt bodyslides 
