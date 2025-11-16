@@ -8,32 +8,36 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Additions
 
 [Vayne Remastered - OStim Addon](https://www.patreon.com/posts/vayne-remastered-141314449)   - Thanks, [ColdSun](https://next.nexusmods.com/profile/coldsun1187?gameId=1704)!  
+[Battle Scythe Unique SPID](https://www.nexusmods.com/skyrimspecialedition/mods/112141?tab=files&file_id=532340&nmm=1)  
+[Yoana the Wanderer](https://www.nexusmods.com/skyrimspecialedition/mods/164506) - Thanks, [bridgeburnerr](https://next.nexusmods.com/profile/bridgeburnerr?gameId=1704)!   
 
 ---
 
 ## Updates
 
-NONE
+[Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) - Thanks, [Juntii](https://next.nexusmods.com/profile/Juntii?gameId=1704)!  
 
 ---
 
 ## Removals 
 
-NONE
+[Battle Scythe - SPID](https://www.nexusmods.com/skyrimspecialedition/mods/135837)  
+[Spear of Skyrim - SPID](https://www.nexusmods.com/skyrimspecialedition/mods/136083)  
 
 ---
 
 ## Tweaks
 
 - Added/edited the following custom patches 
+   - `SpearofSkyrim_DISTR.ini`  
+   - `BattleScythe_DISTR.ini` 
    - `OBody_presetDistributionConfig.json` to blacklist certain problematic mods/presets
 - Fixed keymapping for Quick Follower Commands
 - Changed 3BA FOMOD Settings to `Lite` and rebuilt bodyslides 
 - Swapped out [Go To Bed - DAR-OAR and Vanilla patch by Xtudo - Sleeping Animations](<https://www.nexusmods.com/skyrimspecialedition/mods/43714>) with correct version to fix randomized sleeping animations
 - Added `CraftingPullFromContainers.ini` to MCM and INI Settings to enable automatic access to your cloud storage from any crafting station
 - Removed Dawnguard Amor Distribution from Custom Outfit Distribution
-- Fixed CTD issues with Immersive Wenches Outifts - Thanks, Rynfri!
-
+- Fixed CTD issues with Immersive Wenches Outifts - Thanks, [Rynfri](https://next.nexusmods.com/profile/Rynfri)!  
 
 ---
 
