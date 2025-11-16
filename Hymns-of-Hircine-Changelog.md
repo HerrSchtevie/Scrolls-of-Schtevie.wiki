@@ -10,12 +10,15 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Vayne Remastered - OStim Addon](https://www.patreon.com/posts/vayne-remastered-141314449)   - Thanks, [ColdSun](https://next.nexusmods.com/profile/coldsun1187?gameId=1704)!  
 [iWant Frostfall Widgets](https://www.nexusmods.com/skyrimspecialedition/mods/35714)  
 [Kykvendi - Nerfed HP Regen for trolls](https://www.nexusmods.com/skyrimspecialedition/mods/135751?tab=files&file_id=604742&nmm=1)  
+[Battle Scythe Unique SPID](https://www.nexusmods.com/skyrimspecialedition/mods/112141?tab=files&file_id=532340&nmm=1)  
+[Yoana the Wanderer](https://www.nexusmods.com/skyrimspecialedition/mods/164506) - Thanks, [bridgeburnerr](https://next.nexusmods.com/profile/bridgeburnerr?gameId=1704)!   
 
 ---
 
 ## Updates
 
 [Crash Logger SSE AE VR - PDB support](https://www.nexusmods.com/skyrimspecialedition/mods/59818)  
+[Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) - Thanks, [Juntii](https://next.nexusmods.com/profile/Juntii?gameId=1704)!     
 
 ---
 
@@ -25,6 +28,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Rest By Campfire - Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/96202)  
 [Rest by Campfire BOS and Frostfall Compatibility Patch](https://www.nexusmods.com/skyrimspecialedition/mods/159978)  
 [Fire And Blood - Legendary Dragon Combats](https://www.nexusmods.com/skyrimspecialedition/mods/156018)  
+[Battle Scythe - SPID](https://www.nexusmods.com/skyrimspecialedition/mods/135837)  
+[Spear of Skyrim - SPID](https://www.nexusmods.com/skyrimspecialedition/mods/136083)  
 
 ---
 
@@ -50,7 +55,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Removed Dawnguard Amor Distribution from Custom Outfit Distribution
 - Adjusted `SkyrimUncapper.ini` to buff XP for spells
 - Added another MCM Recording for Last Seed on top of the existing to resolve issues with recordings on new game
-- Fixed CTD issues with Immersive Wenches Outifts - Thanks, Rynfri!
+- Fixed CTD issues with Immersive Wenches Outifts - Thanks, [Rynfri](https://next.nexusmods.com/profile/Rynfri)!  
 
 ---
 
