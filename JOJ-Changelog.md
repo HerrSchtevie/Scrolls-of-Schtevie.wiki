@@ -37,6 +37,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Swapped out [Go To Bed - DAR-OAR and Vanilla patch by Xtudo - Sleeping Animations](<https://www.nexusmods.com/skyrimspecialedition/mods/43714>) with correct version to fix randomized sleeping animations
 - Added `CraftingPullFromContainers.ini` to MCM and INI Settings to enable automatic access to your cloud storage from any crafting station
 - Removed Dawnguard Amor Distribution from Custom Outfit Distribution
+- Adjusted `enblocal.ini` in [AMON ENB](https://www.nexusmods.com/skyrimspecialedition/mods/99786) to have VSYNC disabled by default  
 - Fixed CTD issues with Immersive Wenches Outifts - Thanks, [Rynfri](https://next.nexusmods.com/profile/Rynfri)!  
 
 ---
