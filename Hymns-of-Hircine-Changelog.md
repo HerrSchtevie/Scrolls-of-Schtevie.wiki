@@ -49,6 +49,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `HOH - Survival Food Patch.esp`  
    - `HOH - Patch of the Hunt 1.2.0.esp`  
    - `HOH - Synergy Master Patch (no CACO).esp`  
+   - `SOS - Amorous Adventures Sybille Vampire Fix`  
    - `SpearofSkyrim_DISTR.ini`  
    - `BattleScythe_DISTR.ini`  
    - `OBody_presetDistributionConfig.json` to blacklist certain problematic mods/presets
