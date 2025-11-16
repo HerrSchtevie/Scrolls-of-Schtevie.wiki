@@ -57,6 +57,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Removed Dawnguard Amor Distribution from Custom Outfit Distribution
 - Adjusted `SkyrimUncapper.ini` to buff XP for spells
 - Added another MCM Recording for Last Seed on top of the existing to resolve issues with recordings on new game
+- Adjusted `enblocal.ini` in [AMON ENB](https://www.nexusmods.com/skyrimspecialedition/mods/99786) to have VSYNC disabled by default  
 - Fixed CTD issues with Immersive Wenches Outifts - Thanks, [Rynfri](https://next.nexusmods.com/profile/Rynfri)!  
 
 ---
