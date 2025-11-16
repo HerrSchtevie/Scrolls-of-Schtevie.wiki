@@ -29,6 +29,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Tweaks
 
 - Added/edited the following custom patches 
+   - `SOS - Amorous Adventures Sybille Vampire Fix`  
    - `SpearofSkyrim_DISTR.ini`  
    - `BattleScythe_DISTR.ini` 
    - `OBody_presetDistributionConfig.json` to blacklist certain problematic mods/presets
