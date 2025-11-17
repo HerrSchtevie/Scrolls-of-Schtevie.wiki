@@ -32,21 +32,21 @@
 
 ## ⚠️ Disclaimer
 
-Journals of Jyggalag (JOJ) is a Skyrim modlist designed for mature audiences. It includes NSFW content, OStim integration, and other adult-oriented modifications. Ensure you are legally allowed to access such content in your region before proceeding.
+Mantras of Mara (MOM) is a Skyrim modlist designed for mature audiences. It includes NSFW content, SexLab integration, and other adult-oriented modifications. Ensure you are legally allowed to access such content in your region before proceeding.
 
 ## 📌 Introduction
 
-Journals of Jyggalag (JOJ) is a NSFW Skyrim modlist combining stunning visuals, expanded quests, and rich lore integration for a cohesive and immersive experience. Featuring enhanced graphics, detailed landscapes, refined character models, and countless new storylines, JOJ transforms Skyrim into a vibrant, living world. With balanced gameplay improvements and performance tweaks, it offers a polished and captivating journey for both exploration and storytelling.
+Mantras of Mara (MOM) is a NSFW Skyrim modlist with full SexLab integration. Built around themes of love, compassion, and divine unity, it offers a warm and indulgent experience where pleasure becomes an expression of devotion. Centered on Mara\u2019s radiant grace, this list combines sensuality with elegance\u2014featuring an extensive collection of adult content, visual overhauls, and gameplay enhancements\u2014all crafted to embody the beauty and benevolence of the Mother Goddess herself.
 
 ## 📋 Features
 
 - **Two Unique Profiles Included:**  
-  JOJ offers two distinct profiles tailored to your preferred experience:  
+  MOM offers two distinct profiles tailored to your preferred experience:  
   - **Lord's Vision** – ENB with multiple preset options﻿, full graphics, and all features enabled 
   - **Performance** – Community Shaders﻿, same gameplay experience with optimized graphics for smoother play on lower-end systems
   
 - **Quest Mods:**  
-  JOJ includes a massive lineup of lore-rich, fully patched quests that expand Skyrim’s world with new factions, dungeons, and narratives. Major entries include:  
+  MOM includes a massive lineup of lore-rich, fully patched quests that expand Skyrim’s world with new factions, dungeons, and narratives. Major entries include:  
   Legacy of the Dragonborn, DAc0da, Vigilant, Glenmoril, Unslaad, The Forgotten City, Project AHO, Wyrmstooth, The Tools of Kagrenac, The Gray Cowl of Nocturnal, Sirenroot, Olenveld, Moon and Star, Legends of Aetherium, Heart of the Reach, Ascend, Sleepwalking into a Nightmare — and many more.
 
 - **Combat:**  
@@ -177,10 +177,10 @@ Before you begin, make sure you meet the following **hard requirements**:
    - In the **upper-left corner**, enable both:
      - ✅ **Show Unofficial Lists**
      - ✅ **Show NSFW Lists**
-   - Use the search bar to find **Journals of Jyggalag (JOJ)**.
+   - Use the search bar to find **Mantras of Mara**.
 
 5. **Select the Modlist**
-   - Click on **Journals of Jyggalag**.
+   - Click on **Mantras of Mara**.
    - Choose:
      - A **Download Location** – where Wabbajack will store mod archives. Select the `\downloaded mods` directory from step 3. 
        📦 Requires approximately **288 GB of free space**.
@@ -231,7 +231,7 @@ Once Wabbajack finishes, you're not quite ready to jump in yet — follow these 
 
 ### 2. **Select Your Profile (and Stick With It)**
 
-Journals of Jyggalag includes **two distinct profiles**, each preconfigured with its own settings, tool outputs, and game experience.  
+Mantras of Mara includes **two distinct profiles**, each preconfigured with its own settings, tool outputs, and game experience.  
 You can select your profile from the **dropdown in the upper-left corner of MO2** (just above the mod pane).
 
 | Profile Name                | Description                                                                 |
@@ -252,20 +252,20 @@ You can select your profile from the **dropdown in the upper-left corner of MO2*
 
 ### 3. **Configure JOJ to your preferences**
 
-Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Journals of Jyggalag is built to adapt — but it expects you to pick your setup and stick with it.
+Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Mantras of Mara is built to adapt — but it expects you to pick your setup and stick with it.
 
 ---
 
 ### 🖥️ Widescreen & Resolution Support
 
-Journals of Jyggalag includes full widescreen support with UI presets for all major aspect ratios. These options are found near the **bottom of MO2** under the **`Resolution Presets`** separator (highlighted in blue).
+Mantras of Mara includes full widescreen support with UI presets for all major aspect ratios. These options are found near the **bottom of MO2** under the **`Resolution Presets`** separator (highlighted in blue).
 
 - **✅ Always enabled:**
-  - `JOJ - Core UI`
+  - `MOM - Core UI`
 
 - **Choose one (and only one) based on your monitor:**
-  - `JOJ - 21x9 UI Patch` → for ultrawide (21:9)
-  - `JOJ - 32x9 UI Patch` → for super ultrawide (32:9)
+  - `MOM - 21x9 UI Patch` → for ultrawide (21:9)
+  - `MOM - 32x9 UI Patch` → for super ultrawide (32:9)
 
  ![image](https://github.com/user-attachments/assets/ff60a2cb-7e4e-4d2c-924f-cd0279052a10)
 
@@ -307,7 +307,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 ### 4. **Set the Executable and Launch the Game**
 
-- Ensure **`Journals of Jyggalag`** is selected as the modlist in the **top-right executable dropdown** in MO2.
+- Ensure **`Mantras of Mara`** is selected as the modlist in the **top-right executable dropdown** in MO2.
 - Click **Run** to start the game.
 
 > ⚠️ **Important Warning: Never Click "Unlock" in MO2**
@@ -353,7 +353,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 For more information on controller support, NPC management, and running essential tools, check out the following:
 
-- [🧭 JOJ Gameplay Guide](JOJ-Gameplay-Guide)  
+- [🧭 MOM Gameplay Guide](MOM-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.  
 
 - [🛠️ SOS Tool Running Guide](SOS-Tool-Running-Guide)  
@@ -378,7 +378,7 @@ For more information on controller support, NPC management, and running essentia
 
 ## ⚖️ Rule 11 – Modlist Modification Disclaimer
 
-By choosing to modify or tweak **Journals of Jyggalag (JOJ)** in any way — whether by adding mods, changing load order, editing settings, or rebuilding components — you are doing so at your own risk.
+By choosing to modify or tweak **Mantras of Mara (MOM)** in any way — whether by adding mods, changing load order, editing settings, or rebuilding components — you are doing so at your own risk.
 
 > 🛠️ **You have effectively voided your warranty.**
 
@@ -401,7 +401,7 @@ Thank you for respecting the work that went into JOJ, and for being part of the 
 If you encounter issues:
 - Check your install directory for errors.
 - Ensure all prerequisites are installed correctly.
-- Visit the Wabbajack Discord or Scrolls of Schtevie Discord for assistance.
+- Visit the Wabbajack Discord or The Modding Bordello Discord for assistance.
 
 ## 🤝 Credits & Permissions
 
@@ -435,7 +435,7 @@ If you encounter issues:
 
 ## 💬 Thank You
 
-Thank you for taking the time to install and experience **Journals of Jyggalag**. This project is a passion-driven labor of love built on the shoulders of an incredible modding community.
+Thank you for taking the time to install and experience **Mantras of Mara**. This project is a passion-driven labor of love built on the shoulders of an incredible modding community.
 
 Whether you're here for the lore, the visuals, the chaos, or the adult content — I truly appreciate you choosing JOJ as your journey through Skyrim.
 
