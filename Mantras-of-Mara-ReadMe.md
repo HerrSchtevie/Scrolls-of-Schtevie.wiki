@@ -184,7 +184,7 @@ Before you begin, make sure you meet the following **hard requirements**:
    - Choose:
      - A **Download Location** – where Wabbajack will store mod archives. Select the `\downloaded mods` directory from step 3. 
        📦 Requires approximately **288 GB of free space**.
-     - An **Installation Location** – where the modlist will be fully installed and run from. Create a `\JOJ` directory in the \modlists folder from step 3.
+     - An **Installation Location** – where the modlist will be fully installed and run from. Create a `\MOM` directory in the \modlists folder from step 3.
        💾 Requires approximately **579 GB of free space**.  
        ⚠️ **This must be on an SSD** for performance and stability.
           Note that SSDs perform *very poorly* when over 85-90% capacity. Don't try to cram this onto a drive where it will only barely fit.
@@ -250,7 +250,7 @@ You can select your profile from the **dropdown in the upper-left corner of MO2*
 
 ---
 
-### 3. **Configure JOJ to your preferences**
+### 3. **Configure MOM to your preferences**
 
 Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Mantras of Mara is built to adapt — but it expects you to pick your setup and stick with it.
 
@@ -284,7 +284,7 @@ Mantras of Mara includes full widescreen support with UI presets for all major a
 
 ### 🎮 Controller Support (Optional)
 
-Controller support is fully integrated into JOJ — but all related mods are **disabled by default** so players can opt in manually. To enable controller support:
+Controller support is fully integrated into MOM — but all related mods are **disabled by default** so players can opt in manually. To enable controller support:
 
 1. Scroll to the **`Controller Support`** separator in MO2 (highlighted in blue).
 2. **Enable all of the following mods**:
@@ -324,7 +324,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 - Skyrim’s default save and load system has long-standing issues that can introduce corruption into your saves over time. This corruption accumulates, eventually rendering saves unstable or unplayable. These are limitations of the Skyrim engine itself, not conflicts with this modlist.
 
-- To address this, we include Skyrim Save System Overhaul 3 (SSSO3). This mod ensures that saves are only written when the engine can safely create a clean file, greatly reducing the chance of progressive corruption. Refer to our [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Gameplay-Guide#-skyrim-save-system-overhaul-3) for configuration instructions.
+- To address this, we include Skyrim Save System Overhaul 3 (SSSO3). This mod ensures that saves are only written when the engine can safely create a clean file, greatly reducing the chance of progressive corruption. Refer to our [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide#-skyrim-save-system-overhaul-3) for configuration instructions.
 
 - When SSSO3 displays a “Saving Delayed” message, it means the engine is too busy to make a clean save. To improve your chances of saving safely:
   -    Exit dialogues and menus
@@ -336,7 +336,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 - Loading during play is even riskier than saving. When you reload mid-session, leftover data from the current session mixes with the new one; then, the next time you save, that bad data is baked into your save file from then on.
   -    Never quickload.
   -    Always exit to desktop and restart Skyrim before loading another save, including when reloading after death.
-  -    Again, this guidance applies to all Skyrim configurations, not just JOJ.
+  -    Again, this guidance applies to all Skyrim configurations, not just MOM.
 
 - To reduce the number of reloads you’ll need to perform, the list includes the Acheron death alternative mod. While it won’t prevent every death, it will minimize situations where you’re forced to reload. Feel free to use a different death alternative if you prefer.
  
@@ -390,9 +390,9 @@ While we absolutely encourage learning and modding, please understand that:
 
 That said, we understand modding is fun and personal. If you're stuck after making changes, you may post in the `🛡️ Grey Aegis` channel on our [Discord server](https://discord.gg/8ZCa7w8BZQ). Help is not guaranteed — but if we can (and want to), we may offer guidance.
 
-Thank you for respecting the work that went into JOJ, and for being part of the community!
+Thank you for respecting the work that went into MOM, and for being part of the community!
 
-➡️ [Here is the in-depth guide to help you out if you really want to modify the list.](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Rule-11-Guide)
+➡️ [Here is the in-depth guide to help you out if you really want to modify the list.](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-Rule-11-Guide)
 
 ---
 
@@ -437,7 +437,7 @@ If you encounter issues:
 
 Thank you for taking the time to install and experience **Mantras of Mara**. This project is a passion-driven labor of love built on the shoulders of an incredible modding community.
 
-Whether you're here for the lore, the visuals, the chaos, or the adult content — I truly appreciate you choosing JOJ as your journey through Skyrim.
+Whether you're here for the lore, the visuals, the chaos, or the adult content — I truly appreciate you choosing MOM as your journey through Skyrim.
 
 If you enjoyed the list, consider joining the [Discord](https://discord.gg/8ZCa7w8BZQ), sharing your screenshots, and helping others in the community. Your feedback, bug reports, and kind words help keep this project alive and growing.
 
