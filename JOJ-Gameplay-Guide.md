@@ -213,21 +213,17 @@ Penitus Oculatus
 
 The **Vicn series of quests** require more specific preparation and progression. To access this interconnected storyline, follow these steps:
 
-#### Prerequisites:
-1. Begin the **main quest** and learn all three words of **Unrelenting Force**.
-2. Become the **Archmage of Winterhold**.
-3. Complete **Arniel's Endeavors** and find the **Tools of Kagrenac**.
-4. Acquire the **Oghma Infinium** and the **Wabbajack**.
-5. Claim the **Helm of Yngol** from Yngol Barrow.
-6. Obtain the **Staff of Worms** from Gallows Hall.
+#### DAc0da
+To commence this quest you must reach level 25 and complete Yngol's Barrow.
 
-#### Once completed:
-- You will encounter strange events near **Solitude**.
-- This will begin the first Vicn quest mod: **Dac0da**.
-- Completing Dac0da plus **Dawnguard** and **House of Horrors** will unlock:
-  - **Vigilant**
-  - **Glenmoril**
-  - **Unslaad**
+#### Vigilant
+To commence this quest you must reach level 25 and complete House of Horrors.
+
+#### Glen Moril
+To commence this quest you must complete Vigilant and Discerning the Transmundane.
+
+#### Unslaad
+To commence this capstone quest, you must complete the three preceding Vicn quests as well as defeating Alduin.
 
 These quests are large, story-rich expansions with unique environments and mechanics. Approach them when you are ready for long-form, high-difficulty content.
 
