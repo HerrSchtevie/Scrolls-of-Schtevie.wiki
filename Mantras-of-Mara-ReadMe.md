@@ -59,7 +59,7 @@ Mantras of Mara (MOM) is a NSFW Skyrim modlist with full SexLab integration. Bui
   Includes a wide range of high-quality, lore-friendly armors (as well as NSFW armors/clothing) and weapons curated for visual consistency and seamless distribution across leveled lists.
 
 - **NSFW & OStim Integration:**  
-  JOJ integrates OStim Standalone, OBody, HIMBO, and 3BA with immersive balance. All adult content is carefully implemented — no defeat mods, no excessive scripts, and no forced interactions.
+  MOM integrates SexLab P+, OBody, HIMBO, and 3BA with immersive balance. All adult content is carefully implemented.
 
 - **Comprehensive NPC Overhauls:**  
   Nearly every NPC in Skyrim has been visually enhanced through a custom EasyNPC merge for maximum compatibility and consistency.
