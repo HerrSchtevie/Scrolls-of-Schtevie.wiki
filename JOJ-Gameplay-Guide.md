@@ -281,7 +281,7 @@ This is a known issue caused by **Soul Cairn markers** from the Atlas MCM.
 
 1. Open the **Mod Configuration Menu (MCM)**
 2. Navigate to the **Atlas** settings
-3. Go to the **Vanilla** section
+3. Go to the **Atlas Map Markers** section
 4. **Disable** the set of markers for the **Soul Cairn**
 
 This will remove the “?” markers from your world map and prevent confusion while exploring.
