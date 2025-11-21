@@ -127,6 +127,7 @@ Before continuing, make sure these system components are installed — they are 
 
 - [Microsoft Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 - [.NET SDK](https://dotnet.microsoft.com/download) - both .NET 8 and .NET 9 are required
+- -we recommend you NOT install .NET 10, and uninstall it if it is installed. We have seen many examples of tool failures when .NET 10 is present.
 - [.NET Framework](https://dotnet.microsoft.com/download/dotnet-framework)
 
 If you're unsure whether these are already installed, it's safe to install them again — they will update or repair as needed.
