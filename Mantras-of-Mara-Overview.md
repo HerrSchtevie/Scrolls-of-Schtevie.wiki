@@ -81,6 +81,7 @@ MOM delivers a divine, erotic gameplay experience built on SexLab, romance, and 
 • Extensive SLP+ addons and quest content, featuring a large suite of [Shadowman’s mods](https://next.nexusmods.com/profile/shadowman2777?gameId=1704)﻿
 • Optional defeat mechanics tuned for balanced, erotic encounters
 • Sensual content ranging from soft intimacy to bolder experiences
+
 ---
 
 ## 🧑‍🤝‍🧑 NPC & Follower Overhauls
