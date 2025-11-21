@@ -161,8 +161,10 @@ Before you begin, make sure you meet the following **hard requirements**:
      Do **not** change any settings or start a game — just reach the main menu, download the Creation Kit content via the popup, then close it.
    - Install the **Skyrim Special Edition Creation Kit** from the *Tools* section in your Steam Library.  
      ✅ Make sure it’s installed on the **same drive** as Skyrim AE.  
-     ⚠️ **Do not install the regular Skyrim Creation Kit** — it is not compatible and will not work with this modlist.  
-     ❌ **DO NOT SKIP THIS STEP**. Creation Kit is not the same as Creators Club. You must have BOTH Creation Kit AND Creators Club installed to proceed.
+
+     ⚠️ **Do not install the regular Skyrim Creation Kit** — it is not compatible and will not work with this modlist.
+  
+     ❌ **DO NOT SKIP THIS STEP**. Creation Kit is not the same as Creation Club. You must have BOTH Creation Kit AND Creation Club installed to proceed.
    - **Launch the Creation Kit once** to initialize its content, allow it to complete downloading, then close it.  
 
 3. **Create folders and Defender exceptions**
