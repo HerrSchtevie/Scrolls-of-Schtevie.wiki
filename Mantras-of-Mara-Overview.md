@@ -77,10 +77,10 @@ All quests are patched and rebalanced to feel like natural parts of the game wor
 
 MOM delivers a divine, erotic gameplay experience built on SexLab, romance, and sensual danger.
 
-• [SexLab P+ Framework](https://www.loverslab.com/files/file/25318-sexlab-p/)﻿ with curated animations, romance, and pleasure systems
-• Extensive SLP+ addons and quest content, featuring a large suite of [Shadowman’s mods](https://next.nexusmods.com/profile/shadowman2777?gameId=1704)﻿
-• Optional defeat mechanics tuned for balanced, erotic encounters
-• Sensual content ranging from soft intimacy to bolder experiences
+• [SexLab P+ Framework](https://www.loverslab.com/files/file/25318-sexlab-p/)﻿ with curated animations, romance, and pleasure systems  
+• Extensive SLP+ addons and quest content, featuring a large suite of [Shadowman’s mods](https://next.nexusmods.com/profile/shadowman2777?gameId=1704)﻿  
+• Optional defeat mechanics tuned for balanced, erotic encounters  
+• Sensual content ranging from soft intimacy to bolder experiences  
 
 ---
 
