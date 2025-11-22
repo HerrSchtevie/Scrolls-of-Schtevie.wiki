@@ -14,7 +14,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Improved College Entry - Questline Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/22184)  
 [Skyrim Wayshrines - Immersive Fast Travel - SWIFT SE](https://www.nexusmods.com/skyrimspecialedition/mods/17905)  
 [Legendary Enemies - Exclude Guards](https://www.nexusmods.com/skyrimspecialedition/mods/140633?tab=files&file_id=668046&nmm=1)  
-[]()  
+[No Food or Ingredients in Barrels and Sacks](https://www.nexusmods.com/skyrimspecialedition/mods/129616)  
 
 ---
 
