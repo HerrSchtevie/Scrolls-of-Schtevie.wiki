@@ -32,6 +32,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 - Added/edited the following custom patches 
    - `SOS - .esp`  
+   - `CurrentRaceTranslation_OhmesRaht.yzx`
 - Changed `castingbar.ini` setting to `EnableForBow = false` so that the casting bar doesn't cover the stamina bar
 
 ---
