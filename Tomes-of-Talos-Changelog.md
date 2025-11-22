@@ -1,4 +1,4 @@
-# TOT 2.0.7 (WORK IN PROGRESS)
+# TOT 2.1.0 (WORK IN PROGRESS)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
@@ -7,27 +7,32 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-NONE
+[Lucien - Anniversary Edition - All-In-One Creation Club Patch](https://www.nexusmods.com/skyrimspecialedition/mods/20035?tab=files&file_id=293450&nmm=1)   
+[Guard Dialogue Overhaul SE](https://www.nexusmods.com/skyrimspecialedition/mods/22075)  
+[Race Blood Test](https://www.nexusmods.com/skyrimspecialedition/mods/153880)  
 
 ---
 
 ## Updates
 
-NONE  
+NONE
 
 ---
 
 ## Removals 
 
-NONE
+[Wintersun - Custom Race Support](https://www.nexusmods.com/skyrimspecialedition/mods/24745)  
+[Unleashed Sacrosanct and Growl Racial Abilities SE](https://www.nexusmods.com/skyrimspecialedition/mods/37490)  
+[RaceCompatibility for Skyrim Special Edition](https://www.nexusmods.com/skyrimspecialedition/mods/2853)  
 
 ---
 
 ## Tweaks
 
 - Added/edited the following custom patches 
-   - `SOS - .esp`  
+   - `CurrentRaceTranslation_OhmesRaht.yzx`
 - Changed `castingbar.ini` setting to `EnableForBow = false` so that the casting bar doesn't cover the stamina bar
+- Adjusted file structure for Nyghtfall and Ragnarok music replacers to ensure the tracks come through in game
 
 ---
 
