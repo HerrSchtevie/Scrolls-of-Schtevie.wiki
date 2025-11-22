@@ -34,6 +34,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `CurrentRaceTranslation_OhmesRaht.yzx`
 - Changed `castingbar.ini` setting to `EnableForBow = false` so that the casting bar doesn't cover the stamina bar
 - Adjusted file structure for Nyghtfall and Ragnarok music replacers to ensure the tracks come through in game
+- Adjusted `SkyParkourNG.ini` to have ledge indicators off by default
 
 ---
 
