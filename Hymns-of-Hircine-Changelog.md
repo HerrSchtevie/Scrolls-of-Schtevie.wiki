@@ -11,6 +11,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Guard Dialogue Overhaul SE](https://www.nexusmods.com/skyrimspecialedition/mods/22075)  
 [Race Blood Test](https://www.nexusmods.com/skyrimspecialedition/mods/153880)  
 [Talos' Tease Addon - House Requirements](https://www.nexusmods.com/skyrimspecialedition/mods/160696)  
+[Improved College Entry - Questline Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/22184)  
 
 ---
 
