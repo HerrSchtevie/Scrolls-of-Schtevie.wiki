@@ -10,6 +10,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Lucien - Anniversary Edition - All-In-One Creation Club Patch](https://www.nexusmods.com/skyrimspecialedition/mods/20035?tab=files&file_id=293450&nmm=1)   
 [Guard Dialogue Overhaul SE](https://www.nexusmods.com/skyrimspecialedition/mods/22075)  
 [Race Blood Test](https://www.nexusmods.com/skyrimspecialedition/mods/153880)  
+[Improved College Entry - Questline Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/22184)  
+[Legendary Enemies - Exclude Guards](https://www.nexusmods.com/skyrimspecialedition/mods/140633?tab=files&file_id=668046&nmm=1)  
+[Cold Region Behavior - Beta Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/163748)  
 
 ---
 
