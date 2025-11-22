@@ -7,7 +7,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-[Lucien - Anniversary Edition - All-In-One Creation Club Patch](https://www.nexusmods.com/skyrimspecialedition/mods/20035?tab=files&file_id=293450&nmm=1)    
+[Lucien - Anniversary Edition - All-In-One Creation Club Patch](https://www.nexusmods.com/skyrimspecialedition/mods/20035?tab=files&file_id=293450&nmm=1)   
+[Guard Dialogue Overhaul SE](https://www.nexusmods.com/skyrimspecialedition/mods/22075)  
 
 ---
 
