@@ -25,16 +25,20 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Wintersun - Custom Race Support](https://www.nexusmods.com/skyrimspecialedition/mods/24745)  
 [Unleashed Sacrosanct and Growl Racial Abilities SE](https://www.nexusmods.com/skyrimspecialedition/mods/37490)  
 [RaceCompatibility for Skyrim Special Edition](https://www.nexusmods.com/skyrimspecialedition/mods/2853)  
+[(SE) Monster Hunter World Longsword Complete Collection 113 in One](https://www.nexusmods.com/skyrimspecialedition/mods/108679)  
+[(SE) Monster Hunter World Greatsword Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111042)  
+[(SE) Monster Hunter World Hammer Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111823)  
 
 ---
 
 ## Tweaks
 
 - Added/edited the following custom patches 
-   - `SOS - .esp`  
+   - `HOH - Modded Weapon Consistency Patch.esp`  
    - `CurrentRaceTranslation_OhmesRaht.yzx`
 - Changed `castingbar.ini` setting to `EnableForBow = false` so that the casting bar doesn't cover the stamina bar
 - Adjusted file structure for Nyghtfall and Ragnarok music replacers to ensure the tracks come through in game
+- Adjusted `experience.ini` and `SkyrimUncapper.ini`
 
 ---
 
