@@ -12,6 +12,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Race Blood Test](https://www.nexusmods.com/skyrimspecialedition/mods/153880)  
 [Talos' Tease Addon - House Requirements](https://www.nexusmods.com/skyrimspecialedition/mods/160696)  
 [Improved College Entry - Questline Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/22184)  
+[Skyrim Wayshrines - Immersive Fast Travel - SWIFT SE](https://www.nexusmods.com/skyrimspecialedition/mods/17905)  
 
 ---
 
@@ -30,6 +31,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [(SE) Monster Hunter World Longsword Complete Collection 113 in One](https://www.nexusmods.com/skyrimspecialedition/mods/108679)  
 [(SE) Monster Hunter World Greatsword Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111042)  
 [(SE) Monster Hunter World Hammer Complete Collection 103 in One](https://www.nexusmods.com/skyrimspecialedition/mods/111823)  
+[Unmoored - Skyrim Wayshrines](https://www.nexusmods.com/skyrimspecialedition/mods/134945)  
 
 ---
 
