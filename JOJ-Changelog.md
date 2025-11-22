@@ -24,7 +24,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [Wintersun - Custom Race Support](https://www.nexusmods.com/skyrimspecialedition/mods/24745)  
 [Unleashed Sacrosanct and Growl Racial Abilities SE](https://www.nexusmods.com/skyrimspecialedition/mods/37490)  
-All Race Compatibility patches
+[RaceCompatibility for Skyrim Special Edition](https://www.nexusmods.com/skyrimspecialedition/mods/2853)  
 
 ---
 
