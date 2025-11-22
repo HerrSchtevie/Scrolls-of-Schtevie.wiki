@@ -13,6 +13,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Talos' Tease Addon - House Requirements](https://www.nexusmods.com/skyrimspecialedition/mods/160696)  
 [Improved College Entry - Questline Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/22184)  
 [Skyrim Wayshrines - Immersive Fast Travel - SWIFT SE](https://www.nexusmods.com/skyrimspecialedition/mods/17905)  
+[Legendary Enemies - Exclude Guards](https://www.nexusmods.com/skyrimspecialedition/mods/140633?tab=files&file_id=668046&nmm=1)  
+[]()  
 
 ---
 
@@ -43,6 +45,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Changed `castingbar.ini` setting to `EnableForBow = false` so that the casting bar doesn't cover the stamina bar
 - Adjusted file structure for Nyghtfall and Ragnarok music replacers to ensure the tracks come through in game
 - Adjusted `experience.ini` and `SkyrimUncapper.ini`
+- Adjusted `SkyParkourNG.ini` to have ledge indicators off by default
 
 ---
 
