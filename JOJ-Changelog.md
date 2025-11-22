@@ -7,7 +7,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-NONE
+[Lucien - Anniversary Edition - All-In-One Creation Club Patch](https://www.nexusmods.com/skyrimspecialedition/mods/20035?tab=files&file_id=293450&nmm=1)    
 
 ---
 
