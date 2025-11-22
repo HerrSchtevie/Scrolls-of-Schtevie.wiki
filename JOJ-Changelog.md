@@ -13,7 +13,7 @@ NONE
 
 ## Updates
 
-NONE  
+[OStim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/98163)  
 
 ---
 
