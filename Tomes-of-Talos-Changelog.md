@@ -18,7 +18,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Updates
 
-NONE
+[The Thalmor's Shadow - Taliesin (Custom Voiced Follower)](https://www.nexusmods.com/skyrimspecialedition/mods/93413)  
 
 ---
 
