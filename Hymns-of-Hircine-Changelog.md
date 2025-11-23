@@ -46,6 +46,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `HOH - Modded Weapon Consistency Patch.esp`  
    - `CurrentRaceTranslation_OhmesRaht.yzx`
    - `HOH_Soaps_DISTR.ini`
+   - `SOS - Arcane Accessories Spells Removed.esp`
 - Changed `castingbar.ini` setting to `EnableForBow = false` so that the casting bar doesn't cover the stamina bar
 - Adjusted file structure for Nyghtfall and Ragnarok music replacers to ensure the tracks come through in game
 - Adjusted `experience.ini` and `SkyrimUncapper.ini`
