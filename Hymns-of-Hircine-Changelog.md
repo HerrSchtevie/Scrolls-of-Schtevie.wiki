@@ -50,6 +50,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Adjusted file structure for Nyghtfall and Ragnarok music replacers to ensure the tracks come through in game
 - Adjusted `experience.ini` and `SkyrimUncapper.ini`
 - Adjusted `SkyParkourNG.ini` to have ledge indicators off by default
+- Disabled Legendary Enemy rolls for dragons
 
 Multiple updates to lockpicking: 
 
