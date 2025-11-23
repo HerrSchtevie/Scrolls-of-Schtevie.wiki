@@ -12,6 +12,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Race Blood Test](https://www.nexusmods.com/skyrimspecialedition/mods/153880)  
 [Improved College Entry - Questline Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/22184)  
 [Legendary Enemies - Exclude Guards](https://www.nexusmods.com/skyrimspecialedition/mods/140633?tab=files&file_id=668046&nmm=1)  
+[Cold Region Behavior - Beta Test](https://www.nexusmods.com/skyrimspecialedition/mods/38633)  
 [Cold Region Behavior - Beta Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/163748)  
 
 ---
