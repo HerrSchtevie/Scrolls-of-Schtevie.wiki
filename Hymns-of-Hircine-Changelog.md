@@ -23,6 +23,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [OStim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/98163)  
 [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) - Thanks, [Juntii](https://next.nexusmods.com/profile/Juntii?gameId=1704)!  
+[The Thalmor's Shadow - Taliesin (Custom Voiced Follower)](https://www.nexusmods.com/skyrimspecialedition/mods/93413)  
 
 ---
 
