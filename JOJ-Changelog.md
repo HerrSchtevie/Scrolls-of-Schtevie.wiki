@@ -37,6 +37,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 - Added/edited the following custom patches 
    - `CurrentRaceTranslation_OhmesRaht.yzx`
+   - `SOS - Bordello Boudoir` for additional outfit distribution
 - Changed `castingbar.ini` setting to `EnableForBow = false` so that the casting bar doesn't cover the stamina bar
 - Adjusted file structure for Nyghtfall and Ragnarok music replacers to ensure the tracks come through in game
 - Adjusted `SkyParkourNG.ini` to have ledge indicators off by default
