@@ -222,15 +222,15 @@ If you wish to fine-tune your experience — whether to make the game more punis
 
 ---
 
-HOH utilizes the following survival mods — please see their modpages for details:
+HOH utilizes the following survival and needs mods — please see their modpages for details:
 
 - [Last Seed - Survival Needs and Diseases](https://www.nexusmods.com/skyrimspecialedition/mods/56393)
-- [Simple Hunting Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/95943)
-- [Carry Your Carcasses](https://www.nexusmods.com/skyrimspecialedition/mods/62628)
 - [Campfire - Complete Camping System](https://www.nexusmods.com/skyrimspecialedition/mods/667)
 - [Frostfall - Hypothermia Camping Survival](https://www.nexusmods.com/skyrimspecialedition/mods/671)
 - [Skills of the Wild - New Campfire Survival Skill Trees](https://www.nexusmods.com/skyrimspecialedition/mods/37693)
-- [Hunters Loot](https://www.nexusmods.com/skyrimspecialedition/mods/119348)
+- [Simple Hunting Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/95943)
+- [Stress and Fear - A Dynamic Sanity System](https://www.nexusmods.com/skyrimspecialedition/mods/116522)
+- [Bathing in Skyrim - Renewed](https://www.nexusmods.com/skyrimspecialedition/mods/135288)
 
 ---
 
