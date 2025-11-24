@@ -53,19 +53,18 @@ Your race selection will shape your playthrough far more strongly than in most m
 
 ### 📜 **Skill Unlocks and Perk Progression**
 
-**Synergy** completely redefines Skyrim’s skill and perk system.  
-You can **only use**, **gain experience in**, or **spend perks** on skill trees you have **unlocked**.
+Also review the mod page for [Synergy - Skills and Perks Reimagined](https://www.nexusmods.com/skyrimspecialedition/mods/72352). **Synergy** completely redefines the way character progression works in Skyrim: you can **only use**, **gain experience in**, or **spend perks** on skill trees you have **unlocked**.
 
-- You may unlock **up to three skills** during character setup.  
+- You may unlock **up to three skills** during character setup. (Five for Imperials.)
 - Unlocking additional skills later requires:
   - Spending **one perk point**, *and*  
   - Obtaining the **corresponding skill book** (the standard skill-granting books already in Skyrim).  
   - In certain cases, **special training** can replace the book requirement.
 
 This system makes each perk point a meaningful decision.  
-Should you enhance your primary combat skill, or is it time to unlock **Speechcraft**, **Lockpicking**, or another utility tree?
+Should you enhance your primary combat skill, or is it time to unlock **Speechcraft**, **Lockpicking**, or another utility tree? 
 
-Occasionally, **boss chests** may reward you with a **Skyshard**, granting a free perk point — but these are rare. Expect to make **tough choices** about progression throughout your journey.
+Occasionally, **boss chests** may reward you with a **Skyshard**, granting a free perk point — but these are rare, and precious. So are the Stones of Barenziah, which also grant perk points when acquired. Expect to make **tough choices** about progression throughout your journey.
 
 ---
 
@@ -148,11 +147,8 @@ Use the **Moonlight Tales Mini ** MCM to further customize your werewolf’s app
   - If this is your *first new character* after installing or updating the list, also **exit and restart MO2**.
 - Relaunch the game.
 - Load your save.
-- Open the **Safe Save System Overhaul** MCM, enable the mod, and configure the settings below.
-
-You're done! The new save system is now active and tailored to your character.
-
----
+- Open the **Safe Save System Overhaul** MCM and **enable the mod**.
+- Open the MCM again and configure the settings below.
 
 **⚙️ Recommended settings:**
 - 🕔 Enable Timed Save: **enabled**
@@ -169,6 +165,8 @@ You're done! The new save system is now active and tailored to your character.
   - In the main Skyrim Controls interface, remap **vanilla quicksave** to any unused key
   - In the SSSO3 MCM, set **Save Shortcut** to `F5`
   - Do not use either the vanilla or SSSO3 quickload option. If you must reload your game, exit to desktop first and restart Skyrim.
+
+You're done! The new save system is now active and tailored to your character.
 
 ---
 
