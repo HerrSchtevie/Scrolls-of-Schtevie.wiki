@@ -27,7 +27,8 @@ Let Hircine’s call shape your steps.
 9. 🏃 [Change Dodge Key](#change-dodge-key)
 10. 💀 [Shadow of Skyrim Death Alternative](#shadow-of-skyrim-death-alternative)
 11. 🗡️ [Attacking Innocents](#attacking-innocents)
-12. ✅ [Conclusion](#conclusion)
+12. 🔒 [Lockpicking](#lockpicking)
+13. ✅ [Conclusion](#conclusion)
 
 
 ---
@@ -415,6 +416,16 @@ Designed for deep integration, this system synergizes beautifully with other mod
 ---
 
 We use **Simple Offense Suppression** to ensure that you don't accidentally hurt innocent NPCs during chaotic brawls with Miraak cultists or the Sinister Seven. We understand that this can be frustrating when you want to just murder your favorite drinking buddy or send Nazeem to the actual Cloud District; for such moments, just use the **SOS MCM** to toggle NPC protection off.
+
+---
+
+<a id="lockpicking"></a>
+## 🔒 Lockpicking
+
+* Most unlocking spells have been removed. The surviving unlock spells include Unlock Container from The Gray Cowl of Nocturnal, which can open up to apprentice tier locks, and Detonate Lock, an Expert-tier alteration spell which can open up to Adept locks, or Expert locks once 100 Alteration skill is reached.
+* Apprentice scrolls of unlocking can be found as loot or occasionally for purchase from general vendors. An adept version may be available from a few less upstanding sources.
+* Handyman, the perk which allows for lock bashing with an equipped pickaxe, is available without needing the Aspiring Burglar prerequisite during initial character setup or after reaching 200 natural stamina.
+* If you do wish to do traditional lockpicking (the only way to open Master tier locks without a key), take the Aspiring Burglar perk normally and then save, exit, and restart the game. You will automatically be granted additional perks which enable lockpicking anywhere regardless of zone type.
 
 ---
 
