@@ -27,7 +27,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 *Hymns of Hircine* is our immersive challenge modlist. HOH is JOJ with the difficulty turned up to 10. If you like Requiem or similar mods which make combat, exploration, and character progression a struggle which will test your abilities and willpower, give HOH a try. 
 
-And we have more lists in development! For more details about any of theses lists, see the links in the sidebar to the right, or visit our Discord with any questions that aren't addressed in our documentation.
+And we have more lists in development! For more details about any of these lists, see the links in the sidebar to the right, or visit our Discord with any questions that aren't addressed in our documentation.
 
 ---
 
