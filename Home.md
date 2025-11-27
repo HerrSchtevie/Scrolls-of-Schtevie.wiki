@@ -19,6 +19,18 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 ---
 
+## Modlist Overview
+
+*Journals of Jyggalag* is our primary modlist. Released in January of 2025 and supported by a team of about a dozen modders, JOJ is an EnaiRim-based power fantasy list with a complete graphics overhaul, customized BFCO combat, extensive quest and follower additions, and consensual NSFW elements including Ostim.
+
+*Tomes of Talos* is the fully SFW version of our modlist offering. TOT is identical to Journals of Jyggalag, except for the removal of Ostim, nevernude character models, more modest outfitting, and the exclusion of any erotic quests or content.
+
+*Hymns of Hircine* is our immersive challenge modlist. HOH is JOJ with the difficulty turned up to 10. If you like Requiem or similar mods which make combat, exploration, and character progression a struggle which will test your abilities and willpower, give HOH a try. 
+
+And we have more lists in development...
+
+---
+
 ## 📚 Scrolls of Schtevie Guides
 
 Some guides apply across **all four modlists** — whether you walk the path of Order, Faith, the Hunt, or Desire.  
