@@ -59,6 +59,8 @@ The only reason you’d be running NPC2 is because you downloaded some NPC repla
 
 Before doing anything else, download the NPC replacers you want and place them into **your own NPC Overhauls separator** in MO2. Do not put them into the main list’s separators.
 
+(If you need help finding NPC replacers that suit your preferences, https://npcfacefinder.com allows you to view many different replacers at once for any NPC of interest.)
+
 > ⚠️ **Important Notes:**
 > - These mods do **not** need to be enabled. NPC2 automatically detects them, so you don’t have to enable them or touch their plugins.  
 > - The replacer mods can sit anywhere in the load order, as long as they remain disabled. For proper organization, always keep them in your own NPC Overhauls separator, separate from the core list.  
