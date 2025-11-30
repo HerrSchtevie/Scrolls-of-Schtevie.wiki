@@ -148,6 +148,9 @@ Before you begin, make sure you meet the following **hard requirements**:
 - **Installation must be on an SSD.**  
   Installing to an HDD will result in long load times, freezing, and crashes.
 
+- **Disable unneeded background processes.** This includes Steam, Nvidia, and AMD overlays; volunteer computing projects like Folding@home; hardware management apps from Corsair, Logitech, Razer, etc; Wallpaper Engine and other desktop toys; and anything else that will divert system resources from Skyrim.
+
+
 ---
 
 ### 🧰 Installation Steps
