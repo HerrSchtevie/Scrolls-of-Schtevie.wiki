@@ -354,7 +354,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
   -    Always exit to desktop and restart Skyrim before loading another save, including when reloading after death.
   -    Again, this guidance applies to all Skyrim configurations, not just JOJ.
 
-- To reduce the number of reloads you’ll need to perform, the list includes the Acheron death alternative mod. While it won’t prevent every death, it will minimize situations where you’re forced to reload. Feel free to use a different death alternative if you prefer.
+- To reduce the number of reloads you’ll need to perform, the list includes the Shadow of Skyrim death alternative mod. While it won’t prevent every death, it will minimize situations where you’re forced to reload. Feel free to use a different death alternative if you prefer.
  
 ---
 
