@@ -170,6 +170,7 @@ You're done! The new save system is now active and tailored to your character.
   
   - In the main Skyrim Controls interface, remap **vanilla quicksave** to any unused key
   - In the SSSO3 MCM, set **Save Shortcut** to `F5`
+  - Always use `F5` to save. **Do not** use the Pause Menu save option; that menu does not engage SSSO3's quality protection logic.
   - Do not use either the vanilla or SSSO3 quickload option. If you must reload your game, exit to desktop first and restart Skyrim.
 
 ---
