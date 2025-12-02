@@ -67,10 +67,10 @@ All quests are patched and rebalanced to feel like natural parts of the game wor
 
 ## 🧙‍♂️ Armors, Magic & Loot
 
-- Huge collection of armors: a curated mix of **lore-friendly** and **NSFW** designs  
-- All outfits are HIMBO/3BA compatible and SPID-distributed  
-- Expanded weapon types: spears, halberds, katanas, javelins, shortswords  
-• Comprehensive magic overhaul featuring Triumvirate﻿, Darenii Spells﻿﻿, Mysticism﻿, Apocalypse﻿, Conduit﻿, and Lost Grimoire﻿  
+- Huge collection of over 400 armor and clothing mods: a curated mix of **lore-friendly** and **NSFW** designs  
+- All outfits are HIMBO/3BA compatible; many are distributed to NPCs as outfits or loot
+- Expanded weapon types: spears, halberds, katanas, javelins, shortswords, scythes, and more  
+• Comprehensive magic overhaul featuring Apocalypse﻿, Triumvirate﻿, Darenii Spells﻿﻿, Mysticism﻿, Spellsiphon, Conduit﻿, Practical Necromancy, and Lost Grimoire﻿  
 
 ---
 
