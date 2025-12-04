@@ -44,7 +44,7 @@ Before creating your character, please review the following mod pages carefully:
 
 - [Mannaz — Integrated Races of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/87219)  
 - [Freyr — Integrated Standing Stones of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/88043)  
-- [Wintersun - Faiths of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/22506)
+- [Wintersun — Faiths of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/22506)
 
 Your **choice of race** determines not only your starting bonuses, but also grants access to a **unique set of Standing Stone powers** per race as well as determining which deities will accept your worship. Your race selection will shape your playthrough far more strongly than in most modlists.
 
