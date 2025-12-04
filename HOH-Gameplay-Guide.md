@@ -60,7 +60,7 @@ Also review the mod page for [Synergy - Skills and Perks Reimagined](https://www
 * Spells you are not proficient in will have unfeasible magicka costs
 * Checks like Lockpicking, Persuasion, and Sneak will automatically fail without the needed unlocks
 
-- You may unlock **up to three skills** during character setup. (Five for Imperials.)
+- You may unlock **up to three skills** by spending perk points during character setup. (Five for Imperials.)
 - Unlocking additional skills later requires:
   - Spending **one perk point**, *and*  
   - Obtaining the **corresponding skill book** (the standard skill-granting books already in Skyrim).  
