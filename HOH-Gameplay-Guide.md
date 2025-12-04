@@ -53,7 +53,12 @@ Your race selection will shape your playthrough far more strongly than in most m
 
 ### 📜 **Skill Unlocks and Perk Progression**
 
-Also review the mod page for [Synergy - Skills and Perks Reimagined](https://www.nexusmods.com/skyrimspecialedition/mods/72352). **Synergy** completely redefines the way character progression works in Skyrim: you can **only use**, **gain experience in**, or **spend perks** on skill trees you have **unlocked**.
+Also review the mod page for [Synergy - Skills and Perks Reimagined](https://www.nexusmods.com/skyrimspecialedition/mods/72352). **Synergy** completely redefines the way character progression works in Skyrim: you can **only use**, **gain experience in**, or **spend perks** on skill trees you have **unlocked**. This means:
+
+* Wearing armor you are not proficient in will encumber you
+* Weapons you are not proficient in will do no damage
+* Spells you are not proficient in will have unfeasible magicka costs
+* Checks like Lockpicking, Persuasion, and Sneak will automatically fail without the needed unlocks
 
 - You may unlock **up to three skills** during character setup. (Five for Imperials.)
 - Unlocking additional skills later requires:
