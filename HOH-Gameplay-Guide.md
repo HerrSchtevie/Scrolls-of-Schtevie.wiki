@@ -62,7 +62,7 @@ Also review the mod page for [Synergy - Skills and Perks Reimagined](https://www
 - You may unlock **up to three skills** by spending perk points during character setup. (Five for Imperials.)
 - Unlocking additional skills later requires:
   - Spending **one perk point**, *and*  
-  - Obtaining the **corresponding skill book** (the standard skill-granting books already in Skyrim).  
+  - Obtaining the **corresponding skill book** (the standard skill-granting books already in Skyrim). You must **have the book in inventory** in order to place the perk. 
   - In certain cases, **special training** can replace the book requirement.
 
 This system makes each perk point a meaningful decision.  
