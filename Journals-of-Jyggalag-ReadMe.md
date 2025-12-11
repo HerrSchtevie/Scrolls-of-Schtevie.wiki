@@ -122,9 +122,9 @@ The downloads can be removed after successful installation. NOT RECOMMENDED. But
 Before continuing, make sure these system components are installed — they are required for Wabbajack and Skyrim to function correctly:
 
 - [Microsoft Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe)
-- [.NET SDK](https://dotnet.microsoft.com/download) - both .NET 8 and .NET 9 are required
-- - we recommend you NOT install .NET 10, and uninstall it if it is installed. We have seen many examples of tool failures when .NET 10 is present.
-- [.NET Framework](https://dotnet.microsoft.com/download/dotnet-framework)
+- [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and [.NET 9 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)
+    - Get the Windows X64 Binaries for the most current SDK version, unless you know that you need something different.
+    - we recommend you NOT install .NET 10, and uninstall it if it is installed. We have seen many examples of tool failures when .NET 10 is present.
 
 If you're unsure whether these are already installed, it's safe to install them again — they will update or repair as needed.
 
