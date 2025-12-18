@@ -201,7 +201,7 @@ You can ask in Rule 11 chat and maybe a kind Crusader or Arbiter will give you a
 
 # Plugin Placement
 
-**Do Not Run Loot** to sort your added plugins! Hand place your mod additions yourself instead! This modlist has a carefully crafted plugin order which LOOT will dirupt.
+**Do Not Run Loot** to sort your added plugins! Hand place your mod additions yourself instead! This modlist has a carefully crafted plugin order which LOOT will disrupt.
 
 Unless you are making sweeping changes to the list, it will usually be best to keep your mods and their plugins in a dedicated My Mods group just above the Outputs section in both panes.
 <img width="1191" height="275" alt="image" src="https://github.com/user-attachments/assets/c439929e-9c8c-438b-932f-5e97dcf41c40" />
