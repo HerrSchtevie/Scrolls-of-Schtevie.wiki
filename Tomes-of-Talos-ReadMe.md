@@ -139,7 +139,7 @@ Before you begin, make sure you meet the following **hard requirements**:
 
 - **Disable unneeded background processes.** This includes Steam, Nvidia, and AMD overlays; volunteer computing projects like Folding@home; hardware management apps from Corsair, Logitech, Razer, etc; Wallpaper Engine and other desktop toys; and anything else that will divert system resources from Skyrim.
 
-- **Consider disabling TurboBoost and any overclocking technology.** We've seen numerous cases where boosting hardware beyond its normal operating paramaters leads to system instability under the demands of a highly modded Skyrim environment. 
+- **Consider disabling TurboBoost and any overclocking technology.** We've seen numerous cases where boosting hardware beyond its normal operating parameters leads to system instability under the demands of a highly modded Skyrim environment. 
 
 
 ---
