@@ -570,7 +570,7 @@ Your Drive:\Journals of Jyggalag - Outputs if you're following along exactly
 
 ![image](https://github.com/user-attachments/assets/1d68a23d-766e-4bd4-b8af-9160fe550e98)
    
-- Cut and paste the contents of the zip file into the folder below:
+- Cut and paste the contents of the output folder into the folder below:
   ```
   Journals of Jyggalag\mods\JOJ - ParallaxGen Output (Your Profile)
   ```
