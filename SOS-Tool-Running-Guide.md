@@ -678,7 +678,7 @@ Check all worldspaces in the left panel (right-click > **Select All**)
 
 ![image](https://github.com/user-attachments/assets/4b3e75b9-5e44-44a2-a611-3ecd8a82e082)
 
-**Once the desired settings are configured for all LOD levels, click Generate and allow the tool to run.**
+- Once the desired settings are configured for **all four** LOD levels, click **Generate** and allow the tool to run.
 
 ### 📁 Move the Output to MO2
 
