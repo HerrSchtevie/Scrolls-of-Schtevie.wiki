@@ -599,7 +599,7 @@ You're now ready to move on to the next tool!
 
 ## 🌄 Step 3: Run xLODGen
 
-> ⚠️ This tool must be configured correctly for each LOD level (LOD4, LOD8, LOD16, LOD32).
+> ⚠️ This tool must be configured correctly for all four LOD levels (LOD4, LOD8, LOD16, LOD32).
 
 > 📸 I’ve included two screenshots for **each** LOD level below — one for Lord’s Vision and one for Performance. Please double-check the title above each image to ensure you're using the correct settings for the profile you're configuring.
 
@@ -678,6 +678,7 @@ Check all worldspaces in the left panel (right-click > **Select All**)
 
 ![image](https://github.com/user-attachments/assets/4b3e75b9-5e44-44a2-a611-3ecd8a82e082)
 
+**Once the desired settings are configured for all LOD levels, click Generate and allow the tool to run.**
 
 ### 📁 Move the Output to MO2
 
