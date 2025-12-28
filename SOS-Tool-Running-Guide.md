@@ -632,7 +632,7 @@ This is required for proper terrain LOD generation.
 ---
 
 ### 🧭 Configure Each LOD Level  
-Check all worldspaces in the right panel (right-click > **Select All**)
+Check all worldspaces in the left panel (right-click > **Select All**)
 
 ---
 
