@@ -566,7 +566,7 @@ Once ParallaxGen finishes, you must manually move the generated files into the c
 Your Drive:\Journals of Jyggalag - Outputs if you're following along exactly
 
 
-2. Inside, you’ll these files
+2. Inside, you’ll find these files
 
 ![image](https://github.com/user-attachments/assets/1d68a23d-766e-4bd4-b8af-9160fe550e98)
    
