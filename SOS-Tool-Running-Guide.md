@@ -961,7 +961,7 @@ Once TexGen completes, it will display a message and a **button to exit**:
 
 `Journals of Jyggalag\mods\JOJ - TexGen Output (Your Profile)`
 
-4. Back in MO2, click **Refresh**
+4. Back in MO2, click **Refresh**. Re-enable `JOJ - TexGen Output` on the left.
 
 ✅ TexGen is now complete! You're ready for the final step: DynDOLOD.
 
@@ -1004,7 +1004,7 @@ Once TexGen completes, it will display a message and a **button to exit**:
 
 3. Click `Advanced >>>`
 
-4. In the **top-left checkbox**, make sure **everything is checked**  
+4. In the Worldspaces list in the **top-left pane**, make sure **everything is checked**  
    *(Right-click > Select All)*
 
 5. Double-check that your **Output Path** is set to:  
@@ -1022,7 +1022,7 @@ Once TexGen completes, it will display a message and a **button to exit**:
    - **Performance** → Click **Medium**  
      ![Performance Settings](https://github.com/user-attachments/assets/649b03e3-9c53-4f21-b4f2-7004c500f57f)  
 
-7. Allow DynDOLOD to run and complete.  
+7. Click OK to start the DynDOLOD tool run.  
    ⏳ Be patient — this generally takes **at least an hour**, sometimes two depending on your PC specs.
 
 8. Once it completes, click `Save and Exit`
@@ -1041,7 +1041,7 @@ Once DynDOLOD completes, the output files will be located at:
 `Journals of Jyggalag\mods\JOJ - DynDOLOD Output (Your Profile)`
 
 
-5. Back in MO2, click **Refresh**
+5. Back in MO2, click **Refresh**. Re-enable the Dyndolod output mod.
 
 ---
 
