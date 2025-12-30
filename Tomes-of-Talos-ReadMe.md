@@ -223,6 +223,7 @@ Once Wabbajack finishes, you're not quite ready to jump in yet — follow these 
 
 - Navigate to your **Tomes of Talos installation folder**.
 - Launch **ModOrganizer.exe** (MO2) from that directory.
+- If you get a popup asking if you want to associate Mod Organizer with NXM links, click Yes.
 
 ---
 
