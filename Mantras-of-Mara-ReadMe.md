@@ -32,6 +32,8 @@
 
 ## ⚠️ Disclaimer
 
+**PRERELEASE INFORMATION. THIS MODLIST IS NOT YET PUBLISHED.**
+
 Mantras of Mara (MOM) is a Skyrim modlist designed for mature audiences. It includes NSFW content, SexLab integration, and other adult-oriented modifications. Ensure you are legally allowed to access such content in your region before proceeding.
 
 ## 📌 Introduction
