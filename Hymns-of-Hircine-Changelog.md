@@ -7,26 +7,55 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
- 
+[Crystalline Soul Gems - Non BOS](https://www.nexusmods.com/skyrimspecialedition/mods/144743)  
+[]()  
+
+For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers:  
+[Vee's Follower and NPC Replacer Asset](https://www.nexusmods.com/skyrimspecialedition/mods/124752)  
+[Vyx - High Poly Head Follower](https://www.nexusmods.com/skyrimspecialedition/mods/145025)  
+[Valestra - High Poly Head Elf Follower ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/138589)  
+[Seraphina - High Poly Head Succubus Follower ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/126830)  
+[Milfactory Asset Hub](https://www.nexusmods.com/skyrimspecialedition/mods/80819)  
+[Valariel Alter - Companion](https://www.nexusmods.com/skyrimspecialedition/mods/83850)  
+[Milfactory - Gyda Gyatta - The Lovely Lunch Lady - Companion](https://www.nexusmods.com/skyrimspecialedition/mods/107220)  
+[Milfactory - Lenita The Fragile - Companion aka Monitor144hz's Mommy](https://www.nexusmods.com/skyrimspecialedition/mods/104685)  
+[Shargar - The Bonkas - Companion](https://www.nexusmods.com/skyrimspecialedition/mods/82972)  
+[Delariel Dunmer Dommy Mommy Companion](https://www.nexusmods.com/skyrimspecialedition/mods/82715)  
+[Sieglinde - Sswaye's mom - Companion](https://www.nexusmods.com/skyrimspecialedition/mods/80875)  
+[Lilliana High Poly Follower ESPFE SMP Hair](https://www.nexusmods.com/skyrimspecialedition/mods/107967)  
+[Zuri Follower ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/132907)  
+[Estella High Poly Follower ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/91598)  
+[Alaris WoodElf Follower](https://www.nexusmods.com/skyrimspecialedition/mods/161158)  
+[Hayama 3BA follower](https://www.nexusmods.com/skyrimspecialedition/mods/148678)  
+[Yoliya follower](https://www.nexusmods.com/skyrimspecialedition/mods/144473)  
+[Quincy - A High Poly Altmer Follower ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/132743)  
+[Alexandra - A High Poly Imperial Follower ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/143388) 
 
 ---
 
 ## Updates
 
-
+[Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241)  
 
 ---
 
 ## Removals 
 
-
+[Crystalline Soul Gems - BOS](https://www.nexusmods.com/skyrimspecialedition/mods/144743)   
+[Skyking Soul Gems](https://www.nexusmods.com/skyrimspecialedition/mods/110303)  
+[]()  
 
 ---
 
 ## Tweaks
 
 - Added/edited the following custom patches 
-   - `HOH - .esp`  
+   - `GDE - WAAT Patch.esp`
+   - `DBM_JS_GDE Patch.esp`
+   - `SOS - Wench NPC2 Patch`
+   - `.esp`
+   - `CompassNavigationOverhaul.ini`
+   - `experience.ini`  
 
 ---
 
