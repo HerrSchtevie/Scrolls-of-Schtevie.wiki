@@ -11,6 +11,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [There Is No Umbra III - OBody Patch](https://www.nexusmods.com/skyrimspecialedition/mods/152377?tab=files&file_id=636765&nmm=1)  
 [Dynamic Follower Weakening (SPID)](https://www.nexusmods.com/skyrimspecialedition/mods/95805)  
 [Legacy of the Dragonborn - Craftloot Sort and Storage FormList Patches (FLM)](https://www.nexusmods.com/skyrimspecialedition/mods/74810)  
+[RaceMenu OverlayFix and Various Mod Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/138586?tab=files&file_id=680494&nmm=1)  
+[Invicta Couture Lingerie BHUNP SMP](https://www.nexusmods.com/skyrimspecialedition/mods/145202) - required by [Invicta Couture Lingerie CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/145126)  
 
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers:  
@@ -74,6 +76,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 - Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation
 - Fixed BodySlide issues with [CiceReal Placer - Cicero Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/35381)  
 - Removed xEdit32 from executables dropdown
+- Removed [M'rissi](https://www.nexusmods.com/skyrimspecialedition/mods/9666) from `nwsFF_IgnoreTokens_DISTR` in `HOH - MCM and INI Settings`
 
 ---
 
