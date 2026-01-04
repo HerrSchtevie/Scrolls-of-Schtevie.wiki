@@ -39,6 +39,8 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241)  
 [Rebalancing Anniversary Edition - Quest Requirements](https://www.nexusmods.com/skyrimspecialedition/mods/61004)   
 [Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772)  
+[Legacy of the Dragonborn - Alternate Perspective Patch](https://www.nexusmods.com/skyrimspecialedition/mods/58764?tab=files&file_id=695100&nmm=1)  
+[Legacy of the Dragonborn - Alternate Perspective Patch - Relic Hunter](https://www.nexusmods.com/skyrimspecialedition/mods/58764?tab=files&file_id=695101&nmm=1)  
 
 ---
 
