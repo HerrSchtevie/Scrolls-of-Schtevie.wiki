@@ -8,7 +8,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Additions
 
 [Crystalline Soul Gems - Non BOS](https://www.nexusmods.com/skyrimspecialedition/mods/144743)  
-[There Is No Umbra III - OBody Patch](https://www.nexusmods.com/skyrimspecialedition/mods/152377?tab=files&file_id=636765&nmm=1)
+[There Is No Umbra III - OBody Patch](https://www.nexusmods.com/skyrimspecialedition/mods/152377?tab=files&file_id=636765&nmm=1)  
+[Dynamic Follower Weakening (SPID)](https://www.nexusmods.com/skyrimspecialedition/mods/95805)  
+[Legacy of the Dragonborn - Craftloot Sort and Storage FormList Patches (FLM)](https://www.nexusmods.com/skyrimspecialedition/mods/74810)  
 
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers:  
@@ -41,6 +43,9 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772)  
 [Legacy of the Dragonborn - Alternate Perspective Patch](https://www.nexusmods.com/skyrimspecialedition/mods/58764?tab=files&file_id=695100&nmm=1)  
 [Legacy of the Dragonborn - Alternate Perspective Patch - Relic Hunter](https://www.nexusmods.com/skyrimspecialedition/mods/58764?tab=files&file_id=695101&nmm=1)  
+[Phoenix Compendium(https://www.nexusmods.com/skyrimspecialedition/mods/55221)  
+[Follower Dialogue Expansion - Aela the Huntress](https://www.nexusmods.com/skyrimspecialedition/mods/114801)  
+[Hotkey Reminder](https://www.nexusmods.com/skyrimspecialedition/mods/115853)  
 
 ---
 
@@ -48,7 +53,8 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 
 [Crystalline Soul Gems - BOS](https://www.nexusmods.com/skyrimspecialedition/mods/144743)   
 [Skyking Soul Gems](https://www.nexusmods.com/skyrimspecialedition/mods/110303)  
-[]()  
+[Missives - Quest Edits for Unique Missive Board Mods](https://www.nexusmods.com/skyrimspecialedition/mods/112095)  
+[Honed Metal -NPC Crafting and Enchanting Services-](https://www.nexusmods.com/skyrimspecialedition/mods/61015)  
 
 ---
 
@@ -59,9 +65,15 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `DBM_JS_GDE Patch.esp`
    - `CompassNavigationOverhaul.ini`
    - `experience.ini`  
+   - `HOH - Animations Master Config`  
+   - `HOH - Missives BOS RYFTEN Patch.esp`  
+   - `USMP - Psijic Hood Fix for Beast Races` - Credit: The Owl Archives Discord Server
+   - `SOS - Ostim Sequences AA Sybille Vamp Fix`
 - Rebuilt NPC2 Merge to finally fix persisting blackface wench issues
 - Disabled FPS Counter in `enblocal.ini` for [ENB of the Elders](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
-- Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation.
+- Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation
+- Fixed BodySlide issues with [CiceReal Placer - Cicero Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/35381)  
+- Removed xEdit32 from executables dropdown
 
 ---
 
