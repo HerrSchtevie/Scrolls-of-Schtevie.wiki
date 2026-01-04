@@ -13,6 +13,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Legacy of the Dragonborn - Craftloot Sort and Storage FormList Patches (FLM)](https://www.nexusmods.com/skyrimspecialedition/mods/74810)  
 [RaceMenu OverlayFix and Various Mod Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/138586?tab=files&file_id=680494&nmm=1)  
 [Invicta Couture Lingerie BHUNP SMP](https://www.nexusmods.com/skyrimspecialedition/mods/145202) - required by [Invicta Couture Lingerie CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/145126)  
+[Buyable Home Patch for Elysium Estate SSE](https://www.nexusmods.com/skyrimspecialedition/mods/38169)  
 
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers:  
@@ -48,6 +49,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Phoenix Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/55221)  
 [Follower Dialogue Expansion - Aela the Huntress](https://www.nexusmods.com/skyrimspecialedition/mods/114801)  
 [Hotkey Reminder](https://www.nexusmods.com/skyrimspecialedition/mods/115853)  
+[powerofthree's Papyrus Extender](https://www.nexusmods.com/skyrimspecialedition/mods/22854)    
 
 ---
 
@@ -77,6 +79,8 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 - Fixed BodySlide issues with [CiceReal Placer - Cicero Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/35381)  
 - Removed xEdit32 from executables dropdown
 - Removed [M'rissi](https://www.nexusmods.com/skyrimspecialedition/mods/9666) from `nwsFF_IgnoreTokens_DISTR` in `HOH - MCM and INI Settings`
+- Rebuilt Savior's Hide in BodySlide
+- Set `fSkillExperiencePerHour=0` in [Immersive Spell Learning - DESTified](https://www.nexusmods.com/skyrimspecialedition/mods/45514) `settings.ini` and copied to `HOH - MCM and INI Settings`
 
 ---
 
