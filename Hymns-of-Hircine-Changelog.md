@@ -8,7 +8,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Additions
 
 [Crystalline Soul Gems - Non BOS](https://www.nexusmods.com/skyrimspecialedition/mods/144743)  
-[]()  
+
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers:  
 [Vee's Follower and NPC Replacer Asset](https://www.nexusmods.com/skyrimspecialedition/mods/124752)  
@@ -36,6 +36,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 ## Updates
 
 [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241)  
+[Rebalancing Anniversary Edition - Quest Requirements](https://www.nexusmods.com/skyrimspecialedition/mods/61004)   
 
 ---
 
@@ -49,13 +50,16 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 
 ## Tweaks
 
-- Added/edited the following custom patches 
+- Added/edited the following custom patches  
    - `GDE - WAAT Patch.esp`
    - `DBM_JS_GDE Patch.esp`
    - `SOS - Wench NPC2 Patch`
    - `.esp`
    - `CompassNavigationOverhaul.ini`
    - `experience.ini`  
+- Rebuilt NPC2 Merge to finally fix persisting blackface wench issues
+- Disabled FPS Counter in `enblocal.ini` for [ENB of the Elders](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
+- Added 00000007 to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation.
 
 ---
 
