@@ -43,7 +43,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772)  
 [Legacy of the Dragonborn - Alternate Perspective Patch](https://www.nexusmods.com/skyrimspecialedition/mods/58764?tab=files&file_id=695100&nmm=1)  
 [Legacy of the Dragonborn - Alternate Perspective Patch - Relic Hunter](https://www.nexusmods.com/skyrimspecialedition/mods/58764?tab=files&file_id=695101&nmm=1)  
-[Phoenix Compendium(https://www.nexusmods.com/skyrimspecialedition/mods/55221)  
+[Phoenix Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/55221)  
 [Follower Dialogue Expansion - Aela the Huntress](https://www.nexusmods.com/skyrimspecialedition/mods/114801)  
 [Hotkey Reminder](https://www.nexusmods.com/skyrimspecialedition/mods/115853)  
 
