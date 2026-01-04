@@ -53,8 +53,6 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 - Added/edited the following custom patches  
    - `GDE - WAAT Patch.esp`
    - `DBM_JS_GDE Patch.esp`
-   - `SOS - Wench NPC2 Patch`
-   - `.esp`
    - `CompassNavigationOverhaul.ini`
    - `experience.ini`  
 - Rebuilt NPC2 Merge to finally fix persisting blackface wench issues
