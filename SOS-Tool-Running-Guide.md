@@ -704,12 +704,14 @@ After the LOD levels have been generated, your files will be located in:
 5. Copy both folders into the `JOJ - xLODGen Output (Your Profile)` mod folder  
 6. Back in MO2, click the **Refresh** button so the changes take effect  
 
-### ⚠️ Step 7: Disable Resource Mod
+### ⚠️ Step 7: Cleanup
 
 > **You MUST disable** the `xLODGen Resource - SSE Terrain Tamriel` mod after generating your LODs.  
 > Leaving it enabled will cause broken or ugly terrain in-game.
 
-✅ That’s it! You’re now ready to move on to **TexGen**.
+> At this point, you should **reenable** `JOJ - Grass Cache (Your Profile)`. You will need it enabled for either of the next tasks in this process.
+
+✅ That’s it! You’re now ready to move on to **TexGen** if you are not regenerating Grass Cache.
 
 ---
 <a id="grass"></a>
