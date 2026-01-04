@@ -22,6 +22,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers:  
+
 [Vee's Follower and NPC Replacer Asset](https://www.nexusmods.com/skyrimspecialedition/mods/124752)  
 [Vyx - High Poly Head Follower](https://www.nexusmods.com/skyrimspecialedition/mods/145025)  
 [Valestra - High Poly Head Elf Follower ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/138589)  
