@@ -83,6 +83,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [ORomance](https://www.nexusmods.com/skyrimspecialedition/mods/48564)  
 [ORomance Plus - Multiple Marriage and Relationship System](https://www.nexusmods.com/skyrimspecialedition/mods/81635)  
 [Official ORomance Plus Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/135675)  
+[Witch chains dress 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/134696)  
 
 ---
 
