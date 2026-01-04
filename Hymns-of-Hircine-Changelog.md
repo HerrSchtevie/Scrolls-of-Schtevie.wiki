@@ -109,6 +109,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `JOJ - Armour Crafting Manuals 0.esp`  
    - `JOJ - Armour WAAT Patch 0.esp`  
    - `HOH - Synergy Master Patch (no CACO).esp`  
+   - `SOS - Immersive Wenches Outfit Distribution.esp`  
    - `DynamicFollowerWeakening_DIST.ini`  
 - Rebuilt NPC2 Merge to finally fix persisting blackface wench issues
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
