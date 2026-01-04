@@ -80,19 +80,19 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `HOH - Missives BOS RYFTEN Patch.esp`  
    - `USMP - Psijic Hood Fix for Beast Races` - Credit: The Owl Archives Discord Server  
    - `SOS - Ostim Sequences AA Sybille Vamp Fix`  
-   `Daughter of Coldharbour Nerf Patch.esp`  
-   `HOH - Armour WAAT Patch 4.esp`  
-   `HOH - Armour WAAT Patch 5.esp`  
-   `HOH - DX AIO Patch.esp`  
-   `HOH - Energize Rebalanced.esp`  
-   `HOH - Item Rebalancing.esp`  
-   `HOH - MLU Master Patch.esp`  
-   `HOH - Novice Spell Vendor Patch.esp`  
-   `HOH - Spellsiphon Patch.esp`  
-   `JOJ - Armour Crafting Manuals 0.esp`  
-   `JOJ - Armour WAAT Patch 0.esp`  
-   `HOH - Synergy Master Patch (no CACO).esp`  
-   `DynamicFollowerWeakening_DIST.ini`  
+   - `Daughter of Coldharbour Nerf Patch.esp`  
+   - `HOH - Armour WAAT Patch 4.esp`  
+   - `HOH - Armour WAAT Patch 5.esp`  
+   - `HOH - DX AIO Patch.esp`  
+   - `HOH - Energize Rebalanced.esp`  
+   - `HOH - Item Rebalancing.esp`  
+   - `HOH - MLU Master Patch.esp`  
+   - `HOH - Novice Spell Vendor Patch.esp`  
+   - `HOH - Spellsiphon Patch.esp`  
+   - `JOJ - Armour Crafting Manuals 0.esp`  
+   - `JOJ - Armour WAAT Patch 0.esp`  
+   - `HOH - Synergy Master Patch (no CACO).esp`  
+   - `DynamicFollowerWeakening_DIST.ini`  
 - Rebuilt NPC2 Merge to finally fix persisting blackface wench issues
 - Disabled FPS Counter in `enblocal.ini` for [ENB of the Elders](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
 - Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation
