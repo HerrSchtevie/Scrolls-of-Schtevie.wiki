@@ -8,6 +8,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Additions
 
 [Crystalline Soul Gems - Non BOS](https://www.nexusmods.com/skyrimspecialedition/mods/144743)  
+[There Is No Umbra III - OBody Patch](https://www.nexusmods.com/skyrimspecialedition/mods/152377?tab=files&file_id=636765&nmm=1)
 
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers:  
@@ -37,6 +38,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 
 [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241)  
 [Rebalancing Anniversary Edition - Quest Requirements](https://www.nexusmods.com/skyrimspecialedition/mods/61004)   
+[Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772)  
 
 ---
 
