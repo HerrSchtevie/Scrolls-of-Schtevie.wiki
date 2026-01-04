@@ -80,6 +80,9 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Skyking Soul Gems](https://www.nexusmods.com/skyrimspecialedition/mods/110303)  
 [Missives - Quest Edits for Unique Missive Board Mods](https://www.nexusmods.com/skyrimspecialedition/mods/112095)  
 [Honed Metal -NPC Crafting and Enchanting Services-](https://www.nexusmods.com/skyrimspecialedition/mods/61015)  
+[ORomance](https://www.nexusmods.com/skyrimspecialedition/mods/48564)  
+[ORomance Plus - Multiple Marriage and Relationship System](https://www.nexusmods.com/skyrimspecialedition/mods/81635)  
+[Official ORomance Plus Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/135675)  
 
 ---
 
