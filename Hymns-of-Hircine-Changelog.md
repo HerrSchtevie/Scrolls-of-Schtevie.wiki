@@ -19,7 +19,13 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Aggressive Combat AI](https://www.nexusmods.com/skyrimspecialedition/mods/108604)  
 [SkyTactics - Dynamic Combat Styles - Aggressive Combat AI - Patch](https://www.nexusmods.com/skyrimspecialedition/mods/149568)  
 [Valorbound - Encounter Zone Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/155430)  
-
+[Lady Ritual](https://www.nexusmods.com/skyrimspecialedition/mods/164787)   
+[Aegyptus](https://www.nexusmods.com/skyrimspecialedition/mods/165651)  
+[Obi's Twilight Bikini 4K 3BA UBE BHUNP](https://www.nexusmods.com/skyrimspecialedition/mods/166376)  
+[Midnight Mistress Armor Mashup - SMP 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/168587)  
+[Night Prowler Bodysuit (3BA)](https://www.nexusmods.com/skyrimspecialedition/mods/163162)  
+[Obi's Zamorian Thief 3BA UBE BHUNP 4K SMP](https://www.nexusmods.com/skyrimspecialedition/mods/168091)  
+[Skyforge Twilight Wyvern](https://www.nexusmods.com/skyrimspecialedition/mods/131162)  
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers:  
 
