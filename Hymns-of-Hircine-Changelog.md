@@ -15,6 +15,10 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Invicta Couture Lingerie BHUNP SMP](https://www.nexusmods.com/skyrimspecialedition/mods/145202) - required by [Invicta Couture Lingerie CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/145126)  
 [Buyable Home Patch for Elysium Estate SSE](https://www.nexusmods.com/skyrimspecialedition/mods/38169)  
 [USSEP Nemesis or Pandora Patch](https://www.nexusmods.com/skyrimspecialedition/mods/139572) - fixes hug of death bug  
+[SkyTactics - Dynamic Combat Styles](https://www.nexusmods.com/skyrimspecialedition/mods/131148)  
+[Aggressive Combat AI](https://www.nexusmods.com/skyrimspecialedition/mods/108604)  
+[SkyTactics - Dynamic Combat Styles - Aggressive Combat AI - Patch](https://www.nexusmods.com/skyrimspecialedition/mods/149568)  
+[Valorbound - Encounter Zone Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/155430)  
 
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers:  
@@ -50,7 +54,8 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Phoenix Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/55221)  
 [Follower Dialogue Expansion - Aela the Huntress](https://www.nexusmods.com/skyrimspecialedition/mods/114801)  
 [Hotkey Reminder](https://www.nexusmods.com/skyrimspecialedition/mods/115853)  
-[powerofthree's Papyrus Extender](https://www.nexusmods.com/skyrimspecialedition/mods/22854)    
+[powerofthree's Papyrus Extender](https://www.nexusmods.com/skyrimspecialedition/mods/22854)  
+[SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)  
 
 ---
 
