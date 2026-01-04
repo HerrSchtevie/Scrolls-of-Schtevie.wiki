@@ -63,6 +63,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Hotkey Reminder](https://www.nexusmods.com/skyrimspecialedition/mods/115853)  
 [powerofthree's Papyrus Extender](https://www.nexusmods.com/skyrimspecialedition/mods/22854)  
 [SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)  
+[Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) - formerly called ENB of the Elders
 
 ---
 
