@@ -79,7 +79,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 - Fixed BodySlide issues with [CiceReal Placer - Cicero Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/35381)  
 - Removed xEdit32 from executables dropdown
 - Removed [M'rissi](https://www.nexusmods.com/skyrimspecialedition/mods/9666) from `nwsFF_IgnoreTokens_DISTR` in `HOH - MCM and INI Settings`
-- Rebuilt Savior's Hide in BodySlide
+- Rebuilt [Savior's Hide Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/129638) in BodySlide
 - Set `fSkillExperiencePerHour=0` in [Immersive Spell Learning - DESTified](https://www.nexusmods.com/skyrimspecialedition/mods/45514) `settings.ini` and copied to `HOH - MCM and INI Settings`
 
 ---
