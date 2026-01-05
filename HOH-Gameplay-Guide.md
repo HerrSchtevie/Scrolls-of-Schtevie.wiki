@@ -123,8 +123,6 @@ Use the **Moonlight Tales Mini ** MCM to further customize your werewolf’s app
 ---
 
 ### OBody and Character Appearance
-
-### OBody and Character Appearance
 - Your character may appear **distorted or incorrect** in RaceMenu. This is expected. Finalizing your character and then reopening Racemenu via the Vanity Mirror should resolve most such issues. 
 
 -You may be accustomed to adjusting your body proportions in Racemenu during character creation. This is not possible or needed on our lists. Instead, we use Obody, which allows you to change your own body shape or any NPC's to any installed body preset at will.
