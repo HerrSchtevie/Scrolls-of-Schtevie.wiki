@@ -38,6 +38,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Buyable Skill Books](https://www.nexusmods.com/skyrimspecialedition/mods/137571)  
 [Spell Casting Reworked - SKSE - SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/168593)  
 [Sa'chil - Custom Voiced Khajiit Follower](https://www.nexusmods.com/skyrimspecialedition/mods/106892)  
+[Sa'chil - Official Patch-Hub](https://www.nexusmods.com/skyrimspecialedition/mods/106893)  
 [Chie - Half Khajiit Ohmes Raht Replacer for Sa'chil](https://www.nexusmods.com/skyrimspecialedition/mods/132842)  
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers:  
