@@ -28,9 +28,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Skyforge Twilight Wyvern](https://www.nexusmods.com/skyrimspecialedition/mods/131162)  
 [ELLE - Lastriem](https://www.nexusmods.com/skyrimspecialedition/mods/166180)  
 [ELLE - Dilirogue](https://www.nexusmods.com/skyrimspecialedition/mods/163298)  
-[M.A.R.A.S - Marry Anyone Rule All Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/159033)  
-[Relations Finder](https://www.nexusmods.com/skyrimspecialedition/mods/158980)  
-[Lover's Ledger](https://www.nexusmods.com/skyrimspecialedition/mods/158983)  
 [Smart Talk (Dialogue Menu Enhancer)](https://www.nexusmods.com/skyrimspecialedition/mods/161500)  
 [Why I Came to Skyrim - Origin Stories](https://www.nexusmods.com/skyrimspecialedition/mods/167166)  
 [Fading of Followers](https://www.nexusmods.com/skyrimspecialedition/mods/165927)  
@@ -79,6 +76,9 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)  
 [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) - formerly called ENB of the Elders  
 [Thogra gra-Mugur - Orc Follower and Quest](https://www.nexusmods.com/skyrimspecialedition/mods/120007)  
+[ORomance](https://www.nexusmods.com/skyrimspecialedition/mods/48564)  
+[ORomance Plus - Multiple Marriage and Relationship System](https://www.nexusmods.com/skyrimspecialedition/mods/81635)  
+[Official ORomance Plus Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/135675)  
 
 ---
 
@@ -87,10 +87,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Crystalline Soul Gems - BOS](https://www.nexusmods.com/skyrimspecialedition/mods/144743)   
 [Skyking Soul Gems](https://www.nexusmods.com/skyrimspecialedition/mods/110303)  
 [Missives - Quest Edits for Unique Missive Board Mods](https://www.nexusmods.com/skyrimspecialedition/mods/112095)  
-[Honed Metal -NPC Crafting and Enchanting Services-](https://www.nexusmods.com/skyrimspecialedition/mods/61015)  
-[ORomance](https://www.nexusmods.com/skyrimspecialedition/mods/48564)  
-[ORomance Plus - Multiple Marriage and Relationship System](https://www.nexusmods.com/skyrimspecialedition/mods/81635)  
-[Official ORomance Plus Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/135675)  
+[Honed Metal -NPC Crafting and Enchanting Services-](https://www.nexusmods.com/skyrimspecialedition/mods/61015)   
 [Witch chains dress 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/134696)  
 [Caesia Follower - Borne of Magic - Revamped](https://www.nexusmods.com/skyrimspecialedition/mods/13389)  
 [Caesia - High Poly Visual Replacer - Chooey's Choice](https://www.nexusmods.com/skyrimspecialedition/mods/91593)  
