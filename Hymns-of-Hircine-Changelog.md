@@ -37,7 +37,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Sa'chil - Custom Voiced Khajiit Follower](https://www.nexusmods.com/skyrimspecialedition/mods/106892)  
 [Sa'chil - Official Patch-Hub](https://www.nexusmods.com/skyrimspecialedition/mods/106893)  
 [Chie - Half Khajiit Ohmes Raht Replacer for Sa'chil](https://www.nexusmods.com/skyrimspecialedition/mods/132842)  
-[The Green Den - A Lush Drunken Huntsman Overhaul(https://www.nexusmods.com/skyrimspecialedition/mods/165520)  
+[The Green Den - A Lush Drunken Huntsman Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/165520)  
 [Lyru's Tattoo pack collection](https://www.nexusmods.com/skyrimspecialedition/mods/75222)  
 [Lyru's Tattoo pack collection 2](https://www.nexusmods.com/skyrimspecialedition/mods/79741)  
 [RX'Overlays - Racemenu Tattoo and Overlays for 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/166670)  
