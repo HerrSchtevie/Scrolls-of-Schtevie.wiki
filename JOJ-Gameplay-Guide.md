@@ -45,13 +45,14 @@ Let the path of Order guide you.
 
 ### OBody and Character Appearance
 - Your character may appear **distorted or incorrect** in RaceMenu. This is expected. Finalizing your character and then reopening Racemenu via the Vanity Mirror should resolve most such issues. 
-- **Do not** attempt to adjust body morphs in RaceMenu — the list uses **OBody**.
-- After finalizing your character:
-  - Before selecting a body, use The Firmament book to select a starting standing stone if you intend to. (This avoids a menuing bug that arises if you use OBody before reading The Firmament.) 
-  - Press `O` (default hotkey) to bring up the **OBody** BodySlide preset selector.
-    - If you're **not targeting** anything, the preset will apply to **your player character**.
-    - If you're **targeting an NPC**, the preset will apply to **that NPC**.
-- This system ensures correct body shapes and is preferred over manual RaceMenu edits.
+
+-You may be accustomed to adjusting your body proportions in Racemenu during character creation. This is not possible or needed on our lists. Instead, we use Obody, which allows you to change your own body shape or any NPC's to any installed body preset at will.
+
+-Once you have completed character setup, simply press O and select a preset of your choice from the menu that appears. (If your modlist includes a copy of The Firmament in the starting room, and you would like to use it to choose your starting stone, do that BEFORE selecting body presets.) You may do this as much as you like. If your clothing/armor fails to resize to the new preset correctly, re-equipping it should solve that.
+
+-You can change body shapes for NPCs in the same way, by targeting them with your crosshair at close range and pressing O. Also note that all NPCs are assigned body shapes at random from the available presets when first encountered, so the same NPC may have very different default proportions from one playthrough to the next.
+
+-If you would like to modify the selection of body presets available in your list, see [this guide](https://discord.com/channels/1355637388281385071/1386171993522704504/1386171993522704504) on our Discord server.
 
 ---
 
