@@ -32,7 +32,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Smart Talk (Dialogue Menu Enhancer)](https://www.nexusmods.com/skyrimspecialedition/mods/161500)  
 [Why I Came to Skyrim - Origin Stories](https://www.nexusmods.com/skyrimspecialedition/mods/167166)  
 [Fading of Followers](https://www.nexusmods.com/skyrimspecialedition/mods/165927)  
-[Aura's Inventory Tweaks (More SkyUI Icons Sorting Options and Columns)](https://www.nexusmods.com/skyrimspecialedition/mods/68557)    
+[Aura's Inventory Tweaks (More SkyUI Icons Sorting Options and Columns)](https://www.nexusmods.com/skyrimspecialedition/mods/68557)   
+[Buyable Skill Books](https://www.nexusmods.com/skyrimspecialedition/mods/137571)  
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers:  
 
@@ -70,7 +71,8 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Hotkey Reminder](https://www.nexusmods.com/skyrimspecialedition/mods/115853)  
 [powerofthree's Papyrus Extender](https://www.nexusmods.com/skyrimspecialedition/mods/22854)  
 [SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)  
-[Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) - formerly called ENB of the Elders
+[Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) - formerly called ENB of the Elders  
+[Thogra gra-Mugur - Orc Follower and Quest](https://www.nexusmods.com/skyrimspecialedition/mods/120007)  
 
 ---
 
