@@ -36,6 +36,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Fading of Followers](https://www.nexusmods.com/skyrimspecialedition/mods/165927)  
 [Aura's Inventory Tweaks (More SkyUI Icons Sorting Options and Columns)](https://www.nexusmods.com/skyrimspecialedition/mods/68557)   
 [Buyable Skill Books](https://www.nexusmods.com/skyrimspecialedition/mods/137571)  
+[Spell Casting Reworked - SKSE - SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/168593)  
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers:  
 
