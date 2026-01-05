@@ -89,6 +89,11 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [ORomance Plus - Multiple Marriage and Relationship System](https://www.nexusmods.com/skyrimspecialedition/mods/81635)  
 [Official ORomance Plus Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/135675)  
 [Witch chains dress 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/134696)  
+[Caesia Follower - Borne of Magic - Revamped](https://www.nexusmods.com/skyrimspecialedition/mods/13389)  
+[Caesia - High Poly Visual Replacer - Chooey's Choice](https://www.nexusmods.com/skyrimspecialedition/mods/91593)  
+[Lyssia (fully voiced follower and quest)](https://www.nexusmods.com/skyrimspecialedition/mods/92898)  
+[A High Poly Lyssia Waifu Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/113164)  
+[Lyssia 3BA Body Meshes](https://www.nexusmods.com/skyrimspecialedition/mods/139511)  
 
 ---
 
