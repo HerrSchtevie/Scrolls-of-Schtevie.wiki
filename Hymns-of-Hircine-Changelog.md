@@ -26,6 +26,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Night Prowler Bodysuit (3BA)](https://www.nexusmods.com/skyrimspecialedition/mods/163162)  
 [Obi's Zamorian Thief 3BA UBE BHUNP 4K SMP](https://www.nexusmods.com/skyrimspecialedition/mods/168091)  
 [Skyforge Twilight Wyvern](https://www.nexusmods.com/skyrimspecialedition/mods/131162)  
+[ELLE - Lastriem](https://www.nexusmods.com/skyrimspecialedition/mods/166180)  
 [M.A.R.A.S - Marry Anyone Rule All Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/159033)  
 [Relations Finder](https://www.nexusmods.com/skyrimspecialedition/mods/158980)  
 [Lover's Ledger](https://www.nexusmods.com/skyrimspecialedition/mods/158983)  
