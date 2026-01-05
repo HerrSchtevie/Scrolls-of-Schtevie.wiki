@@ -96,6 +96,8 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Lyssia (fully voiced follower and quest)](https://www.nexusmods.com/skyrimspecialedition/mods/92898)  
 [A High Poly Lyssia Waifu Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/113164)  
 [Lyssia 3BA Body Meshes](https://www.nexusmods.com/skyrimspecialedition/mods/139511)  
+[Skyrim Wayshrines - Immersive Fast Travel - SWIFT SE](https://www.nexusmods.com/skyrimspecialedition/mods/17905)  
+[Open Wayshrines Add-on for SWIFT - Skyrim Wayshrines Immersive Fast Travel](https://www.nexusmods.com/skyrimspecialedition/mods/30372)  
 
 ---
 
