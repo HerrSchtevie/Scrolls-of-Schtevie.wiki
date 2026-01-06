@@ -102,7 +102,8 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Lyssia 3BA Body Meshes](https://www.nexusmods.com/skyrimspecialedition/mods/139511)  
 [Skyrim Wayshrines - Immersive Fast Travel - SWIFT SE](https://www.nexusmods.com/skyrimspecialedition/mods/17905)  
 [Open Wayshrines Add-on for SWIFT - Skyrim Wayshrines Immersive Fast Travel](https://www.nexusmods.com/skyrimspecialedition/mods/30372)  
-
+[First Person Interactions](https://www.nexusmods.com/skyrimspecialedition/mods/123129)  
+ 
 ---
 
 ## Tweaks
