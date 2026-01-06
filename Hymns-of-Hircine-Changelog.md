@@ -42,6 +42,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Lyru's Tattoo pack collection 2](https://www.nexusmods.com/skyrimspecialedition/mods/79741)  
 [RX'Overlays - Racemenu Tattoo and Overlays for 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/166670)  
 [Interesting NPCs(3DNPC) Follower and Wives Skypatcher Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/166408)  
+[HDT-SMP Master Thief Armor Patch for Vanilla](https://www.nexusmods.com/skyrimspecialedition/mods/142095?tab=files&file_id=597193&nmm=1)  
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers:  
 
