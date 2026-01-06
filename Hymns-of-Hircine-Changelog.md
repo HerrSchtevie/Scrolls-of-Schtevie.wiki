@@ -88,6 +88,9 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [DynDOLOD Resources SE 3](https://www.nexusmods.com/skyrimspecialedition/mods/52897)  
 [ENB Series Binaries](http://enbdev.com/download.html)  
 [PGPatcher (aka ParallaxGen)](https://www.nexusmods.com/skyrimspecialedition/mods/120946)  
+[Val Serano - Pirate Follower and Quest Adventure](https://www.nexusmods.com/skyrimspecialedition/mods/103669)  
+[Khajiit Will Follow - Custom Voiced Khajiit Follower Mod](https://www.nexusmods.com/skyrimspecialedition/mods/2227)  
+[Gore - A Companion Mod](https://www.nexusmods.com/skyrimspecialedition/mods/85298)  
 
 ---
 
