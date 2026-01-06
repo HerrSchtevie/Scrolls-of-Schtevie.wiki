@@ -41,7 +41,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Lyru's Tattoo pack collection](https://www.nexusmods.com/skyrimspecialedition/mods/75222)  
 [Lyru's Tattoo pack collection 2](https://www.nexusmods.com/skyrimspecialedition/mods/79741)  
 [RX'Overlays - Racemenu Tattoo and Overlays for 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/166670)  
-[Interesting NPCs(3DNPC) Follower and Wives Skypatcher Replacer(https://www.nexusmods.com/skyrimspecialedition/mods/166408)  
+[Interesting NPCs(3DNPC) Follower and Wives Skypatcher Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/166408)  
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers:  
 
