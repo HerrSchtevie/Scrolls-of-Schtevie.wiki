@@ -44,6 +44,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Interesting NPCs(3DNPC) Follower and Wives Skypatcher Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/166408)  
 [HDT-SMP Master Thief Armor Patch for Vanilla](https://www.nexusmods.com/skyrimspecialedition/mods/142095?tab=files&file_id=597193&nmm=1)  
 [A-Pose Bug Fix - Universal Behavior Runtime](https://www.nexusmods.com/skyrimspecialedition/mods/168903)  
+[Northern God Armor SE - hdt-SMP Patch](https://www.nexusmods.com/skyrimspecialedition/mods/64024)  
+[Wind Ruler Armor SE - hdt-SMP Patch](https://www.nexusmods.com/skyrimspecialedition/mods/63036)  
+[HDT-SMP Yaldabaoth Armor Patch](https://www.nexusmods.com/skyrimspecialedition/mods/104782)  
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers - Thanks, [Juntii](<https://www.nexusmods.com/profile/Juntii?gameId=1704>)!:  
 
@@ -93,6 +96,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Val Serano - Pirate Follower and Quest Adventure](https://www.nexusmods.com/skyrimspecialedition/mods/103669)  
 [Khajiit Will Follow - Custom Voiced Khajiit Follower Mod](https://www.nexusmods.com/skyrimspecialedition/mods/2227)  
 [Gore - A Companion Mod](https://www.nexusmods.com/skyrimspecialedition/mods/85298)  
+[Highly Improved Male Body Overhaul -HIMBO-](https://www.nexusmods.com/skyrimspecialedition/mods/46311)  
 
 ---
 
