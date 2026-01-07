@@ -43,8 +43,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [RX'Overlays - Racemenu Tattoo and Overlays for 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/166670)  
 [Interesting NPCs(3DNPC) Follower and Wives Skypatcher Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/166408)  
 [HDT-SMP Master Thief Armor Patch for Vanilla](https://www.nexusmods.com/skyrimspecialedition/mods/142095?tab=files&file_id=597193&nmm=1)  
+[A-Pose Bug Fix - Universal Behavior Runtime](https://www.nexusmods.com/skyrimspecialedition/mods/168903)  
 
-For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers:  
+For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers - Thanks, [Juntii](<https://www.nexusmods.com/profile/Juntii?gameId=1704>)!:  
 
 [Vee's Follower and NPC Replacer Asset](https://www.nexusmods.com/skyrimspecialedition/mods/124752)  
 [Vyx - High Poly Head Follower](https://www.nexusmods.com/skyrimspecialedition/mods/145025)  
