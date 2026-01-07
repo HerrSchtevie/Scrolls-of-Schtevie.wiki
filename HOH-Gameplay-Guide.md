@@ -318,6 +318,12 @@ These quests are large, story-rich expansions with unique environments and mecha
 
 ---
 
+### Sinister Seven
+
+For Hymns of Hircine, the Sinister Seven MCM settings about level cadence are ignored. Assassins may or may not appear at random intervals between levels 15 and 35.
+
+---
+
 <a id="face--appearance-issues"></a>
 ## 🧑‍🎨 Face & Appearance Issues
 
