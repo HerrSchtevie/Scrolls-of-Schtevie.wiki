@@ -167,7 +167,8 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 - Removed xEdit32 from executables dropdown
 - Removed [M'rissi](https://www.nexusmods.com/skyrimspecialedition/mods/9666) from `nwsFF_IgnoreTokens_DISTR` in `HOH - MCM and INI Settings`
 - Rebuilt [Savior's Hide Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/129638) in BodySlide
-- Set `fSkillExperiencePerHour=0` in [Immersive Spell Learning - DESTified](https://www.nexusmods.com/skyrimspecialedition/mods/45514) `settings.ini` and copied to `HOH - MCM and INI Settings`
+- Set `fSkillExperiencePerHour=0` in [Immersive Spell Learning - DESTified](https://www.nexusmods.com/skyrimspecialedition/mods/45514) `settings.ini` and copied to `HOH - MCM and INI Settings`  
+- Adjusted `Preset.json` in [Wait Your Turn - Enemy Circling Behaviour](https://www.nexusmods.com/skyrimspecialedition/mods/65091) and copied to `HOH - MCM and INI Settings`  
 
 ---
 
