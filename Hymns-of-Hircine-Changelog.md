@@ -96,6 +96,13 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Gore - A Companion Mod](https://www.nexusmods.com/skyrimspecialedition/mods/85298)  
 [Highly Improved Male Body Overhaul -HIMBO-](https://www.nexusmods.com/skyrimspecialedition/mods/46311)  
 [Immersive Wenches](https://www.nexusmods.com/skyrimspecialedition/mods/595)  
+[VIGILANT SE](https://www.nexusmods.com/skyrimspecialedition/mods/11849)  
+[VIGILANT - English Translation (Plus Voiced Addon)](https://www.nexusmods.com/skyrimspecialedition/mods/11894)  
+[VIGILANT(missing lines) - ElevenLabs Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/161442)  
+[Song of the Green (Auri Follower)](https://www.nexusmods.com/skyrimspecialedition/mods/11278)  
+[Song of the Green (Auri Follower) - Enhanced Voice Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/63787)  
+[Song of the Green Auri Follower VIGILANT Commentary Patch ESLified](https://www.nexusmods.com/skyrimspecialedition/mods/101207)  
+[Remiel-Custom Voiced Dwemer Specialist and Companion](https://www.nexusmods.com/skyrimspecialedition/mods/51874)  
 
 ---
 
