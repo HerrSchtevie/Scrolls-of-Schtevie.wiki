@@ -16,8 +16,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Buyable Home Patch for Elysium Estate SSE](https://www.nexusmods.com/skyrimspecialedition/mods/38169)  
 [USSEP Nemesis or Pandora Patch](https://www.nexusmods.com/skyrimspecialedition/mods/139572) - fixes hug of death bug  
 [SkyTactics - Dynamic Combat Styles](https://www.nexusmods.com/skyrimspecialedition/mods/131148)  
-[Aggressive Combat AI](https://www.nexusmods.com/skyrimspecialedition/mods/108604)  
-[SkyTactics - Dynamic Combat Styles - Aggressive Combat AI - Patch](https://www.nexusmods.com/skyrimspecialedition/mods/149568)  
 [Valorbound - Encounter Zone Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/155430)  
 [Lady Ritual](https://www.nexusmods.com/skyrimspecialedition/mods/164787)   
 [Aegyptus](https://www.nexusmods.com/skyrimspecialedition/mods/165651)  
