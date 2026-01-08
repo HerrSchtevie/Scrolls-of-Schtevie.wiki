@@ -101,7 +101,6 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [VIGILANT(missing lines) - ElevenLabs Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/161442)  
 [Song of the Green (Auri Follower)](https://www.nexusmods.com/skyrimspecialedition/mods/11278)  
 [Song of the Green (Auri Follower) - Enhanced Voice Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/63787)  
-[Song of the Green Auri Follower VIGILANT Commentary Patch ESLified](https://www.nexusmods.com/skyrimspecialedition/mods/101207)  
 [Remiel-Custom Voiced Dwemer Specialist and Companion](https://www.nexusmods.com/skyrimspecialedition/mods/51874)  
 
 ---
@@ -124,6 +123,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [First Person Interactions](https://www.nexusmods.com/skyrimspecialedition/mods/123129)  
 [Aether](https://www.nexusmods.com/skyrimspecialedition/mods/141993)  
 [COCO Caress of Venus](https://www.nexusmods.com/skyrimspecialedition/mods/68006)  
+[Song of the Green Auri Follower VIGILANT Commentary Patch ESLified](https://www.nexusmods.com/skyrimspecialedition/mods/101207)  
  
 ---
 
