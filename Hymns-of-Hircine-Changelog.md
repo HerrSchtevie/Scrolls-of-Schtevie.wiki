@@ -97,6 +97,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Khajiit Will Follow - Custom Voiced Khajiit Follower Mod](https://www.nexusmods.com/skyrimspecialedition/mods/2227)  
 [Gore - A Companion Mod](https://www.nexusmods.com/skyrimspecialedition/mods/85298)  
 [Highly Improved Male Body Overhaul -HIMBO-](https://www.nexusmods.com/skyrimspecialedition/mods/46311)  
+[Immersive Wenches](https://www.nexusmods.com/skyrimspecialedition/mods/595)  
 
 ---
 
@@ -116,6 +117,8 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Skyrim Wayshrines - Immersive Fast Travel - SWIFT SE](https://www.nexusmods.com/skyrimspecialedition/mods/17905)  
 [Open Wayshrines Add-on for SWIFT - Skyrim Wayshrines Immersive Fast Travel](https://www.nexusmods.com/skyrimspecialedition/mods/30372)  
 [First Person Interactions](https://www.nexusmods.com/skyrimspecialedition/mods/123129)  
+[Aether](https://www.nexusmods.com/skyrimspecialedition/mods/141993)  
+[COCO Caress of Venus](https://www.nexusmods.com/skyrimspecialedition/mods/68006)  
  
 ---
 
@@ -131,6 +134,8 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `USMP - Psijic Hood Fix for Beast Races` - Credit: The Owl Archives Discord Server  
    - `SOS - Ostim Sequences AA Sybille Vamp Fix`  
    - `Daughter of Coldharbour Nerf Patch.esp`  
+   - `HOH - Armour WAAT Patch 1.esp`
+   - `HOH - Armour WAAT Patch 3.esp`
    - `HOH - Armour WAAT Patch 4.esp`  
    - `HOH - Armour WAAT Patch 5.esp`  
    - `HOH - DX AIO Patch.esp`  
@@ -154,6 +159,8 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `HOH - Synergy Alternate Perspective Patch.esp`  
    - `HOH - Landscape Patch - Whiterun Outskirts.esp`  
    - `Battleborn_Farm_beehive_SWAP.ini`    
+   - `JOJ - Outfit Distribution`  
+   - `Talos' Tease Shop Patch`  
 - Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge to finally fix persisting blackface wench issues
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
 - Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation
