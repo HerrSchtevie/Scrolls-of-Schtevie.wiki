@@ -77,7 +77,7 @@ Hymns of Hircine (HOH) is the immersive challenge modlist from the Scrolls of Sc
 | Component  | Specs                                  |
 |------------|---------------------------------------|
 | CPU        | AMD Ryzen 9 9950X3D                  |
-| GPU        | Radeon RX 7900 XT                     |
+| GPU        | ASUS ROG ASTRAL 5090                     |
 | RAM        | 64GB DDR5-6000                    |
 | Storage    | Samsung 990 EVO PLUS 4TB SSD (PCIe Gen 4x4)  |
 
