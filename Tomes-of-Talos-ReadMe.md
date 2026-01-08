@@ -66,7 +66,7 @@ Tomes of Talos is a lore-rich, SFW Skyrim modlist spun from the foundations of J
 | Component  | Specs                                  |
 |------------|---------------------------------------|
 | CPU        | Intel Core i7-12700F                  |
-| GPU        | Radeon RX 7900 XT                     |
+| GPU        | ASUS ROG ASTRAL 5090                     |
 | RAM        | 64GB DDR4 3200MHz                     |
 | Storage    | Samsung 990 EVO PLUS 4TB SSD (PCIe Gen 4x4)  |
 
