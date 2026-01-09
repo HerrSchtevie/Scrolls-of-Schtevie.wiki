@@ -232,6 +232,14 @@ These quests are large, story-rich expansions with unique environments and mecha
 
 ---
 
+### Project AHO
+
+The standard start for AHO is a bit abrupt and can be disorienting to players who aren't expecting it. We have chosen to implement a modified start to prevent this disruptive experience.
+
+When you are ready to start Project AHO, and are level 15 or higher, head to the Braidwood Inn in Kynesgrove. Talk to Iddra the innkeeper; she will have a note for you to investigate a suspicious orc at Mixwater Mill. After reading the note, the mod's storyline will commence the next time you approach the mill.
+
+---
+
 ## 🧑‍🎨 Face & Appearance Issues
 
 ### Problem: Black Face or Unexpected Tattoos
