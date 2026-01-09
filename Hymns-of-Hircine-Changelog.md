@@ -49,6 +49,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Immersive Dialogue Expansion - Thalmor](https://www.nexusmods.com/skyrimspecialedition/mods/168432)  
 [Rudy HQ - ENB Complex Material Silverware STaC](https://www.nexusmods.com/skyrimspecialedition/mods/135266?tab=files&file_id=569063&nmm=1)  
 [Diverse Candles STAC - BOS Rudy 102 Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/94369?tab=files&file_id=413274&nmm=1)  
+[3rd Person Camera Stagger Remover](https://www.nexusmods.com/skyrimspecialedition/mods/25316)  
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers - Thanks, [Juntii](<https://www.nexusmods.com/profile/Juntii?gameId=1704>)!:  
 
@@ -180,6 +181,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `SOS - Wench Face Discoloration Patch.esp`  
    - `HOH - Immersive Wenches T.N.G. Patch` - removed  
    = `HOH - Katana Outfits 3BA`  
+   - `SOS - Misc Position Patches.esp`  
 - Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge to finally fix persisting blackface wench issues
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
 - Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation
