@@ -102,6 +102,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Song of the Green (Auri Follower)](https://www.nexusmods.com/skyrimspecialedition/mods/11278)  
 [Song of the Green (Auri Follower) - Enhanced Voice Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/63787)  
 [Remiel - Val Serano Banter Hotfix](https://www.nexusmods.com/skyrimspecialedition/mods/51874?tab=files&file_id=706416&nmm=1)  
+[Yoana custom voiced follower](https://www.nexusmods.com/skyrimspecialedition/mods/164506) - Thanks, [bridgeburnerr](https://www.nexusmods.com/profile/bridgeburnerr?gameId=1704)!  
 
 ---
 
@@ -167,7 +168,8 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `JOJ - Outfit Distribution`  
    - `Talos' Tease Shop Patch`  
    - `SOS - Wench Face Discoloration Patch.esp`  
-   - `HOH - Immersive Wenches T.N.G. Patch` - removed
+   - `HOH - Immersive Wenches T.N.G. Patch` - removed  
+   = `HOH - Katana Outfits 3BA`  
 - Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge to finally fix persisting blackface wench issues
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
 - Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation
