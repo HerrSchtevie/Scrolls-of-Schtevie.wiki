@@ -45,6 +45,10 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Northern God Armor SE - hdt-SMP Patch](https://www.nexusmods.com/skyrimspecialedition/mods/64024)  
 [Wind Ruler Armor SE - hdt-SMP Patch](https://www.nexusmods.com/skyrimspecialedition/mods/63036)  
 [HDT-SMP Yaldabaoth Armor Patch](https://www.nexusmods.com/skyrimspecialedition/mods/104782)  
+[Missing in Action Delayed](https://www.nexusmods.com/skyrimspecialedition/mods/67893)  
+[Immersive Dialogue Expansion - Thalmor](https://www.nexusmods.com/skyrimspecialedition/mods/168432)  
+[Rudy HQ - ENB Complex Material Silverware STaC](https://www.nexusmods.com/skyrimspecialedition/mods/135266?tab=files&file_id=569063&nmm=1)  
+[Diverse Candles STAC - BOS Rudy 102 Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/94369?tab=files&file_id=413274&nmm=1)  
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers - Thanks, [Juntii](<https://www.nexusmods.com/profile/Juntii?gameId=1704>)!:  
 
@@ -125,6 +129,11 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Aether](https://www.nexusmods.com/skyrimspecialedition/mods/141993)  
 [COCO Caress of Venus](https://www.nexusmods.com/skyrimspecialedition/mods/68006)  
 [Song of the Green Auri Follower VIGILANT Commentary Patch ESLified](https://www.nexusmods.com/skyrimspecialedition/mods/101207)  
+[Dynamic Looting and Harvesting Animations](https://www.nexusmods.com/skyrimspecialedition/mods/114547)  
+[Silver Objects SMIMed - Silver - Sovngarde - Thieves Guild - Vampire](https://www.nexusmods.com/skyrimspecialedition/mods/70787)  
+[GG's Complex Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/121232)  
+[Rudy HQ - ENB Complex Material Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/135266?tab=files&file_id=569064&nmm=1)  
+[Diverse Candles - BOS Rudy 102 Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/94369?tab=files&file_id=413021&nmm=1)   
  
 ---
 
