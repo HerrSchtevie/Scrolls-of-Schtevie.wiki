@@ -26,6 +26,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Skyforge Twilight Wyvern](https://www.nexusmods.com/skyrimspecialedition/mods/131162)  
 [ELLE - Lastriem](https://www.nexusmods.com/skyrimspecialedition/mods/166180)  
 [ELLE - Dilirogue](https://www.nexusmods.com/skyrimspecialedition/mods/163298)  
+[Seraphim Outfit](https://www.nexusmods.com/skyrimspecialedition/mods/168877)  
 [Smart Talk (Dialogue Menu Enhancer)](https://www.nexusmods.com/skyrimspecialedition/mods/161500)  
 [Why I Came to Skyrim - Origin Stories](https://www.nexusmods.com/skyrimspecialedition/mods/167166)  
 [Fading of Followers](https://www.nexusmods.com/skyrimspecialedition/mods/165927)  
