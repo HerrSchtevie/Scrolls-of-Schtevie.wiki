@@ -179,7 +179,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `HOH - Running Animation Fix`  
    - `HOH - Synergy Alternate Perspective Patch.esp`  
    - `HOH - Landscape Patch - Whiterun Outskirts.esp`  
-   - `Battleborn_Farm_beehive_SWAP.ini`    
+   - `HOH_BOSPatches_SWAP.ini`    
    - `JOJ - Outfit Distribution`  
    - `Talos' Tease Shop Patch`  
    - `SOS - Wench Face Discoloration Patch.esp`  
