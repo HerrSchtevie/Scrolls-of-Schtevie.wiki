@@ -107,6 +107,17 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `GDE - TRD Patch.esp`  
    - `JOJ - Novice Spell Vendor Patch.esp`    
    - `Daughter of Coldharbour Nerf Patch.esp`  
+   - `JOJ - Armour WAAT Patch 1.esp`  
+   - `JOJ - Armour WAAT Patch 2.esp`  
+   - `JOJ - Armour WAAT Patch 4.esp`  
+   - `JOJ - Armour WAAT Patch 5.esp`  
+   - `JOJ - Armour Crafting Manuals 0.esp`  
+   - `JOJ - Outfit Distribution`  
+   - `Talos' Tease Shop Patch`  
+   - `USMP - Psijic Hood Fix for Beast Races` - Credit: The Owl Archives Discord Server  
+   - `SOS - Ostim Sequences AA Sybille Vamp Fix`  
+   - `DynamicFollowerWeakening_DIST.ini`  
+   - `SOS - Alternate Perspective`  
 
 ---
 
