@@ -36,6 +36,40 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 
 ## Updates
 
+[Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241)  
+[Rebalancing Anniversary Edition - Quest Requirements](https://www.nexusmods.com/skyrimspecialedition/mods/61004)   
+[Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772)  
+[Legacy of the Dragonborn - Alternate Perspective Patch](https://www.nexusmods.com/skyrimspecialedition/mods/58764?tab=files&file_id=695100&nmm=1)  
+[Legacy of the Dragonborn - Alternate Perspective Patch - Relic Hunter](https://www.nexusmods.com/skyrimspecialedition/mods/58764?tab=files&file_id=695101&nmm=1)  
+[Phoenix Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/55221)  
+[Follower Dialogue Expansion - Aela the Huntress](https://www.nexusmods.com/skyrimspecialedition/mods/114801)  
+[Hotkey Reminder](https://www.nexusmods.com/skyrimspecialedition/mods/115853)  
+[powerofthree's Papyrus Extender](https://www.nexusmods.com/skyrimspecialedition/mods/22854)  
+[SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)  
+[Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) - formerly called ENB of the Elders  
+[Thogra gra-Mugur - Orc Follower and Quest](https://www.nexusmods.com/skyrimspecialedition/mods/120007)  
+[ORomance](https://www.nexusmods.com/skyrimspecialedition/mods/48564)  
+[ORomance Plus - Multiple Marriage and Relationship System](https://www.nexusmods.com/skyrimspecialedition/mods/81635)  
+[Official ORomance Plus Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/135675)  
+[DynDOLOD 3 Alpha](https://www.nexusmods.com/skyrimspecialedition/mods/68518)  
+[DynDOLOD Resources SE 3](https://www.nexusmods.com/skyrimspecialedition/mods/52897)  
+[ENB Series Binaries](http://enbdev.com/download.html)  
+[PGPatcher (aka ParallaxGen)](https://www.nexusmods.com/skyrimspecialedition/mods/120946)  
+[Val Serano - Pirate Follower and Quest Adventure](https://www.nexusmods.com/skyrimspecialedition/mods/103669)  
+[Khajiit Will Follow - Custom Voiced Khajiit Follower Mod](https://www.nexusmods.com/skyrimspecialedition/mods/2227)  
+[Gore - A Companion Mod](https://www.nexusmods.com/skyrimspecialedition/mods/85298)  
+[Highly Improved Male Body Overhaul -HIMBO-](https://www.nexusmods.com/skyrimspecialedition/mods/46311)  
+[Immersive Wenches](https://www.nexusmods.com/skyrimspecialedition/mods/595)  
+[Immersive Wenches SE 2 - Ostim Patch](https://www.nexusmods.com/skyrimspecialedition/mods/152991)  
+[VIGILANT SE](https://www.nexusmods.com/skyrimspecialedition/mods/11849)  
+[VIGILANT - English Translation (Plus Voiced Addon)](https://www.nexusmods.com/skyrimspecialedition/mods/11894)  
+[VIGILANT(missing lines) - ElevenLabs Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/161442)  
+[Song of the Green (Auri Follower)](https://www.nexusmods.com/skyrimspecialedition/mods/11278)  
+[Song of the Green (Auri Follower) - Enhanced Voice Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/63787)  
+[Remiel - Val Serano Banter Hotfix](https://www.nexusmods.com/skyrimspecialedition/mods/51874?tab=files&file_id=706416&nmm=1)  
+[Yoana custom voiced follower](https://www.nexusmods.com/skyrimspecialedition/mods/164506) - Thanks, [bridgeburnerr](https://www.nexusmods.com/profile/bridgeburnerr?gameId=1704)!  
+[Embers XD](https://www.nexusmods.com/skyrimspecialedition/mods/37085)  
+
 ---
 
 ## Removals 
