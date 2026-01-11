@@ -53,6 +53,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [HDT-SMP for Cloaks and Capes](https://www.nexusmods.com/skyrimspecialedition/mods/55030)  
 [USSEP Nemesis or Pandora Patch](https://www.nexusmods.com/skyrimspecialedition/mods/139572)  
 [Crystalline Soul Gems - Particle Enabled Meshes](https://www.nexusmods.com/skyrimspecialedition/mods/144743?tab=files&file_id=607279&nmm=1)   
+[ElSopa - Medieval Anvil Embers XD Patch](https://www.nexusmods.com/skyrimspecialedition/mods/48825?tab=files&file_id=199854&nmm=1)  
 [Anise's Key](https://www.nexusmods.com/skyrimspecialedition/mods/169412) - Thanks, [Guurzak](https://www.nexusmods.com/profile/Guurzak?gameId=1704)!  
 
 ---
