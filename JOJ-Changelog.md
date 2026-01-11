@@ -1,3 +1,29 @@
+# JOJ 4.3.0 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+---
+
+## Updates
+
+---
+
+## Removals 
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches 
+   - `SOS - Bordello Boudoir` 
+
+---
+
 # JOJ 4.2.0 (Updated - 11.23.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
