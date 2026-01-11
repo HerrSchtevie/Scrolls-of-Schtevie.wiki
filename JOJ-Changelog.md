@@ -95,6 +95,20 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 
 [Crystalline Soul Gems - BOS](https://www.nexusmods.com/skyrimspecialedition/mods/144743)   
 [Skyking Soul Gems](https://www.nexusmods.com/skyrimspecialedition/mods/110303)  
+[Witch chains dress 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/134696)  
+[Caesia Follower - Borne of Magic - Revamped](https://www.nexusmods.com/skyrimspecialedition/mods/13389)  
+[Caesia - High Poly Visual Replacer - Chooey's Choice](https://www.nexusmods.com/skyrimspecialedition/mods/91593)  
+[Caesia Ostim Patch](https://www.nexusmods.com/skyrimspecialedition/mods/64789)  
+[Lyssia (fully voiced follower and quest)](https://www.nexusmods.com/skyrimspecialedition/mods/92898)  
+[A High Poly Lyssia Waifu Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/113164)  
+[Lyssia 3BA Body Meshes](https://www.nexusmods.com/skyrimspecialedition/mods/139511)  
+[Aether](https://www.nexusmods.com/skyrimspecialedition/mods/141993)  
+[COCO Caress of Venus](https://www.nexusmods.com/skyrimspecialedition/mods/68006)  
+[Song of the Green Auri Follower VIGILANT Commentary Patch ESLified](https://www.nexusmods.com/skyrimspecialedition/mods/101207)  
+[Silver Objects SMIMed - Silver - Sovngarde - Thieves Guild - Vampire](https://www.nexusmods.com/skyrimspecialedition/mods/70787)  
+[GG's Complex Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/121232)  
+[Rudy HQ - ENB Complex Material Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/135266?tab=files&file_id=569064&nmm=1)  
+[Diverse Candles - BOS Rudy 102 Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/94369?tab=files&file_id=413021&nmm=1)  
 
 ---
 
