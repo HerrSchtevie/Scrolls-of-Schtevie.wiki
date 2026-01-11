@@ -123,6 +123,8 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Remiel - Val Serano Banter Hotfix](https://www.nexusmods.com/skyrimspecialedition/mods/51874?tab=files&file_id=706416&nmm=1)  
 [Yoana custom voiced follower](https://www.nexusmods.com/skyrimspecialedition/mods/164506) - Thanks, [bridgeburnerr](https://www.nexusmods.com/profile/bridgeburnerr?gameId=1704)!  
 [Embers XD](https://www.nexusmods.com/skyrimspecialedition/mods/37085)  
+[Serana Dialogue Add-On](https://www.nexusmods.com/skyrimspecialedition/mods/32161)  
+[Xelzaz - Custom Fully Voiced Argonian Telvanni Follower](https://www.nexusmods.com/skyrimspecialedition/mods/62893)  
 
 ---
 
