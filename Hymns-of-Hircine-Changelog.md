@@ -57,6 +57,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Wet and Cold SE Snowy Texture replacer](https://www.nexusmods.com/skyrimspecialedition/mods/75253)  
 [HDT-SMP for Cloaks and Capes](https://www.nexusmods.com/skyrimspecialedition/mods/55030)  
 [Dustman's Cairn Boss - Thohild the Inferno](https://www.nexusmods.com/skyrimspecialedition/mods/131502)  
+[Anise's Key](https://www.nexusmods.com/skyrimspecialedition/mods/169412) - Thanks, [Guurzak](https://www.nexusmods.com/profile/Guurzak?gameId=1704)!  
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers - Thanks, [Juntii](<https://www.nexusmods.com/profile/Juntii?gameId=1704>)!:  
 
