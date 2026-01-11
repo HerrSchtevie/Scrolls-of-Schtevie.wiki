@@ -136,7 +136,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [GG's Complex Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/121232)  
 [Rudy HQ - ENB Complex Material Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/135266?tab=files&file_id=569064&nmm=1)  
 [Diverse Candles - BOS Rudy 102 Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/94369?tab=files&file_id=413021&nmm=1)  
-[Vampire Lords Can Fly (With Collision)](<https://www.nexusmods.com/skyrimspecialedition/mods/46023>)  
+[Vampire Lords Can Fly (With Collision)](https://www.nexusmods.com/skyrimspecialedition/mods/46023)  
 
 ---
 
