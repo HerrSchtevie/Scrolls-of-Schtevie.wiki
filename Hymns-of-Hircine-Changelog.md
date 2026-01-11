@@ -176,7 +176,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `HOH - Armour WAAT Patch 4.esp`  
    - `HOH - Armour WAAT Patch 5.esp`  
    - `HOH - DX AIO Patch.esp`  
-   - `HOH - Energize Rebalanced.esp`  
+   - `HOH - Lost Grimoire Rebalance.esp`  
    - `HOH - Item Rebalancing.esp`  
    - `HOH - MLU Master Patch.esp`  
    - `HOH - Novice Spell Vendor Patch.esp`  
@@ -205,6 +205,8 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `HOH - Archivum Ultima`  
    - `HOH - NPC Patch`  
    - `SOS - M'Rissi COWQE Patch.esp`  
+   - `HOH - Starting Choices Tweak.esp`  
+   - `HOH - Warm Drinks Rebalanced.esp`     
 - Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge to finally fix persisting blackface wench issues
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
 - Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation
