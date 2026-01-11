@@ -151,6 +151,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Diverse Candles - BOS Rudy 102 Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/94369?tab=files&file_id=413021&nmm=1)  
 [Eating Animations and Sounds - First Person Patch](https://www.nexusmods.com/skyrimspecialedition/mods/133246)  
 [Malignis Animations - Conditions](https://www.nexusmods.com/skyrimspecialedition/mods/132028)  
+[Vampire Lords Can Fly (With Collision)](<https://www.nexusmods.com/skyrimspecialedition/mods/46023>)  
  
 ---
 
