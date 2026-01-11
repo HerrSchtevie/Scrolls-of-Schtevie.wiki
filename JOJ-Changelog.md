@@ -8,6 +8,11 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Additions
 
 [Crystalline Soul Gems - Non BOS](https://www.nexusmods.com/skyrimspecialedition/mods/144743)  
+[There Is No Umbra III - OBody Patch](https://www.nexusmods.com/skyrimspecialedition/mods/152377?tab=files&file_id=636765&nmm=1)  
+[Dynamic Follower Weakening (SPID)](https://www.nexusmods.com/skyrimspecialedition/mods/95805)  
+[Legacy of the Dragonborn - Craftloot Sort and Storage FormList Patches (FLM)](https://www.nexusmods.com/skyrimspecialedition/mods/74810)  
+[RaceMenu OverlayFix and Various Mod Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/138586?tab=files&file_id=680494&nmm=1)  
+[Invicta Couture Lingerie BHUNP SMP](https://www.nexusmods.com/skyrimspecialedition/mods/145202) - required by [Invicta Couture Lingerie CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/145126)  
 
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers - Thanks, [Juntii](<https://www.nexusmods.com/profile/Juntii?gameId=1704>)!:  
@@ -39,6 +44,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241)  
 [Rebalancing Anniversary Edition - Quest Requirements](https://www.nexusmods.com/skyrimspecialedition/mods/61004)   
 [Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772)  
+[NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
 [Legacy of the Dragonborn - Alternate Perspective Patch](https://www.nexusmods.com/skyrimspecialedition/mods/58764?tab=files&file_id=695100&nmm=1)  
 [Legacy of the Dragonborn - Alternate Perspective Patch - Relic Hunter](https://www.nexusmods.com/skyrimspecialedition/mods/58764?tab=files&file_id=695101&nmm=1)  
 [Phoenix Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/55221)  
@@ -85,23 +91,9 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `SOS - Bordello Boudoir`  
    - `GDE - WAAT Patch.esp`  
    - `DBM_JS_GDE Patch.esp`  
-   ` `GDE - TRD Patch`  
-   ` ``  
-   ` ``  
-   ` ``  
-   ` ``  
-   ` ``  
-   ` ``  
-   ` ``  
-   ` ``  
-   ` ``  
-   ` ``  
-   ` ``  
-   ` ``  
-   ` ``  
-   ` ``  
-   ` ``  
-   ` ``  
+   - `GDE - TRD Patch.esp`  
+   - `JOJ - Novice Spell Vendor Patch.esp`    
+   - `Daughter of Coldharbour Nerf Patch.esp`  
 
 ---
 
