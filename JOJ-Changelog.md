@@ -160,7 +160,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `DynamicFollowerWeakening_DIST.ini`  
    - `SOS - Alternate Perspective`  
    - `SOS - M'Rissi COWQE Patch.esp`  
-   ` `JOJ - Archivum Ultima`  
+   - `JOJ - Archivum Ultima`  
    - `JOJ - NPC Patch`  
 - Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge to finally fix persisting blackface wench issues
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
