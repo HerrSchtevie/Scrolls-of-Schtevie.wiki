@@ -78,7 +78,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Hayama 3BA follower](https://www.nexusmods.com/skyrimspecialedition/mods/148678)  
 [Yoliya follower](https://www.nexusmods.com/skyrimspecialedition/mods/144473)  
 [Quincy - A High Poly Altmer Follower ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/132743)  
-[Alexandra - A High Poly Imperial Follower ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/143388) 
+[Alexandra - A High Poly Imperial Follower ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/143388)  
 
 ---
 
@@ -87,6 +87,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241)  
 [Rebalancing Anniversary Edition - Quest Requirements](https://www.nexusmods.com/skyrimspecialedition/mods/61004)   
 [Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772)  
+[NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
 [Legacy of the Dragonborn - Alternate Perspective Patch](https://www.nexusmods.com/skyrimspecialedition/mods/58764?tab=files&file_id=695100&nmm=1)  
 [Legacy of the Dragonborn - Alternate Perspective Patch - Relic Hunter](https://www.nexusmods.com/skyrimspecialedition/mods/58764?tab=files&file_id=695101&nmm=1)  
 [Phoenix Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/55221)  
