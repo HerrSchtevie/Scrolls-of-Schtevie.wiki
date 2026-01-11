@@ -13,6 +13,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Legacy of the Dragonborn - Craftloot Sort and Storage FormList Patches (FLM)](https://www.nexusmods.com/skyrimspecialedition/mods/74810)  
 [RaceMenu OverlayFix and Various Mod Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/138586?tab=files&file_id=680494&nmm=1)  
 [Invicta Couture Lingerie BHUNP SMP](https://www.nexusmods.com/skyrimspecialedition/mods/145202) - required by [Invicta Couture Lingerie CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/145126)  
+[Lady Ritual](https://www.nexusmods.com/skyrimspecialedition/mods/164787)   
 [Aegyptus](https://www.nexusmods.com/skyrimspecialedition/mods/165651)  
 [Obi's Twilight Bikini 4K 3BA UBE BHUNP](https://www.nexusmods.com/skyrimspecialedition/mods/166376)  
 [Midnight Mistress Armor Mashup - SMP 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/168587)  
