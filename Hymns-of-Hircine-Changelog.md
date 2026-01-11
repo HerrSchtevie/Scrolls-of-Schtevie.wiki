@@ -53,6 +53,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [3rd Person Camera Stagger Remover](https://www.nexusmods.com/skyrimspecialedition/mods/25316)  
 [Mugo Pine - Small Fixes and Improvements](https://www.nexusmods.com/skyrimspecialedition/mods/118806)  
 [Boxwood - Small Fixes and Improvements](https://www.nexusmods.com/skyrimspecialedition/mods/118951)  
+[Wet and Cold Breath Texture for ENB (and R.A.S.S)](https://www.nexusmods.com/skyrimspecialedition/mods/35245)  
+[Wet and Cold SE Snowy Texture replacer](https://www.nexusmods.com/skyrimspecialedition/mods/75253)  
+[HDT-SMP for Cloaks and Capes](https://www.nexusmods.com/skyrimspecialedition/mods/55030)  
 
 For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) new NPC replacers - Thanks, [Juntii](<https://www.nexusmods.com/profile/Juntii?gameId=1704>)!:  
 
