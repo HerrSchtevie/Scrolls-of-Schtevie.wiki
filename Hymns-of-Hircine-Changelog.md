@@ -61,6 +61,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Crystalline Soul Gems - Particle Enabled Meshes](https://www.nexusmods.com/skyrimspecialedition/mods/144743?tab=files&file_id=607279&nmm=1)  
 [ElSopa - Medieval Anvil Embers XD Patch](https://www.nexusmods.com/skyrimspecialedition/mods/48825?tab=files&file_id=199854&nmm=1)  
 [Anise's Key](https://www.nexusmods.com/skyrimspecialedition/mods/169412) - Thanks, [Guurzak](https://www.nexusmods.com/profile/Guurzak?gameId=1704)!  
+[Race Compatibility SKSE (RCS)](https://www.nexusmods.com/skyrimspecialedition/mods/122592)  
+[F.T.F.Y. - Race Compatibility SKSE - Configurations for Custom Races](https://www.nexusmods.com/skyrimspecialedition/mods/147472)  
+[Ultimate Optimized Scripts Compilation](https://www.nexusmods.com/skyrimspecialedition/mods/122999)  
 
 ---
 
@@ -126,6 +129,9 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Embers XD](https://www.nexusmods.com/skyrimspecialedition/mods/37085)  
 [Serana Dialogue Add-On](https://www.nexusmods.com/skyrimspecialedition/mods/32161)  
 [Xelzaz - Custom Fully Voiced Argonian Telvanni Follower](https://www.nexusmods.com/skyrimspecialedition/mods/62893)  
+[Widescreen Scale Removed for 1-6-1130 and higher](https://www.nexusmods.com/skyrimspecialedition/mods/136793)  
+[Enhanced Invisibility](https://www.nexusmods.com/skyrimspecialedition/mods/61950)  
+[Comprehensive Attack Rate Patch - SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/89042)  
 
 ---
 
@@ -156,6 +162,14 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Eating Animations and Sounds - First Person Patch](https://www.nexusmods.com/skyrimspecialedition/mods/133246)  
 [Malignis Animations - Conditions](https://www.nexusmods.com/skyrimspecialedition/mods/132028)  
 [Vampire Lords Can Fly (With Collision)](https://www.nexusmods.com/skyrimspecialedition/mods/46023)  
+[Race Blood Test](https://www.nexusmods.com/skyrimspecialedition/mods/153880)  
+[World Encounter Hostility Fix](https://www.nexusmods.com/skyrimspecialedition/mods/91403)  
+[Word Wall Suspended Stack Fix - Shearpoint](https://www.nexusmods.com/skyrimspecialedition/mods/69018)  
+[OnMagicEffectApply Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/67968)  
+[Magic Student (WIChangeLocation04) Quest Fix](https://www.nexusmods.com/skyrimspecialedition/mods/80676)  
+[King Olaf's Fire Festival Not Ending Fix](https://www.nexusmods.com/skyrimspecialedition/mods/65849)  
+[WIDeadBodyCleanupScript Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/62413)  
+[Disk Cache Enabler](https://www.nexusmods.com/skyrimspecialedition/mods/100975)  
  
 ---
 
