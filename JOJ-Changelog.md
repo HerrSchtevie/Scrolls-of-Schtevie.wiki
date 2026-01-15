@@ -122,6 +122,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Embers XD](https://www.nexusmods.com/skyrimspecialedition/mods/37085)  
 [Serana Dialogue Add-On](https://www.nexusmods.com/skyrimspecialedition/mods/32161)  
 [Xelzaz - Custom Fully Voiced Argonian Telvanni Follower](https://www.nexusmods.com/skyrimspecialedition/mods/62893)  
+[Widescreen Scale Removed for 1-6-1130 and higher](https://www.nexusmods.com/skyrimspecialedition/mods/136793)  
 
 ---
 
@@ -151,7 +152,6 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Magic Student (WIChangeLocation04) Quest Fix](https://www.nexusmods.com/skyrimspecialedition/mods/80676)  
 [King Olaf's Fire Festival Not Ending Fix](https://www.nexusmods.com/skyrimspecialedition/mods/65849)  
 [WIDeadBodyCleanupScript Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/62413)  
-[Myrwatch - Editable Home Cells (Cell Bug Workaround)](https://www.nexusmods.com/skyrimspecialedition/mods/64108)  
 
 ---
 
