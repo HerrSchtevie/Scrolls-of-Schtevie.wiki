@@ -145,6 +145,12 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Diverse Candles - BOS Rudy 102 Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/94369?tab=files&file_id=413021&nmm=1)  
 [Vampire Lords Can Fly (With Collision)](https://www.nexusmods.com/skyrimspecialedition/mods/46023)  
 [Race Blood Test](https://www.nexusmods.com/skyrimspecialedition/mods/153880)  
+[World Encounter Hostility Fix](https://www.nexusmods.com/skyrimspecialedition/mods/91403)  
+[Word Wall Suspended Stack Fix - Shearpoint](https://www.nexusmods.com/skyrimspecialedition/mods/69018)  
+[OnMagicEffectApply Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/67968)  
+[Magic Student (WIChangeLocation04) Quest Fix](https://www.nexusmods.com/skyrimspecialedition/mods/80676)  
+[King Olaf's Fire Festival Not Ending Fix](https://www.nexusmods.com/skyrimspecialedition/mods/65849)  
+[WIDeadBodyCleanupScript Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/62413)  
 
 ---
 
