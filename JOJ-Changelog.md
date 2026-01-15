@@ -57,7 +57,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Anise's Key](https://www.nexusmods.com/skyrimspecialedition/mods/169412) - Thanks, [Guurzak](https://www.nexusmods.com/profile/Guurzak?gameId=1704)!  
 [Race Compatibility SKSE (RCS)](https://www.nexusmods.com/skyrimspecialedition/mods/122592)  
 [F.T.F.Y. - Race Compatibility SKSE - Configurations for Custom Races](https://www.nexusmods.com/skyrimspecialedition/mods/147472)  
-[]()  
+[Ultimate Optimized Scripts Compilation](https://www.nexusmods.com/skyrimspecialedition/mods/122999)  
 
 ---
 
