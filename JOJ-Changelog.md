@@ -151,6 +151,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Magic Student (WIChangeLocation04) Quest Fix](https://www.nexusmods.com/skyrimspecialedition/mods/80676)  
 [King Olaf's Fire Festival Not Ending Fix](https://www.nexusmods.com/skyrimspecialedition/mods/65849)  
 [WIDeadBodyCleanupScript Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/62413)  
+[Myrwatch - Editable Home Cells (Cell Bug Workaround)](https://www.nexusmods.com/skyrimspecialedition/mods/64108)  
 
 ---
 
@@ -178,6 +179,10 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `JOJ - Archivum Ultima`  
    - `JOJ - NPC Patch`  
    - `JOJ_BOSPAtches_SWAP.ini`  
+   - `SOS - Book of Origins Lux Patch.esp`  
+   - `SOS - Temple of Mara Fix.esp`  
+   - `Talos' Tease - JK's Bannered Mare Patch`  
+   - `SOS - Ohmes-Raht Manaaz Patch`  
 - Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge to finally fix persisting blackface wench issues
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
 - Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation
