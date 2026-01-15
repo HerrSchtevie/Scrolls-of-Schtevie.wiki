@@ -124,6 +124,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Xelzaz - Custom Fully Voiced Argonian Telvanni Follower](https://www.nexusmods.com/skyrimspecialedition/mods/62893)  
 [Widescreen Scale Removed for 1-6-1130 and higher](https://www.nexusmods.com/skyrimspecialedition/mods/136793)  
 [Enhanced Invisibility](https://www.nexusmods.com/skyrimspecialedition/mods/61950)  
+[Comprehensive Attack Rate Patch - SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/89042)  
 
 ---
 
@@ -153,6 +154,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Magic Student (WIChangeLocation04) Quest Fix](https://www.nexusmods.com/skyrimspecialedition/mods/80676)  
 [King Olaf's Fire Festival Not Ending Fix](https://www.nexusmods.com/skyrimspecialedition/mods/65849)  
 [WIDeadBodyCleanupScript Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/62413)  
+[Disk Cache Enabler](https://www.nexusmods.com/skyrimspecialedition/mods/100975)  
 
 ---
 
