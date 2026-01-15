@@ -12,6 +12,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Dynamic Follower Weakening (SPID)](https://www.nexusmods.com/skyrimspecialedition/mods/95805)  
 [Legacy of the Dragonborn - Craftloot Sort and Storage FormList Patches (FLM)](https://www.nexusmods.com/skyrimspecialedition/mods/74810)  
 [RaceMenu OverlayFix and Various Mod Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/138586?tab=files&file_id=680494&nmm=1)  
+[USSEP Nemesis or Pandora Patch](https://www.nexusmods.com/skyrimspecialedition/mods/139572) - fixes hug of death bug  
 [Invicta Couture Lingerie BHUNP SMP](https://www.nexusmods.com/skyrimspecialedition/mods/145202) - required by [Invicta Couture Lingerie CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/145126)  
 [Lady Ritual](https://www.nexusmods.com/skyrimspecialedition/mods/164787)   
 [Aegyptus](https://www.nexusmods.com/skyrimspecialedition/mods/165651)  
