@@ -220,7 +220,11 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `HOH - NPC Patch`  
    - `SOS - M'Rissi COWQE Patch.esp`  
    - `HOH - Starting Choices Tweak.esp`  
-   - `HOH - Warm Drinks Rebalanced.esp`     
+   - `HOH - Warm Drinks Rebalanced.esp`  
+   - `SOS - Book of Origins Lux Patch.esp`  
+   - `SOS - Temple of Mara Fix.esp`  
+   - `Talos' Tease - JK's Bannered Mare Patch`  
+   - `SOS - Ohmes-Raht Manaaz Patch`      
 - Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge to finally fix persisting blackface wench issues
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
 - Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation
