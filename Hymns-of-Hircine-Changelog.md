@@ -214,7 +214,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `Talos' Tease Shop Patch`  
    - `SOS - Wench Face Discoloration Patch.esp`  
    - `HOH - Immersive Wenches T.N.G. Patch` - removed  
-   = `HOH - Katana Outfits 3BA`  
+   - `HOH - Katana Outfits 3BA`  
    - `SOS - Misc Position Patches.esp`  
    - `HOH - Archivum Ultima`  
    - `HOH - NPC Patch`  
@@ -224,7 +224,8 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `SOS - Book of Origins Lux Patch.esp`  
    - `SOS - Temple of Mara Fix.esp`  
    - `Talos' Tease - JK's Bannered Mare Patch`  
-   - `SOS - Ohmes-Raht Manaaz Patch`      
+   - `SOS - Ohmes-Raht Manaaz Patch`    
+   ` `HOH - Undiscovered Locations Removed.esp`  
 - Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge to finally fix persisting blackface wench issues
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
 - Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation
