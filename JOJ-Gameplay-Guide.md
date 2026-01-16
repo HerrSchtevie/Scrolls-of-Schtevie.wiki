@@ -22,10 +22,9 @@ Let the path of Order guide you.
 4. 🧑‍🎨 [Face & Appearance Issues](#-face--appearance-issues)
 5. 🗺️ [Map Marker Issues](#-map-marker-issues)
 6. 🏃 [Change Dodge Key](#-change-dodge-key)
-7. 🏠 [Player Homes](#-player-homes)
-8. 💀 [Acheron Death Alternative](#-acheron-death-alternatives)
-9. 🗡️ [Attacking Innocents](#-attacking-innocents)
-10. ✅ [Conclusion](#-conclusion)
+7. 💀 [Acheron Death Alternative](#-acheron-death-alternatives)
+8. 🗡️ [Attacking Innocents](#-attacking-innocents)
+9. ✅ [Conclusion](#-conclusion)
 
 
 ## 🧙 Character Creation and Progression
@@ -312,23 +311,6 @@ Inside the file, change the following lines:
 
 
 Make sure to replace `[your desired key's scancode]` with the actual scancode of the key you want to assign. Note that the scancode link provided in the `.ini` file is outdated. For an accurate list, refer to: https://ck.uesp.net/wiki/Input_Script
-
----
-
-## 🏠 Player Homes
-
-In addition to the Vanilla and AE homes included in the base game, this list adds the following custom housing locations:
-
-- [LOTD Safehouse](https://www.nexusmods.com/skyrimspecialedition/mods/11802)  
-- [Aemer's Refuge](https://www.nexusmods.com/skyrimspecialedition/mods/4751)
-- [Mirele Bismath](https://www.nexusmods.com/skyrimspecialedition/mods/93817) 
-- [BBLS](https://www.nexusmods.com/skyrimspecialedition/mods/95197)
-- [The Interdimensional Chambers](https://www.nexusmods.com/skyrimspecialedition/mods/47778)  
-- [Leveler's Tower](https://www.nexusmods.com/skyrimspecialedition/mods/2692)
-    
-- **Breaking Dawn**, **New Moon**, and **Eclipse Cottages** from **Cities of the North**
-
-These homes vary in style and function, from immersive lore-friendly dwellings to utility-packed player bases. All are fully compatible with the modlist and available once discovered in-game.
 
 ---
 
