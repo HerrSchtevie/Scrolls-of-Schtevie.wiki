@@ -153,7 +153,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Ohmes-Raht Manaaz Patch`  
    - `SOS - Fast Travel Crash Fix.esp`  
    - `SOS - S7 Customization Facegen`  
-- Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge  
+- Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge with some tweaks  
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
 - Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation  
 - Fixed BodySlide issues with [CiceReal Placer - Cicero Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/35381)  
