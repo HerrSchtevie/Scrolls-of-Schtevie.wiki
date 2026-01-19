@@ -66,6 +66,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [F.T.F.Y. - Race Compatibility SKSE - Configurations for Custom Races](https://www.nexusmods.com/skyrimspecialedition/mods/147472)  
 [Ultimate Optimized Scripts Compilation](https://www.nexusmods.com/skyrimspecialedition/mods/122999)  
 [FYX - Windhelm Entrance](https://www.nexusmods.com/skyrimspecialedition/mods/60973?tab=files&file_id=252918&nmm=1)  
+[ADXP I MCO Spear Soldier Animations](https://www.nexusmods.com/skyrimspecialedition/mods/92445)  
+[Thicket replacer with Nettle](https://www.nexusmods.com/skyrimspecialedition/mods/82032)  
 
 ---
 
