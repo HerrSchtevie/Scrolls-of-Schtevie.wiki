@@ -1,3 +1,147 @@
+# TOT 3.0.0 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+[Crystalline Soul Gems - Non BOS](https://www.nexusmods.com/skyrimspecialedition/mods/144743)  
+[There Is No Umbra III - OBody Patch](https://www.nexusmods.com/skyrimspecialedition/mods/152377?tab=files&file_id=636765&nmm=1)  
+[Dynamic Follower Weakening (SPID)](https://www.nexusmods.com/skyrimspecialedition/mods/95805)  
+[Legacy of the Dragonborn - Craftloot Sort and Storage FormList Patches (FLM)](https://www.nexusmods.com/skyrimspecialedition/mods/74810)  
+[RaceMenu OverlayFix and Various Mod Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/138586?tab=files&file_id=680494&nmm=1)  
+[USSEP Nemesis or Pandora Patch](https://www.nexusmods.com/skyrimspecialedition/mods/139572) - fixes hug of death bug   
+[Smart Talk (Dialogue Menu Enhancer)](https://www.nexusmods.com/skyrimspecialedition/mods/161500)  
+[Why I Came to Skyrim - Origin Stories](https://www.nexusmods.com/skyrimspecialedition/mods/167166)  
+[Fading of Followers](https://www.nexusmods.com/skyrimspecialedition/mods/165927)  
+[Aura's Inventory Tweaks (More SkyUI Icons Sorting Options and Columns)](https://www.nexusmods.com/skyrimspecialedition/mods/68557)   
+[Spell Casting Reworked - SKSE - SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/168593)  
+[Sa'chil - Custom Voiced Khajiit Follower](https://www.nexusmods.com/skyrimspecialedition/mods/106892)  
+[Sa'chil - Official Patch-Hub](https://www.nexusmods.com/skyrimspecialedition/mods/106893)  
+[Chie - Half Khajiit Ohmes Raht Replacer for Sa'chil](https://www.nexusmods.com/skyrimspecialedition/mods/132842)  
+[The Green Den - A Lush Drunken Huntsman Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/165520)  
+[Lyru's Tattoo pack collection](https://www.nexusmods.com/skyrimspecialedition/mods/75222)  
+[Lyru's Tattoo pack collection 2](https://www.nexusmods.com/skyrimspecialedition/mods/79741)  
+[RX'Overlays - Racemenu Tattoo and Overlays for 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/166670)  
+[Interesting NPCs(3DNPC) Follower and Wives Skypatcher Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/166408)  
+[HDT-SMP Master Thief Armor Patch for Vanilla](https://www.nexusmods.com/skyrimspecialedition/mods/142095?tab=files&file_id=597193&nmm=1)  
+[A-Pose Bug Fix - Universal Behavior Runtime](https://www.nexusmods.com/skyrimspecialedition/mods/168903)  
+[Northern God Armor SE - hdt-SMP Patch](https://www.nexusmods.com/skyrimspecialedition/mods/64024)  
+[Wind Ruler Armor SE - hdt-SMP Patch](https://www.nexusmods.com/skyrimspecialedition/mods/63036)  
+[HDT-SMP Yaldabaoth Armor Patch](https://www.nexusmods.com/skyrimspecialedition/mods/104782)  
+[Missing in Action Delayed](https://www.nexusmods.com/skyrimspecialedition/mods/67893)  
+[Immersive Dialogue Expansion - Thalmor](https://www.nexusmods.com/skyrimspecialedition/mods/168432)  
+[Rudy HQ - ENB Complex Material Silverware STaC](https://www.nexusmods.com/skyrimspecialedition/mods/135266?tab=files&file_id=569063&nmm=1)  
+[Diverse Candles STAC - BOS Rudy 102 Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/94369?tab=files&file_id=413274&nmm=1)  
+[3rd Person Camera Stagger Remover](https://www.nexusmods.com/skyrimspecialedition/mods/25316)  
+[Mugo Pine - Small Fixes and Improvements](https://www.nexusmods.com/skyrimspecialedition/mods/118806)  
+[Boxwood - Small Fixes and Improvements](https://www.nexusmods.com/skyrimspecialedition/mods/118951)  
+[Wet and Cold Breath Texture for ENB (and R.A.S.S)](https://www.nexusmods.com/skyrimspecialedition/mods/35245)  
+[Wet and Cold SE Snowy Texture replacer](https://www.nexusmods.com/skyrimspecialedition/mods/75253)  
+[HDT-SMP for Cloaks and Capes](https://www.nexusmods.com/skyrimspecialedition/mods/55030)  
+[Crystalline Soul Gems - Particle Enabled Meshes](https://www.nexusmods.com/skyrimspecialedition/mods/144743?tab=files&file_id=607279&nmm=1)   
+[ElSopa - Medieval Anvil Embers XD Patch](https://www.nexusmods.com/skyrimspecialedition/mods/48825?tab=files&file_id=199854&nmm=1)  
+[Anise's Key](https://www.nexusmods.com/skyrimspecialedition/mods/169412) - Thanks, [Guurzak](https://www.nexusmods.com/profile/Guurzak?gameId=1704)!  
+[Race Compatibility SKSE (RCS)](https://www.nexusmods.com/skyrimspecialedition/mods/122592)  
+[F.T.F.Y. - Race Compatibility SKSE - Configurations for Custom Races](https://www.nexusmods.com/skyrimspecialedition/mods/147472)  
+[Ultimate Optimized Scripts Compilation](https://www.nexusmods.com/skyrimspecialedition/mods/122999)  
+[FYX - Windhelm Entrance](https://www.nexusmods.com/skyrimspecialedition/mods/60973?tab=files&file_id=252918&nmm=1)  
+[ORomance](https://www.nexusmods.com/skyrimspecialedition/mods/48564)  
+[ORomance Plus - Multiple Marriage and Relationship System](https://www.nexusmods.com/skyrimspecialedition/mods/81635)  
+[Official ORomance Plus Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/135675)  
+
+---
+
+## Updates
+
+[Skyrim Extended Cut - Saints and Seducers](https://www.nexusmods.com/skyrimspecialedition/mods/72772)  
+[NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
+[Legacy of the Dragonborn - Alternate Perspective Patch](https://www.nexusmods.com/skyrimspecialedition/mods/58764?tab=files&file_id=695100&nmm=1)  
+[Legacy of the Dragonborn - Alternate Perspective Patch - Relic Hunter](https://www.nexusmods.com/skyrimspecialedition/mods/58764?tab=files&file_id=695101&nmm=1)  
+[Phoenix Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/55221)  
+[Follower Dialogue Expansion - Aela the Huntress](https://www.nexusmods.com/skyrimspecialedition/mods/114801)  
+[Hotkey Reminder](https://www.nexusmods.com/skyrimspecialedition/mods/115853)  
+[powerofthree's Papyrus Extender](https://www.nexusmods.com/skyrimspecialedition/mods/22854)  
+[SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/106659)  
+[Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) - formerly called ENB of the Elders  
+[Thogra gra-Mugur - Orc Follower and Quest](https://www.nexusmods.com/skyrimspecialedition/mods/120007)  
+[DynDOLOD 3 Alpha](https://www.nexusmods.com/skyrimspecialedition/mods/68518)  
+[DynDOLOD Resources SE 3](https://www.nexusmods.com/skyrimspecialedition/mods/52897)  
+[ENB Series Binaries](http://enbdev.com/download.html)  
+[PGPatcher (aka ParallaxGen)](https://www.nexusmods.com/skyrimspecialedition/mods/120946)  
+[Val Serano - Pirate Follower and Quest Adventure](https://www.nexusmods.com/skyrimspecialedition/mods/103669)  
+[Khajiit Will Follow - Custom Voiced Khajiit Follower Mod](https://www.nexusmods.com/skyrimspecialedition/mods/2227)  
+[Gore - A Companion Mod](https://www.nexusmods.com/skyrimspecialedition/mods/85298)  
+[Highly Improved Male Body Overhaul -HIMBO-](https://www.nexusmods.com/skyrimspecialedition/mods/46311)  
+[VIGILANT SE](https://www.nexusmods.com/skyrimspecialedition/mods/11849)  
+[VIGILANT - English Translation (Plus Voiced Addon)](https://www.nexusmods.com/skyrimspecialedition/mods/11894)  
+[VIGILANT(missing lines) - ElevenLabs Voiced](https://www.nexusmods.com/skyrimspecialedition/mods/161442)  
+[Song of the Green (Auri Follower)](https://www.nexusmods.com/skyrimspecialedition/mods/11278)  
+[Song of the Green (Auri Follower) - Enhanced Voice Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/63787)  
+[Remiel - Val Serano Banter Hotfix](https://www.nexusmods.com/skyrimspecialedition/mods/51874?tab=files&file_id=706416&nmm=1)  
+[Yoana custom voiced follower](https://www.nexusmods.com/skyrimspecialedition/mods/164506) - Thanks, [bridgeburnerr](https://www.nexusmods.com/profile/bridgeburnerr?gameId=1704)!  
+[Embers XD](https://www.nexusmods.com/skyrimspecialedition/mods/37085)  
+[Serana Dialogue Add-On](https://www.nexusmods.com/skyrimspecialedition/mods/32161)  
+[Xelzaz - Custom Fully Voiced Argonian Telvanni Follower](https://www.nexusmods.com/skyrimspecialedition/mods/62893)  
+[Widescreen Scale Removed for 1-6-1130 and higher](https://www.nexusmods.com/skyrimspecialedition/mods/136793)  
+[Enhanced Invisibility](https://www.nexusmods.com/skyrimspecialedition/mods/61950)  
+[Comprehensive Attack Rate Patch - SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/89042)  
+[Unofficial Skyrim Modder's Patch - USMP SE](https://www.nexusmods.com/skyrimspecialedition/mods/49616)  
+[Unofficial Skyrim Modders Patch - USMP - Patch Emporium](https://www.nexusmods.com/skyrimspecialedition/mods/50813)  
+[Favorite Misc Items](https://www.nexusmods.com/skyrimspecialedition/mods/42750)  
+
+---
+
+## Removals 
+
+[Crystalline Soul Gems - BOS](https://www.nexusmods.com/skyrimspecialedition/mods/144743)   
+[Skyking Soul Gems](https://www.nexusmods.com/skyrimspecialedition/mods/110303)  
+[Caesia Follower - Borne of Magic - Revamped](https://www.nexusmods.com/skyrimspecialedition/mods/13389)  
+[Caesia - High Poly Visual Replacer - Chooey's Choice](https://www.nexusmods.com/skyrimspecialedition/mods/91593)  
+[Caesia Ostim Patch](https://www.nexusmods.com/skyrimspecialedition/mods/64789)  
+[Lyssia (fully voiced follower and quest)](https://www.nexusmods.com/skyrimspecialedition/mods/92898)  
+[A High Poly Lyssia Waifu Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/113164)  
+[Lyssia 3BA Body Meshes](https://www.nexusmods.com/skyrimspecialedition/mods/139511)  
+[Song of the Green Auri Follower VIGILANT Commentary Patch ESLified](https://www.nexusmods.com/skyrimspecialedition/mods/101207)  
+[Silver Objects SMIMed - Silver - Sovngarde - Thieves Guild - Vampire](https://www.nexusmods.com/skyrimspecialedition/mods/70787)  
+[GG's Complex Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/121232)  
+[Rudy HQ - ENB Complex Material Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/135266?tab=files&file_id=569064&nmm=1)  
+[Diverse Candles - BOS Rudy 102 Silverware](https://www.nexusmods.com/skyrimspecialedition/mods/94369?tab=files&file_id=413021&nmm=1)  
+[Vampire Lords Can Fly (With Collision)](https://www.nexusmods.com/skyrimspecialedition/mods/46023)  
+[Race Blood Test](https://www.nexusmods.com/skyrimspecialedition/mods/153880)  
+[World Encounter Hostility Fix](https://www.nexusmods.com/skyrimspecialedition/mods/91403)  
+[Word Wall Suspended Stack Fix - Shearpoint](https://www.nexusmods.com/skyrimspecialedition/mods/69018)  
+[OnMagicEffectApply Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/67968)  
+[Magic Student (WIChangeLocation04) Quest Fix](https://www.nexusmods.com/skyrimspecialedition/mods/80676)  
+[King Olaf's Fire Festival Not Ending Fix](https://www.nexusmods.com/skyrimspecialedition/mods/65849)  
+[WIDeadBodyCleanupScript Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/62413)  
+[Disk Cache Enabler](https://www.nexusmods.com/skyrimspecialedition/mods/100975)  
+[SD's Horn Candles SE](https://www.nexusmods.com/skyrimspecialedition/mods/40192)  
+[Stress and Fear - A Dynamic Sanity System](https://www.nexusmods.com/skyrimspecialedition/mods/116522)  
+[Bathing in Skyrim - Renewed - Stress and Fear patch](https://www.nexusmods.com/skyrimspecialedition/mods/141564)  
+[DPI Scaling Fix](https://www.nexusmods.com/skyrimspecialedition/mods/95740)  
+[Fast Travel Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/102323)  
+[Infinite Loading Screen FIX (USSEP 4.1.8 - Simple Children Patch)](https://www.nexusmods.com/skyrimspecialedition/mods/39517)  
+[Instantly Skip Dialogue NG](https://www.nexusmods.com/skyrimspecialedition/mods/89163)  
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches 
+   - `CurrentRaceTranslation_OhmesRaht.yzx`
+- Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge  
+- Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
+- Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation
+- Removed xEdit32 from executables dropdown
+- Removed [M'rissi](https://www.nexusmods.com/skyrimspecialedition/mods/9666) from `nwsFF_IgnoreTokens_DISTR` in `HOH - MCM and INI Settings`
+- Rebuilt [Savior's Hide Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/129638) in BodySlide  
+- Removed `SOS - Journal of Questing.esp`  
+
+---
+
 # TOT 2.1.0 (Updated - 11.23.2025)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
