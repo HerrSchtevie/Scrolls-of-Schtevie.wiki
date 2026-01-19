@@ -15,6 +15,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [USSEP Nemesis or Pandora Patch](https://www.nexusmods.com/skyrimspecialedition/mods/139572) - fixes hug of death bug   
 [Smart Talk (Dialogue Menu Enhancer)](https://www.nexusmods.com/skyrimspecialedition/mods/161500)  
 [Why I Came to Skyrim - Origin Stories](https://www.nexusmods.com/skyrimspecialedition/mods/167166)  
+[Why I Came to Skyrim - Select Your Own Quest](https://www.nexusmods.com/skyrimspecialedition/mods/169773)  
 [Fading of Followers](https://www.nexusmods.com/skyrimspecialedition/mods/165927)  
 [Aura's Inventory Tweaks (More SkyUI Icons Sorting Options and Columns)](https://www.nexusmods.com/skyrimspecialedition/mods/68557)   
 [Spell Casting Reworked - SKSE - SkyPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/168593)  
