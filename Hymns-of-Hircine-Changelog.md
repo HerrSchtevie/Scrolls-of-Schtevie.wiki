@@ -65,6 +65,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Race Compatibility SKSE (RCS)](https://www.nexusmods.com/skyrimspecialedition/mods/122592)  
 [F.T.F.Y. - Race Compatibility SKSE - Configurations for Custom Races](https://www.nexusmods.com/skyrimspecialedition/mods/147472)  
 [Ultimate Optimized Scripts Compilation](https://www.nexusmods.com/skyrimspecialedition/mods/122999)  
+[FYX - Windhelm Entrance](https://www.nexusmods.com/skyrimspecialedition/mods/60973?tab=files&file_id=252918&nmm=1)  
 
 ---
 
@@ -89,7 +90,6 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Yoliya follower](https://www.nexusmods.com/skyrimspecialedition/mods/144473)  
 [Quincy - A High Poly Altmer Follower ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/132743)  
 [Alexandra - A High Poly Imperial Follower ESPFE](https://www.nexusmods.com/skyrimspecialedition/mods/143388)  
-[FYX - Windhelm Entrance](https://www.nexusmods.com/skyrimspecialedition/mods/60973?tab=files&file_id=252918&nmm=1)  
 
 ---
 
@@ -185,7 +185,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Infinite Loading Screen FIX (USSEP 4.1.8 - Simple Children Patch)](https://www.nexusmods.com/skyrimspecialedition/mods/39517)  
 [Instantly Skip Dialogue NG](https://www.nexusmods.com/skyrimspecialedition/mods/89163)  
 [Malignis Animations - Random Idles Talk Barter](https://www.nexusmods.com/skyrimspecialedition/mods/103288)  
- 
+
 ---
 
 ## Tweaks
