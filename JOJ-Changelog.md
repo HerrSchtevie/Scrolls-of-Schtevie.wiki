@@ -58,6 +58,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Race Compatibility SKSE (RCS)](https://www.nexusmods.com/skyrimspecialedition/mods/122592)  
 [F.T.F.Y. - Race Compatibility SKSE - Configurations for Custom Races](https://www.nexusmods.com/skyrimspecialedition/mods/147472)  
 [Ultimate Optimized Scripts Compilation](https://www.nexusmods.com/skyrimspecialedition/mods/122999)  
+[FYX - Windhelm Entrance](https://www.nexusmods.com/skyrimspecialedition/mods/60973?tab=files&file_id=252918&nmm=1)  
+
 
 ---
 
@@ -125,6 +127,9 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Widescreen Scale Removed for 1-6-1130 and higher](https://www.nexusmods.com/skyrimspecialedition/mods/136793)  
 [Enhanced Invisibility](https://www.nexusmods.com/skyrimspecialedition/mods/61950)  
 [Comprehensive Attack Rate Patch - SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/89042)  
+[Unofficial Skyrim Modder's Patch - USMP SE](https://www.nexusmods.com/skyrimspecialedition/mods/49616)  
+[Unofficial Skyrim Modders Patch - USMP - Patch Emporium](https://www.nexusmods.com/skyrimspecialedition/mods/50813)  
+[Favorite Misc Items](https://www.nexusmods.com/skyrimspecialedition/mods/42750)  
 
 ---
 
@@ -155,6 +160,16 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [King Olaf's Fire Festival Not Ending Fix](https://www.nexusmods.com/skyrimspecialedition/mods/65849)  
 [WIDeadBodyCleanupScript Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/62413)  
 [Disk Cache Enabler](https://www.nexusmods.com/skyrimspecialedition/mods/100975)  
+[SD's Horn Candles SE](https://www.nexusmods.com/skyrimspecialedition/mods/40192)  
+[Stress and Fear - A Dynamic Sanity System](https://www.nexusmods.com/skyrimspecialedition/mods/116522)  
+[Tea and Coffee Reduce Stress](https://www.nexusmods.com/skyrimspecialedition/mods/146972)  
+[Bathing in Skyrim - Renewed - Stress and Fear patch](https://www.nexusmods.com/skyrimspecialedition/mods/141564)  
+[Ostim On Demand Stress Relief ESL](https://www.nexusmods.com/skyrimspecialedition/mods/103685?tab=files&file_id=507321&nmm=1)  
+[DPI Scaling Fix](https://www.nexusmods.com/skyrimspecialedition/mods/95740)  
+[Fast Travel Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/102323)  
+[Infinite Loading Screen FIX (USSEP 4.1.8 - Simple Children Patch)](https://www.nexusmods.com/skyrimspecialedition/mods/39517)  
+[Instantly Skip Dialogue NG](https://www.nexusmods.com/skyrimspecialedition/mods/89163)  
+[Malignis Animations - Random Idles Talk Barter](https://www.nexusmods.com/skyrimspecialedition/mods/103288)  
 
 ---
 
@@ -186,6 +201,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `SOS - Temple of Mara Fix.esp`  
    - `Talos' Tease - JK's Bannered Mare Patch`  
    - `SOS - Ohmes-Raht Manaaz Patch`  
+   - `SOS - Fast Travel Crash Fix.esp`  
 - Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge to finally fix persisting blackface wench issues
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
 - Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation
