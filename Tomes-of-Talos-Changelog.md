@@ -53,6 +53,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [ORomance Plus - Multiple Marriage and Relationship System](https://www.nexusmods.com/skyrimspecialedition/mods/81635)  
 [Official ORomance Plus Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/135675)  
 [Thicket replacer with Nettle](https://www.nexusmods.com/skyrimspecialedition/mods/82032)  
+[Shadow of Skyrim - Nemesis and Alternative Death System](https://www.nexusmods.com/skyrimspecialedition/mods/65136)  
 
 ---
 
