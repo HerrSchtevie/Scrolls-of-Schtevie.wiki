@@ -68,6 +68,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [FYX - Windhelm Entrance](https://www.nexusmods.com/skyrimspecialedition/mods/60973?tab=files&file_id=252918&nmm=1)  
 [ADXP I MCO Spear Soldier Animations](https://www.nexusmods.com/skyrimspecialedition/mods/92445)  
 [Thicket replacer with Nettle](https://www.nexusmods.com/skyrimspecialedition/mods/82032)  
+[ADXP I MCO I BFCO ER Twinblades (SCAR Precision)](https://www.nexusmods.com/skyrimspecialedition/mods/71864)  
 
 ---
 
