@@ -136,6 +136,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Comprehensive Attack Rate Patch - SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/89042)  
 [Unofficial Skyrim Modder's Patch - USMP SE](https://www.nexusmods.com/skyrimspecialedition/mods/49616)  
 [Unofficial Skyrim Modders Patch - USMP - Patch Emporium](https://www.nexusmods.com/skyrimspecialedition/mods/50813)  
+[Favorite Misc Items](https://www.nexusmods.com/skyrimspecialedition/mods/42750)  
 
 ---
 
@@ -181,6 +182,9 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Ostim On Demand Stress Relief ESL](https://www.nexusmods.com/skyrimspecialedition/mods/103685?tab=files&file_id=507321&nmm=1)  
 [DPI Scaling Fix](https://www.nexusmods.com/skyrimspecialedition/mods/95740)  
 [Fast Travel Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/102323)  
+[Infinite Loading Screen FIX (USSEP 4.1.8 - Simple Children Patch)](https://www.nexusmods.com/skyrimspecialedition/mods/39517)  
+[Instantly Skip Dialogue NG](https://www.nexusmods.com/skyrimspecialedition/mods/89163)  
+[Malignis Animations - Random Idles Talk Barter](https://www.nexusmods.com/skyrimspecialedition/mods/103288)  
  
 ---
 
