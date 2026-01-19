@@ -129,6 +129,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Fast Travel Crash Fix](https://www.nexusmods.com/skyrimspecialedition/mods/102323)  
 [Infinite Loading Screen FIX (USSEP 4.1.8 - Simple Children Patch)](https://www.nexusmods.com/skyrimspecialedition/mods/39517)  
 [Instantly Skip Dialogue NG](https://www.nexusmods.com/skyrimspecialedition/mods/89163)  
+[Acheron - Death Alternative](https://www.nexusmods.com/skyrimspecialedition/mods/108159)  
 
 ---
 
