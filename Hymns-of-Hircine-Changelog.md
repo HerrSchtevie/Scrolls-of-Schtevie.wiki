@@ -240,7 +240,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `SOS - Temple of Mara Fix.esp`  
    - `Talos' Tease - JK's Bannered Mare Patch`  
    - `SOS - Ohmes-Raht Manaaz Patch`    
-   ` `HOH - Undiscovered Locations Removed.esp`  
+   - `HOH - Undiscovered Locations Removed.esp`  
    - `SOS - Fast Travel Crash Fix.esp`  
 - Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge to finally fix persisting blackface wench issues
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
