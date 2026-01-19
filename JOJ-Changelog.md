@@ -205,7 +205,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `SOS - Fast Travel Crash Fix.esp`  
    - `JOJ - Blacksmith Forge Water`  
    - `SOS - S7 Customization Facegen`  
-- Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge to finally fix persisting blackface wench issues
+- Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge with some tweaks
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
 - Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation
 - Fixed BodySlide issues with [CiceReal Placer - Cicero Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/35381)  
