@@ -97,6 +97,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Removals 
 
+[Arcs WispMother Redux NSFW](https://www.nexusmods.com/skyrimspecialedition/mods/132859)  
 [Crystalline Soul Gems - BOS](https://www.nexusmods.com/skyrimspecialedition/mods/144743)   
 [Skyking Soul Gems](https://www.nexusmods.com/skyrimspecialedition/mods/110303)  
 [Caesia Follower - Borne of Magic - Revamped](https://www.nexusmods.com/skyrimspecialedition/mods/13389)  
