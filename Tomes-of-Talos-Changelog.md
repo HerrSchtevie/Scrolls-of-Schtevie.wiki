@@ -132,7 +132,22 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Tweaks
 
 - Added/edited the following custom patches 
-   - `CurrentRaceTranslation_OhmesRaht.yzx`
+   - `CurrentRaceTranslation_OhmesRaht.yzx`  
+   - `GDE - WAAT Patch.esp`  
+   - `DBM_JS_GDE Patch.esp`  
+   - `GDE - TRD Patch.esp`  
+   - `JOJ - Novice Spell Vendor Patch.esp`    
+   - `Daughter of Coldharbour Nerf Patch.esp`  
+   - `USMP - Psijic Hood Fix for Beast Races` - Credit: The Owl Archives Discord Server  
+   - `SOS - Alternate Perspective`  
+   - `SOS - M'Rissi COWQE Patch.esp`  
+   - `TOT - Archivum Ultima`  
+   - `TOT - NPC Patch`  
+   - `TOT_BOSPAtches_SWAP.ini`  
+   - `SOS - Book of Origins Lux Patch.esp`  
+   - `SOS - Temple of Mara Fix.esp`  
+   - `SOS - Ohmes-Raht Manaaz Patch`  
+   - `SOS - Fast Travel Crash Fix.esp`  
 - Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge  
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
 - Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation
