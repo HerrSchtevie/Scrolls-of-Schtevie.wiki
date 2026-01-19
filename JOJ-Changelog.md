@@ -162,7 +162,6 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Disk Cache Enabler](https://www.nexusmods.com/skyrimspecialedition/mods/100975)  
 [SD's Horn Candles SE](https://www.nexusmods.com/skyrimspecialedition/mods/40192)  
 [Stress and Fear - A Dynamic Sanity System](https://www.nexusmods.com/skyrimspecialedition/mods/116522)  
-[Tea and Coffee Reduce Stress](https://www.nexusmods.com/skyrimspecialedition/mods/146972)  
 [Bathing in Skyrim - Renewed - Stress and Fear patch](https://www.nexusmods.com/skyrimspecialedition/mods/141564)  
 [Ostim On Demand Stress Relief ESL](https://www.nexusmods.com/skyrimspecialedition/mods/103685?tab=files&file_id=507321&nmm=1)  
 [DPI Scaling Fix](https://www.nexusmods.com/skyrimspecialedition/mods/95740)  
