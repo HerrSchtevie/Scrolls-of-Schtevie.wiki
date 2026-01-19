@@ -85,14 +85,14 @@ For reference, I run this list on a 32:9 ultrawide monitor (5120 x 1440) with sm
 
 High Graphics | Full Feature Set | Maximum Visuals
 
-| Component     | 🟡 Minimum (Playable)                                   | 🟢 Recommended (Ideal)                               |
+| Component     | 🟡 Minimum (Playable)                                   | 🟢 Recommended (Ideal)                              |
 |---------------|---------------------------------------------------------|------------------------------------------------------|
-| **CPU**       | Intel Core i5 (10th Gen) / AMD Ryzen 5 (3000 series)    | Intel Core i7 (12th Gen) / AMD Ryzen 7 (5000 series)|
+| **CPU**       | Intel Core i5 (10th Gen) / AMD Ryzen 5 (3000 series)    | Intel Core i7 (12th Gen) / AMD Ryzen 7 (5000 series) |
 | **RAM**       | 16GB DDR4                                               | 32GB DDR4                                            |
 | **Pagefile**  | 40GB                                                    | 40GB                                                 |
-| **Storage**   | SATA SSD                                                | NVMe M.2 SSD                                         |
-| **GPU**       | NVIDIA RTX 3060 Ti / AMD RX 6600 XT (8 GB VRAM)         | NVIDIA RTX 4070 Ti / AMD RX 7800 XT (16 GB VRAM)    |
-| **Disk Space**| ~288GB Download / ~579GB Installed / ~867GB Total       | ~288GB Download / ~579GB Installed / ~867GB Total  |
+| **Storage**   | Internal SATA SSD                                       | NVMe M.2 SSD                                         |
+| **GPU**       | NVIDIA RTX 3060 Ti / AMD RX 6600 XT (8 GB VRAM)         | NVIDIA RTX 4070 Ti / AMD RX 7800 XT (16 GB VRAM)     |
+| **Disk Space**| ~288GB Download / ~579GB Installed / ~867GB Total       | ~288GB Download / ~579GB Installed / ~867GB Total    |
 
 ---
 
@@ -100,14 +100,14 @@ High Graphics | Full Feature Set | Maximum Visuals
 
 Optimized for Lower-End Hardware | Reduced Visual Load
 
-| Component     | 🟡 Minimum (Playable)                                | 🟢 Recommended (Ideal)                               |
+| Component     | 🟡 Minimum (Playable)                                | 🟢 Recommended (Ideal)                              |
 |---------------|------------------------------------------------------|------------------------------------------------------|
-| **CPU**       | Intel Core i5-6500 / AMD Ryzen 5 (1st or 2nd Gen)    | Intel Core i5 (10th Gen) / AMD Ryzen 5 (3000 series)|
+| **CPU**       | Intel Core i5-6500 / AMD Ryzen 5 (1st or 2nd Gen)    | Intel Core i5 (10th Gen) / AMD Ryzen 5 (3000 series) |
 | **RAM**       | 16GB DDR4                                            | 16–32GB DDR4                                         |
 | **Pagefile**  | 40GB                                                 | 40GB                                                 |
-| **Storage**   | SATA SSD                                             | NVMe M.2 SSD                                         |
-| **GPU**       | NVIDIA RTX 2060 (6 GB VRAM) / AMD RX 5600 XT         | NVIDIA RTX 3060 Ti / AMD RX 6600 XT (8 GB VRAM)     |
-| **Disk Space**| ~288GB Download / ~579GB Installed / ~867GB Total   | ~288GB Download / ~579GB Installed / ~867GB Total   |
+| **Storage**   | Internal SATA SSD                                    | NVMe M.2 SSD                                         |
+| **GPU**       | NVIDIA RTX 2060 (6 GB VRAM) / AMD RX 5600 XT         | NVIDIA RTX 3060 Ti / AMD RX 6600 XT (8 GB VRAM)      |
+| **Disk Space**| ~288GB Download / ~579GB Installed / ~867GB Total   | ~288GB Download / ~579GB Installed / ~867GB Total     |
 
 ---
 
@@ -141,8 +141,8 @@ Before you begin, make sure you meet the following **hard requirements**:
   It is required for the modlist to compile and **must be installed on the same drive** as your Skyrim AE installation.  
   > Example: If Skyrim AE is installed on `D:\`, the Creation Kit must also be installed on `D:\`.
 
-- **Installation must be on an SSD.**  
-  Installing to an HDD will result in long load times, freezing, and crashes.
+- **Installation must be on an Internal SSD**  
+  Installing to an HDD or any external storage device will result in long load times, freezing, and crashes.
 
 - **Disable unneeded background processes.** This includes Steam, Nvidia, and AMD overlays; volunteer computing projects like Folding@home; hardware management apps from Corsair, Logitech, Razer, etc; Wallpaper Engine and other desktop toys; and anything else that will divert system resources from Skyrim.
 
@@ -194,7 +194,7 @@ Before you begin, make sure you meet the following **hard requirements**:
        📦 Requires approximately **288 GB of free space**.
      - An **Installation Location** – where the modlist will be fully installed and run from. Create a `\JOJ` directory in the \modlists folder from step 3.
        💾 Requires approximately **579 GB of free space**.  
-       ⚠️ **This must be on an SSD** for performance and stability.
+       ⚠️ **This must be on an Internal SSD** for performance and stability.
           Note that SSDs perform *very poorly* when over 85-90% capacity. Don't try to cram this onto a drive where it will only barely fit.
 
 6. **Start Installation**
