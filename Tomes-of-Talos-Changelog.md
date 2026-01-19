@@ -151,7 +151,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Fast Travel Crash Fix.esp`  
 - Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge  
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
-- Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation
+- Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation  
+- Fixed BodySlide issues with [CiceReal Placer - Cicero Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/35381)  
 - Removed xEdit32 from executables dropdown
 - Removed [M'rissi](https://www.nexusmods.com/skyrimspecialedition/mods/9666) from `nwsFF_IgnoreTokens_DISTR` in `HOH - MCM and INI Settings`
 - Rebuilt [Savior's Hide Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/129638) in BodySlide  
