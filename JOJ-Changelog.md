@@ -61,6 +61,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Ultimate Optimized Scripts Compilation](https://www.nexusmods.com/skyrimspecialedition/mods/122999)  
 [FYX - Windhelm Entrance](https://www.nexusmods.com/skyrimspecialedition/mods/60973?tab=files&file_id=252918&nmm=1)  
 [Thicket replacer with Nettle](https://www.nexusmods.com/skyrimspecialedition/mods/82032)  
+[Shadow of Skyrim - Nemesis and Alternative Death System](https://www.nexusmods.com/skyrimspecialedition/mods/65136)  
 
 ---
 
