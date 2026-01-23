@@ -154,6 +154,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Ohmes-Raht Manaaz Patch`  
    - `SOS - Fast Travel Crash Fix.esp`  
    - `SOS - S7 Customization Facegen`  
+   - `SOS - Journal of Questing`  
 - Rebuilt the UI to fix some persisting bugs  
 - Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge with some tweaks  
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
