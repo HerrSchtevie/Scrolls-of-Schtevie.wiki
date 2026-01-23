@@ -182,8 +182,7 @@ Before you begin, make sure you meet the following **hard requirements**:
 4. **Launch Wabbajack**
    - Open Wabbajack.
    - Click the **Modlists Browser** tab.
-   - In the **upper-left corner**, enable both:
-     - ✅ **Show Unofficial Lists**
+   - In the **upper-left corner**, enable:
      - ✅ **Show NSFW Lists**
    - Use the search bar to find **Journals of Jyggalag (JOJ)**.
 
