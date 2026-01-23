@@ -154,6 +154,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Ohmes-Raht Manaaz Patch`  
    - `SOS - Fast Travel Crash Fix.esp`  
    - `SOS - S7 Customization Facegen`  
+- Rebuilt the UI to fix some persisting bugs  
 - Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge with some tweaks  
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
 - Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation  
@@ -161,7 +162,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Removed xEdit32 from executables dropdown
 - Removed [M'rissi](https://www.nexusmods.com/skyrimspecialedition/mods/9666) from `nwsFF_IgnoreTokens_DISTR` in `HOH - MCM and INI Settings`
 - Rebuilt [Savior's Hide Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/129638) in BodySlide  
-- Removed `SOS - Journal of Questing.esp`  
 
 ---
 
