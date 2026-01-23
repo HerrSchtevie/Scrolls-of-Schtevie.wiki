@@ -247,6 +247,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
    - `HOH - Undiscovered Locations Removed.esp`  
    - `SOS - Fast Travel Crash Fix.esp`  
    - `SOS - S7 Customization Facegen`  
+- Rebuilt the UI to fix some persisting bugs  
 - Rebuilt [NPC2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) Merge with some tweaks
 - Disabled FPS Counter in `enblocal.ini` for [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) by default
 - Added `00000007` to the blacklisted NPCs in `SOS - OBody Distribution` so that the PC doesn't get a random body shape during creation
