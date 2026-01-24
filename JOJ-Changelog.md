@@ -133,6 +133,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Unofficial Skyrim Modders Patch - USMP - Patch Emporium](https://www.nexusmods.com/skyrimspecialedition/mods/50813)  
 [Favorite Misc Items](https://www.nexusmods.com/skyrimspecialedition/mods/42750)  
 [Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks, [Kyler45](https://www.nexusmods.com/profile/Kyler45?gameId=1704)!  
+[GKB Waves Reborn](<https://www.nexusmods.com/skyrimspecialedition/mods/71126>)  
 
 ---
 
