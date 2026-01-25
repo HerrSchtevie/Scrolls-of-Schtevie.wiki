@@ -136,6 +136,7 @@ For [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241) n
 [Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks, [Kyler45](https://www.nexusmods.com/profile/Kyler45?gameId=1704)!  
 [GKB Waves Reborn](https://www.nexusmods.com/skyrimspecialedition/mods/71126)  
 [Bathing in Skyrim - Renewed](https://www.nexusmods.com/skyrimspecialedition/mods/135288)  
+[Immersive Kaidan V5.0.0](https://kaidanmod.com/) - Thanks, [Han Shot First](https://www.nexusmods.com/profile/hanshotfirst01?gameId=1704)!  
 
 ---
 
