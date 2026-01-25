@@ -54,6 +54,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Official ORomance Plus Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/135675)  
 [Thicket replacer with Nettle](https://www.nexusmods.com/skyrimspecialedition/mods/82032)  
 [Shadow of Skyrim - Nemesis and Alternative Death System](https://www.nexusmods.com/skyrimspecialedition/mods/65136)  
+[Follower Dialogue Expansion - Saadia](https://www.nexusmods.com/skyrimspecialedition/mods/170684)  
 
 ---
 
@@ -95,7 +96,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Unofficial Skyrim Modders Patch - USMP - Patch Emporium](https://www.nexusmods.com/skyrimspecialedition/mods/50813)  
 [Favorite Misc Items](https://www.nexusmods.com/skyrimspecialedition/mods/42750)  
 [Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks, [Kyler45](https://www.nexusmods.com/profile/Kyler45?gameId=1704)!  
-[GKB Waves Reborn](<https://www.nexusmods.com/skyrimspecialedition/mods/71126>)  
+[GKB Waves Reborn](https://www.nexusmods.com/skyrimspecialedition/mods/71126)  
+[Bathing in Skyrim - Renewed](https://www.nexusmods.com/skyrimspecialedition/mods/135288)  
+[Immersive Kaidan V5.0.0](https://kaidanmod.com/) - Thanks, [Han Shot First](https://www.nexusmods.com/profile/hanshotfirst01?gameId=1704)!  
 
 ---
 
