@@ -40,7 +40,6 @@
 | FlufyFox SLAL Pack – Human | https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download&r=2077733&confirm=1&t=1&csrfKey=c2d4b953eaad1689524ea1adf272ca41 |
 | Frea the Gullible (SexLab & Flower Girl) | https://www.loverslab.com/files/file/27716-frea-the-gullible-sexlab-and-flower-girl-editions/?do=download&r=1680796&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | FunnyBiz OSTIM SA – First Volume | https://www.loverslab.com/files/file/33851-funnybiz-ostim-sa-first-volume/?do=download |
-| More Nasty Critters SE v15.5 | https://authored-files.wabbajack.org/MoreNastyCrittersSE_v15_5.7z_47bf5435-40f2-43d2-8545-4391ea4c1c6b |
 | No Overpenetration SE | https://www.loverslab.com/files/file/10339-no-overpenetration-se/?do=download |
 | OSimpleDefeat (OStim Addon for Acheron) | https://www.loverslab.com/files/file/32657-osimpledefeat-ostim-addon-for-acheron/?do=download&r=1956260&confirm=1&t=1&csrfKey=f1cb8f4ace392e9a6c9040c41de403ac |
 | SCoE Texture Set – SLACS Plus 4K | https://www.loverslab.com/applications/core/interface/file/attachment.php?id=2201727&key=befc541059be13bb61dc411181cb4c18 |
