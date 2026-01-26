@@ -135,7 +135,7 @@ Use these alongside the list-specific guides for the best experience.
 - [🧭 DOD Gameplay Guide](DOD-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.
 
-- [🔞 DOD Manual Downloads](DOD-Manual-Downloads)
+- [🔞 DOD Manual Downloads](DOD-Manual-Downloads)  
   Links to the download files that must be manually added to your DOD downloads folder.
 
 ---
@@ -157,7 +157,7 @@ Use these alongside the list-specific guides for the best experience.
 - [🧭 MOM Gameplay Guide](MOM-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.
 
-- [🔞 MOM Manual Downloads](MOM-Manual-Downloads)
+- [🔞 MOM Manual Downloads](MOM-Manual-Downloads)  
   Links to the download files that must be manually added to your MOM downloads folder
 
 ---
