@@ -85,7 +85,7 @@ High Graphics | Full Feature Set | Maximum Visuals
 | **Pagefile**  | 40GB                                                    | 40GB                                                 |
 | **Storage**   | Internal SATA SSD                                       | NVMe M.2 SSD                                         |
 | **GPU**       | NVIDIA RTX 3060 Ti / AMD RX 6600 XT (8 GB VRAM)         | NVIDIA RTX 4070 Ti / AMD RX 7800 XT (16 GB VRAM)    |
-| **Disk Space**| ~252GB Download / ~452GB Installed / ~704GB Total        | ~252GB Download / ~452GB Installed / ~704GB Total   |
+| **Disk Space**| ~254GB Download / ~464GB Installed / ~718GB Total        | ~254GB Download / ~464GB Installed / ~718GB Total    |
 
 ---
 
@@ -100,7 +100,7 @@ Optimized for Lower-End Hardware | Reduced Visual Load
 | **Pagefile**  | 40GB                                                 | 40GB                                                 |
 | **Storage**   | Internal SATA SSD                                    | NVMe M.2 SSD                                         |
 | **GPU**       | NVIDIA RTX 2060 (6 GB VRAM) / AMD RX 5600 XT         | NVIDIA RTX 3060 Ti / AMD RX 6600 XT (8 GB VRAM)     |
-| **Disk Space**| ~252GB Download / ~452GB Installed / ~704GB Total    | ~252GB Download / ~452GB Installed / ~704GB Total   |
+| **Disk Space**| ~254GB Download / ~464GB Installed / ~718GB Total    | ~254GB Download / ~464GB Installed / ~718GB Total    |
 
 ---
 
@@ -181,9 +181,9 @@ Before you begin, make sure you meet the following **hard requirements**:
    - Click on **Tomes of Talos**.
    - Choose:
      - A **Download Location** – where Wabbajack will store mod archives. Select the `\downloaded mods` directory from step 3. 
-       📦 Requires approximately **252 GB of free space**.
+       📦 Requires approximately **254 GB of free space**.
      - An **Installation Location** – where the modlist will be fully installed and run from. Create a `\TOT` directory in the \modlists folder from step 3.
-       💾 Requires approximately **452 GB of free space**.  
+       💾 Requires approximately **464 GB of free space**.  
        ⚠️ **This must be on an SSD** for performance and stability.
           Note that SSDs perform *very poorly* when over 85-90% capacity. Don't try to cram this onto a drive where it will only barely fit.
 6. **Start Installation**
