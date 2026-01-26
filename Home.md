@@ -158,7 +158,7 @@ Use these alongside the list-specific guides for the best experience.
   Explains key gameplay systems, progression, mechanics, and builds.
 
 - [🔞 MOM Manual Downloads](MOM-Manual-Downloads)  
-  Links to the download files that must be manually added to your MOM downloads folder
+  Links to the download files that must be manually added to your MOM downloads folder.
 
 ---
 
