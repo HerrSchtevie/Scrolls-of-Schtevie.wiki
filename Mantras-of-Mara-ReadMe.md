@@ -173,7 +173,19 @@ Before you begin, make sure you meet the following **hard requirements**:
    - Select and add the two directories mentioned above.
    - (If you're using an antivirus other than Defender, add exclusions in whatever manner your AV requires.)
 
-4. **Launch Wabbajack**
+4. **Manually Download Required LoversLab & External Files (Required)**
+   - **Mantras of Mara requires several files that cannot be downloaded automatically**, primarily from **LoversLab** and other external sources.
+   - These files **must be downloaded manually** to ensure the installation proceeds smoothly.
+   - Once downloaded, **move all required archives into your MOM Download Location** (`\downloaded mods` from Step 3).
+   - If Wabbajack encounters a missing file, **it will explicitly tell you which file is missing** and provide the exact URL.
+     - Copy the URL into your browser.
+     - Download the correct file.
+     - Place it into the MOM downloads folder.
+     - Resume the installation.
+   - **Double-check that all required manual files are present before asking for support.**
+   - ⚠️ **SexLab / LoversLab modlists are notoriously difficult to download** due to site restrictions, mirrors, and login requirements. This is normal and expected.
+
+5. **Launch Wabbajack**
    - Open Wabbajack.
    - Click the **Modlists Browser** tab.
    - In the **upper-left corner**, enable both:
@@ -181,29 +193,33 @@ Before you begin, make sure you meet the following **hard requirements**:
      - ✅ **Show NSFW Lists**
    - Use the search bar to find **Mantras of Mara**.
 
-5. **Select the Modlist**
+6. **Select the Modlist**
    - Click on **Mantras of Mara**.
    - Choose:
-     - A **Download Location** – where Wabbajack will store mod archives. Select the `\downloaded mods` directory from step 3. 
+     - A **Download Location** – where Wabbajack will store mod archives.  
+       Select the `\downloaded mods` directory from Step 3.  
        📦 Requires approximately **288 GB of free space**.
-     - An **Installation Location** – where the modlist will be fully installed and run from. Create a `\MOM` directory in the \modlists folder from step 3.
+     - An **Installation Location** – where the modlist will be fully installed and run from.  
+       Create a `\MOM` directory in the `\modlists` folder from Step 3.  
        💾 Requires approximately **579 GB of free space**.  
-       ⚠️ **This must be on an SSD** for performance and stability.
-          Note that SSDs perform *very poorly* when over 85-90% capacity. Don't try to cram this onto a drive where it will only barely fit.
+       ⚠️ **This must be on an SSD** for performance and stability.  
+       > SSDs perform *very poorly* when over 85–90% capacity. Do not attempt to install MOM on a drive that will be nearly full.
 
-6. **Start Installation**
+7. **Start Installation**
    - Click **Start** to begin the automated installation.
-   - Wabbajack will handle the process automatically. If any files fail to download (e.g., Nexus permissions), Wabbajack will prompt you to log in or download manually.
+   - Wabbajack will handle the process automatically.
+   - If any files fail to download, Wabbajack will **clearly identify the missing file and provide a URL**.
+   - Download the file manually, place it into the MOM downloads folder, and resume the installation.
 
    > 📺 *Optional:* [Watch Biggie’s Wabbajack Install Guide](https://www.youtube.com/watch?v=nApuOZWp12c&ab_channel=biggie_boss)
 
-7. **While Wabbajack is running:**
+8. **While Wabbajack is running:**
    - Join the [Discord server](https://discord.gg/8ZCa7w8BZQ) and ask any questions you might have.
    - Review the mod pages for [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219), [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043), and [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506) and start planning your character build.
 
 ---
 
-8. **Having Issues? Run Through This Checklist First**  
+9. **Having Issues? Run Through This Checklist First**  
 If Wabbajack is refusing to download or install the modlist, double-check the following **before requesting support**:
 
 - ❓ Did you completely clean your system of all traces of Skyrim before beginning?
