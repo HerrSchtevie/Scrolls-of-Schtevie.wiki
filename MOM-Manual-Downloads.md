@@ -40,4 +40,26 @@
 | FlufyFox SLAL Pack – Human | https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download&r=2077733&confirm=1&t=1&csrfKey=c2d4b953eaad1689524ea1adf272ca41 |
 | Frea the Gullible (SexLab & Flower Girl) | https://www.loverslab.com/files/file/27716-frea-the-gullible-sexlab-and-flower-girl-editions/?do=download&r=1680796&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | FunnyBiz OSTIM SA – First Volume | https://www.loverslab.com/files/file/33851-funnybiz-ostim-sa-first-volume/?do=download |
+| More Nasty Critters SE v15.5 | https://authored-files.wabbajack.org/MoreNastyCrittersSE_v15_5.7z_47bf5435-40f2-43d2-8545-4391ea4c1c6b |
+| No Overpenetration SE | https://www.loverslab.com/files/file/10339-no-overpenetration-se/?do=download |
+| OSimpleDefeat (OStim Addon for Acheron) | https://www.loverslab.com/files/file/32657-osimpledefeat-ostim-addon-for-acheron/?do=download&r=1956260&confirm=1&t=1&csrfKey=f1cb8f4ace392e9a6c9040c41de403ac |
+| SCoE Texture Set – SLACS Plus 4K | https://www.loverslab.com/applications/core/interface/file/attachment.php?id=2201727&key=befc541059be13bb61dc411181cb4c18 |
+| SexCraft – A Speechcraft Overhaul (0.14.5) | https://www.loverslab.com/files/file/31540-sexcraft-a-speechcraft-overhaul-beta/?do=download&r=2068182&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
+| SexLab Confabulation – Solutions Patch v1.7.4 | https://www.loverslab.com/files/file/11867-sexlab-confabulation-september-16-2020/?do=download&r=859744&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
+| SexLab Confabulation v1.7.4 Hotfix | https://www.loverslab.com/files/file/11867-sexlab-confabulation-september-16-2020/?do=download&r=862736&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
+| SexLab Confabulation v1.7.4 | https://www.loverslab.com/files/file/11867-sexlab-confabulation-september-16-2020/?do=download&r=859747&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
+| SexLab Creature Animation Remover | https://www.loverslab.com/files/file/18855-sl-default-animation-remover/?do=download&r=1321038&confirm=1&t=1&csrfKey=b183f619f6ee5d2ea6ba1a36076d2b7c |
+| SexLab Eager NPCs SE | https://www.loverslab.com/files/file/7309-sexlab-eager-npcs-se-slen/?do=download&r=705476&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
+| SexLab Framework PPLUS v2.15.6 (AE 1.6.1170) | https://www.loverslab.com/files/file/25318-sexlab-p/?do=download |
+| SexLab Framework Sound Replacer (AIO) | https://www.loverslab.com/files/file/14230-sexlab-framework-sound-replacer/?do=download&r=861380&confirm=1&t=1&csrfKey=c2d4b953eaad1689524ea1adf272ca41 |
+| SexLab Human Animation Remover | https://www.loverslab.com/files/file/18855-sl-default-animation-remover/?do=download&r=1320428&confirm=1&t=1&csrfKey=b183f619f6ee5d2ea6ba1a36076d2b7c |
+| SexLab Solutions v3 – Revisited SE 1.1.6 | https://www.loverslab.com/files/file/10742-sexlab-solutions-revisited-se/?do=download&r=1895689&confirm=1&t=1&csrfKey=69fd77326ed00b0d83bd1196cd2c3ef5 |
+| SexLab Solutions – USSEP Patch | https://www.loverslab.com/files/file/28863-mod-tweaks/?do=download&r=1979818&confirm=1&t=1&csrfKey=69fd77326ed00b0d83bd1196cd2c3ef5 |
+| SexLab Framework SE / AE v166b | https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v166b-01182024/?do=download |
+| SexLab Sex Sound 0.13.0 | https://www.loverslab.com/files/file/44147-sexlab-sex-sound/?do=download&r=2116303&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
+| Simple Slavery Plus Plus 6.3.26 (SE) | https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/?do=download&r=2102875&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
+| SexLab Confabulation 1.7.4 – Voicepack | https://www.loverslab.com/files/file/36328-sl-confabulation-174-voicepack/?do=download&r=2016544&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
+| SexLab Scaler SE – English | https://www.loverslab.com/files/file/40434-sexlab-scaler-se-english/?do=download |
+| Yamete Kudasai 2.2.3 | https://www.loverslab.com/files/file/23123-yamete-kudasai/?do=download&r=2091641&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
+| ZaZ Animation Pack + CBBE HDT v8.0 (SE 2023) | https://mega.nz/file/7IhyFKrQ#IfUw7ex6vg6h0to4x5fQ7IoEJpUqUmW130p7aazDNmg |
 
