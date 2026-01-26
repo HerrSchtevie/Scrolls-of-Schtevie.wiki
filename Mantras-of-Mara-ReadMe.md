@@ -176,18 +176,17 @@ Before you begin, make sure you meet the following **hard requirements**:
 4. **Manually Download Required LoversLab & External Files (Required)**
    - **Mantras of Mara requires several files that cannot be downloaded automatically**, primarily from **LoversLab** and other external sources.
    - All required manual files are listed here:  
-     👉 **[MOM Manual Downloads Page](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Manual-Downloads)**
+     👉 **[MOM Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Manual-Downloads)**
    - These files **must be downloaded manually** to ensure the installation proceeds smoothly.
    - Once downloaded, **move all required archives into your MOM Download Location** (`\downloaded mods` from Step 3).
    - If Wabbajack encounters a missing file, **it will explicitly tell you which file is missing**.
-     - Refer back to the **[MOM Manual Downloads Page](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Manual-Downloads)**.
+     - Refer back to the **[MOM Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Manual-Downloads)**.
      - Copy the listed URL into your browser.
      - Download the correct file.
      - Place it into the MOM downloads folder.
      - Resume the installation.
    - **Double-check that all required manual files listed on the  
-     [MOM Manual Downloads Page](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Manual-Downloads)  
-     are present before asking for support.**
+     [MOM Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Manual-Downloads) are present before asking for support.**
    - ⚠️ **SexLab / LoversLab modlists are notoriously difficult to download** due to site restrictions, mirrors, and login requirements. This is normal and expected.
 
 5. **Launch Wabbajack**
