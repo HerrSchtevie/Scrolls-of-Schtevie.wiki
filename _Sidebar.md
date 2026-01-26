@@ -37,6 +37,7 @@
 - [📘 DOD ReadMe](Diaries-of-Dibella-ReadMe)  
 - [📝 DOD Changelog](Diaries-of-Dibella-Changelog)  
 - [🧭 DOD Gameplay Guide](DOD-Gameplay-Guide)
+- [🔞 DOD Manual Downloads](DOD-Manual-Downloads)
 
 
 # 💫 Mantras of Mara (MOM)
@@ -44,6 +45,7 @@
 - [📘 MOM ReadMe](Mantras-of-Mara-ReadMe)  
 - [📝 MOM Changelog](Mantras-of-Mara-Changelog)  
 - [🧭 MOM Gameplay Guide](MOM-Gameplay-Guide)
+- [🔞 MOM Manual Downloads](MOM-Manual-Downloads)
 
 
 # 🏛️ Community
