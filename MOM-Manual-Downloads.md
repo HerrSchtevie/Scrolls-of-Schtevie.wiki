@@ -10,3 +10,16 @@
 | ASF – Autonomous Sex Framework | https://www.loverslab.com/files/file/42977-asf-autonomous-sex-framework/?do=download&r=2101835&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | Automated SLSB Conversions v0.9d HF | https://www.loverslab.com/files/file/25318-sexlab-p/?do=download&r=2093477&confirm=1&t=1&csrfKey=f1c91ecafaecd20871239192b570e512 |
 | Borgakh the Purchased Wife (SLAB & Flower Girl) | https://www.loverslab.com/files/file/27424-borgakh-the-purchased-wife-slab-and-flower-girl-editions/?do=download&r=1680794&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
+| Title | 🔗 Download |
+|---|---|
+| CBPC Separate Anal Collision 2.2 (CBPC) | https://www.loverslab.com/files/file/22048-cbpc-separate-anal-collision-22-cbpc-156/?do=download&r=1424395&confirm=1&t=1&csrfKey=c2d4b953eaad1689524ea1adf272ca41 |
+| CBPC Anus Support 2.2 AE1170 Patch | https://www.loverslab.com/applications/core/interface/file/attachment.php?id=1947021&key=44779e35d50715b51862a93743d5bf8a |
+| More Nasty Critters – Special Anniversary Edition | https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download&r=1720964&confirm=1&t=1&csrfKey=67f751ab760c6ca76f674309b514fdc5 |
+| Damsels in Distress SE – Follower Collection | https://www.loverslab.com/files/file/19789-damsels-in-distress-se-0-follower-collection/?do=download&r=1318918&confirm=1&t=1&csrfKey=2396de6f119515680774c8a93e2c91ba |
+| Damsels in Distress SE – Spoils of War | https://www.loverslab.com/files/file/20227-damsels-in-distress-sele-1-spoils-of-war/?do=download&r=1775225&confirm=1&t=1&csrfKey=2396de6f119515680774c8a93e2c91ba |
+| I4 – Inventory Interface Information Injector (DD Patch) | https://www.loverslab.com/files/file/28593-inventory-interface-information-injector-i4-devious-devices-patch/?do=download |
+| Devious Devices – Follower Escape | https://www.loverslab.com/files/file/19874-devious-devices-follower-escape-lese/?do=download&r=1168231&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
+| Devious Devices SE / AE / VR 5.2 | https://mega.nz/file/3A90hQZS#wqqyGkKrYGPGFfPiluHfSmyTL5RqHJGT0-MtinqXTxU |
+| Devious Devices NG v0.4.2 | https://www.loverslab.com/files/file/29779-devious-devices-ng/?do=download |
+| Devious Lore 3.0.2 – AI Voiceover (ElevenLabs) | https://www.loverslab.com/files/file/44121-devious-lore-lese-302-ai-voiceover-elevenlabs/?do=download |
+
