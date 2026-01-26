@@ -554,12 +554,12 @@ In **Mod Organizer 2**, scroll to the bottom of the left panel and locate the `O
 
 8. You will see the following steps as PG runs. When you get the popup asking for `Set Mod Priority`, just click "Okay".
 
-![image](https://github.com/user-attachments/assets/dc481c03-177b-4253-87e2-074a77057508)
-![image](https://github.com/user-attachments/assets/13332f68-8096-48e5-947b-98ae895441d8)
-![image](https://github.com/user-attachments/assets/b7478cd1-6fac-42c8-80b8-fcefb98c5f35)
-![image](https://github.com/user-attachments/assets/23f5ba5d-01cf-4ef6-a828-88c8be025957)
-![image](https://github.com/user-attachments/assets/17bac67b-0e2b-4564-8d72-f61f45a95252)
-![image](https://github.com/user-attachments/assets/ea46d1ed-0373-45e0-97df-3c749c5ff3b8)
+![image](https://github.com/user-attachments/assets/dc481c03-177b-4253-87e2-074a77057508)  
+![image](https://github.com/user-attachments/assets/13332f68-8096-48e5-947b-98ae895441d8)  
+![image](https://github.com/user-attachments/assets/b7478cd1-6fac-42c8-80b8-fcefb98c5f35)  
+![image](https://github.com/user-attachments/assets/23f5ba5d-01cf-4ef6-a828-88c8be025957)  
+![image](https://github.com/user-attachments/assets/17bac67b-0e2b-4564-8d72-f61f45a95252)  
+![image](https://github.com/user-attachments/assets/ea46d1ed-0373-45e0-97df-3c749c5ff3b8)  
 
 > 💬 **Note:** You may see warnings — that’s perfectly fine. As long as ParallaxGen finishes without a critical error, you're good to go.
 
