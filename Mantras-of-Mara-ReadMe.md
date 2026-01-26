@@ -180,8 +180,8 @@ Before you begin, make sure you meet the following **hard requirements**:
    - These files **must be downloaded manually** to ensure the installation proceeds smoothly.
    - Once downloaded, **move all required archives into your MOM Download Location** (`\downloaded mods` from Step 3).
    - If Wabbajack encounters a missing file, **it will explicitly tell you which file is missing**.
-     - Refer back to the **[MOM Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Manual-Downloads)**.
-     - Copy the listed URL into your browser.
+     - Refer back to the **[MOM Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Manual-Downloads)** if needed.
+     - Copy the URL into your browser shown in Wabbajack.
      - Download the correct file.
      - Place it into the MOM downloads folder.
      - Resume the installation.
