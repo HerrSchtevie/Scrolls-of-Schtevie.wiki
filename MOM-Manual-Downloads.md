@@ -35,8 +35,8 @@
 | Laura’s Bondage Shop v3.54 SE | https://www.loverslab.com/files/file/6949-devious-devices-lauras-bondage-shop-16-aug-2025-v355-le-se/?do=download&r=2098429&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
 | Laura’s Bondage Shop – Lux Lighting Patch | https://www.loverslab.com/files/file/30850-lauras-bondage-shop-lux-lighting-patch/?do=download&r=2000473&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
 | Lydia the Loyal (SexLab & Flower Girl) | https://www.loverslab.com/files/file/27805-lydia-the-loyal/?do=download&r=1681957&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
-| FlufyFox SLAL Pack – Creature | https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download&r=2077732&confirm=1&t=1&csrfKey=c2d4b953eaad1689524ea1adf272ca41 |
-| FlufyFox SLAL Pack – Human | https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download&r=2077733&confirm=1&t=1&csrfKey=c2d4b953eaad1689524ea1adf272ca41 |
+| FlufyFox SLAL Pack – Creature | https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download&r=2130222&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
+| FlufyFox SLAL Pack – Human | https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download&r=2130221&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
 | Frea the Gullible (SexLab & Flower Girl) | https://www.loverslab.com/files/file/27716-frea-the-gullible-sexlab-and-flower-girl-editions/?do=download&r=1680796&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | FunnyBiz OSTIM SA – First Volume | https://www.loverslab.com/files/file/33851-funnybiz-ostim-sa-first-volume/?do=download |
 | No Overpenetration SE | https://www.loverslab.com/files/file/10339-no-overpenetration-se/?do=download |
