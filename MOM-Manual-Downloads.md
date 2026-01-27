@@ -25,7 +25,7 @@
 | Devious Lore SE / AE 3.0.2 | https://www.loverslab.com/files/file/16231-devious-lore-se/?do=download&r=1688015&confirm=1&t=1&csrfKey=6f78bcbc1ac9af0ddb57eab0c1257515 |
 | Devious Lore SE / AE – KS Hairs Patch 3.0.2 | https://www.loverslab.com/files/file/16231-devious-lore-se/?do=download&r=1688014&confirm=1&t=1&csrfKey=6f78bcbc1ac9af0ddb57eab0c1257515 |
 | Devious Sounds v1.2 | https://www.loverslab.com/files/file/21101-devious-sounds-v-12/?do=download&r=2066066&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
-| Deviously Enchanted Chests SE / LE 3.219 | https://www.loverslab.com/files/file/1405-deviously-enchanted-chests/?do=download |
+| Deviously Enchanted Chests SE / LE 3.220 | https://www.loverslab.com/files/file/1405-deviously-enchanted-chests/?do=download |
 | DF Spank – SLAL Mini Pack (SE) | https://www.loverslab.com/files/file/11732-devious-followers-continued-se/?do=download&r=966504&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | Dripping When Aroused NG v2.0.6 | https://www.loverslab.com/files/file/36788-dripping-when-aroused-ng/?do=download&r=2115908&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
 | Fade Tattoos Continued 2.1.0 | https://www.loverslab.com/files/file/27994-fade-tattoos-continued/?do=download |
