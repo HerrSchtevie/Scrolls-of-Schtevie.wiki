@@ -1,5 +1,10 @@
 | Title | 🔗 Download |
 |---|---|
+| AmorousAdventures v3.4-SexLab | https://www.loverslab.com/files/file/984-amorous-adventures-v34-20180602/?do=download&r=665985&confirm=1&t=1&csrfKey=14a36592a162b81ba4279b6bd4382ad6 |
+| Amorous Adventures Text and Player Dialogue Revision | https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/?do=download&r=1368929&confirm=1&t=1&csrfKey=14a36592a162b81ba4279b6bd4382ad6 |
+| Practical Defeat Reanimated 0.4.9 | https://www.loverslab.com/files/file/37721-practical-defeat-reanimated/?do=download&r=2122964&confirm=1&t=1&csrfKey=14a36592a162b81ba4279b6bd4382ad6 |
+| Sir Nibbles Anim Pack SE 5.82 (page 3, scroll down) | https://www.loverslab.com/topic/97964-sir-nibbles-anim-pack-se/page/3/ |
+| SLAL - Animations By Leito - 9/12/16 1.6 | https://www.loverslab.com/files/file/2615-slal-animations-by-leito-91216/?do=download |
 | Acheron Extension Library | https://www.loverslab.com/files/file/27063-acheron-extension-library/?do=download&r=1719120&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
 | FunnyBizness (v25) SLAL Pack by Shashankie v12.0 | https://www.loverslab.com/files/file/5716-funnybizness-slal-packs-se/?do=download&r=704903&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
 | SexLab Nights | https://www.loverslab.com/files/file/25414-sexlab-nightlife/?do=download&r=2127984&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
