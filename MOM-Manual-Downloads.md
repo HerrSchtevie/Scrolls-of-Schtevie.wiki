@@ -15,8 +15,6 @@
 | CBPC Separate Anal Collision 2.2 (CBPC) | https://www.loverslab.com/files/file/22048-cbpc-separate-anal-collision-22-cbpc-156/?do=download&r=1424395&confirm=1&t=1&csrfKey=c2d4b953eaad1689524ea1adf272ca41 |
 | CBPC Anus Support 2.2 AE1170 Patch | https://www.loverslab.com/applications/core/interface/file/attachment.php?id=1947021&key=44779e35d50715b51862a93743d5bf8a |
 | More Nasty Critters – Special Anniversary Edition | https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download&r=1720964&confirm=1&t=1&csrfKey=67f751ab760c6ca76f674309b514fdc5 |
-| Damsels in Distress SE – Follower Collection | https://www.loverslab.com/files/file/19789-damsels-in-distress-se-0-follower-collection/?do=download&r=1318918&confirm=1&t=1&csrfKey=2396de6f119515680774c8a93e2c91ba |
-| Damsels in Distress SE – Spoils of War | https://www.loverslab.com/files/file/20227-damsels-in-distress-sele-1-spoils-of-war/?do=download&r=1775225&confirm=1&t=1&csrfKey=2396de6f119515680774c8a93e2c91ba |
 | I4 – Inventory Interface Information Injector (DD Patch) | https://www.loverslab.com/files/file/28593-inventory-interface-information-injector-i4-devious-devices-patch/?do=download |
 | Devious Devices – Follower Escape | https://www.loverslab.com/files/file/19874-devious-devices-follower-escape-lese/?do=download&r=1168231&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
 | Devious Devices SE / AE / VR 5.2 | https://mega.nz/file/3A90hQZS#wqqyGkKrYGPGFfPiluHfSmyTL5RqHJGT0-MtinqXTxU |
