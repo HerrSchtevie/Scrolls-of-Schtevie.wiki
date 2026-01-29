@@ -1,32 +1,23 @@
 | Title | 🔗 Download |
 |---|---|
-| AmorousAdventures v3.4-SexLab | https://www.loverslab.com/files/file/984-amorous-adventures-v34-20180602/?do=download&r=665985&confirm=1&t=1&csrfKey=14a36592a162b81ba4279b6bd4382ad6 |
-| Amorous Adventures Text and Player Dialogue Revision | https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/?do=download&r=1368929&confirm=1&t=1&csrfKey=14a36592a162b81ba4279b6bd4382ad6 |
-| Practical Defeat Reanimated 0.4.9 | https://www.loverslab.com/files/file/37721-practical-defeat-reanimated/?do=download&r=2122964&confirm=1&t=1&csrfKey=14a36592a162b81ba4279b6bd4382ad6 |
-| Sir Nibbles Anim Pack SE 5.82 (page 3, scroll down) | https://www.loverslab.com/topic/97964-sir-nibbles-anim-pack-se/page/3/ |
-| SLAL - Animations By Leito - 9/12/16 1.6 | https://www.loverslab.com/files/file/2615-slal-animations-by-leito-91216/?do=download |
 | Acheron Extension Library | https://www.loverslab.com/files/file/27063-acheron-extension-library/?do=download&r=1719120&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
-| FunnyBizness (v25) SLAL Pack by Shashankie v12.0 | https://www.loverslab.com/files/file/5716-funnybizness-slal-packs-se/?do=download&r=704903&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
-| SexLab Nights | https://www.loverslab.com/files/file/25414-sexlab-nightlife/?do=download&r=2127984&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
-| SexLab Inflation Framework SE | https://www.loverslab.com/files/file/6938-sexlab-inflation-framework-se/?do=download&r=678229&confirm=1&t=1&csrfKey=b183f619f6ee5d2ea6ba1a36076d2b7c |
+| Alpia Scribbles SlaveTats Pack (Base) | https://www.loverslab.com/files/file/30951-alpia-scribbles-slavetats-pack/?do=download&r=1887758&confirm=1&t=1&csrfKey=e2964982fa321c363244dc84f7881bd1 |
 | Alpia Scribbles SlaveTats Pack (Orc) | https://www.loverslab.com/files/file/30951-alpia-scribbles-slavetats-pack/?do=download&r=1832628&confirm=1&t=1&csrfKey=e2964982fa321c363244dc84f7881bd1 |
 | Alpia Scribbles SlaveTats Pack (Riek) | https://www.loverslab.com/files/file/30951-alpia-scribbles-slavetats-pack/?do=download&r=1832627&confirm=1&t=1&csrfKey=e2964982fa321c363244dc84f7881bd1 |
-| Alpia Scribbles SlaveTats Pack (Base) | https://www.loverslab.com/files/file/30951-alpia-scribbles-slavetats-pack/?do=download&r=1887758&confirm=1&t=1&csrfKey=e2964982fa321c363244dc84f7881bd1 |
-| Animal Research: The Insatiable Scholar | https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/?do=download&r=2113361&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
+| Amorous Adventures Text and Player Dialogue Revision | https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/?do=download&r=1368929&confirm=1&t=1&csrfKey=14a36592a162b81ba4279b6bd4382ad6 |
+| AmorousAdventures v3.4-SexLab | https://www.loverslab.com/files/file/984-amorous-adventures-v34-20180602/?do=download&r=665985&confirm=1&t=1&csrfKey=14a36592a162b81ba4279b6bd4382ad6 |
 | Animal Research – NPC Replacers | https://www.loverslab.com/files/file/43381-animal-research-the-insatiable-scholar-npc-replacers/?do=download |
+| Animal Research: The Insatiable Scholar | https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/?do=download&r=2113361&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | ASF – Autonomous Sex Framework | https://www.loverslab.com/files/file/42977-asf-autonomous-sex-framework/?do=download&r=2101835&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | Automated SLSB Conversions v0.9d HF | https://www.loverslab.com/files/file/25318-sexlab-p/?do=download&r=2093477&confirm=1&t=1&csrfKey=f1c91ecafaecd20871239192b570e512 |
 | Borgakh the Purchased Wife (SLAB & Flower Girl) | https://www.loverslab.com/files/file/27424-borgakh-the-purchased-wife-slab-and-flower-girl-editions/?do=download&r=1680794&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
-| CBPC Separate Anal Collision 2.2 (CBPC) | https://www.loverslab.com/files/file/22048-cbpc-separate-anal-collision-22-cbpc-156/?do=download&r=1424395&confirm=1&t=1&csrfKey=c2d4b953eaad1689524ea1adf272ca41 |
 | CBPC Anus Support 2.2 AE1170 Patch | https://www.loverslab.com/applications/core/interface/file/attachment.php?id=1947021&key=44779e35d50715b51862a93743d5bf8a |
-| More Nasty Critters – Special Anniversary Edition | https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download&r=1720964&confirm=1&t=1&csrfKey=67f751ab760c6ca76f674309b514fdc5 |
-| I4 – Inventory Interface Information Injector (DD Patch) | https://www.loverslab.com/files/file/28593-inventory-interface-information-injector-i4-devious-devices-patch/?do=download |
+| CBPC Separate Anal Collision 2.2 (CBPC) | https://www.loverslab.com/files/file/22048-cbpc-separate-anal-collision-22-cbpc-156/?do=download&r=1424395&confirm=1&t=1&csrfKey=c2d4b953eaad1689524ea1adf272ca41 |
 | Devious Devices – Follower Escape | https://www.loverslab.com/files/file/19874-devious-devices-follower-escape-lese/?do=download&r=1168231&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
-| Devious Devices SE / AE / VR 5.2 | https://mega.nz/file/3A90hQZS#wqqyGkKrYGPGFfPiluHfSmyTL5RqHJGT0-MtinqXTxU |
 | Devious Devices NG v0.4.2 | https://www.loverslab.com/files/file/29779-devious-devices-ng/?do=download |
-| Devious Lore 3.0.2 – AI Voiceover (ElevenLabs) | https://www.loverslab.com/files/file/44121-devious-lore-lese-302-ai-voiceover-elevenlabs/?do=download |
-| Fill Her Up – Baka Edition | https://www.loverslab.com/files/file/14920-fill-her-up-baka-edition/?do=download |
+| Devious Devices SE / AE / VR 5.2 | https://mega.nz/file/3A90hQZS#wqqyGkKrYGPGFfPiluHfSmyTL5RqHJGT0-MtinqXTxU |
 | Devious Lore – Dwarven Gilded Oil Suit (3BA) | https://www.loverslab.com/files/file/16231-devious-lore-se/?do=download&r=1542028&confirm=1&t=1&csrfKey=6f78bcbc1ac9af0ddb57eab0c1257515 |
+| Devious Lore 3.0.2 – AI Voiceover (ElevenLabs) | https://www.loverslab.com/files/file/44121-devious-lore-lese-302-ai-voiceover-elevenlabs/?do=download |
 | Devious Lore SE / AE 3.0.2 | https://www.loverslab.com/files/file/16231-devious-lore-se/?do=download&r=1688015&confirm=1&t=1&csrfKey=6f78bcbc1ac9af0ddb57eab0c1257515 |
 | Devious Lore SE / AE – KS Hairs Patch 3.0.2 | https://www.loverslab.com/files/file/16231-devious-lore-se/?do=download&r=1688014&confirm=1&t=1&csrfKey=6f78bcbc1ac9af0ddb57eab0c1257515 |
 | Devious Sounds v1.2 | https://www.loverslab.com/files/file/21101-devious-sounds-v-12/?do=download&r=2066066&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
@@ -34,36 +25,46 @@
 | DF Spank – SLAL Mini Pack (SE) | https://www.loverslab.com/files/file/11732-devious-followers-continued-se/?do=download&r=966504&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | Dripping When Aroused NG v2.0.6 | https://www.loverslab.com/files/file/36788-dripping-when-aroused-ng/?do=download&r=2115908&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
 | Fade Tattoos Continued 2.1.0 | https://www.loverslab.com/files/file/27994-fade-tattoos-continued/?do=download |
+| Fill Her Up – Baka Edition | https://www.loverslab.com/files/file/14920-fill-her-up-baka-edition/?do=download |
 | Fill Her Up – Voice Files | https://www.loverslab.com/files/file/42778-fill-her-up-voice-files/?do=download |
-| Jordis the Naive or Naughty (SexLab & Flower Girl) | https://www.loverslab.com/files/file/27555-jordis-the-naive-or-naughty-sexlab-and-flower-girl-editions/?do=download&r=1683558&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
-| KomAnim T2 AIO (SE 323616c) | https://www.loverslab.com/files/file/35377-komanim_t2_aio_313616c-and-se_323616c/?do=download&r=1995238&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
-| Laura’s Bondage Shop 3.55 – AI Voiceover | https://www.loverslab.com/files/file/45003-devious-devices-lauras-bondage-shop-355-lese-ai-voiceover-elevenlabs/?do=download&r=2119259&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
-| Laura’s Bondage Shop v3.54 SE | https://www.loverslab.com/files/file/6949-devious-devices-lauras-bondage-shop-16-aug-2025-v355-le-se/?do=download&r=2098429&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
-| Laura’s Bondage Shop – Lux Lighting Patch | https://www.loverslab.com/files/file/30850-lauras-bondage-shop-lux-lighting-patch/?do=download&r=2000473&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
-| Lydia the Loyal (SexLab & Flower Girl) | https://www.loverslab.com/files/file/27805-lydia-the-loyal/?do=download&r=1681957&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | FlufyFox SLAL Pack – Creature | https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download&r=2130222&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
 | FlufyFox SLAL Pack – Human | https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download&r=2130221&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
 | Frea the Gullible (SexLab & Flower Girl) | https://www.loverslab.com/files/file/27716-frea-the-gullible-sexlab-and-flower-girl-editions/?do=download&r=1680796&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | FunnyBiz OSTIM SA – First Volume | https://www.loverslab.com/files/file/33851-funnybiz-ostim-sa-first-volume/?do=download |
+| FunnyBizness (v25) SLAL Pack by Shashankie v12.0 | https://www.loverslab.com/files/file/5716-funnybizness-slal-packs-se/?do=download&r=704903&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
+| I4 – Inventory Interface Information Injector (DD Patch) | https://www.loverslab.com/files/file/28593-inventory-interface-information-injector-i4-devious-devices-patch/?do=download |
+| Jordis the Naive or Naughty (SexLab & Flower Girl) | https://www.loverslab.com/files/file/27555-jordis-the-naive-or-naughty-sexlab-and-flower-girl-editions/?do=download&r=1683558&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
+| KomAnim T2 AIO (SE 323616c) | https://www.loverslab.com/files/file/35377-komanim_t2_aio_313616c-and-se_323616c/?do=download&r=1995238&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
+| Laura’s Bondage Shop – Lux Lighting Patch | https://www.loverslab.com/files/file/30850-lauras-bondage-shop-lux-lighting-patch/?do=download&r=2000473&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
+| Laura’s Bondage Shop 3.55 – AI Voiceover | https://www.loverslab.com/files/file/45003-devious-devices-lauras-bondage-shop-355-lese-ai-voiceover-elevenlabs/?do=download&r=2119259&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
+| Laura’s Bondage Shop v3.54 SE | https://www.loverslab.com/files/file/6949-devious-devices-lauras-bondage-shop-16-aug-2025-v355-le-se/?do=download&r=2098429&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
+| Lydia the Loyal (SexLab & Flower Girl) | https://www.loverslab.com/files/file/27805-lydia-the-loyal/?do=download&r=1681957&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
+| More Nasty Critters – Special Anniversary Edition | https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download&r=1720964&confirm=1&t=1&csrfKey=67f751ab760c6ca76f674309b514fdc5 |
 | No Overpenetration SE | https://www.loverslab.com/files/file/10339-no-overpenetration-se/?do=download |
 | OSimpleDefeat (OStim Addon for Acheron) | https://www.loverslab.com/files/file/32657-osimpledefeat-ostim-addon-for-acheron/?do=download&r=1956260&confirm=1&t=1&csrfKey=f1cb8f4ace392e9a6c9040c41de403ac |
+| Practical Defeat Reanimated 0.4.9 | https://www.loverslab.com/files/file/37721-practical-defeat-reanimated/?do=download&r=2122964&confirm=1&t=1&csrfKey=14a36592a162b81ba4279b6bd4382ad6 |
 | SCoE Texture Set – SLACS Plus 4K | https://www.loverslab.com/applications/core/interface/file/attachment.php?id=2201727&key=befc541059be13bb61dc411181cb4c18 |
 | SexCraft – A Speechcraft Overhaul (0.14.5) | https://www.loverslab.com/files/file/31540-sexcraft-a-speechcraft-overhaul-beta/?do=download&r=2068182&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | SexLab Confabulation – Solutions Patch v1.7.4 | https://www.loverslab.com/files/file/11867-sexlab-confabulation-september-16-2020/?do=download&r=859744&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
-| SexLab Confabulation v1.7.4 Hotfix | https://www.loverslab.com/files/file/11867-sexlab-confabulation-september-16-2020/?do=download&r=862736&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
+| SexLab Confabulation 1.7.4 – Voicepack | https://www.loverslab.com/files/file/36328-sl-confabulation-174-voicepack/?do=download&r=2016544&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | SexLab Confabulation v1.7.4 | https://www.loverslab.com/files/file/11867-sexlab-confabulation-september-16-2020/?do=download&r=859747&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
+| SexLab Confabulation v1.7.4 Hotfix | https://www.loverslab.com/files/file/11867-sexlab-confabulation-september-16-2020/?do=download&r=862736&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | SexLab Creature Animation Remover | https://www.loverslab.com/files/file/18855-sl-default-animation-remover/?do=download&r=1321038&confirm=1&t=1&csrfKey=b183f619f6ee5d2ea6ba1a36076d2b7c |
 | SexLab Eager NPCs SE | https://www.loverslab.com/files/file/7309-sexlab-eager-npcs-se-slen/?do=download&r=705476&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
 | SexLab Framework PPLUS v2.15.6 (AE 1.6.1170) | https://www.loverslab.com/files/file/25318-sexlab-p/?do=download |
+| SexLab Framework SE / AE v166b | https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v166b-01182024/?do=download |
 | SexLab Framework Sound Replacer (AIO) | https://www.loverslab.com/files/file/14230-sexlab-framework-sound-replacer/?do=download&r=861380&confirm=1&t=1&csrfKey=c2d4b953eaad1689524ea1adf272ca41 |
 | SexLab Human Animation Remover | https://www.loverslab.com/files/file/18855-sl-default-animation-remover/?do=download&r=1320428&confirm=1&t=1&csrfKey=b183f619f6ee5d2ea6ba1a36076d2b7c |
-| SexLab Solutions v3 – Revisited SE 1.1.6 | https://www.loverslab.com/files/file/10742-sexlab-solutions-revisited-se/?do=download&r=1895689&confirm=1&t=1&csrfKey=69fd77326ed00b0d83bd1196cd2c3ef5 |
-| SexLab Solutions – USSEP Patch | https://www.loverslab.com/files/file/28863-mod-tweaks/?do=download&r=1979818&confirm=1&t=1&csrfKey=69fd77326ed00b0d83bd1196cd2c3ef5 |
-| SexLab Framework SE / AE v166b | https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v166b-01182024/?do=download |
-| SexLab Sex Sound 0.13.0 | https://www.loverslab.com/files/file/44147-sexlab-sex-sound/?do=download&r=2116303&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
-| Simple Slavery Plus Plus 6.3.26 (SE) | https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/?do=download&r=2102875&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
-| SexLab Confabulation 1.7.4 – Voicepack | https://www.loverslab.com/files/file/36328-sl-confabulation-174-voicepack/?do=download&r=2016544&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
+| SexLab Inflation Framework SE | https://www.loverslab.com/files/file/6938-sexlab-inflation-framework-se/?do=download&r=678229&confirm=1&t=1&csrfKey=b183f619f6ee5d2ea6ba1a36076d2b7c |
+| SexLab Nights | https://www.loverslab.com/files/file/25414-sexlab-nightlife/?do=download&r=2127984&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
 | SexLab Scaler SE – English | https://www.loverslab.com/files/file/40434-sexlab-scaler-se-english/?do=download |
+| SexLab Sex Sound 0.13.0 | https://www.loverslab.com/files/file/44147-sexlab-sex-sound/?do=download&r=2116303&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
+| SexLab Solutions – USSEP Patch | https://www.loverslab.com/files/file/28863-mod-tweaks/?do=download&r=1979818&confirm=1&t=1&csrfKey=69fd77326ed00b0d83bd1196cd2c3ef5 |
+| SexLab Solutions v3 – Revisited SE 1.1.6 | https://www.loverslab.com/files/file/10742-sexlab-solutions-revisited-se/?do=download&r=1895689&confirm=1&t=1&csrfKey=69fd77326ed00b0d83bd1196cd2c3ef5 |
+| Simple Slavery Plus Plus 6.3.26 (SE) | https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/?do=download&r=2102875&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
+| Sir Nibbles Anim Pack SE 5.82 (page 3, scroll down) | https://www.loverslab.com/topic/97964-sir-nibbles-anim-pack-se/page/3/ |
+| SLAL - Animations By Leito - 9/12/16 1.6 | https://www.loverslab.com/files/file/2615-slal-animations-by-leito-91216/?do=download |
 | Yamete Kudasai 2.2.3 | https://www.loverslab.com/files/file/23123-yamete-kudasai/?do=download&r=2091641&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
 | ZaZ Animation Pack + CBBE HDT v8.0 (SE 2023) | https://mega.nz/file/7IhyFKrQ#IfUw7ex6vg6h0to4x5fQ7IoEJpUqUmW130p7aazDNmg |
+
 
