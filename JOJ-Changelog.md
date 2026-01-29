@@ -1,4 +1,36 @@
-# JOJ 5.0.0 (WORK IN PROGRESS)
+# JOJ 5.0.1 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+Placeholder
+
+---
+
+## Updates
+
+[Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)
+
+---
+
+## Removals 
+
+Placeholder
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches 
+   - `SOS - Placeholder`  
+
+---
+
+# JOJ 5.0.0 (Updated - 01.26.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
