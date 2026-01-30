@@ -288,7 +288,7 @@ Mantras of Mara includes full widescreen support with UI presets for all major a
   - `MOM - 21x9 UI Patch` → for ultrawide (21:9)
   - `MOM - 32x9 UI Patch` → for super ultrawide (32:9)
 
- ![image](https://github.com/user-attachments/assets/ff60a2cb-7e4e-4d2c-924f-cd0279052a10)
+ ![image](https://github.com/user-attachments/assets/b8a9102e-c462-44e3-9233-6a359730d5bd)  
 
 
 > Do not enable multiple resolution patches. Choose the one that fits your monitor setup.
@@ -316,7 +316,7 @@ Controller support is fully integrated into MOM — but all related mods are **d
    - `Dragonborn - Wheeler Reskin Edge UI Colors`
    - `Complete Controller Setup`
   
-  ![image](https://github.com/user-attachments/assets/5fe209c6-c88c-4dfe-a55f-b239931c4e19)
+  ![image](https://github.com/user-attachments/assets/e4a1f679-a09b-418a-9775-9fa1bc4228e6)  
 
 3. In the **right-side plugin pane**, locate the following plugins and drag them into the correct plugin groups:
    - `Gamepad++` → move to the **User Interface** group
