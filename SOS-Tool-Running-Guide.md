@@ -449,18 +449,9 @@ If your specs meet or exceed the recommended, you can skip this step, but it wil
 
 ### 🔄 10. Tool Stack Integration (Optional)
 
-- **For best visuals**, you may re-run the rest of the toolchain after VRAMr:  
-  **ParallaxGen → xLODGen → TexGen → DynDOLOD**
+- **If you are running the LOD tool stack after this**, note that you should keep the VRAMr output *disabled* until you have finished with the rest of the tools. 
 
-- While doing this, follow the activation rules:  
-  - ✅ **Enable VRAMr Output** when running:  
-    - ParallaxGen  
-    - xLODGen  
-  - ❌ **Disable VRAMr Output** when running:  
-    - TexGen  
-    - DynDOLOD  
-
-> 🔄 **Important:** Once DynDOLOD has finished, make sure to **re-enable the VRAMr Output** in MO2 before launching the game.
+- Only proceed to the rest of the guide if you have a specific reason to do so; it is not beneficial to rerun the full stack just because you ran VRAMr.
 
 ---
 
