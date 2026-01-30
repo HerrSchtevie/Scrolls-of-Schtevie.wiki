@@ -337,30 +337,64 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 >
 > **The game may take several minutes to launch depending on your system specs.**  
 > That’s normal. Be patient. If it’s taking forever, your PC might just be a potato in disguise. Don’t take it out on MO2.
-> 
+>
 > MO2 will automatically unlock when the game has fully closed.  
 > Manually clicking "Unlock" can break the virtual file system, sever mod links, or corrupt your entire install.
 
-### 5. **Saving and Loading**
+---
+
+### 5. **First Launch & New Game Setup (Critical)**
+
+Follow this order **exactly** on a new game to ensure scripts, MCMs, and keybinds initialize correctly.
+
+**Order of operations for a smooth new game:**
+
+1. **Stay in the starting room**  
+   - Do not move on immediately.  
+   - Wait until **all script registration messages in the top-right corner have fully finished**.
+
+2. **Leave the starting room**
+
+3. **Quit the game completely to desktop**
+
+4. **Relaunch the game and enable SSSO3**
+   - Once back in-game, enable **Skyrim Save System Overhaul 3 (SSSO3)** per the Gameplay Guide instructions.
+
+5. **Run the Scrolls of Love MCM Recorder**
+   - Open the menu:  
+     `Pause > Mod Configuration Menu`
+   - Scroll down to **MCM Recorder**
+   - Select **Scrolls of Love**
+   - Click **Run**
+
+If you encounter issues while MCMs are registering:
+- Click **Retry** a few times to force the process through.
+- If it still refuses to complete, click **Skip**.
+- Refer to the screenshots below to manually verify your MCM settings.
+  - Your keybinds should match the **Hotkey Reminder** (press **F11** in-game to view all keybinds).
+
+---
+
+### 6. **Saving and Loading**
 
 - Skyrim’s default save and load system has long-standing issues that can introduce corruption into your saves over time. This corruption accumulates, eventually rendering saves unstable or unplayable. These are limitations of the Skyrim engine itself, not conflicts with this modlist.
 
 - To address this, we include Skyrim Save System Overhaul 3 (SSSO3). This mod ensures that saves are only written when the engine can safely create a clean file, greatly reducing the chance of progressive corruption. Refer to our [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide#-skyrim-save-system-overhaul-3) for configuration instructions.
 
 - When SSSO3 displays a “Saving Delayed” message, it means the engine is too busy to make a clean save. To improve your chances of saving safely:
-  -    Exit dialogues and menus
-  -    Exit combat
-  -    Stop moving and look at the ground to reduce load
-  -    Wait until the game confirms the save has completed
-  -    If saving is consistently blocked in one spot, move to a quieter nearby area and try again.
+  - Exit dialogues and menus
+  - Exit combat
+  - Stop moving and look at the ground to reduce load
+  - Wait until the game confirms the save has completed
+  - If saving is consistently blocked in one spot, move to a quieter nearby area and try again.
 
 - Loading during play is even riskier than saving. When you reload mid-session, leftover data from the current session mixes with the new one; then, the next time you save, that bad data is baked into your save file from then on.
-  -    Never quickload.
-  -    Always exit to desktop and restart Skyrim before loading another save, including when reloading after death.
-  -    Again, this guidance applies to all Skyrim configurations, not just MOM.
+  - Never quickload.
+  - Always exit to desktop and restart Skyrim before loading another save, including when reloading after death.
+  - Again, this guidance applies to all Skyrim configurations, not just MOM.
 
 - To reduce the number of reloads you’ll need to perform, the list includes the Acheron death alternative mod. While it won’t prevent every death, it will minimize situations where you’re forced to reload. Feel free to use a different death alternative if you prefer.
- 
+
 ---
 
 ### 🛠️ Additional Notes
