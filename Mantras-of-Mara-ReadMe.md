@@ -83,7 +83,7 @@ For reference, I run this list on a 32:9 ultrawide monitor (5120 x 1440) with sm
 
 ### 📋 Recommended System Specs
 
-🎮 **System Requirements for Journals of Jyggalag - 🛡️ Lord’s Vision Profile** 🎮
+🎮 **System Requirements for Mantras of Mara - 🛡️ Lord’s Vision Profile** 🎮
 
 High Graphics | Full Feature Set | Maximum Visuals
 
@@ -98,7 +98,7 @@ High Graphics | Full Feature Set | Maximum Visuals
 
 ---
 
-🎮 **System Requirements for Journals of Jyggalag - 🛡️ Performance Profile** 🎮
+🎮 **System Requirements for Mantras of Mara - 🛡️ Performance Profile** 🎮
 
 Optimized for Lower-End Hardware | Reduced Visual Load
 
@@ -333,7 +333,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 > ⚠️ **Important Warning: Never Click "Unlock" in MO2**
 >
-> Do **not** click **"Unlock"** in Mod Organizer 2 while Journals of Jyggalag is launching or running.
+> Do **not** click **"Unlock"** in Mod Organizer 2 while Mantras of Mara is launching or running.
 >
 > **The game may take several minutes to launch depending on your system specs.**  
 > That’s normal. Be patient. If it’s taking forever, your PC might just be a potato in disguise. Don’t take it out on MO2.
@@ -450,7 +450,7 @@ If you encounter issues:
   A: **Anniversary Edition (AE) and Creation Kit are hard requirements.** This modlist will not work correctly with Standard Skyrim Special Edition (SSE), and will not download correctly without Creation Kit.
 
 - **Q: Where do I go for support?**  
-  A: Visit the Wabbajack Discord or Journals of Jyggalag Discord for assistance.
+  A: Visit the Wabbajack Discord or The Modding Bordello Discord for assistance.
 
 ---
 
