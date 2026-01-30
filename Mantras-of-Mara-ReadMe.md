@@ -245,7 +245,7 @@ Once Wabbajack finishes, you're not quite ready to jump in yet — follow these 
 
 ### 1. **Open MO2**
 
-- Navigate to your **Journals of Jyggalag installation folder**.
+- Navigate to your **Mantras of Mara installation folder**.
 - Launch **ModOrganizer.exe** (MO2) from that directory.
 
 ---
