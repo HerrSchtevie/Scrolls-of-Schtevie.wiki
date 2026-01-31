@@ -205,14 +205,23 @@ You're done! The new save system is now active and tailored to your character.
 
 ## SexLab & NSFW (Core Mods)
 
-Below are the **key SexLab and NSFW mods** used in **Mantras of Mara**, along with their associated **MCM settings** (pictured below).
+Below are the **key SexLab and NSFW mods** used in **Mantras of Mara**.
 
 > **Important Note**  
 > This is **not an exhaustive list** of every NSFW or adult-oriented mod included in the list.  
 > These are the **most important and impactful mods** to be aware of, especially in relation to **MCM configuration and keybinds**.
 
-If you experience issues with the **MCM Recorder**, you may need to **manually configure these mods** in the MCM.  
-👉 **Keybinds are especially important** — they should match the **Hotkey Reminder** exactly (press **F11** in-game to view the full keybind layout).
+If you experience issues with the **MCM Recorder**, you may need to **manually configure these specific mods** in the MCM.  
+
+👉 **Keybinds are especially important** — they should match the **Hotkey Reminder** exactly (press **F11** in-game to view the full keybind layout shown below).
+
+- **SexLab Framework**  
+- **Sexcraft – A Speech Overhaul**  
+- **Practical Defeat Reanimated**  
+- **Fill Her Up**  
+- **SexLab Nights**  
+
+![image](https://github.com/user-attachments/assets/1eb174c8-5de7-4562-8e08-e02e738c2632)
 
 - Matching keybinds ensures consistency with in-game prompts and documentation.
 - All *other* settings are largely **preference-based** and may be tuned to your liking unless otherwise noted.
