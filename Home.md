@@ -21,13 +21,15 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 ## Modlist Overview
 
-*Journals of Jyggalag* is our primary modlist. Released in April of 2025 and supported by a team of about a dozen modders, JOJ is an EnaiRim-based power fantasy list with a complete graphics overhaul, customized BFCO combat, extensive quest and follower additions, and consensual NSFW elements including Ostim.
+*Journals of Jyggalag (JOJ)* is the flagship modlist authored and built by **Herr Schtevie**, with support from a dedicated team that assists with testing, troubleshooting, documentation, and community support. First released in April of 2025, JOJ is an EnaiRim-based power fantasy list featuring a complete graphics overhaul, customized BFCO combat, extensive quest and follower additions, and consensual NSFW elements including OStim.
 
-*Tomes of Talos* is the fully SFW version of our modlist offering. TOT is identical to Journals of Jyggalag, except for the removal of Ostim, nevernude character models, more modest outfitting, and the exclusion of any erotic quests or content.
+*Tomes of Talos (TOT)* is the fully SFW counterpart to Journals of Jyggalag. Built from the same core foundation, TOT delivers the same gameplay systems, visuals, and progression as JOJ, while removing OStim, erotic quests, and adult content, and using nevernude character models with more modest outfitting.
 
-*Hymns of Hircine* is our immersive challenge modlist. HOH is JOJ with the difficulty turned up to 10. If you like Requiem or similar mods which make combat, exploration, and character progression a struggle which will test your abilities and willpower, give HOH a try. 
+*Hymns of Hircine* is an immersive, NSFW challenge-focused modlist. Designed for players who want a harsh and unforgiving experience, HOH emphasizes punishing combat, survival pressure, and demanding progression, aiming to be as close to Requiem as possible without actually using Requiem, and rewarding preparation, discipline, and mastery.
 
-And we have more lists in development! For more details about any of these lists, see the links in the sidebar to the right, or visit our Discord with any questions that aren't addressed in our documentation.
+*Mantras of Mara (MOM)* is a SexLab-based NSFW modlist forked from the Journals of Jyggalag foundation. MOM integrates full adult gameplay systems while maintaining the same high standards for visuals, stability, and mechanical cohesion found across the Scrolls of Schtevie modlists, with a focus on deep system integration and long-term reliability.
+
+Additional lists are currently in development. For more information on each project, see the links in the sidebar, or visit our Discord for questions not covered in the documentation.
 
 ---
 
