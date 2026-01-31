@@ -30,7 +30,6 @@
 | FlufyFox SLAL Pack – Creature | https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download&r=2130222&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
 | FlufyFox SLAL Pack – Human | https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download&r=2130221&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
 | Frea the Gullible (SexLab & Flower Girl) | https://www.loverslab.com/files/file/27716-frea-the-gullible-sexlab-and-flower-girl-editions/?do=download&r=1680796&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
-| FunnyBiz OSTIM SA – First Volume | https://www.loverslab.com/files/file/33851-funnybiz-ostim-sa-first-volume/?do=download |
 | FunnyBizness (v25) SLAL Pack by Shashankie v12.0 | https://www.loverslab.com/files/file/5716-funnybizness-slal-packs-se/?do=download&r=704903&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
 | I4 – Inventory Interface Information Injector (DD Patch) | https://www.loverslab.com/files/file/28593-inventory-interface-information-injector-i4-devious-devices-patch/?do=download |
 | Jordis the Naive or Naughty (SexLab & Flower Girl) | https://www.loverslab.com/files/file/27555-jordis-the-naive-or-naughty-sexlab-and-flower-girl-editions/?do=download&r=1683558&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
@@ -41,7 +40,6 @@
 | Lydia the Loyal (SexLab & Flower Girl) | https://www.loverslab.com/files/file/27805-lydia-the-loyal/?do=download&r=1681957&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | More Nasty Critters – Special Anniversary Edition | https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download&r=1720964&confirm=1&t=1&csrfKey=67f751ab760c6ca76f674309b514fdc5 |
 | No Overpenetration SE | https://www.loverslab.com/files/file/10339-no-overpenetration-se/?do=download |
-| OSimpleDefeat (OStim Addon for Acheron) | https://www.loverslab.com/files/file/32657-osimpledefeat-ostim-addon-for-acheron/?do=download&r=1956260&confirm=1&t=1&csrfKey=f1cb8f4ace392e9a6c9040c41de403ac |
 | Practical Defeat Reanimated 0.4.9 | https://www.loverslab.com/files/file/37721-practical-defeat-reanimated/?do=download&r=2122964&confirm=1&t=1&csrfKey=14a36592a162b81ba4279b6bd4382ad6 |
 | SCoE Texture Set – SLACS Plus 4K | https://www.loverslab.com/applications/core/interface/file/attachment.php?id=2201727&key=befc541059be13bb61dc411181cb4c18 |
 | SexCraft – A Speechcraft Overhaul (0.14.5) | https://www.loverslab.com/files/file/31540-sexcraft-a-speechcraft-overhaul-beta/?do=download&r=2068182&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
