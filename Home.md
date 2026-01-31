@@ -21,7 +21,9 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 ## Modlist Overview
 
-*Journals of Jyggalag (JOJ)* is the flagship modlist authored and built by **Herr Schtevie**, with support from a dedicated team that assists with testing, troubleshooting, documentation, and community support. First released in April of 2025, JOJ is an EnaiRim-based power fantasy list featuring a complete graphics overhaul, customized BFCO combat, extensive quest and follower additions, and consensual NSFW elements including OStim.
+The Scrolls of Schtevie modlists are authored and built by **Herr Schtevie**, with support from a dedicated team that assists with testing, troubleshooting, documentation, and community support. Each list shares a common technical lineage while exploring different gameplay philosophies, difficulty profiles, and content boundaries.
+
+*Journals of Jyggalag (JOJ)* is the flagship modlist and primary development baseline for the entire Scrolls of Schtevie ecosystem, first released in April of 2025. Built as an EnaiRim-based power fantasy experience, JOJ features a complete graphics overhaul, customized BFCO combat, extensive quest and follower expansions, and consensual NSFW elements built off of OStim. JOJ serves as the core technical and design foundation from which other lists are derived, with an emphasis on stability, scalability, and long-term maintainability alongside expansive content and player freedom.
 
 *Tomes of Talos (TOT)* is the fully SFW counterpart to Journals of Jyggalag. Built from the same core foundation, TOT delivers the same gameplay systems, visuals, and progression as JOJ, while removing OStim, erotic quests, and adult content, and using nevernude character models with more modest outfitting.
 
