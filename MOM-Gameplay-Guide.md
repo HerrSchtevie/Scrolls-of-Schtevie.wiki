@@ -240,7 +240,6 @@ If you experience issues with the **MCM Recorder**, you may need to **manually c
 ---
 
 ### SexLab Enhancements
-- **SL Scaler English**
 - **Vampire Feed Proxy**
 - **ORomance**
 - **ORomance Plus – Multiple Marriage and Relationship System**
