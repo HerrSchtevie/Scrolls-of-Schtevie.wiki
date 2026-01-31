@@ -373,6 +373,7 @@ Follow this order **exactly** on a new game to ensure scripts, MCMs, and keybind
    - Click **Yes**  
    - Close MCM Menu and click **Run Recording**
    - Click **Retry** a few times if any of them fail to process.
+   - Ultrawide players will also need to run either `Survival Widgets 21x9` MCM Recording or the `Survival Widgets 32x9` MCM Recording depending on your resolution **after** running the Scrolls of Love
 
 ![image](https://github.com/user-attachments/assets/8e99d3aa-e971-4edb-92d7-fa47138762a6)  
  
