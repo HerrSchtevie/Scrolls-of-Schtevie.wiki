@@ -63,7 +63,9 @@
 | Simple Slavery Plus Plus 6.3.26 (SE) | https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/?do=download&r=2102875&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
 | Sir Nibbles Anim Pack SE 5.82 (page 3, scroll down) | https://www.loverslab.com/topic/97964-sir-nibbles-anim-pack-se/page/3/ |
 | SLAL - Animations By Leito - 9/12/16 1.6 | https://www.loverslab.com/files/file/2615-slal-animations-by-leito-91216/?do=download |
+| SLAL SE Creature Animations by Sailing Rebel (SRB) v03.0 | https://www.loverslab.com/files/file/6024-slal-se-animations-by-sailing-rebel-srb-2023-11-04/?do=download&r=1772768&confirm=1&t=1&csrfKey=8e541197e53ac3217308356e8674eebf |
 | Yamete Kudasai 2.2.3 | https://www.loverslab.com/files/file/23123-yamete-kudasai/?do=download&r=2091641&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
 | ZaZ Animation Pack + CBBE HDT v8.0 (SE 2023) | https://mega.nz/file/7IhyFKrQ#IfUw7ex6vg6h0to4x5fQ7IoEJpUqUmW130p7aazDNmg |
 
 
+SLAL SE Creature Animations by Sailing Rebel (SRB) v03.0
