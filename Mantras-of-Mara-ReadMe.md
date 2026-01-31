@@ -375,14 +375,14 @@ Follow this order **exactly** on a new game to ensure scripts, MCMs, and keybind
    - Click **Retry** a few times if any of them fail to process.
 
 ![image](https://github.com/user-attachments/assets/8e99d3aa-e971-4edb-92d7-fa47138762a6)  
+ 
 ![image](https://github.com/user-attachments/assets/e872f241-0ab3-47c2-827f-68d6c2b5b58a)  
+
 ![image](https://github.com/user-attachments/assets/90de4c96-6f2c-487c-8a32-7d733b63cafa)  
 
 > ⚠️ More information about the MCM Menu and Keybinds can be found in the [NSFW section of the Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide#-sexlab-and-nsfw)  
 
-If you encounter issues while MCMs are registering:
-- Click **Retry** a few times to force the process through.
-  - Your keybinds should match the **Hotkey Reminder** (press **F11** in-game to view all keybinds).
+- Your keybinds should match the **Hotkey Reminder** (press **F11** in-game to view all keybinds).
 
 ![image](https://github.com/user-attachments/assets/a044ea41-2faa-4bf5-b59d-e0b00ed98962)  
 
