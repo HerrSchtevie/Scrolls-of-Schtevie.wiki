@@ -213,7 +213,7 @@ Below are the **key SexLab and NSFW mods** used in **Mantras of Mara**.
 
 If you experience issues with the **MCM Recorder**, you may need to **manually configure these specific mods** in the MCM.  
 
-👉 **Keybinds are especially important** — they should match the **Hotkey Reminder** exactly (press **F11** in-game to view the full keybind layout shown below).
+👉 **Keybinds are especially important** — they should match the **Hotkey Reminder** exactly (press **F11** in-game to view the full keybind layout shown below). The pink and purple ones are the NSFW mod keybinds.
 
 - **SexLab Framework**  
 - **Sexcraft – A Speech Overhaul**  
