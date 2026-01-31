@@ -18,7 +18,7 @@ Let the path of Order guide you.
 
 1. 🧙 [Character Creation and Progression](#-character-creation-and-progression)
 2. 💾 [Skyrim Save System Overhaul 3](#-skyrim-save-system-overhaul-3)
-3. 🔞 [SexLab and NSWF](#-sexlab-and-nsfw)
+3. 🔞 [SexLab and NSFW](#-sexlab-and-nsfw)
 3. 🧭 [Questing](#-questing)
 4. 🧑‍🎨 [Face & Appearance Issues](#-face--appearance-issues)
 5. 🗺️ [Map Marker Issues](#-map-marker-issues)
