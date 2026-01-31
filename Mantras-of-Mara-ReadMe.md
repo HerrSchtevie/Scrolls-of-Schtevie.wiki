@@ -186,7 +186,12 @@ Before you begin, make sure you meet the following **hard requirements**:
      - Place it into the MOM downloads folder.
      - Resume the installation.
    - **Double-check that all required manual files listed on the [MOM Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Manual-Downloads) are present before asking for support.**
-   - ⚠️ **SexLab / LoversLab modlists are notoriously difficult to download** due to site restrictions, mirrors, and login requirements. This is normal and expected.
+  
+---
+
+# - ⚠️ **SexLab / LoversLab modlists are notoriously difficult to download** due to site restrictions, mirrors, and login requirements. This is normal and expected.
+
+---
 
 5. **Launch Wabbajack**
    - Open Wabbajack.
