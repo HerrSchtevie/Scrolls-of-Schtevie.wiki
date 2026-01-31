@@ -370,8 +370,13 @@ Follow this order **exactly** on a new game to ensure scripts, MCMs, and keybind
      `Pause > Mod Configuration Menu`
    - Scroll down to **MCM Recorder**
    - Select **Scrolls of Love**
-   - Click **Run**
-   - Close MCM Menu and play all of the steps
+   - Click **Yes**  
+   - Close MCM Menu and click **Run Recording**
+   - Click **Retry** a few times if any of them fail to process.
+
+![image](https://github.com/user-attachments/assets/8e99d3aa-e971-4edb-92d7-fa47138762a6)  
+![image](https://github.com/user-attachments/assets/e872f241-0ab3-47c2-827f-68d6c2b5b58a)  
+![image](https://github.com/user-attachments/assets/90de4c96-6f2c-487c-8a32-7d733b63cafa)  
 
 > ⚠️ More information about the MCM Menu and Keybinds can be found in the [NSFW section of the Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide#-sexlab-and-nsfw)  
 
