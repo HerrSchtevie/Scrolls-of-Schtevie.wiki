@@ -377,8 +377,6 @@ Follow this order **exactly** on a new game to ensure scripts, MCMs, and keybind
 
 If you encounter issues while MCMs are registering:
 - Click **Retry** a few times to force the process through.
-- If it still refuses to complete, click **Skip**.
-- Refer to the screenshots below to manually verify your MCM settings.
   - Your keybinds should match the **Hotkey Reminder** (press **F11** in-game to view all keybinds).
 
 ![image](https://github.com/user-attachments/assets/a044ea41-2faa-4bf5-b59d-e0b00ed98962)  
