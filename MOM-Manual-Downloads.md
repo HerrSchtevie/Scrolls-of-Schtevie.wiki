@@ -6,6 +6,16 @@ Due to hosting restrictions, permissions, or site limitations (most commonly on 
 
 This is **normal behavior** for modlists that utilize LoversLab mods and is **not an error** with MOM, Wabbajack, or your setup.
 
+---
+
+### 📘 Please Also Read
+- **📖 [MOM ReadMe](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Mantras-of-Mara-ReadMe)**
+- **🎮 [MOM Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide)**
+
+Most common installation and gameplay questions are answered there.
+
+---
+
 ### How This Page Is Used
 - Every file listed here is **required** for MOM.
 - If Wabbajack encounters a missing file, it will tell you **exactly which file is missing**.
