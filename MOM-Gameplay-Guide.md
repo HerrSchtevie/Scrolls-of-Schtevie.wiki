@@ -76,9 +76,9 @@ Follow this order **exactly** on a new game to ensure scripts, MCMs, and keybind
 
 2. **Leave the starting room - whichever Alternate Start you prefer (I personally always hit the button behind the table)**
 
-3. **Quit the game completely to desktop**
+3. **Quit the game completely to desktop, and close MO2**
 
-4. **Relaunch the game and enable SSSO3**
+4. **Reopen MO2 and relaunch the game and enable SSSO3**
    - Once back in-game, enable **Skyrim Save System Overhaul 3 (SSSO3)** per the Gameplay Guide instructions.
 
 5. **Run the Scrolls of Love MCM Recorder**
