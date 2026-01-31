@@ -449,6 +449,22 @@ Acheron uses multiple configurable systems to determine when the player (or NPCs
 
 ---
 
+#### 🩸 Hunters Pride & NSFW Integration
+
+In **Mantras of Mara**, Acheron is also leveraged by select NSFW systems to expand what can happen **after** a defeat occurs.
+
+- **Hunters Pride (Acheron Option)**  
+  When enabled, **Hunters Pride** causes NPCs you would normally kill to instead enter Acheron’s **Defeat State**.  
+  This shifts lethal encounters into post-combat outcomes rather than instant death, creating additional narrative and gameplay possibilities.
+
+- **Yamete Kudasai Integration**  
+  **Yamete Kudasai** builds directly on Acheron’s Defeat State, significantly expanding the **interaction options available while an NPC is defeated**.  
+  Rather than defeat being a simple knockdown or recovery moment, Yamete introduces additional contextual actions, outcomes, and roleplay-driven consequences during this vulnerable state.
+
+Together, these systems tie combat, defeat, and NSFW mechanics into a more cohesive loop—where victory does not always mean death, and defeat does not always mean a reload.
+
+---
+
 ## 🗡️ Attacking Innocents
 
 We use Simple Offense Suppression to ensure that you don't accidentally hurt innocent NPCs during chaotic brawls with Miraak cultists or the Sinister Seven. We understand that this can be frustrating when you want to just murder your favorite drinking buddy or send Nazeem to the actual Cloud District; for such moments, just use the SOS MCM to toggle NPC protection off.
