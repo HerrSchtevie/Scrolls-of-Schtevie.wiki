@@ -55,7 +55,6 @@
 | SexLab Human Animation Remover | https://www.loverslab.com/files/file/18855-sl-default-animation-remover/?do=download&r=1320428&confirm=1&t=1&csrfKey=b183f619f6ee5d2ea6ba1a36076d2b7c |
 | SexLab Inflation Framework SE | https://www.loverslab.com/files/file/6938-sexlab-inflation-framework-se/?do=download&r=678229&confirm=1&t=1&csrfKey=b183f619f6ee5d2ea6ba1a36076d2b7c |
 | SexLab Nights | https://www.loverslab.com/files/file/25414-sexlab-nightlife/?do=download&r=2127984&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
-| SexLab Scaler SE – English | https://www.loverslab.com/files/file/40434-sexlab-scaler-se-english/?do=download |
 | SexLab Sex Sound 0.13.0 | https://www.loverslab.com/files/file/44147-sexlab-sex-sound/?do=download&r=2116303&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | SexLab Solutions – USSEP Patch | https://www.loverslab.com/files/file/28863-mod-tweaks/?do=download&r=1979818&confirm=1&t=1&csrfKey=69fd77326ed00b0d83bd1196cd2c3ef5 |
 | SexLab Solutions v3 – Revisited SE 1.1.6 | https://www.loverslab.com/files/file/10742-sexlab-solutions-revisited-se/?do=download&r=1895689&confirm=1&t=1&csrfKey=69fd77326ed00b0d83bd1196cd2c3ef5 |
