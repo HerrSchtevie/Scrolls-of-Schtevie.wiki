@@ -353,7 +353,7 @@ Follow this order **exactly** on a new game to ensure scripts, MCMs, and keybind
    - Do not move on immediately.  
    - Wait until **all script registration messages in the top-right corner have fully finished**.
 
-2. **Leave the starting room**
+2. **Leave the starting room - whichever Alternate Start you prefer (I personally always hit the button behind the table)**
 
 3. **Quit the game completely to desktop**
 
