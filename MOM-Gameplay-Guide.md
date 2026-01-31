@@ -220,8 +220,9 @@ If you experience issues with the **MCM Recorder**, you may need to **manually c
 - **Practical Defeat Reanimated**  
 - **Fill Her Up**  
 - **SexLab Nights**  
+- **Children of Lilith**  
 
-![image](https://github.com/user-attachments/assets/1eb174c8-5de7-4562-8e08-e02e738c2632)
+![image](https://github.com/user-attachments/assets/cda85379-23b8-4721-b106-a1377362523d)
 
 - Matching keybinds ensures consistency with in-game prompts and documentation.
 - All *other* settings are largely **preference-based** and may be tuned to your liking unless otherwise noted.
