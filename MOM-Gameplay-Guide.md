@@ -23,7 +23,7 @@ Let the path of Order guide you.
 4. 🧑‍🎨 [Face & Appearance Issues](#-face--appearance-issues)
 5. 🗺️ [Map Marker Issues](#-map-marker-issues)
 6. 🏃 [Change Dodge Key](#-change-dodge-key)
-7. 💀 [Acheron Death Alternative](#-acheron-death-alternatives)
+7. 💀 [Acheron Death Alternative](#-acheron-death-alternative)
 8. 🗡️ [Attacking Innocents](#-attacking-innocents)
 9. ✅ [Conclusion](#-conclusion)
 
