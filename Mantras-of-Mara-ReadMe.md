@@ -189,7 +189,7 @@ Before you begin, make sure you meet the following **hard requirements**:
   
 ---
 
-# - ⚠️ **SexLab / LoversLab modlists are notoriously difficult to download** due to site restrictions, mirrors, and login requirements. This is normal and expected.
+### ⚠️ **SexLab / LoversLab modlists are notoriously difficult to download** due to site restrictions, mirrors, and login requirements. This is normal and expected.
 
 ---
 
