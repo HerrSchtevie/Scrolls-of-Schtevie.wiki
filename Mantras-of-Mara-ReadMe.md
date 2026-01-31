@@ -363,7 +363,7 @@ Follow this order **exactly** on a new game to ensure scripts, MCMs, and keybind
 3. **Quit the game completely to desktop, and close MO2**
 
 4. **Reopen MO2 and relaunch the game and enable SSSO3**
-   - Once back in-game, enable **Skyrim Save System Overhaul 3 (SSSO3)** per the Gameplay Guide instructions.
+   - Once back in-game, enable **Skyrim Save System Overhaul 3 (SSSO3)** per the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide#-skyrim-save-system-overhaul-3) instructions.
 
 5. **Run the Scrolls of Love MCM Recorder**
    - Open the menu:  
@@ -371,12 +371,17 @@ Follow this order **exactly** on a new game to ensure scripts, MCMs, and keybind
    - Scroll down to **MCM Recorder**
    - Select **Scrolls of Love**
    - Click **Run**
+   - Close MCM Menu and play all of the steps
+
+> ⚠️ More information about the MCM Menu and Keybinds can be found in the [NSFW section of the Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide#-sexlab-and-nsfw)  
 
 If you encounter issues while MCMs are registering:
 - Click **Retry** a few times to force the process through.
 - If it still refuses to complete, click **Skip**.
 - Refer to the screenshots below to manually verify your MCM settings.
   - Your keybinds should match the **Hotkey Reminder** (press **F11** in-game to view all keybinds).
+
+![image](https://github.com/user-attachments/assets/a044ea41-2faa-4bf5-b59d-e0b00ed98962)  
 
 ---
 
