@@ -4,11 +4,11 @@
 
 Welcome, Seeker of Order.
 
-This guide is your comprehensive companion to the **Journals of Jyggalag** modlist for Skyrim. It provides essential information to help you navigate the early game, understand the systems and mechanics at play, and fully enjoy the carefully curated experience this list offers.
+This guide is your comprehensive companion to the **Mantras of Mara** modlist for Skyrim. It provides essential information to help you navigate the early game, understand the systems and mechanics at play, and fully enjoy the carefully curated experience this list offers.
 
 Whether you are a first-time player or a returning champion of Tamriel, this guide covers everything from character creation and combat mechanics to questing and troubleshooting. It is strongly recommended that you read through at least the **Character Creation and Progression** section before starting your journey.
 
-All information here is accurate to the latest release of the modlist and assumes no additional modifications. For additional support, updates, and discussion, please join the official **Journals of Jyggalag Discord server**.
+All information here is accurate to the latest release of the modlist and assumes no additional modifications. For additional support, updates, and discussion, please join **The Modding Bordello Discord server**.
 
 Let the path of Order guide you.
 
@@ -60,7 +60,7 @@ Let the path of Order guide you.
 
 - Once you enter the game:
   - Your character will load into a small setup room.
-  - A **JOJ Welcome message** will pop up immediately — this explains that the list is performing initial setup in the background and that **you must wait**.
+  - A **MOM Welcome message** will pop up immediately — this explains that the list is performing initial setup in the background and that **you must wait**.
   - It is OK to select your pronouns immediately.
   - Wait to press "Commence" until the initial stream of notifications has ended, i.e. after the Honed Metal message fades.
   - After pressing "Commence", walk away from your keyboard, let everything initialize, and wait for the final confirmation message.
@@ -353,7 +353,7 @@ We use Simple Offense Suppression to ensure that you don't accidentally hurt inn
 
 Mantras of Mara is built to be a user-friendly and immersive experience right out of the box. You don’t need to read this entire guide to enjoy the list — it’s here to help answer common questions, smooth out any confusion, and give you a bit of extra insight into how everything works under the hood.
 
-Whether you're a seasoned modlist veteran or totally new to modern Skyrim overhauls, JOJ is designed to feel intuitive, stable, and rewarding from the very first load screen.
+Whether you're a seasoned modlist veteran or totally new to modern Skyrim overhauls, MOM is designed to feel intuitive, stable, and rewarding from the very first load screen.
 
 If you ever get stuck, want to learn more, or just feel like sharing your adventures, hop into our Discord — we’re always happy to help.
 
