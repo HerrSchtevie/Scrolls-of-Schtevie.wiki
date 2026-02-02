@@ -1,1 +1,0 @@
-The Lord of Order bows before Dibella’s grace, shaping the temple yet to rise. Soon, the veil shall lift, and devotion will awaken.
