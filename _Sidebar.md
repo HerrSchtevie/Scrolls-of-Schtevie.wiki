@@ -32,14 +32,6 @@
 - [🧭 HOH Gameplay Guide](HOH-Gameplay-Guide)
 
 
-# 🪻 Diaries of Dibella (DOD)
-- [📖 DOD Overview](Diaries-of-Dibella-Overview)  
-- [📘 DOD ReadMe](Diaries-of-Dibella-ReadMe)  
-- [📝 DOD Changelog](Diaries-of-Dibella-Changelog)  
-- [🧭 DOD Gameplay Guide](DOD-Gameplay-Guide)
-- [🔞 DOD Manual Downloads](DOD-Manual-Downloads)
-
-
 # 💫 Mantras of Mara (MOM)
 - [📖 MOM Overview](Mantras-of-Mara-Overview)  
 - [📘 MOM ReadMe](Mantras-of-Mara-ReadMe)  
