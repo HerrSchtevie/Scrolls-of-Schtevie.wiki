@@ -120,28 +120,6 @@ Use these alongside the list-specific guides for the best experience.
 
 ---
 
-## 🪻 Diaries of Dibella (DOD) - Work in Progress
-> *“By Her Grace, All Pleasures Bloom.”*
-
-<p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/pictures/DOD%20book.png" width="850"/> </p>
-
-- [📖 DOD Overview](Diaries-of-Dibella-Overview)  
-  Introduction to the list, its themes, audience, and major features.
-
-- [📘 DOD ReadMe](Diaries-of-Dibella-ReadMe)  
-  Full install guide, system requirements, and Wabbajack instructions.
-
-- [📝 DOD Changelog](Diaries-of-Dibella-Changelog)  
-  Version history and update log for Diaries of Dibella.
-
-- [🧭 DOD Gameplay Guide](DOD-Gameplay-Guide)  
-  Explains key gameplay systems, progression, mechanics, and builds.
-
-- [🔞 DOD Manual Downloads](DOD-Manual-Downloads)  
-  Links to the download files that must be manually added to your DOD downloads folder.
-
----
-
 ## 💫 Mantras of Mara (MOM) - Work in Progress
 > *“Whispered Words Become Eternal Bonds.”*
 
