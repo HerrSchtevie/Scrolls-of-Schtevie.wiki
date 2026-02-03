@@ -145,7 +145,7 @@ Use these alongside the list-specific guides for the best experience.
 ## 🕊️ Kismet of Kynareth (KOK) - Work in Progress
 > *“Whispered Words Become Eternal Bonds.”*
 
-<p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/pictures/KOK%20wallpaper.webp" width="850"/> </p>
+<p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/pictures/KOK%20book.png" width="850"/> </p>
 
 - [📖 KOK Overview](Kismet-of-Kynareth-Overview)  
   Introduction to the list, its themes, audience, and major features.
