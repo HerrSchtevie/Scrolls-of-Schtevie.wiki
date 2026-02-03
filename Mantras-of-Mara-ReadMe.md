@@ -356,30 +356,14 @@ Follow this order **exactly** on a new game to ensure scripts, MCMs, and keybind
 
 1. **Stay in the starting room**  
    - Do not move on immediately.  
-   - Wait until **all script registration messages in the top-right corner have fully finished**.
+   - Wait until **all script registration messages in the top-right corner have fully finished** and you recieve the popup saying that the "Museum List has finished building".
 
-2. **Leave the starting room - whichever Alternate Start you prefer (I personally always hit the button behind the table)**
+2. **Leave the starting room - whichever Alternate Start you prefer (I personally always hit the button behind the table), and save your game.**
 
 3. **Quit the game completely to desktop, and close MO2**
 
 4. **Reopen MO2, relaunch the game and enable SSSO3 in the MCM Menu**
    - Once back in-game, enable **Skyrim Save System Overhaul 3 (SSSO3)** per the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide#-skyrim-save-system-overhaul-3) instructions.
-
-5. **Run the Scrolls of Love MCM Recorder**
-   - Open the menu:  
-     `Pause > Mod Configuration Menu`
-   - Scroll down to **MCM Recorder**
-   - Select **Scrolls of Love**
-   - Click **Yes**  
-   - Close MCM Menu and click **Run Recording**
-   - Click **Retry** a few times if any of them fail to process.
-   - Ultrawide players will also need to run either `Survival Widgets 21x9` MCM Recording or the `Survival Widgets 32x9` MCM Recording depending on your resolution **after** running the Scrolls of Love
-
-![image](https://github.com/user-attachments/assets/8e99d3aa-e971-4edb-92d7-fa47138762a6)  
- 
-![image](https://github.com/user-attachments/assets/e872f241-0ab3-47c2-827f-68d6c2b5b58a)  
-
-![image](https://github.com/user-attachments/assets/90de4c96-6f2c-487c-8a32-7d733b63cafa)  
 
 > ⚠️ More information about the MCM Menu and Keybinds can be found in the [NSFW section of the Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide#-sexlab-and-nsfw)  
 
