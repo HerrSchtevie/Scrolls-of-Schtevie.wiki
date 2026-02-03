@@ -156,10 +156,10 @@ Use these alongside the list-specific guides for the best experience.
 - [📝 KOK Changelog](Kismet-of-Kynareth-Changelog)  
   Version history and update log for Mantras of Mara.
 
-- [🧭 KOK Gameplay Guide](Kismet-of-Kynareth-Gameplay-Guide)  
+- [🧭 KOK Gameplay Guide](KOK-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.
 
-- [🔞 KOK Manual Downloads](Kismet-of-Kynareth-Manual-Downloads)  
+- [🔞 KOK Manual Downloads](KOK-Manual-Downloads)  
   Links to the download files that must be manually added to your MOM downloads folder.
 
 ---
