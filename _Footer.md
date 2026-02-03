@@ -8,7 +8,7 @@ The **Scrolls of Schtevie** serve as the official knowledge archive for all Skyr
 - 🗡️ **Tomes of Talos (TOT)** – A clean, combat-focused experience honoring Skyrim’s core spirit.
 - 🦌 **Hymns of Hircine (HOH)** - A primal, unforgiving hunt through Skyrim’s wilds, where survival and desire intertwine.
 - 💫 **Mantras of Mara (MOM)** - A carnal hymn of love, surrender, and divine connection.
-- 🕊️ **Kimet of Kynareth (KOK) - A seasonal, survival-focused Requiem experience shaped by the will of the sky.
+- 🕊️ **Kismet of Kynareth (KOK)** - A seasonal, survival-focused Requiem experience shaped by the will of the sky.
 
 More modlists may be added in the future — and with them, more scrolls will be written.
 
