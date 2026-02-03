@@ -7,8 +7,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-Placeholder
-
 [Slip of Slopes](https://www.nexusmods.com/skyrimspecialedition/mods/45886)
 
 ## Updates
