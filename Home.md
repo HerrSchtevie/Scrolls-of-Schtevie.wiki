@@ -143,7 +143,7 @@ Use these alongside the list-specific guides for the best experience.
 ---
 
 ## 🕊️ Kismet of Kynareth (KOK) - Work in Progress
-> *“Whispered Words Become Eternal Bonds.”*
+> *“By Wind and Will, Ascend.”*
 
 <p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/pictures/KOK%20book.png" width="850"/> </p>
 
