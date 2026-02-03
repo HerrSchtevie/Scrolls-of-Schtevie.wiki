@@ -40,6 +40,14 @@
 - [🔞 MOM Manual Downloads](MOM-Manual-Downloads)
 
 
+# 🕊️ Kismet of Kynareth (KOK)
+- [📖 KOK Overview](Kismet-of-Kynareth-Overview)  
+- [📘 KOK ReadMe](Kismet-of-Kynareth-ReadMe)  
+- [📝 KOK Changelog](Kismet-of-Kynareth-Changelog)  
+- [🧭 KOK Gameplay Guide](KOK-Gameplay-Guide)
+- [🔞 KOK Manual Downloads](KOK-Manual-Downloads)
+
+
 # 🏛️ Community
 - [Discord](https://discord.gg/themoddingbordello)
 - [Ko-fi Support](https://ko-fi.com/herrschtevie)
