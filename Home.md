@@ -142,6 +142,28 @@ Use these alongside the list-specific guides for the best experience.
 
 ---
 
+## 🕊️ Kismet of Kynareth (KOK) - Work in Progress
+> *“Whispered Words Become Eternal Bonds.”*
+
+<p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/pictures/KOK%20wallpaper.webp" width="850"/> </p>
+
+- [📖 KOK Overview](Kismet-of-Kynareth-Overview)  
+  Introduction to the list, its themes, audience, and major features.
+
+- [📘 KOK ReadMe](Kismet-of-Kynareth-ReadMe)  
+  Full install guide, system requirements, and Wabbajack instructions.
+
+- [📝 KOK Changelog](Kismet-of-Kynareth-Changelog)  
+  Version history and update log for Mantras of Mara.
+
+- [🧭 KOK Gameplay Guide](Kismet-of-Kynareth-Gameplay-Guide)  
+  Explains key gameplay systems, progression, mechanics, and builds.
+
+- [🔞 KOK Manual Downloads](Kismet-of-Kynareth-Manual-Downloads)  
+  Links to the download files that must be manually added to your MOM downloads folder.
+
+---
+
 ## 🏛️ Community
 > *Get help, give feedback, or simply bask in divine Discord degeneracy.*
 
