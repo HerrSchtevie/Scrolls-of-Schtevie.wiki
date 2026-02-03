@@ -365,9 +365,9 @@ Follow this order **exactly** on a new game to ensure scripts, MCMs, and keybind
 4. **Reopen MO2, relaunch the game and enable SSSO3 in the MCM Menu**
    - Once back in-game, enable **Skyrim Save System Overhaul 3 (SSSO3)** per the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide#-skyrim-save-system-overhaul-3) instructions.
 
-> ⚠️ More information about the MCM Menu and Keybinds can be found in the [NSFW section of the Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide#-sexlab-and-nsfw)  
+> ⚠️ More information about the gameplay and NSFW mods can be found in the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide).  
 
-- Your keybinds should match the **Hotkey Reminder** (press **F11** in-game to view all keybinds).
+- **Hotkey Reminder** (press **F11** in-game to view all keybinds).
 
 ![image](https://github.com/user-attachments/assets/a044ea41-2faa-4bf5-b59d-e0b00ed98962)  
 
