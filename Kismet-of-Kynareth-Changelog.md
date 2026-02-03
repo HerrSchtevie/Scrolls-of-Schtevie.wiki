@@ -88,6 +88,7 @@
 - [Frost Atronach SE](https://www.nexusmods.com/skyrimspecialedition/mods/171447?tab=files)
 
 ---Combat and Animations---
+- [Animation Motion Revolution]
 - [Precision - Accurate Melee Collisions](https://www.nexusmods.com/skyrimspecialedition/mods/72347?tab=description)
 - [MaxsuBlockOverhaul-v0.24a](https://github.com/max-su-2019/MaxuBlockOverhaul/releases)
 - [Dynamic Block Hit](https://www.nexusmods.com/skyrimspecialedition/mods/100570)
@@ -130,16 +131,11 @@
 - [Dynamic Collision Adjustment]
 - [Enhanced Combat AI](https://www.nexusmods.com/skyrimspecialedition/mods/169257?tab=files)
 
-
-##  Updates
-
-> _No notable updates in this release._
-
 ---
 
 ##  Removals
 
-> _No removals in this release._
+> [Requiem - CC Armors Restored]
 
 ---
 
@@ -150,3 +146,12 @@
   - ESL flagged plugins `New Plugin Count: 178`
 
 ---
+
+## Known Issues
+- messed up paraglider base in summer
+- battle fort in summer
+- angi's house in summer
+- fishing rod distributed to bandits
+- awful vfx on getting a disease
+- bandits running away at 30% hp
+- DBM reqtificated patch messed up
