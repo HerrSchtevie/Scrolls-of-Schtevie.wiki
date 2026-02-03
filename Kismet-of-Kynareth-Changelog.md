@@ -17,6 +17,7 @@
 - [Sanguis – Mist’s Font Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/37001)
 - [Glow Be Gone Redone – NG](https://www.nexusmods.com/skyrimspecialedition/mods/171248?tab=files)
 - [HFs – Imperial Jail Grates (Remodel)](https://www.nexusmods.com/skyrimspecialedition/mods/95680)
+- [FleshFx](https://www.nexusmods.com/skyrimspecialedition/mods/27456)
 
 ---
 
