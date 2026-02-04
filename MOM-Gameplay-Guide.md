@@ -68,9 +68,7 @@ Let the path of Order guide you.
   - It is OK to select your pronouns immediately.
   - Wait to press "Commence" until the initial stream of notifications has ended, i.e. after the museum message fades.
   - After pressing "Commence", walk away from your keyboard, let everything initialize, and wait for the final confirmation message.
-  - Once you see the popup that says **“Museum is done setting up,”** it’s safe to proceed.
-   - Do not move on immediately.  
-   - Wait until **all script registration messages in the top-right corner have fully finished** and you receive the popup saying that the "Museum List building complete".
+  - Wait until **all script registration messages in the top-right corner have fully finished** and you receive the popup saying that the "Museum List building complete".
 
 
 ![image](https://github.com/user-attachments/assets/b3941434-2ca0-4687-a4d0-5147ed119120)  
