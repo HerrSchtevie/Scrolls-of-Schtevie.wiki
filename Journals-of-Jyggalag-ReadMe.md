@@ -62,7 +62,7 @@ Journals of Jyggalag (JOJ) is a NSFW Skyrim modlist combining stunning visuals, 
   JOJ integrates OStim Standalone, OBody, HIMBO, and 3BA with immersive balance. All adult content is carefully implemented — no defeat mods, no excessive scripts, and no forced interactions.
 
 - **Comprehensive NPC Overhauls:**  
-  Nearly every NPC in Skyrim has been visually enhanced through a custom EasyNPC merge for maximum compatibility and consistency.
+  Nearly every NPC in Skyrim has been visually enhanced through a custom NPC 2 merge for maximum compatibility and consistency.
 
 
 
