@@ -44,6 +44,7 @@ This page is kept up to date to ensure a **smooth, repeatable installation exper
 | Borgakh the Purchased Wife (SLAB & Flower Girl) | https://www.loverslab.com/files/file/27424-borgakh-the-purchased-wife-slab-and-flower-girl-editions/?do=download&r=1680794&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | CBPC Anus Support 2.2 AE1170 Patch | https://www.loverslab.com/applications/core/interface/file/attachment.php?id=1947021&key=44779e35d50715b51862a93743d5bf8a |
 | CBPC Separate Anal Collision 2.2 (CBPC) | https://www.loverslab.com/files/file/22048-cbpc-separate-anal-collision-22-cbpc-156/?do=download&r=1424395&confirm=1&t=1&csrfKey=c2d4b953eaad1689524ea1adf272ca41 |
+| Collectible Waifu Cards 3.1.5 | https://www.loverslab.com/files/file/29295-collectible-waifu-cards/?do=download&r=2032138&confirm=1&t=1&csrfKey=181ff905010669d06fa0a4fe14e5529b |
 | Devious Devices – Follower Escape | https://www.loverslab.com/files/file/19874-devious-devices-follower-escape-lese/?do=download&r=1168231&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
 | Devious Devices NG v0.4.2 | https://www.loverslab.com/files/file/29779-devious-devices-ng/?do=download |
 | Devious Devices SE / AE / VR 5.2 | https://mega.nz/file/3A90hQZS#wqqyGkKrYGPGFfPiluHfSmyTL5RqHJGT0-MtinqXTxU |
