@@ -58,6 +58,10 @@ Let the path of Order guide you.
 
 ### Starting Room Behavior
 
+**Order of operations for a smooth new game:**
+
+1. **Stay in the starting room**  
+
 - Once you enter the game:
   - Your character will load into a small setup room.
   - A **MOM Welcome message** will pop up immediately — this explains that the list is performing initial setup in the background and that **you must wait**.
@@ -65,34 +69,23 @@ Let the path of Order guide you.
   - Wait to press "Commence" until the initial stream of notifications has ended, i.e. after the museum message fades.
   - After pressing "Commence", walk away from your keyboard, let everything initialize, and wait for the final confirmation message.
   - Once you see the popup that says **“Museum is done setting up,”** it’s safe to proceed.
-
-Follow this order **exactly** on a new game to ensure scripts, MCMs, and keybinds initialize correctly.
-
-**Order of operations for a smooth new game:**
-
-1. **Stay in the starting room**  
    - Do not move on immediately.  
-   - Wait until **all script registration messages in the top-right corner have fully finished**.
+   - Wait until **all script registration messages in the top-right corner have fully finished** and you receive the popup saying that the "Museum List building complete".
 
-2. **Leave the starting room - whichever Alternate Start you prefer (I personally always hit the button behind the table)**
+
+![image](https://github.com/user-attachments/assets/b3941434-2ca0-4687-a4d0-5147ed119120)  
+
+
+2. **Leave the starting room - whichever Alternate Start you prefer (I personally always hit the button behind the table), and save your game.**
 
 3. **Quit the game completely to desktop, and close MO2**
 
-4. **Reopen MO2 and relaunch the game and enable SSSO3**
-   - Once back in-game, enable **Skyrim Save System Overhaul 3 (SSSO3)** per the Gameplay Guide instructions.
+4. **Reopen MO2, relaunch the game and enable SSSO3 in the MCM Menu**
+   - Once back in-game, enable **Skyrim Save System Overhaul 3 (SSSO3)** per the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide#-skyrim-save-system-overhaul-3) instructions.
 
-5. **Run the Scrolls of Love MCM Recorder**
-   - Open the menu:  
-     `Pause > Mod Configuration Menu`
-   - Scroll down to **MCM Recorder**
-   - Select **Scrolls of Love**
-   - Click **Run**
+- **Hotkey Reminder** (press **F11** in-game to view all keybinds).
 
-If you encounter issues while MCMs are registering:
-- Click **Retry** a few times to force the process through.
-- If it still refuses to complete, click **Skip**.
-- Refer to the screenshots below to manually verify your MCM settings.
-  - Your keybinds should match the **Hotkey Reminder** (press **F11** in-game to view all keybinds).
+![image](https://github.com/user-attachments/assets/a044ea41-2faa-4bf5-b59d-e0b00ed98962) 
 
 ---
 
