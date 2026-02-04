@@ -81,6 +81,7 @@ This page is kept up to date to ensure a **smooth, repeatable installation exper
 | SexLab Confabulation v1.7.4 | https://www.loverslab.com/files/file/11867-sexlab-confabulation-september-16-2020/?do=download&r=859747&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | SexLab Confabulation v1.7.4 Hotfix | https://www.loverslab.com/files/file/11867-sexlab-confabulation-september-16-2020/?do=download&r=862736&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | SexLab Creature Animation Remover | https://www.loverslab.com/files/file/18855-sl-default-animation-remover/?do=download&r=1321038&confirm=1&t=1&csrfKey=b183f619f6ee5d2ea6ba1a36076d2b7c |
+| SexLab CumTextures Remake v1.2 | https://www.loverslab.com/files/file/2968-sexlab-cum-textures-remake-slavetats/?do=download&r=486039&confirm=1&t=1&csrfKey=181ff905010669d06fa0a4fe14e5529b |
 | SexLab Eager NPCs SE | https://www.loverslab.com/files/file/7309-sexlab-eager-npcs-se-slen/?do=download&r=705476&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
 | SexLab Framework PPLUS v2.15.6 (AE 1.6.1170) | https://www.loverslab.com/files/file/25318-sexlab-p/?do=download |
 | SexLab Framework SE / AE v166b | https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v166b-01182024/?do=download |
