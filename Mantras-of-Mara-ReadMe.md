@@ -350,13 +350,17 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 ### 5. **First Launch & New Game Setup (Critical)**
 
-Follow this order **exactly** on a new game to ensure scripts, MCMs, and keybinds initialize correctly.
-
 **Order of operations for a smooth new game:**
 
 1. **Stay in the starting room**  
-   - Do not move on immediately.  
-   - Wait until **all script registration messages in the top-right corner have fully finished** and you receive the popup saying that the "Museum List building complete".
+
+- Once you enter the game:
+  - Your character will load into a small setup room.
+  - A **MOM Welcome message** will pop up immediately — this explains that the list is performing initial setup in the background and that **you must wait**.
+  - It is OK to select your pronouns immediately.
+  - Wait to press "Commence" until the initial stream of notifications has ended, i.e. after the museum message fades.
+  - After pressing "Commence", walk away from your keyboard, let everything initialize, and wait for the final confirmation message.
+  - Wait until **all script registration messages in the top-right corner have fully finished** and you receive the popup saying that the "Museum List building complete".
 
 
 ![image](https://github.com/user-attachments/assets/b3941434-2ca0-4687-a4d0-5147ed119120)  
