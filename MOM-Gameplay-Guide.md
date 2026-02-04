@@ -79,7 +79,7 @@ Let the path of Order guide you.
 3. **Quit the game completely to desktop, and close MO2**
 
 4. **Reopen MO2, relaunch the game and enable SSSO3 in the MCM Menu**
-   - Once back in-game, enable **Skyrim Save System Overhaul 3 (SSSO3)** per the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide#-skyrim-save-system-overhaul-3) instructions.
+   - Once back in-game, enable **Skyrim Save System Overhaul 3 (SSSO3)** per the instructions below.
 
 - **Hotkey Reminder** (press **F11** in-game to view all keybinds).
 
