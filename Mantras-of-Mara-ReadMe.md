@@ -356,7 +356,11 @@ Follow this order **exactly** on a new game to ensure scripts, MCMs, and keybind
 
 1. **Stay in the starting room**  
    - Do not move on immediately.  
-   - Wait until **all script registration messages in the top-right corner have fully finished** and you recieve the popup saying that the "Museum List has finished building".
+   - Wait until **all script registration messages in the top-right corner have fully finished** and you recieve the popup saying that the "Museum List building complete".
+
+
+![image](https://github.com/user-attachments/assets/b3941434-2ca0-4687-a4d0-5147ed119120)  
+
 
 2. **Leave the starting room - whichever Alternate Start you prefer (I personally always hit the button behind the table), and save your game.**
 
