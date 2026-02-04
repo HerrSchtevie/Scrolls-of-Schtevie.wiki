@@ -4,9 +4,9 @@
 
 ---
 
-Written by Crusader of Order - **Aaronavich**
+Written by Voice of Order - **Aaronavich**
 
-Edits and additions by fellow Crusaders and Arbiters - **Rauty79**, **Guurzak**, **Juntii**, and **BackBeatN**
+Edits and additions by fellow Team Members - **Rauty79**, **Guurzak**, **Juntii**, and **BackBeatN**
 
 ---
 
@@ -23,19 +23,19 @@ Edits and additions by fellow Crusaders and Arbiters - **Rauty79**, **Guurzak**,
 
 # Preparing MO2
 
-We all love a bit of chaos, but we can easily introduce a bit too much and end up with no way to go back to the safety of order.
+We all love customizing our lists, however MO2 is a powerful tool and, if set up correctly, makes nearly anything easily reversible should something go wrong. This is mainly due to it's use of a virtual file system.
 
-Follow these steps to protect JOJ and make sure all is reversible!
+Follow these steps to protect yourself and make sure all is reversible!
 
-## Create a custom JOJ Profile in Mod Organizer 2
+## Create a custom Profile in Mod Organizer 2
 
 1. Click the profile drop down menu at the top of the left pane and select ‘Manage’
 
 ![image](https://github.com/user-attachments/assets/0b537ce6-eb1a-4cdd-bd7e-9065d8103b7c)
 
-2. In the pop-up window select Journals of Jyggalag (or whatever version of JOJ you are using)
+2. In the pop-up window select Journals of Jyggalag Lord's Vision (or whatever SOS list you are using)
 3. Select copy
-4. Name your new profile ‘JOJ Custom’ or something else
+4. Name your new profile ‘Custom’ or something else
 5. Click select, close the profiles window.
 
 ![image](https://github.com/user-attachments/assets/26d7699c-3fd1-471f-b835-bb273f4585d8)
@@ -46,7 +46,7 @@ Follow these steps to protect JOJ and make sure all is reversible!
 
 # Make your own Output folders
 
-When we add or remove mods from JOJ, tools like synthesis, Pandora and BodySlide may need to be re-run. We don’t want to overwrite the original output or we won’t be able to restore order!
+When we add or remove mods from the list, tools like synthesis, Pandora and BodySlide usually need to be re-run. We don’t want to overwrite the original output or we will corrupt the original profile!
 
 1. Scroll to the bottom of the left pane in MO2 and right click the ‘Not yet Installed separator
 2. Hover over All Mods
@@ -66,8 +66,8 @@ When we add or remove mods from JOJ, tools like synthesis, Pandora and BodySlide
 
 # Link the tools to your custom output Mods
 
-By default, all the tools are set to output to the original output mods or to the overwrite section
-We need to change the path to our new ones.
+By default, all the tools are set to output to the originals or to the overwrite section
+We need to change the path to our new ones and deactivate the original output of any tools we are planning to rerun.
 
 ![image](https://github.com/user-attachments/assets/94b8903e-1d6e-4948-bb84-288daaa00c4e)
 
@@ -76,11 +76,11 @@ We need to change the path to our new ones.
 ![image](https://github.com/user-attachments/assets/0819959c-a2e2-4e09-a6dd-9a2dcb0f3f99)
 
 2. Select the BodySlide tool on the left pane
-3. Tick the box next to ‘Create files in mod instead of overwrite
+3. Tick the box next to ‘Create files in mod instead of overwrite'
 4. Select ‘Custom - BodySlide Output’
 5. Click apply.
 
-*** Some of the empty mod folders you have made do not have corresponding tools.
+*** Some of the tools that you have created custom outputs for do not output to their originals and do not make use of ‘Create files in mod instead of overwrite'. This is normal for tools like xLODGen and others.
 The main ones you need to set the path for are: BodySlide, Pandora, Synthesis, and NPC2. ***
 
 6. Close the executables window and run BodySlide.
@@ -102,7 +102,7 @@ This will help later on.
 ![image](https://github.com/user-attachments/assets/5073cfc2-8626-45d1-aa3e-cc982c2db04c)
 
 
-### Congratulations! You have now completed the basic prep BUT we are not safe without following some rules when we introduce chaos.
+### Congratulations! You have now completed the basic prep, read on to learn best practices for actually adding / removing stuff.
 
 ---
 
@@ -120,13 +120,13 @@ You may want to re-install a mod to pick different FOMOD options. Creating a new
 
 3. Rename the mod by adding the prefix ‘Custom’
 
-4. If the mod you are reinstalling does have a FOMOD, before choosing new options, select the name field and rename the mod by adding the prefix ‘Custom’ so that it doesn’t overwrite the original.
+4. If the mod you are reinstalling does have a FOMOD, before choosing new options, select the name field and rename the mod by adding the prefix ‘Custom’ same as above.
 
 ![image](https://github.com/user-attachments/assets/d4559032-5fac-475e-bcfa-45acc64c5927)
 
 Go ahead and change your options.
 
-#### Never merge or overwrite the original! There are exactly 0 good reasons to do this!
+#### Never merge or replace the original! There are exactly 0 good reasons to do this and it will corrupt the original profile you copied!
 
 5. Once renamed and installed, locate the original version of the mod and make a note of the priority number in the second column of the left pane.
 
@@ -136,15 +136,15 @@ Go ahead and change your options.
 
 ![image](https://github.com/user-attachments/assets/1d7246b5-1d61-45c7-bbd4-980f0e786fd4)
 
-**Warning** - Do not use the filter box in the left pane and/or drag mods up through your mod list, you are highly likely to make a mistake this way!
+**Warning** - Do not use the filter box in the left pane and/or drag mods up through your mod list, it is very easy to place your mod incorrectly doing this.
 
 7. Once in place, activate your new mod BEFORE deactivating the original, this will ensure that the plugin load order is preserved!
 
 ![image](https://github.com/user-attachments/assets/517f2c15-8c0c-46f0-b30c-6751ac5aa6f5)
 
-8. De-activate the original and leave it in place.
+8. De-activate the original version of the mod and leave it in place.
 
-#### Note: Always check the bottom of the right pane (Plugins tab) in MO2 and check if any new plugins got added by your re-install options, if there are and you weren’t expecting this then I strongly recommend you consider the changes you’ve made carefully.
+#### Note: Always check the bottom of the Plugins tab (Right pane of MO2) and check if any new plugins have appeared, if there are and you weren’t expecting this then it is best to carefully consider what changes you've made before proceeding to edit the load order.
 
 ---
 
@@ -154,7 +154,7 @@ This section is a bit more involved but will only cover generically applicable r
 
 A 10-page guide could be written for this section alone, so this is not exhaustive and won’t go into what types of mods are safe to add and what aren’t.
 
-You can ask in Rule 11 chat and maybe a kind Crusader or Arbiter will give you a steer.
+You can ask in Rule 11 chat and maybe a kind Priest or Crusader will give you assistance.
 
 ### Some Simple Rules to help keep you right
 
@@ -167,35 +167,37 @@ You can ask in Rule 11 chat and maybe a kind Crusader or Arbiter will give you a
 ![image](https://github.com/user-attachments/assets/e6a75942-284a-4158-bd8d-c5ef74e6455d)
 ![image](https://github.com/user-attachments/assets/2e3c582c-a71a-4ab5-a144-cfa8d5ee1f4a)
 
-3. Read the Mod Page! Check requirements, find compatibility sections and read them carefully! Check for pins in the comments section. Make sure as best you can, that the mod you want to add is compatible with  JOJ.
+3. Read the Mod Page! Check requirements, find compatibility sections and read them carefully! Check for pins in the comments section. Make sure as best you can, that the mod you want to add is compatible with the list.
 
 ![image](https://github.com/user-attachments/assets/a8f9a677-ee3b-4e74-93e4-0aae0568bc26)
 
-4. Check the ‘bugs’ section! If a mod has hundreds of bug reports, it is a good bet that it has problems. However, many excellent mods have no bugs and yet still get reports because… ‘humans with computers’. Exercise your grey matter!
+4. Check the ‘bugs’ section! If a mod has hundreds of bug reports, it is a good bet that it has problems. However, many excellent mods have proven over time to be perfectly stable and yet still get bug reports because… ‘humans with computers’. Common sense judgement calls are required.
 
 5. Once you’ve downloaded and installed your mod, activate it but don’t move it yet!
 
 ![image](https://github.com/user-attachments/assets/e2d4d2a3-547b-438c-9812-2e59720ea03b)
 
-6. Double click the mod and look at the file tree. Make note of what you see.. Does it have a plugin? Is it structured correctly??
+6. Double click the mod in the left pane and make use of the various tabs to examine the mod, there is so much useful information here to help guide you.
 
 ![image](https://github.com/user-attachments/assets/f721505f-a4f3-45b3-8bb3-f158974e38b7)
 
-7. Navigate to the conflicts tab in the same pop-up window. There are three sections here, familiarise yourself with them and make a note of what files your new mod is overwriting (if any). It may also be getting overwritten if your new mod contains BSA files (loose files always overwrite BSA’s)
+7. Navigate to the conflicts tab in the same pop-up window. There are three sections here, familiarize yourself with them and make a note of what files your new mod is overwriting (if any). It may also be getting overwritten if your new mod contains BSA (archive) files (loose files always overwrite BSA’s regardless of load order)
+
+Pro tip - MO2 has the ability to display conflicts within BSA's if you tick the box beside 'enable archive parsing' in the 'workarounds' section of MO2's settings.
 
 ![image](https://github.com/user-attachments/assets/16299e4c-789f-473c-b316-b8b69bd7ebac)
 
-8. Now you need to engage your grey matter a bit more, are the files your mod is overwriting what you were expecting it to? We need to figure out where to place your new mod and if it is even compatible!
+8. Now you need to engage your grey matter- are the files your mod is overwriting what you were expecting it to? You need to figure out where to place your new mod and if it is even compatible!
 
-9. If you’ve decided to keep the mod, then in general, I strongly recommend creating your own separators for all your additions even if they would logically belong in one of the original separators.
+9. If you’ve decided to keep the mod, then in general, I recommend creating your own separators for all your additions even if they would logically belong in one of the original separators, the only exception to this is if you MUST place your mod between two mods within the same section to avoid unwanted overwrites.
 
-10. You’ll have to use discernment here to decide where to place it or ask in rule 11 chat if you’re unsure!
+10. You’ll have to use discernment here to decide where to place it or ask in the applicable rule 11 chat if you’re unsure!
 
-11. Select a standout colour for your separators by rick clicking it > select colour. This will make it easier to find any mods you’ve added in the future.
+11. Select a standout colour for your separators by right clicking it > select colour. This will make your custom sections stand out for convenience.
 
 ![image](https://github.com/user-attachments/assets/fe6cefa7-d44a-400c-973e-46d484fadc2a)
 
-12. If your new mod contains a plugin/s then you must always run synthesis again unless you really know what you’re doing (but then you wouldn’t be reading this guide!) so just do it.
+12. If your new mod contains a plugin/s then you must always run synthesis again unless you really know what you’re doing (but then you wouldn’t be reading this guide!) so just do it (once you've finished reading the rest of the guide first).
 
 ---
 
@@ -206,9 +208,9 @@ You can ask in Rule 11 chat and maybe a kind Crusader or Arbiter will give you a
 Unless you are making sweeping changes to the list, it will usually be best to keep your mods and their plugins in a dedicated My Mods group just above the Outputs section in both panes.
 <img width="1191" height="275" alt="image" src="https://github.com/user-attachments/assets/c439929e-9c8c-438b-932f-5e97dcf41c40" />
 
-The principal exception to this is **added NPC replacers** when you are *not* running NPC2, in which care your new mods and plugins should be placed in the Outputs section and sorted *below* the modlist NPC Output or NPC Merge, but *above* the Synthesis files.
+The principal exception to this is **adding NPC replacers** and you do *not* intend to rerun NPC2, in which case your new mods and plugins should be placed in the Outputs section and sorted *below* the NPC Merge, but *above* the Synthesis in both the left and right panes.
 
-If you want to get more complicated than that, [learn to use xEdit](https://www.youtube.com/watch?v=cKU_R1Hqa4o&ab_channel=Swissenergy). There are really no shortcuts here, if you want to be sure where your added plugins should go then you’ll need to learn to view conflicts in xEdit, but if you aren’t inclined to put the time in then use common sense and position the plugin similarly to where you’ve positioned the mod folder in the left pane.
+In General the best thing you can do is- [learn to use xEdit](https://www.youtube.com/watch?v=cKU_R1Hqa4o&ab_channel=Swissenergy). There are really no shortcuts here, if you want to be sure where your added plugins should go or if they are even safe to use at all then you’ll need to learn the basics of xEdit, but if you aren’t inclined to put the time in then use common sense and position the plugin similarly to where you’ve positioned the mod folder in the left pane.
 
 #### There is so much more to cover here but the scope of this guide is limited so I’ll leave it there. To learn more, consult your friend- the interwebs.
 
@@ -218,18 +220,18 @@ If you want to get more complicated than that, [learn to use xEdit](https://www.
 
 *** Non-exhaustive! Use common sense! ***
 
-#### Official JOJ GitHub Guide on re-running Tools:
+#### Official SOS GitHub Guide on re-running Tools:
 
 [SOS Tool Running Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-Tool-Running-Guide)
 
 #### Bodyslide
-Armour / Clothing / equipment / hair / ‘attachment’ mods
+Armour / Clothing / equipment / hair / added followers / ‘attachment’ mods
 
 #### Pandora
 Anything that adds or changes animations. (OAR / DAR animations usually don’t require it but it only takes a couple of minutes so just do it anyway and save yourself an occasional reboot!
 
 #### Synthesis
-Anytime you add/remove/replace a mod that contains a plugin
+Anytime you add/remove/replace or update a mod that contains a plugin
 
 #### NPC Plugin Chooser 2
 Anytime you add/remove/replace or make changes to NPC replacer mods
@@ -242,18 +244,18 @@ New player homes or buildings in general
 Added world spaces from DLC sized mods
 
 #### ParallaxGen
-Armour / Clothing / Equipment
+Armour / Clothing / Equipment etc
 Environmental textures- town overalls etc
 If you are re-running DynDOLOD, probably re-run this
 
 
 ### Note:
-Before re-running a tool it is best practice to deactivate the output mod folders of tools that are run afterwards (reference the mod load order in the outputs section of the left pane). Usually it is sensible to delete the contents of the output folder for the tool you are about to re-run beforehand.
+Before re-running a tool it is best practice to deactivate the output folders of tools that are lower down in the order (reference the mod load order in the outputs section of the left pane). Usually it is sensible to delete the contents of the output folder for the tool you are about to re-run beforehand.
 
-#### ***Ensure that the tool is set to output to YOUR output folder and not the original JOJ Output***
+#### ***Ensure that the tool is set to output to YOUR output folder and not the original Output***
 
 #### Caution:
-When you reactivate DynDOLOD output, the plugins will be in reverse order. Ensure Occlusion.esp is below DynDOLOD.esp at the bottom of your load order.
+When you reactivate DynDOLOD output, the plugins can sometimes be in reverse order. Ensure Occlusion.esp is below DynDOLOD.esp at the bottom of your load order.
 
 ---
 
@@ -266,7 +268,7 @@ Where possible, always use MCM settings to disable mods instead of removing/disa
 
 ### Warning - Removing a mod entirely removes it for ALL PROFILES and will invalidate your original install. There is never a good reason to remove a mod!
 
-#### That concludes this guide, much of the above falls under ‘best practice’ not all of it is strictly necessary but it takes experience to know when it is safe to ignore something so do yourself a favour while you gain experience and follow the rules!
+#### That concludes the Rule 11 Guide, those that follow it have the best chance of success and make the job of our support team far easier. If you are asking for help from them, feel free to mention that you followed this guide.
 
 ---
 
