@@ -94,7 +94,7 @@ High Graphics | Full Feature Set | Maximum Visuals
 | **Pagefile**  | 40GB                                                    | 40GB                                                 |
 | **Storage**   | Internal SATA SSD                                       | NVMe M.2 SSD                                         |
 | **GPU**       | NVIDIA RTX 3060 Ti / AMD RX 6600 XT (8 GB VRAM)         | NVIDIA RTX 4070 Ti / AMD RX 7800 XT (16 GB VRAM)    |
-| **Disk Space**| ~288GB Download / ~579GB Installed / ~867GB Total       | ~288GB Download / ~579GB Installed / ~867GB Total  |
+| **Disk Space**| ~289GB Download / ~630GB Installed / ~919GB Total       | ~289GB Download / ~630GB Installed / ~919GB Total  |
 
 ---
 
@@ -109,7 +109,7 @@ Optimized for Lower-End Hardware | Reduced Visual Load
 | **Pagefile**  | 40GB                                                 | 40GB                                                 |
 | **Storage**   | Internal SATA SSD                                    | NVMe M.2 SSD                                         |
 | **GPU**       | NVIDIA RTX 2060 (6 GB VRAM) / AMD RX 5600 XT         | NVIDIA RTX 3060 Ti / AMD RX 6600 XT (8 GB VRAM)     |
-| **Disk Space**| ~288GB Download / ~579GB Installed / ~867GB Total   | ~288GB Download / ~579GB Installed / ~867GB Total   |
+| **Disk Space**| ~289GB Download / ~630GB Installed / ~919GB Total   | ~289GB Download / ~630GB Installed / ~919GB Total   |
 
 ---
 
@@ -206,10 +206,10 @@ Before you begin, make sure you meet the following **hard requirements**:
    - Choose:
      - A **Download Location** – where Wabbajack will store mod archives.  
        Select the `\downloaded mods` directory from Step 3.  
-       📦 Requires approximately **288 GB of free space**.
+       📦 Requires approximately **289 GB of free space**.
      - An **Installation Location** – where the modlist will be fully installed and run from.  
        Create a `\MOM` directory in the `\modlists` folder from Step 3.  
-       💾 Requires approximately **579 GB of free space**.  
+       💾 Requires approximately **630 GB of free space**.  
        ⚠️ **This must be on an SSD** for performance and stability.  
        > SSDs perform *very poorly* when over 85–90% capacity. Do not attempt to install MOM on a drive that will be nearly full.
 
