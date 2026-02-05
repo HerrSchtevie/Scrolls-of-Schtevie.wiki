@@ -1,5 +1,10 @@
 # KOK — Version 0.1
 
+<details>
+<summary><strong>Show / Hide full changelog</strong></summary>
+
+<br>
+
 > This is **not** a complete list of all changes.  
 > It highlights only the more notable or interesting updates.  
 >
@@ -7,7 +12,7 @@
 
 ---
 
-##  Additions
+## Additions
 
 --- VFX ---
 - [Slip of Slopes](https://www.nexusmods.com/skyrimspecialedition/mods/45886)
@@ -133,13 +138,13 @@
 
 ---
 
-##  Removals
+## Removals
 
 > [Requiem - CC Armors Restored]
 
 ---
 
-##  Tweaks
+## Tweaks
 
 - Added and edited the following **custom patches**:
   - `KOK - Landscape Fixes.esp`
@@ -155,3 +160,5 @@
 - awful vfx on getting a disease
 - bandits running away at 30% hp
 - DBM reqtificated patch messed up
+
+</details>
