@@ -1,3 +1,67 @@
+# KOK — Version 0.2
+> This is **not** a complete list of all changes.  
+> It highlights only the more notable or interesting updates.  
+>
+> The **MO2 modlist** remains the authoritative source for the full and exact modlist contents.
+
+---
+##  Additions
+
+- [Kaidan 2](https://www.nexusmods.com/skyrimspecialedition/mods/19075)
+- [Kaidan IF](https://kaidanmod.com/)
+- [Deadlands Expanded - A Kaidan Quest Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/152623)
+- [INIGO](https://www.nexusmods.com/skyrimspecialedition/mods/1461)
+- [Mighty Mammoths]
+- [Mammoth - New Models and textures](https://www.nexusmods.com/skyrimspecialedition/mods/171669)
+- [Followers Sit on Carriages](https://www.nexusmods.com/skyrimspecialedition/mods/166738)
+- [Carriage and Ferry Travel Overhaul (CFTO) - Ferries Only](https://www.nexusmods.com/skyrimspecialedition/mods/100836)
+- [Song of the Green (Auri Follower)]
+- [Lucien]
+- [Remiel]
+- [Val Serano]
+- [Xelzaz]
+- [Growl](https://www.nexusmods.com/skyrimspecialedition/mods/31245?tab=description)
+- [Face Sculptor Expanded](https://www.nexusmods.com/skyrimspecialedition/mods/110116?tab=description)
+- [Moonlight tales mini](https://www.nexusmods.com/skyrimspecialedition/mods/85234)
+- [Everdamned (experimental)](https://www.nexusmods.com/skyrimspecialedition/mods/162489?tab=description)
+- [Vampire Feed Proxy](https://www.nexusmods.com/skyrimspecialedition/mods/72911?tab=files)
+- [Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751?tab=description)
+- [Horkers of Skyrim - Horker mesh and texture replacer](https://www.nexusmods.com/skyrimspecialedition/mods/171314?tab=description)
+
+- [Alternate Perspective - Alternate Start](https://www.nexusmods.com/skyrimspecialedition/mods/50307)
+
+---
+
+##  Removals
+
+- [Some unnecessary CFTO Patches]
+- [V.A.E.R. - Visual Animated Enchants Reborn]
+
+
+---
+
+##  Tweaks
+- Added and edited the following **custom patches**:
+- `seasons master patches`
+- `fixed paraglider base in summer and spring`
+- `fixed imperial castles in summer and spring`
+- `fixed angis house in summer and spring`
+- `disabled requiem's disease vfx`
+- `disabled requiem's aggro system`
+- `fixed DBM Reqtificated Patch`
+- `added KoK - Enable Vanilla Skill Leveling`
+- `added mcm recordings`
+- `ran tools`
+
+---
+
+## Known Issues
+- `Kaidan neck Seam`
+- `disable turn?`
+- `icon bit messed up`
+
+
+
 # KOK — Version 0.1
 
 <details>
