@@ -38,7 +38,7 @@ This page is kept up to date to ensure a **smooth, repeatable installation exper
 | Amorous Adventures Text and Player Dialogue Revision | https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/?do=download&r=1368929&confirm=1&t=1&csrfKey=14a36592a162b81ba4279b6bd4382ad6 |
 | AmorousAdventures v3.4-SexLab | https://www.loverslab.com/files/file/984-amorous-adventures-v34-20180602/?do=download&r=665985&confirm=1&t=1&csrfKey=14a36592a162b81ba4279b6bd4382ad6 |
 | Animal Research – NPC Replacers | https://www.loverslab.com/files/file/43381-animal-research-the-insatiable-scholar-npc-replacers/?do=download |
-| Animal Research: The Insatiable Scholar | https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/?do=download&r=2113361&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
+| Animal Research 051 | https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/?do=download&r=2137461&confirm=1&t=1&csrfKey=1f81b31485d0e0e49ab6f5f004f9c036 |
 | ASF – Autonomous Sex Framework | https://www.loverslab.com/files/file/42977-asf-autonomous-sex-framework/?do=download&r=2101835&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | Automated SLSB Conversions v0.9d HF | https://www.loverslab.com/files/file/25318-sexlab-p/?do=download&r=2093477&confirm=1&t=1&csrfKey=f1c91ecafaecd20871239192b570e512 |
 | Borgakh the Purchased Wife (SLAB & Flower Girl) | https://www.loverslab.com/files/file/27424-borgakh-the-purchased-wife-slab-and-flower-girl-editions/?do=download&r=1680794&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
