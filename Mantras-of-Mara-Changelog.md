@@ -1,1 +1,45 @@
-The Lord of Order yields to Mara’s touch, shaping the sanctuary of devotion to come. Soon, the hush will break, and love shall awaken.
+# MOM 1.0.0 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+Placeholder
+
+---
+
+## Updates
+
+[Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks, [Kyler](https://www.nexusmods.com/profile/Kyler45?gameId=1704)!    
+
+---
+
+## Removals 
+
+[M2M Animations for SLAL 20210222](https://www.loverslab.com/files/file/16160-m2m-animations-for-slal/)  
+[The loyal maid - Sexlab and Flower Girls](https://www.nexusmods.com/skyrimspecialedition/mods/80603)  
+[Shadowmans NPCs 3 - Horny MILF Carlotta - Voiced Sexlab Addon](https://www.nexusmods.com/skyrimspecialedition/mods/74082)  
+[Shadowmans NPCs 8 - Endarie Tsundere - Sexlab Addon](https://www.nexusmods.com/skyrimspecialedition/mods/76553)  
+[Shadowmans NPCs 12 - Sex parties - Sexlab Addon](https://www.nexusmods.com/skyrimspecialedition/mods/79249)  
+[Shadowmans NPCs 16 - Swingers - Sexlab and Flower Girls Add-on](https://www.nexusmods.com/skyrimspecialedition/mods/80879)  
+[Shadowmans NPCs 17 - Breast Exams](https://www.nexusmods.com/skyrimspecialedition/mods/83964)  
+[Shadowmans NPCs 20 - Booty gains](https://www.nexusmods.com/skyrimspecialedition/mods/84528)  
+[Shadowmans NPCs 21 - Camilla's bath - Sexlab and Flower Girls](https://www.nexusmods.com/skyrimspecialedition/mods/84592)  
+[Shadowmans NPCs 23 - Elisif the Fairly awkward - Sexlab and Flower Girls](https://www.nexusmods.com/skyrimspecialedition/mods/86986)  
+[Shadowmans NPCs 26 - Rejected by Sapphire](https://www.nexusmods.com/skyrimspecialedition/mods/87453)  
+[Shadowmans NPCs 31 - Bite of Alva - Sexlab and Flower Girls](https://www.nexusmods.com/skyrimspecialedition/mods/89955)  
+[Shadowmans NPCs 32 - Faleen carried away - Sexlab and Flower Girls](https://www.nexusmods.com/skyrimspecialedition/mods/90177)  
+[Shadowmans NPCs 35 - Formidable Sybille - Sexlab and Flower Girls](https://www.nexusmods.com/skyrimspecialedition/mods/93842)  
+[Shadowmans NPCs 36 - Passive Aggressive Taarie - Sexlab and Flower Girls](https://www.nexusmods.com/skyrimspecialedition/mods/94734)  
+[Focus of Dibella](https://www.nexusmods.com/skyrimspecialedition/mods/126681)  
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches 
+   - `MOM - Landscape Patch - Whiterun Outskirts.esp`  
+   - `SOS - Keep it Clean No MCM.esp`  
