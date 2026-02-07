@@ -13,7 +13,8 @@ Placeholder
 
 ## Updates
 
-[Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks, [Kyler](https://www.nexusmods.com/profile/Kyler45?gameId=1704)!    
+[Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks, [Kyler](https://www.nexusmods.com/profile/Kyler45?gameId=1704)!  
+[Animal Research: The Insatiable Scholar](https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/)  
 
 ---
 
