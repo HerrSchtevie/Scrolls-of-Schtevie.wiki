@@ -423,7 +423,6 @@ If you encounter issues:
 
 ## 🤝 Credits & Permissions
 
-- **Biggie Boss:** Creator of NGVO graphics overhauls
 - **Various mod authors:** For quest mods, overhauls, and graphical enhancements.
 - **Wabbajack Team:** For providing the tools to distribute this list.
 
