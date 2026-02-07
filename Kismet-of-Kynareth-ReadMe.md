@@ -56,7 +56,7 @@ Kismet of Kynareth (KOK) is a NSFW Skyrim modlist built around Requiem and full 
   Includes a wide range of high-quality, lore-friendly armors (as well as NSFW armors/clothing) and weapons curated for visual consistency and seamless distribution across leveled lists.
 
 - **NSFW Integration:**  
-  MOM integrates SexLab P+, OBody, SOS, and 3BA with immersive balance. All adult content is carefully implemented.
+  KOK integrates SexLab P+, OBody, SOS, and 3BA with immersive balance. All adult content is carefully implemented.
 
 - **Comprehensive NPC Overhauls:**  
   Nearly every NPC in Skyrim has been visually enhanced through a custom NPC2 merge for maximum compatibility and consistency.
@@ -154,16 +154,16 @@ Before you begin, make sure you meet the following **hard requirements**:
 4. **Manually Download Required LoversLab & External Files (Required)**
    - **Kismet of Kynareth (KOK) requires several files that cannot be downloaded automatically**, primarily from **LoversLab** and other external sources.
    - All required manual files are listed here:  
-     👉 **[MOM Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Manual-Downloads)**
+     👉 **[KOK Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Manual-Downloads)**
    - These files **must be downloaded manually** to ensure the installation proceeds smoothly.
-   - Once downloaded, **move all required archives into your MOM Download Location** (`\downloaded mods` from Step 3).
+   - Once downloaded, **move all required archives into your KOK Download Location** (`\downloaded mods` from Step 3).
    - If Wabbajack encounters a missing file, **it will explicitly tell you which file is missing**.
-     - Refer back to the **[MOM Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Manual-Downloads)** if needed.
+     - Refer back to the **[KOK Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Manual-Downloads)** if needed.
      - Copy the URL into your browser shown in Wabbajack.
      - Download the correct file.
-     - Place it into the MOM downloads folder.
+     - Place it into the KOK downloads folder.
      - Resume the installation.
-   - **Double-check that all required manual files listed on the [MOM Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Manual-Downloads) are present before asking for support.**
+   - **Double-check that all required manual files listed on the [KOK Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Manual-Downloads) are present before asking for support.**
   
 ---
 
@@ -186,16 +186,16 @@ Before you begin, make sure you meet the following **hard requirements**:
        Select the `\downloaded mods` directory from Step 3.  
        📦 Requires approximately **289 GB of free space**.
      - An **Installation Location** – where the modlist will be fully installed and run from.  
-       Create a `\MOM` directory in the `\modlists` folder from Step 3.  
+       Create a `\KOK` directory in the `\modlists` folder from Step 3.  
        💾 Requires approximately **630 GB of free space**.  
        ⚠️ **This must be on an SSD** for performance and stability.  
-       > SSDs perform *very poorly* when over 85–90% capacity. Do not attempt to install MOM on a drive that will be nearly full.
+       > SSDs perform *very poorly* when over 85–90% capacity. Do not attempt to install KOK on a drive that will be nearly full.
 
 7. **Start Installation**
    - Click **Start** to begin the automated installation.
    - Wabbajack will handle the process automatically.
    - If any files fail to download, Wabbajack will **clearly identify the missing file**.
-   - Refer to the **[MOM Manual Downloads Page](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Manual-Downloads)**, download the missing file, place it into the MOM downloads folder, and resume the installation.
+   - Refer to the **[KOK Manual Downloads Page](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Manual-Downloads)**, download the missing file, place it into the KOK downloads folder, and resume the installation.
 
    > 📺 *Optional:* [Watch Biggie’s Wabbajack Install Guide](https://www.youtube.com/watch?v=nApuOZWp12c&ab_channel=biggie_boss)
 
@@ -254,7 +254,7 @@ You can select your profile from the **dropdown in the upper-left corner of MO2*
 
 ---
 
-### 3. **Configure MOM to your preferences**
+### 3. **Configure KOK to your preferences**
 
 Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Kismet of Kynareth (KOK) is built to adapt — but it expects you to pick your setup and stick with it.
 
@@ -334,7 +334,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 - Once you enter the game:
   - Your character will load into a small setup room.
-  - A **MOM Welcome message** will pop up immediately — this explains that the list is performing initial setup in the background and that **you must wait**.
+  - A **KOK Welcome message** will pop up immediately — this explains that the list is performing initial setup in the background and that **you must wait**.
   - It is OK to select your pronouns immediately.
   - Wait to press "Commence" until the initial stream of notifications has ended, i.e. after the museum message fades.
   - After pressing "Commence", walk away from your keyboard, let everything initialize, and wait for the final confirmation message.
@@ -349,9 +349,9 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 3. **Quit the game completely to desktop, and close MO2**
 
 4. **Reopen MO2, relaunch the game and enable SSSO3 in the MCM Menu**
-   - Once back in-game, enable **Skyrim Save System Overhaul 3 (SSSO3)** per the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide#-skyrim-save-system-overhaul-3) instructions.
+   - Once back in-game, enable **Skyrim Save System Overhaul 3 (SSSO3)** per the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Gameplay-Guide#-skyrim-save-system-overhaul-3) instructions.
 
-> ⚠️ More information about the gameplay and NSFW mods can be found in the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide).  
+> ⚠️ More information about the gameplay and NSFW mods can be found in the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Gameplay-Guide).  
 
 - **Hotkey Reminder** (press **F11** in-game to view all keybinds).
 
@@ -363,7 +363,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 - Skyrim’s default save and load system has long-standing issues that can introduce corruption into your saves over time. This corruption accumulates, eventually rendering saves unstable or unplayable. These are limitations of the Skyrim engine itself, not conflicts with this modlist.
 
-- To address this, we include Skyrim Save System Overhaul 3 (SSSO3). This mod ensures that saves are only written when the engine can safely create a clean file, greatly reducing the chance of progressive corruption. Refer to our [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide#-skyrim-save-system-overhaul-3) for configuration instructions.
+- To address this, we include Skyrim Save System Overhaul 3 (SSSO3). This mod ensures that saves are only written when the engine can safely create a clean file, greatly reducing the chance of progressive corruption. Refer to our [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Gameplay-Guide#-skyrim-save-system-overhaul-3) for configuration instructions.
 
 - When SSSO3 displays a “Saving Delayed” message, it means the engine is too busy to make a clean save. To improve your chances of saving safely:
   - Exit dialogues and menus
@@ -375,7 +375,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 - Loading during play is even riskier than saving. When you reload mid-session, leftover data from the current session mixes with the new one; then, the next time you save, that bad data is baked into your save file from then on.
   - Never quickload.
   - Always exit to desktop and restart Skyrim before loading another save, including when reloading after death.
-  - Again, this guidance applies to all Skyrim configurations, not just MOM.
+  - Again, this guidance applies to all Skyrim configurations, not just KOK.
 
 - To reduce the number of reloads you’ll need to perform, the list includes the Acheron death alternative mod. While it won’t prevent every death, it will minimize situations where you’re forced to reload. Feel free to use a different death alternative if you prefer.
 
@@ -392,7 +392,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 For more information on controller support, NPC management, and running essential tools, check out the following:
 
-- [🧭 MOM Gameplay Guide](MOM-Gameplay-Guide)  
+- [🧭 KOK Gameplay Guide]KOKM-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.  
 
 - [🛠️ SOS Tool Running Guide](SOS-Tool-Running-Guide)  
@@ -429,7 +429,7 @@ While we absolutely encourage learning and modding, please understand that:
 
 That said, we understand modding is fun and personal. If you're stuck after making changes, you may post in the `🛡️ Grey Aegis` channel on our [Discord server](https://discord.gg/8ZCa7w8BZQ). Help is not guaranteed — but if we can (and want to), we may offer guidance.
 
-Thank you for respecting the work that went into MOM, and for being part of the community!
+Thank you for respecting the work that went into KOK, and for being part of the community!
 
 ➡️ [Here is the in-depth guide to help you out if you really want to modify the list.](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-Rule-11-Guide)
 
@@ -474,14 +474,10 @@ If you encounter issues:
 
 ## 💬 Thank You
 
-Thank you for taking the time to install and experience **Kismet of Kynareth**. This project is a passion-driven labor of love built on the shoulders of an incredible modding community.
+Thank you for taking the time to install and experience **Kismet of Kynareth (KOK)**. This project is a passion-driven labor of love built on the shoulders of an incredible modding community.
 
-Whether you're here for the lore, the visuals, the chaos, or the adult content — I truly appreciate you choosing MOM as your journey through Skyrim.
+Whether you're here for the lore, the visuals, the chaos, or the adult content — I truly appreciate you choosing KOK as your journey through Skyrim.
 
 If you enjoyed the list, consider joining the [Discord](https://discord.gg/8ZCa7w8BZQ), sharing your screenshots, and helping others in the community. Your feedback, bug reports, and kind words help keep this project alive and growing.
 
 May Order guide you, Champion.
-
-![Jyggalag_red_resized](https://github.com/user-attachments/assets/8af6f27c-fb04-41af-b6e8-7704127730ee)
-
-— **Herr Schtevie** 
