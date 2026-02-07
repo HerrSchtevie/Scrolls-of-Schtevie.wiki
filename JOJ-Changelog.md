@@ -19,6 +19,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Updates
 
 [Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
+[Synthesis](https://github.com/Mutagen-Modding/Synthesis/releases/tag/0.35.5)  
 
 ---
 
