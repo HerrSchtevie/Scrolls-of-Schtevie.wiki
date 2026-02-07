@@ -85,7 +85,7 @@ This page is kept up to date to ensure a **smooth, repeatable installation exper
 | SexLab Framework PPLUS v2.15.6 (AE 1.6.1170) | https://www.loverslab.com/files/file/25318-sexlab-p/?do=download |
 | SexLab Framework SE / AE v166b | https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v166b-01182024/?do=download |
 | SexLab Framework Sound Replacer (AIO) | https://www.loverslab.com/files/file/14230-sexlab-framework-sound-replacer/?do=download&r=861380&confirm=1&t=1&csrfKey=c2d4b953eaad1689524ea1adf272ca41 |
-| SexLab Human Animation Remover | https://www.loverslab.com/files/file/18855-sl-default-animation-remover/?do=download&r=1320428&confirm=1&t=1&csrfKey=b183f619f6ee5d2ea6ba1a36076d2b7c |
+| SexLab Human Animation Remover | https://www.loverslab.com/files/file/18855-sl-default-animation-remover/?do=download&r=1320428&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | SexLab Inflation Framework SE | https://www.loverslab.com/files/file/6938-sexlab-inflation-framework-se/?do=download&r=678229&confirm=1&t=1&csrfKey=b183f619f6ee5d2ea6ba1a36076d2b7c |
 | SexLab Nights | https://www.loverslab.com/files/file/25414-sexlab-nightlife/?do=download&r=2127984&confirm=1&t=1&csrfKey=986c9ae9f1cb5ae9a7b8861d92295f40 |
 | SexLab Sex Sound 0.13.0 | https://www.loverslab.com/files/file/44147-sexlab-sex-sound/?do=download&r=2116303&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
@@ -93,12 +93,14 @@ This page is kept up to date to ensure a **smooth, repeatable installation exper
 | SexLab Solutions v3 – Revisited SE 1.1.6 | https://www.loverslab.com/files/file/10742-sexlab-solutions-revisited-se/?do=download&r=1895689&confirm=1&t=1&csrfKey=69fd77326ed00b0d83bd1196cd2c3ef5 |
 | Simple Slavery Plus Plus 6.3.26 (SE) | https://www.loverslab.com/files/file/13531-simple-slavery-plus-plus/?do=download&r=2102875&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
 | Sir Nibbles Anim Pack SE 5.82 (page 3, scroll down) | https://www.loverslab.com/topic/97964-sir-nibbles-anim-pack-se/page/3/ |
+| SL Solutions v3 Revisited 1.1.6 Voicepack bsa.7z | https://www.loverslab.com/files/file/36329-sl-solutions-revisited-voicepack/?do=download&r=2016548&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37edd |
 | SLAL - Animations By Leito - 9/12/16 1.6 | https://www.loverslab.com/files/file/2615-slal-animations-by-leito-91216/?do=download |
 | SLAL Billyy Animations v9.3 SE | https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-1-1/?do=download&r=2105886&confirm=1&t=1&csrfKey=181ff905010669d06fa0a4fe14e5529b |
 | SLAL SE Creature Animations by Sailing Rebel (SRB) v03.0 | https://www.loverslab.com/files/file/6024-slal-se-animations-by-sailing-rebel-srb-2023-11-04/?do=download&r=1772768&confirm=1&t=1&csrfKey=8e541197e53ac3217308356e8674eebf |
-| SLEN Rev2 Voicepack bsa | https://www.loverslab.com/files/file/36330-slen-voicepack-100/?do=download&r=2016553&confirm=1&t=1&csrfKey=181ff905010669d06fa0a4fe14e5529b |
+| SlaveTatsNG-0.7.6.7z | https://www.loverslab.com/files/file/35989-slavetatsng/?do=download&r=2101783&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
+| SlaveTatsSE-1.3.9.7z | https://www.loverslab.com/files/file/619-slavetats/?do=download&r=1362382&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
+| SubmissiveLolaResubmission 2.1.13.7z | https://www.loverslab.com/files/file/15346-submissive-lola-the-resubmission-lese/?do=download&r=2083332&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
+| The Book Of Sex SE v1.1.7z | https://www.loverslab.com/files/file/10091-the-book-of-sex-se/?do=download&r=797069&confirm=1&t=1&csrfKey=69fd77326ed00b0d83bd1196cd2c3ef5 |
+| Valerica Lust of a Mother 1.25 Slab Edition.7z | https://www.loverslab.com/files/file/27333-valerica-seranas-mom-has-got-it-goin-on-sexlab-and-flower-girl-editions/?do=download&r=1976740&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37ed |
 | Yamete Kudasai 2.2.3 | https://www.loverslab.com/files/file/23123-yamete-kudasai/?do=download&r=2091641&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
 | ZaZ Animation Pack + CBBE HDT v8.0 (SE 2023) | https://mega.nz/file/7IhyFKrQ#IfUw7ex6vg6h0to4x5fQ7IoEJpUqUmW130p7aazDNmg |
-
-
-SLAL SE Creature Animations by Sailing Rebel (SRB) v03.0
