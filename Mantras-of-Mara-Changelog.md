@@ -49,3 +49,4 @@ NONE
 - Enabled `All Races` in [Yamete Kudasai](https://www.loverslab.com/files/file/23123-yamete-kudasai/) for creature defeat functionality  
 - Tweaked UI Settings in [Children of Lilith - Succubus of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/68638) MCM to adjust status bar for a cleaner UI
 - Tweaked SexLab MCM to disable furniture by default (NPC furniture must still manually be set to `Never`)
+- Fixed all broken SexLab scene animations
