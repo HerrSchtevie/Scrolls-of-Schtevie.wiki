@@ -39,7 +39,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Tweaks
 
 - Added/edited the following custom patches 
-   - `SOS - JOJ - Landscape Patch - Whiterun Outskirts.esp`  
+   - `JOJ - Landscape Patch - Whiterun Outskirts.esp`  
    - `SOS - Keep it Clean No MCM.esp`   
 - Tweaked MCM Recordings to run faster/smoother thanks to [MCM super SEEDED](https://www.nexusmods.com/skyrimspecialedition/mods/164370)  
 
