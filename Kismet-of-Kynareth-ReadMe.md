@@ -233,28 +233,7 @@ Once Wabbajack finishes, you're not quite ready to jump in yet — follow these 
 
 ---
 
-### 2. **Select Your Profile (and Stick With It)**
-
-Kismet of Kynareth includes **two distinct profiles**, each preconfigured with its own settings, tool outputs, and game experience.  
-You can select your profile from the **dropdown in the upper-left corner of MO2** (just above the mod pane).
-
-| Profile Name                | Description                                                                 |
-|-----------------------------|-----------------------------------------------------------------------------|
-| **Lord’s Vision**           | Multiple ENB preset options, full graphics, and all features enabled                        |
-| **Performance**             | Community Shaders﻿, same gameplay experience with reduced graphics for smoother play on lower-end systems             |
-
-> ⚠️ **IMPORTANT:** Once you choose a profile, **stick with it**.  
-> Do **not** switch between profiles mid-playthrough. Each profile uses its own:
-> - Mod configurations  
-> - MCM settings  
-> - Tool outputs (DynDOLOD, TexGen, BodySlide, etc.)  
-> - Save file directories  
->
-> **Save files are not cross-compatible.** Switching profiles mid-playthrough can break your game or result in corrupted saves.
-
----
-
-### 3. **Configure KOK to your preferences**
+### 2. **Configure KOK to your preferences**
 
 Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Kismet of Kynareth (KOK) is built to adapt — but it expects you to pick your setup and stick with it.
 
@@ -309,7 +288,7 @@ Controller support is fully integrated into MOM — but all related mods are **d
 
 Once enabled and properly sorted, you’ll have full access to enhanced controller features including radial wheels, custom stances, and a gamepad-friendly UI.
 
-### 4. **Set the Executable and Launch the Game**
+### 3. **Set the Executable and Launch the Game**
 
 - Ensure **`Kismet of Kynareth`** is selected as the modlist in the **top-right executable dropdown** in MO2.
 - Click **Run** to start the game.
@@ -326,7 +305,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 ---
 
-### 5. **First Launch & New Game Setup (Critical)**
+### 4. **First Launch & New Game Setup (Critical)**
 
 **Order of operations for a smooth new game:**
 
