@@ -7,7 +7,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-NONE
+[Feral Eyes - Beast Eyes for Humanoid Races](https://www.nexusmods.com/skyrimspecialedition/mods/73325)  
 
 ---
 
