@@ -152,7 +152,7 @@ Before you begin, make sure you meet the following **hard requirements**:
    - (If you're using an antivirus other than Defender, add exclusions in whatever manner your AV requires.)
 
 4. **Manually Download Required LoversLab & External Files (Required)**
-   - **Mantras of Mara requires several files that cannot be downloaded automatically**, primarily from **LoversLab** and other external sources.
+   - **Kismet of Kynareth (KOK) requires several files that cannot be downloaded automatically**, primarily from **LoversLab** and other external sources.
    - All required manual files are listed here:  
      👉 **[MOM Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Manual-Downloads)**
    - These files **must be downloaded manually** to ensure the installation proceeds smoothly.
@@ -177,10 +177,10 @@ Before you begin, make sure you meet the following **hard requirements**:
    - In the **upper-left corner**, enable both:
      - ✅ **Show Unofficial Lists**
      - ✅ **Show NSFW Lists**
-   - Use the search bar to find **Mantras of Mara**.
+   - Use the search bar to find **Kismet of Kynareth (KOK)**.
 
 6. **Select the Modlist**
-   - Click on **Mantras of Mara**.
+   - Click on **Kismet of Kynareth (KOK)**.
    - Choose:
      - A **Download Location** – where Wabbajack will store mod archives.  
        Select the `\downloaded mods` directory from Step 3.  
@@ -228,14 +228,14 @@ Once Wabbajack finishes, you're not quite ready to jump in yet — follow these 
 
 ### 1. **Open MO2**
 
-- Navigate to your **Mantras of Mara installation folder**.
+- Navigate to your **Kismet of Kynareth (KOK) installation folder**.
 - Launch **ModOrganizer.exe** (MO2) from that directory.
 
 ---
 
 ### 2. **Select Your Profile (and Stick With It)**
 
-Mantras of Mara includes **two distinct profiles**, each preconfigured with its own settings, tool outputs, and game experience.  
+Kismet of Kynareth includes **two distinct profiles**, each preconfigured with its own settings, tool outputs, and game experience.  
 You can select your profile from the **dropdown in the upper-left corner of MO2** (just above the mod pane).
 
 | Profile Name                | Description                                                                 |
@@ -256,13 +256,13 @@ You can select your profile from the **dropdown in the upper-left corner of MO2*
 
 ### 3. **Configure MOM to your preferences**
 
-Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Mantras of Mara is built to adapt — but it expects you to pick your setup and stick with it.
+Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Kismet of Kynareth (KOK) is built to adapt — but it expects you to pick your setup and stick with it.
 
 ---
 
 ### 🖥️ Widescreen & Resolution Support
 
-Mantras of Mara includes full widescreen support with UI presets for all major aspect ratios. These options are found near the **bottom of MO2** under the **`Resolution Presets`** separator (highlighted in blue).
+Kismet of Kynareth (KOK) includes full widescreen support with UI presets for all major aspect ratios. These options are found near the **bottom of MO2** under the **`Resolution Presets`** separator (highlighted in blue).
 
 - **✅ Always enabled:**
   - `MOM - Core UI`
@@ -311,12 +311,12 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 ### 4. **Set the Executable and Launch the Game**
 
-- Ensure **`Mantras of Mara`** is selected as the modlist in the **top-right executable dropdown** in MO2.
+- Ensure **`Kismet of Kynareth`** is selected as the modlist in the **top-right executable dropdown** in MO2.
 - Click **Run** to start the game.
 
 > ⚠️ **Important Warning: Never Click "Unlock" in MO2**
 >
-> Do **not** click **"Unlock"** in Mod Organizer 2 while Mantras of Mara is launching or running.
+> Do **not** click **"Unlock"** in Mod Organizer 2 while Kismet of Kynareth is launching or running.
 >
 > **The game may take several minutes to launch depending on your system specs.**  
 > That’s normal. Be patient. If it’s taking forever, your PC might just be a potato in disguise. Don’t take it out on MO2.
@@ -417,7 +417,7 @@ For more information on controller support, NPC management, and running essentia
 
 ## ⚖️ Rule 11 – Modlist Modification Disclaimer
 
-By choosing to modify or tweak **Mantras of Mara (MOM)** in any way — whether by adding mods, changing load order, editing settings, or rebuilding components — you are doing so at your own risk.
+By choosing to modify or tweak **Kismet of Kynareth (KOK)** in any way — whether by adding mods, changing load order, editing settings, or rebuilding components — you are doing so at your own risk.
 
 > 🛠️ **You have effectively voided your warranty.**
 
@@ -474,7 +474,7 @@ If you encounter issues:
 
 ## 💬 Thank You
 
-Thank you for taking the time to install and experience **Mantras of Mara**. This project is a passion-driven labor of love built on the shoulders of an incredible modding community.
+Thank you for taking the time to install and experience **Kismet of Kynareth**. This project is a passion-driven labor of love built on the shoulders of an incredible modding community.
 
 Whether you're here for the lore, the visuals, the chaos, or the adult content — I truly appreciate you choosing MOM as your journey through Skyrim.
 
