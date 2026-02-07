@@ -8,6 +8,11 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Additions
 
 [MCM super SEEDED](https://www.nexusmods.com/skyrimspecialedition/mods/164370)  
+[OBody Next Generation - Yet Another Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/171188)  
+[Simple Offence Suppression MCM - Block Friendly Fire - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/64176)  
+[Heels Fix - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/77264)  
+[CBBE 3BA (3BBB) - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/56875)  
+[Cold Region Behavior - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/95175)  
 
 ---
 
