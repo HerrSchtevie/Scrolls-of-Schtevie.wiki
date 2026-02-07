@@ -371,7 +371,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 For more information on controller support, NPC management, and running essential tools, check out the following:
 
-- [🧭 KOK Gameplay Guide]KOKM-Gameplay-Guide)  
+- [🧭 KOK Gameplay Guide]KOK-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.  
 
 - [🛠️ SOS Tool Running Guide](SOS-Tool-Running-Guide)  
