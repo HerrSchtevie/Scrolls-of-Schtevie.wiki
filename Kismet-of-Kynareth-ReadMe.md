@@ -7,7 +7,7 @@
 ### 📎 Community
 
 | [Join our Discord](https://discord.gg/themoddingbordello) | [View on Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/170235) | [View Changelog](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Kismet-of-Kynareth-Changelog) |
-|:--:|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|
 | Join the Community | View the Modlist | See Version History | 
 
 ---
