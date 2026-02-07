@@ -19,6 +19,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Updates
 
+[Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks, [Kyler](https://www.nexusmods.com/profile/Kyler45?gameId=1704)!  
 [Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
 [Synthesis](https://github.com/Mutagen-Modding/Synthesis/releases/tag/0.35.5)  
 
