@@ -1,4 +1,4 @@
-# Mantras of Mara (MOM)
+# Kismet of Kynareth (MOM)
 
 ![splash](https://github.com/user-attachments/assets/56085567-9720-400e-b3be-e27ac1c0c850)
 
@@ -6,7 +6,7 @@
 
 ### 📎 Community
 
-| [Join our Discord](https://discord.gg/themoddingbordello) | [View on Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/158622) | [View Changelog](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Mantras-of-Mara-Changelog) | [Support on Ko-fi](https://ko-fi.com/herrschtevie) | [Load Order Library](https://loadorderlibrary.com/lists/journals-of-jyggalag-2) | [Watch on Twitch](https://www.twitch.tv/herrschtevie) |
+| [Join our Discord](https://discord.gg/themoddingbordello) | [View on Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/170235) | [View Changelog](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Kismet-of-Kynareth-Changelog)
 |:--:|:--:|:--:|:--:|:--:|:--:|
 | Join the Community | View the Modlist | See Version History | Buy Me a Coffee | View Full Load Order | Watch Live on Twitch |
 
