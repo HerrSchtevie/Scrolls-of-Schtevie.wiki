@@ -15,6 +15,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Cold Region Behavior - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/95175)  
 [Feral Eyes - Beast Eyes for Humanoid Races](https://www.nexusmods.com/skyrimspecialedition/mods/73325)  
 [Thur Vonun Sanctum SE](https://www.nexusmods.com/skyrimspecialedition/mods/71283)  
+[Queen Bikini - 3BA BHUNP UBE ESL](https://www.nexusmods.com/skyrimspecialedition/mods/170501)  
+[Ultimate fancy chain cuirass 3BA and CBBE](https://www.nexusmods.com/skyrimspecialedition/mods/171111)  
+[Black Widow](https://www.nexusmods.com/skyrimspecialedition/mods/170827)  
 
 ---
 
