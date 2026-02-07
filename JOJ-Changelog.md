@@ -14,6 +14,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [CBBE 3BA (3BBB) - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/56875)  
 [Cold Region Behavior - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/95175)  
 [Feral Eyes - Beast Eyes for Humanoid Races](https://www.nexusmods.com/skyrimspecialedition/mods/73325)  
+[Thur Vonun Sanctum SE](https://www.nexusmods.com/skyrimspecialedition/mods/71283)  
 
 ---
 
