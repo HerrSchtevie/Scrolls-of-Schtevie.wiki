@@ -1,4 +1,4 @@
-# Kismet of Kynareth (MOM)
+# Kismet of Kynareth (KOK)
 
 ![splash](https://github.com/user-attachments/assets/56085567-9720-400e-b3be-e27ac1c0c850)
 
@@ -34,21 +34,16 @@
 
 **PRERELEASE INFORMATION. THIS MODLIST IS NOT YET PUBLISHED.**
 
-Mantras of Mara (MOM) is a Skyrim modlist designed for mature audiences. It includes NSFW content, SexLab integration, and other adult-oriented modifications. Ensure you are legally allowed to access such content in your region before proceeding.
+Kismet of Kynareth (KOK) is a Skyrim modlist designed for mature audiences. It includes NSFW content, SexLab integration, and other adult-oriented modifications. Ensure you are legally allowed to access such content in your region before proceeding.
 
 ## 📌 Introduction
 
-Mantras of Mara (MOM) is a NSFW Skyrim modlist with full SexLab integration. Built around themes of love, compassion, and divine unity, it offers a warm and indulgent experience where pleasure becomes an expression of devotion. Centered on Mara\u2019s radiant grace, this list combines sensuality with elegance\u2014featuring an extensive collection of adult content, visual overhauls, and gameplay enhancements\u2014all crafted to embody the beauty and benevolence of the Mother Goddess herself.
+Kismet of Kynareth (KOK) is a NSFW Skyrim modlist built around Requiem and full Seasons integration. Centered on nature, freedom, and the ever-changing balance of the world, KOK delivers a visually rich and mechanically demanding experience where survival and indulgence coexist. With sweeping landscape and city overhauls, seasonal world balancing, and a carefully curated selection of adult content and gameplay expansions, the list transforms Skyrim into a living, breathing wilderness—beautiful in summer, brutal in winter, and unforgiving to the unprepared.
 
 ## 📋 Features
-
-- **Two Unique Profiles Included:**  
-  MOM offers two distinct profiles tailored to your preferred experience:  
-  - **Lord's Vision** – ENB with multiple preset options﻿, full graphics, and all features enabled 
-  - **Performance** – Community Shaders﻿, same gameplay experience with optimized graphics for smoother play on lower-end systems
   
 - **Quest Mods:**  
-  MOM includes a massive lineup of lore-rich, fully patched quests that expand Skyrim’s world with new factions, dungeons, and narratives. Major entries include:  
+  KOK includes a massive lineup of lore-rich, fully patched quests that expand Skyrim’s world with new factions, dungeons, and narratives. Major entries include:  
   Legacy of the Dragonborn, DAc0da, Vigilant, Glenmoril, Unslaad, The Forgotten City, Project AHO, Wyrmstooth, The Tools of Kagrenac, The Gray Cowl of Nocturnal, Sirenroot, Olenveld, Moon and Star, Legends of Aetherium, Heart of the Reach, Ascend, Sleepwalking into a Nightmare — and many more.
 
 - **Combat:**  
@@ -60,11 +55,11 @@ Mantras of Mara (MOM) is a NSFW Skyrim modlist with full SexLab integration. Bui
 - **Armor & Weapon Add-ons:**  
   Includes a wide range of high-quality, lore-friendly armors (as well as NSFW armors/clothing) and weapons curated for visual consistency and seamless distribution across leveled lists.
 
-- **NSFW & OStim Integration:**  
-  MOM integrates SexLab P+, OBody, HIMBO, and 3BA with immersive balance. All adult content is carefully implemented.
+- **NSFW Integration:**  
+  MOM integrates SexLab P+, OBody, SOS, and 3BA with immersive balance. All adult content is carefully implemented.
 
 - **Comprehensive NPC Overhauls:**  
-  Nearly every NPC in Skyrim has been visually enhanced through a custom EasyNPC merge for maximum compatibility and consistency.
+  Nearly every NPC in Skyrim has been visually enhanced through a custom NPC2 merge for maximum compatibility and consistency.
 
 
 
@@ -79,11 +74,9 @@ Mantras of Mara (MOM) is a NSFW Skyrim modlist with full SexLab integration. Bui
 | RAM        | 64GB DDR5-6000                    |
 | Storage    | Samsung 990 EVO PLUS 4TB SSD (PCIe Gen 4x4)  |
 
-For reference, I run this list on a 32:9 ultrawide monitor (5120 x 1440) with smooth, consistent FPS on the Lord's Vision profile.
-
 ### 📋 Recommended System Specs
 
-🎮 **System Requirements for Mantras of Mara - 🛡️ Lord’s Vision Profile** 🎮
+🎮 **System Requirements for Kismet of Kynareth (KOK)** 🎮
 
 High Graphics | Full Feature Set | Maximum Visuals
 
@@ -95,21 +88,6 @@ High Graphics | Full Feature Set | Maximum Visuals
 | **Storage**   | Internal SATA SSD                                       | NVMe M.2 SSD                                         |
 | **GPU**       | NVIDIA RTX 3060 Ti / AMD RX 6600 XT (8 GB VRAM)         | NVIDIA RTX 4070 Ti / AMD RX 7800 XT (16 GB VRAM)    |
 | **Disk Space**| ~289GB Download / ~630GB Installed / ~919GB Total       | ~289GB Download / ~630GB Installed / ~919GB Total  |
-
----
-
-🎮 **System Requirements for Mantras of Mara - 🛡️ Performance Profile** 🎮
-
-Optimized for Lower-End Hardware | Reduced Visual Load
-
-| Component     | 🟡 Minimum (Playable)                                | 🟢 Recommended (Ideal)                               |
-|---------------|------------------------------------------------------|------------------------------------------------------|
-| **CPU**       | Intel Core i5-6500 / AMD Ryzen 5 (1st or 2nd Gen)    | Intel Core i5 (10th Gen) / AMD Ryzen 5 (3000 series)|
-| **RAM**       | 16GB DDR4                                            | 16–32GB DDR4                                         |
-| **Pagefile**  | 40GB                                                 | 40GB                                                 |
-| **Storage**   | Internal SATA SSD                                    | NVMe M.2 SSD                                         |
-| **GPU**       | NVIDIA RTX 2060 (6 GB VRAM) / AMD RX 5600 XT         | NVIDIA RTX 3060 Ti / AMD RX 6600 XT (8 GB VRAM)     |
-| **Disk Space**| ~289GB Download / ~630GB Installed / ~919GB Total   | ~289GB Download / ~630GB Installed / ~919GB Total   |
 
 ---
 
