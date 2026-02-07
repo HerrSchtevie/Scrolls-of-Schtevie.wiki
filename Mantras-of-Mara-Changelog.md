@@ -43,3 +43,5 @@ Placeholder
 - Added/edited the following custom patches 
    - `MOM - Landscape Patch - Whiterun Outskirts.esp`  
    - `SOS - Keep it Clean No MCM.esp`  
+- Adjusted [Dripping When Aroused](https://www.loverslab.com/files/file/5123-dripping-when-aroused-se/) MCM Recorder to disable certain actions
+- Enabled `All Races` in [Yamete Kudasai](https://www.loverslab.com/files/file/23123-yamete-kudasai/) for creature defeat functionality
