@@ -38,10 +38,8 @@ After selecting your race, you will be prompted with messages that will run you 
 
 Flow order:
 1. First welcome message
-2. **Biggie Traits** runs (pick your traits)  
-   https://www.nexusmods.com/skyrimspecialedition/mods/136384
-3. **Starting Choices** runs  
-   https://www.nexusmods.com/skyrimspecialedition/mods/62901
+2. **[Biggie Traits](https://www.nexusmods.com/skyrimspecialedition/mods/136384)** runs (pick your traits)  
+3. **[Starting Choices](https://www.nexusmods.com/skyrimspecialedition/mods/62901)** runs  
 4. Difficulty selection  
 5. Final message appears → movement enabled  
 6. Continue into **[Why I Came to Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/167166)**, and pick your preferred start at the golden idol  
@@ -55,27 +53,22 @@ Flow order:
 ---
 
 ### Starter Kits
-Starting Choices has been modified to contain mainly **Starter Kits**:  
-https://www.nexusmods.com/skyrimspecialedition/mods/168445
+Starting Choices has been modified to contain mainly **[Starter Kits](https://www.nexusmods.com/skyrimspecialedition/mods/168445)**:  
 
 There are currently **4 Starter Kits** (with more to come in the future):
 
-- **Mage** — Traveler Mage Outfit, a Conjure Familiar Scroll, Magicka Potions, and an Elsweyr Fondue.  
-  https://www.nexusmods.com/skyrimspecialedition/mods/69394
+- **Mage** — [Traveler Mage Outfit](https://www.nexusmods.com/skyrimspecialedition/mods/69394), a Conjure Familiar Scroll, Magicka Potions, and an Elsweyr Fondue.  
 
-- **Thief** — New Leather Armor, a Hunting Bow, Arrows, an Iron Dagger, Stamina Potions, and Cabbage Potato Stew.  
-  https://www.nexusmods.com/skyrimspecialedition/mods/132069
-
-- **Warrior (One Handed)** — Rogue Nord Armor, Sword, and Shield, Health Potions, and Beef Stew.  
-  https://www.nexusmods.com/skyrimspecialedition/mods/60304
-
+- **Thief** — [New Leather Armor](https://www.nexusmods.com/skyrimspecialedition/mods/132069), a Hunting Bow, Arrows, an Iron Dagger, Stamina Potions, and Cabbage Potato Stew.  
+  
+- **Warrior (One Handed)** — [Rogue Nord Armor](https://www.nexusmods.com/skyrimspecialedition/mods/60304), Sword, and Shield, Health Potions, and Beef Stew.  
+  
 - **Warrior (Two Handed)** — Iron Armor, Boots, Greatsword, Health Potions, and Beef Stew.
 
 ---
 
 ### Potions Overhaul (Important)
-Health, Stamina, and Magicka potions have been completely overhauled:  
-https://www.nexusmods.com/skyrimspecialedition/mods/170374
+Health, Stamina, and Magicka potions have been [completely overhauled](https://www.nexusmods.com/skyrimspecialedition/mods/170374):  
 
 - You will get health, stamina, and magicka potions by default at the start of the game
 - You **cannot craft or buy** these potions
@@ -91,16 +84,14 @@ https://www.nexusmods.com/skyrimspecialedition/mods/170374
 ---
 
 ## 🙏 Religion
-KoK expands Requiem’s religion system with **Blessings Redone**:  
-https://www.nexusmods.com/skyrimspecialedition/articles/6396
+KoK expands Requiem’s religion system with **[Blessings Redone](https://www.nexusmods.com/skyrimspecialedition/articles/6396)**:  
 
 You can select your blessing in the starting room by using the **“Select Blessing”** spell in the power menu.
 
 ---
 
 ## 🪨 Standing Stones
-KoK uses **Birthsigns Redone**:  
-https://www.nexusmods.com/skyrimspecialedition/articles/6668
+KoK uses **[Birthsigns Redone](https://www.nexusmods.com/skyrimspecialedition/articles/6668)**:  
 
 You can select your birthsign in the starting room by using the **“Select Birthsign”** spell in the power menu.
 
@@ -120,8 +111,7 @@ A full list of modded armors/weapons and where they are can be found here:
 ---
 
 ## 🧛 Vampire Overhaul
-KoK uses **Everdamned** as its main vampire overhaul:  
-https://www.nexusmods.com/skyrimspecialedition/mods/162489
+KoK uses **[Everdamned](https://www.nexusmods.com/skyrimspecialedition/mods/162489)** as its main vampire overhaul:  
 
 > This mod is experimental and will be removed/expanded on depending on feedback.
 
@@ -147,11 +137,8 @@ Notes:
   - If your clothing/armor fails to resize correctly, re-equipping it should solve it.
 
 - You can change body shapes for NPCs in the same way:
-  - Target them at close range and press **O**
+  - Target them at close range and press **F10**
   - NPCs are assigned body shapes randomly from the available presets when first encountered, so the same NPC may look different between playthroughs.
-
-- To modify the selection of body presets available in your list, see this Discord guide:  
-  https://discord.com/channels/1355637388281385071/1386171993522704504/1386171993522704504
 
 ---
 
