@@ -38,41 +38,92 @@ Kismet of Kynareth (KOK) is a Skyrim modlist designed for mature audiences. It i
 
 ## 📌 Introduction
 
-Kismet of Kynareth (KOK) is a NSFW Skyrim modlist built around Requiem and full Seasons integration. Centered on nature, freedom, and the ever-changing balance of the world, KOK delivers a visually rich and mechanically demanding experience where survival and indulgence coexist. With sweeping landscape and city overhauls, seasonal world balancing, and a carefully curated selection of adult content and gameplay expansions, the list transforms Skyrim into a living, breathing wilderness—beautiful in summer, brutal in winter, and unforgiving to the unprepared.
+Kismet of Kynareth (KOK) is a NSFW Skyrim modlist built around Requiem and full Seasons integration with Unfrozen. Centered on nature, freedom, and the ever-changing balance of the world, KOK delivers a visually rich and mechanically demanding experience where survival and indulgence coexist. With sweeping landscape and city overhauls, seasonal world balancing, and a carefully curated selection of adult content and gameplay expansions, the list transforms Skyrim into a living, breathing wilderness—beautiful in summer, brutal in winter, and unforgiving to the unprepared.
 
 ## 📋 Features
   
 - **Quest Mods:**  
   KOK includes a massive lineup of lore-rich, fully patched quests that expand Skyrim’s world with new factions, dungeons, and narratives. Major entries include:  
-  Legacy of the Dragonborn, DAc0da, Vigilant, Glenmoril, Unslaad, The Forgotten City, Project AHO, Wyrmstooth, The Tools of Kagrenac, The Gray Cowl of Nocturnal, Sirenroot, Olenveld, Moon and Star, Legends of Aetherium, Heart of the Reach, Ascend, Sleepwalking into a Nightmare — and many more.
+  Legacy of the Dragonborn, DAc0da, Vigilant, Glenmoril, Unslaad, The Forgotten City, Project AHO, Wyrmstooth, Sirenroot, Olenveld, Ascend, Sleepwalking into a Nightmare — and many more.
 
 - **Combat:**  
-  Features For Honor and Wo Long movesets, full BFCO integration, and a suite of enemy balance and difficulty tweaks. The combat system supports a challenging but fair experience where any playstyle is viable—battlemage, stealth archer, heavy melee, dual wield, and more. 
+  Features For Honor (With stances in the future), full MCO integration, and a suite of enemy balance and difficulty tweaks. The combat system supports a challenging but fair experience where any playstyle is viable—battlemage, stealth archer, heavy melee, dual wield, and more. 
 
 - **City and World Overhauls:**  
-  Fully integrated combinations of JK’s Skyrim, Cities of the North, and The Great Cities series — all patched for terrain, navmesh, AI paths, and visual consistency.
+  Each city overhaul has been selectively picked to result in the best possible visuals:
+<details>
+  <summary><strong>City & Location Overhauls (Click to expand)</strong></summary>
 
-- **Armor & Weapon Add-ons:**  
-  Includes a wide range of high-quality, lore-friendly armors (as well as NSFW armors/clothing) and weapons curated for visual consistency and seamless distribution across leveled lists.
+### Whiterun
+- [Capital Whiterun Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/37982)
+- https://www.nexusmods.com/skyrimspecialedition/mods/40094
+- [JK's Whiterun Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/78351)
+
+### Riverwood
+- [Ivy's Riverwood Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/151441)
+- [Docks of Riverwood](https://www.nexusmods.com/skyrimspecialedition/mods/141169)
+- [Another Riverwood Bridge](https://www.nexusmods.com/skyrimspecialedition/mods/163078)
+
+### Windhelm
+- [JK's Windhelm Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/86975)
+- [Skyking Windhelm Bridge Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/147846)
+- [Nordic Windhelm](https://www.nexusmods.com/skyrimspecialedition/mods/164803)
+
+### Riften
+- [The City of Crossed Daggers](https://www.nexusmods.com/skyrimspecialedition/mods/168629?tab=description)
+- [JK's Riften Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/90864)
+- [Ivy's Riften Docks Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/162735)
+
+### Markarth
+- [Ancient City of Markarth](https://www.nexusmods.com/skyrimspecialedition/mods/157277) *(combo)*
+
+### Solitude
+- [Grand Solitude](https://www.nexusmods.com/skyrimspecialedition/mods/157506)
+- [MRF's Solitude](https://www.nexusmods.com/skyrimspecialedition/mods/55903)
+- [JK's Solitude Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/103209)
+- [Enhanced Solitude Docks](https://www.nexusmods.com/skyrimspecialedition/mods/28349)
+- [Drengin's Blue Palace Terrace](https://www.nexusmods.com/skyrimspecialedition/mods/35180)
+
+### Winterhold
+- [Winterhold Restored](https://www.nexusmods.com/skyrimspecialedition/mods/12811)
+- [ClefJ's Winterhold](https://www.nexusmods.com/skyrimspecialedition/mods/41409)
+- [JK's College of Winterhold](https://www.nexusmods.com/skyrimspecialedition/mods/65676)
+
+### Falkreath
+- [COTN - Falkreath](https://www.nexusmods.com/skyrimspecialedition/mods/56731)
+- [Skyfall's COTN Falkreath Reshaped](https://www.nexusmods.com/skyrimspecialedition/mods/144037)
+
+### Morthal
+- [ClefJ's Morthal](https://www.nexusmods.com/skyrimspecialedition/mods/49546)
+
+### Dawnstar
+- [COTN - Dawnstar](https://www.nexusmods.com/skyrimspecialedition/mods/28952)
+- [The Great City of Dawnstar](https://www.nexusmods.com/skyrimspecialedition/mods/19491) *(combo)*
+
+### Misc Locations
+- [Unmarked Locations AIO](https://www.nexusmods.com/skyrimspecialedition/mods/113660)
+- [Orc Stronghold AIO](https://www.nexusmods.com/skyrimspecialedition/mods/150246)
+- [Skyrim Bandit Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/154352)
+- ...and many more
+
+</details>
 
 - **NSFW Integration:**  
-  KOK integrates SexLab P+, OBody, SOS, and 3BA with immersive balance. All adult content is carefully implemented.
+  KOK integrates SexLab P+, OBody, SOS, and 3BA with immersive balance. All adult content is carefully implemented. (not yet)
 
 - **Comprehensive NPC Overhauls:**  
   Nearly every NPC in Skyrim has been visually enhanced through a custom NPC2 merge for maximum compatibility and consistency.
-
-
 
 ## 💻 Requirements
 
 ### 📊 My System Specs (Reference Build)
 
-| Component  | Specs                                  |
-|------------|---------------------------------------|
-| CPU        | AMD Ryzen 9 9950X3D                  |
-| GPU        | ASUS ROG ASTRAL 5090                    |
-| RAM        | 64GB DDR5-6000                    |
-| Storage    | Samsung 990 EVO PLUS 4TB SSD (PCIe Gen 4x4)  |
+| Component  | Specs                       |
+|------------|-----------------------------|
+| CPU        | AMD Ryzen 7 9800X3D         |
+| GPU        | ASUS ROG ASTRAL 5070ti      |
+| RAM        | 32GB DDR5-4800              |
+| Storage    | M.2 2TB SSD (PCIe Gen 4x4)  |
 
 ### 📋 Recommended System Specs
 
@@ -304,62 +355,6 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 > Manually clicking "Unlock" can break the virtual file system, sever mod links, or corrupt your entire install.
 
 ---
-
-### 4. **First Launch & New Game Setup (Critical)**
-
-**Order of operations for a smooth new game:**
-
-1. **Stay in the starting room**  
-
-- Once you enter the game:
-  - Your character will load into a small setup room.
-  - A **KOK Welcome message** will pop up immediately — this explains that the list is performing initial setup in the background and that **you must wait**.
-  - It is OK to select your pronouns immediately.
-  - Wait to press "Commence" until the initial stream of notifications has ended, i.e. after the museum message fades.
-  - After pressing "Commence", walk away from your keyboard, let everything initialize, and wait for the final confirmation message.
-  - Wait until **all script registration messages in the top-right corner have fully finished** and you receive the popup saying that the "Museum List building complete".
-
-
-![image](https://github.com/user-attachments/assets/b3941434-2ca0-4687-a4d0-5147ed119120)  
-
-
-2. **Leave the starting room - whichever Alternate Start you prefer (I personally always hit the button behind the table), and save your game.**
-
-3. **Quit the game completely to desktop, and close MO2**
-
-4. **Reopen MO2, relaunch the game and enable SSSO3 in the MCM Menu**
-   - Once back in-game, enable **Skyrim Save System Overhaul 3 (SSSO3)** per the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Gameplay-Guide#-skyrim-save-system-overhaul-3) instructions.
-
-> ⚠️ More information about the gameplay and NSFW mods can be found in the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Gameplay-Guide).  
-
-- **Hotkey Reminder** (press **F11** in-game to view all keybinds).
-
-![image](https://github.com/user-attachments/assets/a044ea41-2faa-4bf5-b59d-e0b00ed98962)  
-
----
-
-### 6. **Saving and Loading**
-
-- Skyrim’s default save and load system has long-standing issues that can introduce corruption into your saves over time. This corruption accumulates, eventually rendering saves unstable or unplayable. These are limitations of the Skyrim engine itself, not conflicts with this modlist.
-
-- To address this, we include Skyrim Save System Overhaul 3 (SSSO3). This mod ensures that saves are only written when the engine can safely create a clean file, greatly reducing the chance of progressive corruption. Refer to our [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Gameplay-Guide#-skyrim-save-system-overhaul-3) for configuration instructions.
-
-- When SSSO3 displays a “Saving Delayed” message, it means the engine is too busy to make a clean save. To improve your chances of saving safely:
-  - Exit dialogues and menus
-  - Exit combat
-  - Stop moving and look at the ground to reduce load
-  - Wait until the game confirms the save has completed
-  - If saving is consistently blocked in one spot, move to a quieter nearby area and try again.
-
-- Loading during play is even riskier than saving. When you reload mid-session, leftover data from the current session mixes with the new one; then, the next time you save, that bad data is baked into your save file from then on.
-  - Never quickload.
-  - Always exit to desktop and restart Skyrim before loading another save, including when reloading after death.
-  - Again, this guidance applies to all Skyrim configurations, not just KOK.
-
-- To reduce the number of reloads you’ll need to perform, the list includes the Acheron death alternative mod. While it won’t prevent every death, it will minimize situations where you’re forced to reload. Feel free to use a different death alternative if you prefer.
-
----
-
 ### 🛠️ Additional Notes
 
 - 🗣️ **Language:** Your Skyrim installation **must be set to English**  
@@ -421,19 +416,13 @@ If you encounter issues:
 - Ensure all prerequisites are installed correctly.
 - Visit the Wabbajack Discord or The Modding Bordello Discord for assistance.
 
-## 🤝 Credits & Permissions
-
-- **Various mod authors:** For quest mods, overhauls, and graphical enhancements.
-- **Wabbajack Team:** For providing the tools to distribute this list.
-
-## 📸 Screenshots
+## 📸 Screenshots (currently joj)
 
 ![Screenshot746](https://github.com/user-attachments/assets/24db3828-9f30-45d0-9bd5-7ce3261d65ad)
 ![Screenshot746](https://github.com/user-attachments/assets/4a3131ff-cb3b-42fd-9441-7920610ad885)
 ![SkyrimSE_2025-05-05_18-13-53](https://github.com/user-attachments/assets/9497cd29-0583-47ee-8844-59e180adce40)
 ![Screenshot748](https://github.com/user-attachments/assets/961bed94-9a11-4bd9-ab82-a3d744678a5b)
 ![image](https://github.com/user-attachments/assets/43647165-2094-4c42-a9c8-8cff2ada0c4a)
-
 
 ## 🔗 Links
 
@@ -458,4 +447,4 @@ Whether you're here for the lore, the visuals, the chaos, or the adult content �
 
 If you enjoyed the list, consider joining the [Discord](https://discord.gg/8ZCa7w8BZQ), sharing your screenshots, and helping others in the community. Your feedback, bug reports, and kind words help keep this project alive and growing.
 
-May Order guide you, Champion.
+May Order guide you, Destined One.
