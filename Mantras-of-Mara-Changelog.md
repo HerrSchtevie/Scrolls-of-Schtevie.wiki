@@ -60,6 +60,12 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Shadowmans NPCs 35 - Formidable Sybille - Sexlab and Flower Girls](https://www.nexusmods.com/skyrimspecialedition/mods/93842)  
 [Shadowmans NPCs 36 - Passive Aggressive Taarie - Sexlab and Flower Girls](https://www.nexusmods.com/skyrimspecialedition/mods/94734)  
 [Focus of Dibella](https://www.nexusmods.com/skyrimspecialedition/mods/126681)  
+[Animal Research: The Insatiable Scholar](https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/)  
+[Valerica Lust of a Mother](https://www.loverslab.com/files/file/27333-valerica-seranas-mom-has-got-it-goin-on-sexlab-and-flower-girl-editions/)  
+[Jordis the Innocent](https://www.loverslab.com/files/file/27555-jordis-the-naive-or-naughty-sexlab-and-flower-girl-editions/)  
+[Frea the Trusting](https://www.loverslab.com/files/file/27716-frea-the-gullible-sexlab-and-flower-girl-editions/)  
+[Borgakh the Orcwife](https://www.loverslab.com/files/file/27424-borgakh-the-purchased-wife-slab-and-flower-girl-editions/)  
+[Lydia the Dutiful](https://www.loverslab.com/files/file/27805-lydia-the-loyal/)  
 
 ---
 
