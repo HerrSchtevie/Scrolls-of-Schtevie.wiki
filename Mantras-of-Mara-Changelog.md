@@ -66,6 +66,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Frea the Trusting](https://www.loverslab.com/files/file/27716-frea-the-gullible-sexlab-and-flower-girl-editions/)  
 [Borgakh the Orcwife](https://www.loverslab.com/files/file/27424-borgakh-the-purchased-wife-slab-and-flower-girl-editions/)  
 [Lydia the Dutiful](https://www.loverslab.com/files/file/27805-lydia-the-loyal/)  
+[Practical Defeat Reanimated](https://www.loverslab.com/files/file/37721-practical-defeat-reanimated/)  
 
 ---
 
