@@ -51,7 +51,7 @@ Flow order:
 
 > **Note to beta testers:**  
 > There is currently only **Normal** and **Hard** difficulty.  
-> To play on **Hard**, you must enable the **KoK - Hard** mod in MO2 first.  
+> To play on **Hard**, you must enable the **KoK - Hard Mode Settings** mod in MO2 first.  
 > This process will be fully automated in the future, and an Easy mode may be added.
 
 ---
