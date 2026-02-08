@@ -215,23 +215,9 @@ In the case of an artifact being removed by a quest, the replica will retain the
 
 ---
 
-## 🧑‍🎨 Face & Appearance Issues
-
-### Problem: Black Face or Unexpected Tattoos
-You may notice:
-- Your character's face turns black
-- Unwanted or strange facial tattoos appear
-
-These are usually caused by:
-- RaceMenu misfires
-- Texture or facegen desync
-
----
-
-## 🏃 Change Dodge Key
-By default, dodging is triggered by tapping your Sprint key.
-
-If you want to change this behavior, you’ll need to manually edit the TK Dodge MCM.
+## 🏃 Dodging
+Dodging is locked behind perks by default.
+Progress the evasion or heavy armor perk tree to unlock dodging.
 
 ---
 
