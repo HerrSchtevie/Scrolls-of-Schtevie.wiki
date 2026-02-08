@@ -7,6 +7,8 @@ This guide is your comprehensive companion to the **Kismet of Kynareth** modlist
 
 Whether you are a first-time player or a returning champion of Tamriel, this guide covers everything from character creation and combat mechanics to questing and troubleshooting.
 
+- Remember that you can always check the keybinds by pressing the **F11** key on your keyboard
+
 ---
 
 ## 🎮 Gameplay
