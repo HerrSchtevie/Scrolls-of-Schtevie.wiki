@@ -37,7 +37,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Updates
 
 [Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks, [Kyler](https://www.nexusmods.com/profile/Kyler45?gameId=1704)!  
-[Animal Research: The Insatiable Scholar](https://www.loverslab.com/files/file/35297-animal-research-the-insatiable-scholar/)  
 [Synthesis](https://github.com/Mutagen-Modding/Synthesis/releases/tag/0.35.5)  
 
 ---
