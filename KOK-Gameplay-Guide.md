@@ -212,14 +212,3 @@ The following are tweaks that relate to gameplay:
 2) Legacy of the Dragonborn’s replicas have been heavily nerfed.  
 They serve the purpose of being used for displays only.  
 In the case of an artifact being removed by a quest, the replica will retain the original properties of that artifact.
-
----
-
-## 🏃 Dodging
-Dodging is locked behind perks by default.
-Progress the evasion or heavy armor perk tree to unlock dodging.
-
----
-
-## 🗡️ Attacking Innocents
-KoK uses **Simple Offense Suppression** to ensure that you don't accidentally hurt innocent NPCs.
