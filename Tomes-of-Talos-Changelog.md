@@ -1,4 +1,4 @@
-# TOT 3.0.1 (WORK IN PROGRESS)
+# TOT 3.1.0 (WORK IN PROGRESS)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
@@ -7,26 +7,38 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-Placeholder
+[MCM super SEEDED](https://www.nexusmods.com/skyrimspecialedition/mods/164370)  
+[OBody Next Generation - Yet Another Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/171188)  
+[Simple Offence Suppression MCM - Block Friendly Fire - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/64176)  
+[Heels Fix - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/77264)  
+[CBBE 3BA (3BBB) - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/56875)  
+[Cold Region Behavior - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/95175)  
+[Feral Eyes - Beast Eyes for Humanoid Races](https://www.nexusmods.com/skyrimspecialedition/mods/73325)  
+[Thur Vonun Sanctum SE](https://www.nexusmods.com/skyrimspecialedition/mods/71283)  
+[Unlocked 1st Person Combat](https://www.nexusmods.com/skyrimspecialedition/mods/164095)  
 
 ---
 
 ## Updates
 
-[Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)
+[Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks, [Kyler](https://www.nexusmods.com/profile/Kyler45?gameId=1704)!  
+[Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
+[Synthesis](https://github.com/Mutagen-Modding/Synthesis/releases/tag/0.35.5)  
 
 ---
 
 ## Removals 
 
-Placeholder
+[MCM Recorder - Menu Maid 2 Integration](https://www.nexusmods.com/skyrimspecialedition/mods/161425)   
 
 ---
 
 ## Tweaks
 
 - Added/edited the following custom patches 
-   - `SOS - Placeholder`  
+   - `TOT - Landscape Patch - Whiterun Outskirts.esp`  
+   - `SOS - Keep it Clean No MCM.esp`   
+- Tweaked MCM Recordings to run faster/smoother thanks to [MCM super SEEDED](https://www.nexusmods.com/skyrimspecialedition/mods/164370)  
 
 ---
 
