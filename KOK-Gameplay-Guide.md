@@ -27,9 +27,7 @@ Your choice of race determines:
 - Standing Stone bonuses
 - Available deities for worship
 
-In addition to Requiem, KoK uses **Requiem - Races Redone**.  
-Please check its details on its Nexus page:  
-https://www.nexusmods.com/skyrimspecialedition/articles/6669
+In addition to Requiem, KoK uses **Requiem - Races Redone**. Please check its details on its [Nexus page](https://www.nexusmods.com/skyrimspecialedition/articles/6669)    
 
 ---
 
