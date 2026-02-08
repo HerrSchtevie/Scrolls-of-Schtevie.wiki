@@ -46,8 +46,8 @@ Flow order:
    https://www.nexusmods.com/skyrimspecialedition/mods/62901
 4. Difficulty selection  
 5. Final message appears → movement enabled  
-6. Continue into **Why I Came to Skyrim**, and pick your preferred start at the golden idol  
-   https://www.nexusmods.com/skyrimspecialedition/mods/167166
+6. Continue into **[Why I Came to Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/167166)**, and pick your preferred start at the golden idol  
+   
 
 > **Note to beta testers:**  
 > There is currently only **Normal** and **Hard** difficulty.  
