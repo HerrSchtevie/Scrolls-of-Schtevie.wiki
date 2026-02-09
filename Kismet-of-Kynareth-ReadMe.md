@@ -318,7 +318,7 @@ Kismet of Kynareth (KOK) includes full widescreen support with UI presets for al
 
 ### 🎮 Controller Support (Optional)
 
-Controller support is fully integrated into MOM — but all related mods are **disabled by default** so players can opt in manually. To enable controller support:
+Controller support is fully integrated into KoK — but all related mods are **disabled by default** so players can opt in manually. To enable controller support:
 
 1. Scroll to the **`Controller Support`** separator in MO2 (highlighted in blue).
 2. **Enable all of the following mods**:
