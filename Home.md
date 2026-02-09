@@ -2,7 +2,7 @@
 > *"Knowledge written in blood and bound in Order."*
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/TMB%20Cover.png" alt="SOS Scroll" width="768"/>
+  <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/The%20Modding%20Bordello%20masque.png" alt="SOS Scroll" width="768"/>
 </p>
 
 <div align="center">
