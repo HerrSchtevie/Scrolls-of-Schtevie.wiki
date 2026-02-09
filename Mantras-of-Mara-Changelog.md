@@ -20,7 +20,38 @@ Save compatibility depends on **which number changes** between releases.
 
 ---
 
-# MOM 1.0.0 (WORK IN PROGRESS)
+# MOM 1.0.1 (Updated - 02.09.2026)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+NONE
+
+---
+
+## Updates
+
+NONE
+
+---
+
+## Removals 
+
+NONE
+
+---
+
+## Tweaks
+
+- Added [CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/30174).ini file to `MOM - MCM and INI Settings` with appropriate keybinds set (resolves issue with overlapping keybninds)
+
+---
+
+# MOM 1.0.0 (Updated - 02.08.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
