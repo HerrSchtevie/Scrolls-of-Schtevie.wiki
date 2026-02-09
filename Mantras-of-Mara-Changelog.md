@@ -47,7 +47,7 @@ NONE
 
 ## Tweaks
 
-- Added [CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/30174).ini file to `MOM - MCM and INI Settings` with appropriate keybinds set (resolves issue with overlapping keybninds)
+- Added [CBBE 3BA](https://www.nexusmods.com/skyrimspecialedition/mods/30174).ini file to `MOM - MCM and INI Settings` with appropriate keybinds set by default (resolves issue with overlapping keybinds)
 
 ---
 
