@@ -122,7 +122,7 @@ Use these alongside the list-specific guides for the best experience.
 
 ---
 
-## 💫 Mantras of Mara (MOM) - Work in Progress
+## 💫 Mantras of Mara (MOM)
 > *“Whispered Words Become Eternal Bonds.”*
 
 <p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/pictures/MOM%20book.png" width="850"/> </p>
