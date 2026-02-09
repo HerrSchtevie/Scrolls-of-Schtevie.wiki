@@ -37,7 +37,7 @@ Additional lists are currently in development. For more information on each proj
 
 ## 📚 Scrolls of Schtevie Guides
 
-Some guides apply across **all four modlists** — whether you walk the path of Order, Faith, the Hunt, Love, or Desire.  
+Some guides apply across **all four modlists** authored by Herr Schtevie — whether you walk the path of Order, Faith, the Hunt, or Love.  
 These resources cover universal tools, troubleshooting, and gameplay systems that every traveler will need.  
 
 > **Disclaimer:**  
