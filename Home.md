@@ -1,13 +1,13 @@
-# 📜 Scrolls of Schtevie
+# 📜 The Modding Bordello
 > *"Knowledge written in blood and bound in Order."*
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/pictures/SOS%20Scroll.png" alt="SOS Scroll" width="768"/>
+  <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/TMB%20Cover.png" alt="SOS Scroll" width="768"/>
 </p>
 
 <div align="center">
 
-Welcome to the official wiki for the Scrolls of Schtevie — the central archive for all modlists curated by Herr Schtevie.  
+Welcome to the official wiki for The Modding Bordello — the central archive for all Bordello modlists.  
 
 Each modlist has its own tailored installation guide, overview, and support resources. Choose your journey below:  
 
