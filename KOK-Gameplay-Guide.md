@@ -105,8 +105,7 @@ Each armor has been integrated into the world. You will need to:
 - Loot them from bandits
 - Find them in new chests found in dungeons
 
-A full list of modded armors/weapons and where they are can be found here:  
-[here]()
+A full list of modded armors/weapons and where they are can be found [here](https://docs.google.com/spreadsheets/d/1yJYGXcw9BTZMYhlfvNt4kRq1MNXQKaVK2gKdT68Ii6s/edit?usp=sharing)  
 
 ---
 
