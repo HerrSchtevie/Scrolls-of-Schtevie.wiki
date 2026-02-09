@@ -365,8 +365,8 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 When starting a **brand-new character** in **Hymns of Hircine**, keep these things in mind.
 
 - **MCM Recorder prompts:**  
-  During the initial startup, you may see an MCM Recorder failure prompt.  
-  If a prompt fails, select **Retry**.
+  During the initial startup, you may see a MCM Recorder failure prompt.  
+  Select **Retry** if this happens.
 
 - **Last Seed status bars on first load:**  
   On a new save, **Last Seed status bars may appear at the bottom of the screen**, even though they are disabled by default.  
