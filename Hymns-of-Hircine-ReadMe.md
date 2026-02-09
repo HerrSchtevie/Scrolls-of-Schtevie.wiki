@@ -358,7 +358,32 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
   -    Again, this guidance applies to all Skyrim configurations, not just JOJ.
 
 - To reduce the number of reloads you’ll need to perform, the list includes the Shadow of Skyrim death alternative mod. While it won’t prevent every death, it will minimize situations where you’re forced to reload. Feel free to use a different death alternative if you prefer.
- 
+
+
+### 6. **New Character Startup Procedures**
+
+When starting a **brand-new character** in **Hymns of Hircine**, keep these things in mind.
+
+- **MCM Recorder prompts:**  
+  During the initial startup, you may see an MCM Recorder failure prompt.  
+  If a prompt fails, select **Retry**.
+
+- **Last Seed status bars on first load:**  
+  On a new save, **Last Seed status bars may appear at the bottom of the screen**, even though they are disabled by default.  
+  This is expected behavior on first load.
+
+- **Exit the start room, then relog:**  
+  After leaving the start room, **save your game, exit to desktop, and relaunch**.  
+  This relog is required by the SSSO3 start-up procedures specified in the [HOH Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/HOH-Gameplay-Guide#-skyrim-save-system-overhaul-3).
+
+- **Verify Last Seed and Frostfall MCMs:**  
+  After relaunching, open the MCM menu.  
+  If **Last Seed** and/or **Frostfall** do not appear, navigate to:  
+  `MCM > Configure (at the top) > Reset MCM`  
+  The missing MCMs will then appear as expected.
+
+These steps are part of the intended first-time setup process.
+
 ---
 
 ### 🛠️ Additional Notes
