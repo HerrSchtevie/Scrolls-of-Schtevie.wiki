@@ -20,6 +20,37 @@ Save compatibility depends on **which number changes** between releases.
 
 ---
 
+# MOM 1.0.2 (Updated - 02.09.2026)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+NONE
+
+---
+
+## Updates
+
+Changed version of [FunnyBizness (v25) SLAL Pack by Shashankie v12.0](https://www.loverslab.com/files/file/2702-funnybizness-v25-slal-pack-by-shashankie/) to resolve download errors
+
+---
+
+## Removals 
+
+NONE
+
+---
+
+## Tweaks
+
+NONE
+
+---
+
 # MOM 1.0.1 (Updated - 02.09.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
