@@ -30,6 +30,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Additions
 
 [Immersive Wenches SE 2 - Sexlab patch](https://www.nexusmods.com/skyrimspecialedition/mods/152982)  
+[The Naked Dragon (Sexlab)](https://www.nexusmods.com/skyrimspecialedition/mods/94940?tab=files&file_id=642393&nmm=1)  
+[The Nasty Pine - (Sexlab)](https://www.nexusmods.com/skyrimspecialedition/mods/138504?tab=files&file_id=639560&nmm=1)  
+[The Rift's Rest (Sexlab)](https://www.nexusmods.com/skyrimspecialedition/mods/75649?tab=files&file_id=581661&nmm=1)  
 
 ---
 
@@ -41,7 +44,7 @@ NONE
 
 ## Removals 
 
-NONE
+[Immersive wenches - Sexlab patch](https://www.nexusmods.com/skyrimspecialedition/mods/70349)  
 
 ---
 
