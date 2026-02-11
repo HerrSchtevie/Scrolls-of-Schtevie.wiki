@@ -20,6 +20,40 @@ Save compatibility depends on **which number changes** between releases.
 
 ---
 
+# MOM 1.0.3 (Updated - 02.10.2026)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+NONE
+
+---
+
+## Updates
+
+NONE
+
+---
+
+## Removals 
+
+NONE
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches 
+   - `MOM - Landscape Patch - Whiterun Outskirts.esp`  
+   - `MOM - Landscape Patch - Whiterun Exterior Carriage.esp`  
+   - `SOS - Book of Origins Lux Patch.esp`   
+
+---
+
 # MOM 1.0.2 (Updated - 02.09.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
