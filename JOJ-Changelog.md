@@ -20,6 +20,40 @@ Save compatibility depends on **which number changes** between releases.
 
 ---
 
+# JOJ 5.1.2 (Updated - 02.10.2026)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+NONE
+
+---
+
+## Updates
+
+NONE
+
+---
+
+## Removals 
+
+NONE
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches 
+   - `JOJ - Landscape Patch - Whiterun Outskirts.esp`  
+   - `JOJ - Landscape Patch - Whiterun Exterior Carriage.esp`  
+   - `SOS - Book of Origins Lux Patch.esp`   
+
+---
+
 # JOJ 5.1.1 (Updated - 02.09.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
@@ -49,8 +83,6 @@ NONE
 
 - Removed unnecessary MCM Recorder .json from `JOJ - MCM and INI Settings` that was causing errors
 - Consolidated [Bathing In Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/135288) MCM Recorder .json into one file 
-
----
 
 ---
 
