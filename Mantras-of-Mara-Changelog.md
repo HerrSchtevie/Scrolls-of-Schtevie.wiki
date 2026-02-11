@@ -51,6 +51,7 @@ NONE
    - `MOM - Landscape Patch - Whiterun Outskirts.esp`  
    - `MOM - Landscape Patch - Whiterun Exterior Carriage.esp`  
    - `SOS - Book of Origins Lux Patch.esp`   
+   - `SOS - Mirele Bismath Bridge Fix.esp`  
 
 ---
 
