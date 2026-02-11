@@ -29,7 +29,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-NONE
+[Immersive Wenches SE 2 - Sexlab patch](https://www.nexusmods.com/skyrimspecialedition/mods/152982)  
 
 ---
 
