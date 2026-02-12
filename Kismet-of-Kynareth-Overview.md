@@ -37,7 +37,7 @@ Kismet of Kynareth was made from scratch, starting with zero mods, every mod has
 
 ## 📋 Features
 
-Kismet of Kynareth features a sweeping overhaul of the Skyrim visuals. This includes custom city overhaul mashups, full landscapes, flora, and fauna overhauls all integrated with Seasons (and Seasons Unfrozen). Parallel with the visuals, gameplay includes all the VICN mods, LOTD, Beyond Skyrim Bruma, The Rot Below, Sirenroot, Siege at Icemoth, Wyrmstooth, The Forgotten City, Sunhelm Survival, and many misc mods that have been re-balanced for Requiem. In the vein of balancing, you’ll notice the world balanced for Seasons. Winter will be bleak and brutal. Summer will be a time of beauty and abundance. Plan accordingly…
+Kismet of Kynareth features a sweeping overhaul of the Skyrim visuals. This includes custom city overhaul mashups, full landscapes, flora, and fauna overhauls all integrated with Seasons (and Seasons Unfrozen). Parallel with the visuals, gameplay includes all the VICN mods, LOTD, The Rot Below, Sirenroot, Siege at Icemoth, Wyrmstooth, The Forgotten City, Sunhelm Survival, and many misc mods that have been re-balanced for Requiem. In the vein of balancing, you’ll notice the world balanced for Seasons. Winter will be bleak and brutal. Summer will be a time of beauty and abundance. Plan accordingly…
 
 ## 💻 Requirements
 
