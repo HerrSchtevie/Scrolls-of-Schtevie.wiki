@@ -49,6 +49,8 @@ NONE
 
 - Added/edited the following custom patches 
    - `SOS - Lamb Recipe Fix.esp`   
+- Changed NPC Defeat percentage to 100% by default in Acheron MCM Recording to fix Hunter's Pride issue  
+- Fixed ultrawide MCM Recordings to play after the Scrolls of Love MCM Recording  
 
 ---
 
