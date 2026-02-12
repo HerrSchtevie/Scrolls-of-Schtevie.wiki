@@ -29,7 +29,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-[Nether's Follower Framework - Legacy Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/57022)  
+NONE
 
 ---
 
