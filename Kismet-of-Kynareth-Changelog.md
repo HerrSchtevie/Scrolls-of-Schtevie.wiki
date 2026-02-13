@@ -1,10 +1,104 @@
-# KOK — Version 0.2
+# KOK — Version 0.3
+
 > This is **not** a complete list of all changes.  
 > It highlights only the more notable or interesting updates.  
 >
 > The **MO2 modlist** remains the authoritative source for the full and exact modlist contents.
 
 ---
+##  Additions
+
+- [Velh'hira - WeelBones' Illia Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/171495)
+- [Menu and Load Smoke Removed for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/51986?tab=files)
+- [Majestic Dragons - Beauty](https://www.nexusmods.com/skyrimspecialedition/mods/120239)
+- [Normal Cabbage](https://www.nexusmods.com/skyrimspecialedition/mods/103042)
+- [Bersekyr ENB](https://www.nexusmods.com/skyrimspecialedition/mods/62381)
+- [Rudy ENB](https://www.nexusmods.com/skyrimspecialedition/mods/91675)
+- [M'rissi](https://www.nexusmods.com/skyrimspecialedition/mods/9666)
+- [Half-Khajiit](https://www.nexusmods.com/skyrimspecialedition/mods/28702)
+- [SMP Beast Tail]
+- [Race Compatability SKSE]
+- [Nether's Follower Framewwork](https://www.nexusmods.com/skyrimspecialedition/mods/55653)
+- [Song of the Green (Auri Follower) - Enhanced Voice Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/63787?tab=files)
+- [Ostim Standalone and Patches] i know, bummer.
+- [SK Fix all in one](https://www.nexusmods.com/skyrimspecialedition/mods/112174?tab=files)
+- [Purchasable CC Camping Supplies (CID)](https://www.nexusmods.com/skyrimspecialedition/mods/99636?tab=description)
+- [Amorous Adventures](https://www.nexusmods.com/skyrimspecialedition/mods/7305)
+- [Immersive wenches](https://www.nexusmods.com/skyrimspecialedition/mods/595)
+- [More Capital Whiterun Expansion patches](https://www.nexusmods.com/skyrimspecialedition/mods/85797?tab=description)
+- [Auto Input Switch](https://www.nexusmods.com/skyrimspecialedition/mods/54309?tab=files)
+- [Gamepad Plus Plus](https://www.nexusmods.com/skyrimspecialedition/mods/27007)
+- [Complete Controller Setup](https://www.nexusmods.com/skyrimspecialedition/mods/99978)
+- [3BA BodySlide Preset Cyrene Hourglass](https://www.nexusmods.com/skyrimspecialedition/mods/172303?tab=files)
+- [Skyrim Souls RE, Enabled by default, can be disabled](https://www.nexusmods.com/skyrimspecialedition/mods/27859?tab=description)
+- [Smart NPC Potions](https://www.nexusmods.com/skyrimspecialedition/mods/40102)
+- [First Person FOV SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/172417)
+- [Campfire](https://www.nexusmods.com/skyrimspecialedition/mods/667)
+- [Frostfall](https://www.nexusmods.com/skyrimspecialedition/mods/671)
+- [Alternate Perspective Reborn](https://www.nexusmods.com/skyrimspecialedition/mods/157405)
+- aloot more i forgot
+
+---
+
+##  Removals
+- [GoT Dragons - Skeleton](https://www.nexusmods.com/skyrimspecialedition/mods/79252)
+- [Dragon Combat Animations - Skeleton](https://www.nexusmods.com/skyrimspecialedition/mods/123113?tab=description)
+- [Everdamned](https://www.nexusmods.com/skyrimspecialedition/mods/162489)
+- [Vampire Feed Proxy](https://www.nexusmods.com/skyrimspecialedition/mods/72911?tab=description)
+- [Actor Valur Generator](https://www.nexusmods.com/skyrimspecialedition/mods/84743)
+- [Read it Now, Not compatible with grab and throw](https://www.nexusmods.com/skyrimspecialedition/mods/168337)
+- [Requiem - Lock Bash Threshold Meter](https://www.nexusmods.com/skyrimspecialedition/mods/109661?tab=description)
+- [Follower Dialogue Expansion - Faendal](https://www.nexusmods.com/skyrimspecialedition/mods/130418)
+- [Beyond SKyrim Bruma and all it's Patches]
+- [Some CC Content] -> Bloodchill manor, Arcane Archer, Bonewolf, Bow of Shadows, Gallows Hall, Hendraheim, Myrwatch, Headman's Cleaver, Nchuanthumz, Chrysamere, Goldbrand, Nix-Hound, Pets of Skyrim, CC Backpacks
+- [True Flasks NG, This will be added back later](https://www.nexusmods.com/skyrimspecialedition/mods/170374)
+
+---
+
+##  Tweaks
+- Compressed and packed some texture mods into BSAs
+- Disabled sunhelm's cold widget
+- fixed missive board in falkreath
+- fixed auri console crash
+- fixed graypine goods freeze in falkreath
+- whiterun interior optimization
+- fixed dragon crash
+- Nerfed encounters during intro scene
+- fixed Kauz ENB
+- Added an easy mode -> No stamina consumption from actions, more stamina regen, more damage output, less damage recieved, weaker dragons
+- Fixed winter markarth pillar near gate
+- fixed winter markarth moss Rock Pile
+- Fixed Hircine statue in winter
+- MCM and INI Tweaks
+- made bnp female skin the default
+- tweaked amorous adventures to only be for a handful of npcs, will release list soon
+- immersive wenches appear only in taverns, no other features used.
+- fixed some winterswaps in riften
+- Removed helmets from all housecarls
+- fixed winter mossy rock
+- fixed savior's hide for female
+- removed iron falchion added by bs bruma 
+- fixed trees in paraglider landing
+- Fixed map crash in whiterun (hopefully)
+- Added Controller setup
+- fixed bench in falkreath
+- alooot more i forgot
+
+---
+
+## Known Issues
+- `Kaidan neck Seam`
+
+
+---
+
+# KOK — Version 0.2
+
+<details>
+<summary><strong>Show / Hide full changelog</strong></summary>
+
+<br>
+
 ##  Additions
 
 - [Kaidan 2](https://www.nexusmods.com/skyrimspecialedition/mods/19075)
@@ -60,6 +154,7 @@
 - `disable turn?`
 - `icon bit messed up`
 
+</details>
 
 
 # KOK — Version 0.1
@@ -69,12 +164,6 @@
 
 <br>
 
-> This is **not** a complete list of all changes.  
-> It highlights only the more notable or interesting updates.  
->
-> The **MO2 modlist** remains the authoritative source for the full and exact modlist contents.
-
----
 
 ## Additions
 
