@@ -1,4 +1,4 @@
-# KOK — Version 0.3
+# KOK — Version 0.4
 
 > This is **not** a complete list of all changes.  
 > It highlights only the more notable or interesting updates.  
