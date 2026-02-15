@@ -61,7 +61,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [JK's Solitude Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/103209)  
 [Ancient AF Windhelm Complex Material and PBR](https://www.nexusmods.com/skyrimspecialedition/mods/132706)  
 [JK's Windhelm Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/86975)  
-Anga's Mill - Cities of the North Addon Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/64685)  
+[Anga's Mill - Cities of the North Addon Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/64685)  
 [Half-Moon Mill - Cities of the North Addon Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/64522)  
 [The Great City of Winterhold Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/74560)  
 [Cities of the North - Dawnstar Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/30885)  
