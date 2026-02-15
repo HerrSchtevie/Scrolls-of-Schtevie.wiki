@@ -36,7 +36,11 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Updates
 
-NONE
+[Northern Roads - Collision and Placement Fix](https://www.nexusmods.com/skyrimspecialedition/mods/112554)  
+[Northern Roads Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/77386)  
+[Northern Roads - Patches Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/77893)  
+[Northern Roads Patch Collection - Addon Patches and Combos](https://www.nexusmods.com/skyrimspecialedition/mods/91969)  
+[Northern Concept - Northern Roads](https://www.nexusmods.com/skyrimspecialedition/mods/107975)  
 
 ---
 
