@@ -43,6 +43,7 @@ NONE
 ## Removals 
 
 [Female Skeleton hkx](https://www.nexusmods.com/skyrimspecialedition/mods/82745?tab=files&file_id=460065&nmm=1)  
+[Immersive Dialogue Expansion - Whiterun](https://www.nexusmods.com/skyrimspecialedition/mods/149724)  
 
 ---
 
