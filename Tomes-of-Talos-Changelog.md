@@ -49,11 +49,6 @@ NONE
 
 - Added/edited the following custom patches 
    - `SOS - Lamb Recipe Fix.esp`   
-- Sorted all armors & clothing mods into a cleaner format with the following separators:
-   - `New Armors & Clothing - Immersive`   
-   - `New Armors & Clothing - Exotic`   
-   - `Vanilla Replacers & Addons`  
-   - `SOS Armor & Clothing Distribution`  
 - General reorganization on MO2 separators  
 
 ---
