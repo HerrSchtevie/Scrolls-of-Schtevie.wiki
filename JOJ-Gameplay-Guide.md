@@ -22,7 +22,7 @@ Let the path of Order guide you.
 4. 🧑‍🎨 [Face & Appearance Issues](#-face--appearance-issues)
 5. 🗺️ [Map Marker Issues](#-map-marker-issues)
 6. 🏃 [Change Dodge Key](#-change-dodge-key)
-7. 💀 [Acheron Death Alternative](#-acheron-death-alternatives)
+7. 💀 [Shadow of Skyrim Death System](#-shadow-of-skyrim-death-system)
 8. 🗡️ [Attacking Innocents](#-attacking-innocents)
 9. ✅ [Conclusion](#-conclusion)
 
@@ -314,28 +314,11 @@ Make sure to replace `[your desired key's scancode]` with the actual scancode of
 
 ---
 
-## 💀 Acheron Death Alternative
+## 💀 Shadow of Skyrim Death System
 
-**Journals of Jyggalag** uses **[Acheron – A Combat Death Alternative Framework](https://www.nexusmods.com/skyrimspecialedition/mods/108159)** by default.
+**Journals of Jyggalag** uses **[Shadow of Skyrim - Nemesis and Alternative Death System](https://www.nexusmods.com/skyrimspecialedition/mods/65136)** by default.
 
-Acheron enhances hostile encounters by introducing a **Defeat State** system rather than relying on traditional death. This only applies to **combat scenarios**—non-hostile damage (e.g. falling, traps, or scripted kills) and executions (like killmoves) **can still result in true death**.
-
-Rather than forcing a player to reload every time they're downed, Acheron provides a flexible way to manage defeat, allowing for greater immersion, challenge, and narrative flexibility.
-
----
-
-#### ⚙️ Acheron Defeat Triggers
-
-Acheron uses multiple configurable systems to determine when the player (or NPCs) should be defeated instead of dying:
-
-- **Lethal Trigger**  
-  Prevents a lethal hit from killing you outright. Instead, you're defeated and enter a downed state. This can be customized separately for the player and NPCs.
-
-- **Trauma Trigger**  
-  Calculates stagger potency and attack direction to simulate being overwhelmed or knocked out, even before reaching 0 HP. Factors like perks, blocking, and stagger multipliers are fully considered. Not enabled by default.
-
-- **Exposed Trigger**  
-  Based on how much armor you're wearing. Less armor increases the chance of being defeated. Ideal for users with **Armor Break** or **strip-based mods**, though Acheron includes a minimal armor-stripping feature for everyone. Not enabled by default.
+Please review the modpage for more detail.
 
 ---
 
