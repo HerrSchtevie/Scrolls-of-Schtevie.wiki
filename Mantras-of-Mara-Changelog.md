@@ -49,6 +49,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [The Great Village of Kynesgrove Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/42957)  
 [The Great Town of Ivarstead SSE](https://www.nexusmods.com/skyrimspecialedition/mods/34505)  
 [The Great Town of Ivarstead Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/36380)  
+[JK's Whiterun Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/78351)  
 
 ---
 
