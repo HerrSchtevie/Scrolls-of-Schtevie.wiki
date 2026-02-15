@@ -1,14 +1,14 @@
-# Journals of Jyggalag Gameplay Guide
+# Tomes of Talos Gameplay Guide
 
 ## 📖 Introduction
 
 Welcome, Seeker of Order.
 
-This guide is your comprehensive companion to the **Journals of Jyggalag** modlist for Skyrim. It provides essential information to help you navigate the early game, understand the systems and mechanics at play, and fully enjoy the carefully curated experience this list offers.
+This guide is your comprehensive companion to the **Tomes of Talos** modlist for Skyrim. It provides essential information to help you navigate the early game, understand the systems and mechanics at play, and fully enjoy the carefully curated experience this list offers.
 
 Whether you are a first-time player or a returning champion of Tamriel, this guide covers everything from character creation and combat mechanics to questing and troubleshooting. It is strongly recommended that you read through at least the **Character Creation and Progression** section before starting your journey.
 
-All information here is accurate to the latest release of the modlist and assumes no additional modifications. For additional support, updates, and discussion, please join the official **Journals of Jyggalag Discord server**.
+All information here is accurate to the latest release of the modlist and assumes no additional modifications. For additional support, updates, and discussion, please join the official **Tomes of Talos Discord server**.
 
 Let the path of Order guide you.
 
