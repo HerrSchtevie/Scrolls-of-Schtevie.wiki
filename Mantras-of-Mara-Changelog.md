@@ -20,7 +20,7 @@ Save compatibility depends on **which number changes** between releases.
 
 ---
 
-# MOM 1.1.0 (WORK IN PROGRESS)
+# MOM 2.0.0 (WORK IN PROGRESS)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
@@ -29,7 +29,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-NONE
+[PPA - Procedural Penis Animations](https://www.nexusmods.com/skyrimspecialedition/mods/172002)  
+[Follower Dialogue Expansion - Olfina Gray-Mane](https://www.nexusmods.com/skyrimspecialedition/mods/172562)  
 
 ---
 
@@ -41,7 +42,8 @@ NONE
 
 ## Removals 
 
-NONE
+[Female Skeleton hkx](https://www.nexusmods.com/skyrimspecialedition/mods/82745?tab=files&file_id=460065&nmm=1)  
+[Immersive Dialogue Expansion - Whiterun](https://www.nexusmods.com/skyrimspecialedition/mods/149724)  
 
 ---
 
@@ -51,6 +53,12 @@ NONE
    - `SOS - Lamb Recipe Fix.esp`   
 - Changed NPC Defeat percentage to 100% by default in Acheron MCM Recording to fix Hunter's Pride issue  
 - Fixed ultrawide MCM Recordings to play after the Scrolls of Love MCM Recording  
+- Sorted all armors & clothing mods into a cleaner format with the following separators:
+   - `New Armors & Clothing - Immersive`   
+   - `New Armors & Clothing - Exotic`   
+   - `Vanilla Replacers & Addons`  
+   - `SOS Armor & Clothing Distribution`  
+- General reorganization on MO2 separators  
 
 ---
 
