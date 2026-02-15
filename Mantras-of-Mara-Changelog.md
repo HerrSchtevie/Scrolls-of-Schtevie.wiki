@@ -43,13 +43,25 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Northern Concept - Northern Roads](https://www.nexusmods.com/skyrimspecialedition/mods/107975)  
 [JK's Raven Rock Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/143840)  
 [Khajiit Has Tents](https://www.nexusmods.com/skyrimspecialedition/mods/119847)  
-[City Trees - Skyrim Special Edition](https://www.nexusmods.com/skyrimspecialedition/mods/35546)  
+[City Trees](https://www.nexusmods.com/skyrimspecialedition/mods/35546)  
 [The Great Town of Karthwasten SSE](https://www.nexusmods.com/skyrimspecialedition/mods/33032)  
 [The Great Town of Karthwasten Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/37471)  
 [The Great Village of Kynesgrove Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/42957)  
 [The Great Town of Ivarstead SSE](https://www.nexusmods.com/skyrimspecialedition/mods/34505)  
 [The Great Town of Ivarstead Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/36380)  
 [JK's Whiterun Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/78351)  
+[Stony AF Markarth Complex Material and PBR](https://www.nexusmods.com/skyrimspecialedition/mods/127407)  
+[JK’s Markarth Outskirts - Skyrim Special Edition](https://www.nexusmods.com/skyrimspecialedition/mods/93006)  
+[Skyking Riften Complex Parallax Texture Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/118714)  
+[FYX - The Temple of Mara](https://www.nexusmods.com/skyrimspecialedition/mods/73063)  
+[JK’s Riften Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/90864)  
+[RYFTEN DOWN - A little addition to the Riften canal](https://www.nexusmods.com/skyrimspecialedition/mods/60670)  
+[RYFTEN DOWN - Interesting NPCs (3DNPC) Patch](https://www.nexusmods.com/skyrimspecialedition/mods/90202)  
+[HFs - Riften Plaza well 3D trellis](https://www.nexusmods.com/skyrimspecialedition/mods/126669)  
+[JK's Solitude Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/103209)  
+[Ancient AF Windhelm Complex Material and PBR](https://www.nexusmods.com/skyrimspecialedition/mods/132706)  
+[JK's Windhelm Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/86975)  
+
 
 ---
 
