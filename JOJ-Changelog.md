@@ -30,6 +30,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Additions
 
 [PPA - Procedural Penis Animations](https://www.nexusmods.com/skyrimspecialedition/mods/172002)  
+[Follower Dialogue Expansion - Olfina Gray-Mane](https://www.nexusmods.com/skyrimspecialedition/mods/172562)  
 
 ---
 
