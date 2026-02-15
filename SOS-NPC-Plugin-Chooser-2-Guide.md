@@ -118,7 +118,7 @@ This site provides searchable previews for many NPC overhauls, which can help gu
 
 ### 4) Booting NPC Plugin Chooser 2  
 
-Before booting NPC2, you must disable everything in the **Outputs** plugin group, otherwise NPC2 will try to incorporate things in this group. 
+Before booting NPC2, you must disable everything in the **Outputs** plugin group, otherwise NPC2 will try to incorporate things in this group. (Do NOT disable the Output **mods**, as this will destroy your plugin order.)
 
 ![image](https://github.com/user-attachments/assets/3cc25878-a064-4a23-8cc8-428738eee9ac)  
 
