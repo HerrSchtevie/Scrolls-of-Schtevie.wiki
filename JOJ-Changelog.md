@@ -20,7 +20,7 @@ Save compatibility depends on **which number changes** between releases.
 
 ---
 
-# JOJ 5.2.0 (WORK IN PROGRESS)
+# JOJ 6.0.0 (WORK IN PROGRESS)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
@@ -49,6 +49,11 @@ NONE
 
 - Added/edited the following custom patches 
    - `SOS - Lamb Recipe Fix.esp`   
+- Sorted all armors & clothing mods into a more clean format with the following separators:
+   - `New Armors & Clothing - Immersive`   
+   - `New Armors & Clothing - Exotic`   
+   - `Vanilla Replacers & Addons`  
+   - `SOS Armor & Clothing Distribution`  
 
 ---
 
