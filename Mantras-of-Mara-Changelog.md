@@ -61,6 +61,27 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [JK's Solitude Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/103209)  
 [Ancient AF Windhelm Complex Material and PBR](https://www.nexusmods.com/skyrimspecialedition/mods/132706)  
 [JK's Windhelm Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/86975)  
+Anga's Mill - Cities of the North Addon Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/64685)  
+[Half-Moon Mill - Cities of the North Addon Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/64522)  
+[The Great City of Winterhold Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/74560)  
+[Cities of the North - Dawnstar Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/30885)  
+[Cities of the North - Morthal Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/34228)  
+[Cities of the North - Falkreath Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/56734)  
+[Whiterun Exteriors Patch Collection (JK - Ryn's - Capital)](https://www.nexusmods.com/skyrimspecialedition/mods/78920)  
+[JK's Markarth Outskirts Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/95750)  
+[JK's Riften Outskirts Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/91642)  
+[JK's Solitude Outskirts Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/103927)  
+[JK's Windhelm Outskirts Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/87964)  
+[Praedy's College of Winterhold - SE](https://www.nexusmods.com/skyrimspecialedition/mods/46334)  
+[ECPLW -ENB Complex Particle Lights for Windows-](https://www.nexusmods.com/skyrimspecialedition/mods/85416)  
+[Orc Settlements Enhanced](https://www.nexusmods.com/skyrimspecialedition/mods/28566)  
+[Skyking Signs](https://www.nexusmods.com/skyrimspecialedition/mods/112902)  
+[Skyking Unique Signs](https://www.nexusmods.com/skyrimspecialedition/mods/114940)  
+[Nordic Stonewall Terraces](https://www.nexusmods.com/skyrimspecialedition/mods/115210)  
+[Nordic Farmfield Stonewalls](https://www.nexusmods.com/skyrimspecialedition/mods/157788)  
+[Diverse Chicken Coops - Base Object Swapper](https://www.nexusmods.com/skyrimspecialedition/mods/152612)  
+[Praedy's Soul Cairn - SE](https://www.nexusmods.com/skyrimspecialedition/mods/66261)  
+
 
 
 ---
