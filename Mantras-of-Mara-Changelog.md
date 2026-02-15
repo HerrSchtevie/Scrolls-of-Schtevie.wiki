@@ -41,6 +41,14 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Northern Roads - Patches Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/77893)  
 [Northern Roads Patch Collection - Addon Patches and Combos](https://www.nexusmods.com/skyrimspecialedition/mods/91969)  
 [Northern Concept - Northern Roads](https://www.nexusmods.com/skyrimspecialedition/mods/107975)  
+[JK's Raven Rock Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/143840)  
+[Khajiit Has Tents](https://www.nexusmods.com/skyrimspecialedition/mods/119847)  
+[City Trees - Skyrim Special Edition](https://www.nexusmods.com/skyrimspecialedition/mods/35546)  
+[The Great Town of Karthwasten SSE](https://www.nexusmods.com/skyrimspecialedition/mods/33032)  
+[The Great Town of Karthwasten Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/37471)  
+[The Great Village of Kynesgrove Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/42957)  
+[The Great Town of Ivarstead SSE](https://www.nexusmods.com/skyrimspecialedition/mods/34505)  
+[The Great Town of Ivarstead Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/36380)  
 
 ---
 
