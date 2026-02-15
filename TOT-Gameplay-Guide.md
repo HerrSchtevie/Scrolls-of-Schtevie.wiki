@@ -22,7 +22,7 @@ Let the path of Order guide you.
 4. 🧑‍🎨 [Face & Appearance Issues](#-face--appearance-issues)
 5. 🗺️ [Map Marker Issues](#-map-marker-issues)
 6. 🏃 [Change Dodge Key](#-change-dodge-key)
-7. 💀 [Shadow of Skyrim - Nemesis and Alternative Death System](#-shadow-of-skyrim-nemesis-and-alternate-death)
+7. 💀 [Shadow of Skyrim Death System](#-shadow-of-skyrim-death-system)
 8. 🗡️ [Attacking Innocents](#-attacking-innocents)
 9. ✅ [Conclusion](#-conclusion)
 
@@ -314,7 +314,7 @@ Make sure to replace `[your desired key's scancode]` with the actual scancode of
 
 ---
 
-## 💀 Shadow of Skyrim - Nemesis and Alternative Death System
+## 💀 Shadow of Skyrim Death System
 
 **Tomes of Talos** uses **[Shadow of Skyrim - Nemesis and Alternative Death System](https://www.nexusmods.com/skyrimspecialedition/mods/65136)** by default.
 
