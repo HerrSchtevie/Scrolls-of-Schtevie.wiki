@@ -54,6 +54,7 @@ NONE
    - `New Armors & Clothing - Exotic`   
    - `Vanilla Replacers & Addons`  
    - `SOS Armor & Clothing Distribution`  
+- General reorganization on MO2 separators  
 
 ---
 
