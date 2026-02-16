@@ -1,4 +1,4 @@
-# KOK — Version 0.4
+# KOK — Version 1.0b
 
 > This is **not** a complete list of all changes.  
 > It highlights only the more notable or interesting updates.  
@@ -7,6 +7,79 @@
 
 ---
 ##  Additions
+
+- [Requiem - Exhaustion and Stamina Fix](https://www.nexusmods.com/skyrimspecialedition/mods/170787)
+- [Petite to Plenty](https://www.nexusmods.com/skyrimspecialedition/mods/82745?tab=description)
+- [Custom Skills Menu - A Custom Skills Framework Unified Menu](https://www.nexusmods.com/skyrimspecialedition/mods/62423?tab=files)
+- [ADXP MCO Attack Data Transition Fix (ADTF)](https://www.nexusmods.com/skyrimspecialedition/mods/135316)
+- [MCO - First Person Patch](https://www.nexusmods.com/skyrimspecialedition/mods/113670)
+- [MCO - ADXP Unarmed (Barehand) PowerAttack fix](https://www.nexusmods.com/skyrimspecialedition/mods/93294)
+- [Attack - MCO - ADXP 1st Person DW Attack Fix](https://www.nexusmods.com/skyrimspecialedition/mods/104039)
+
+---
+
+##  Removals
+- [Oblivion Interaction Icons](https://www.nexusmods.com/skyrimspecialedition/mods/52743)
+- [Val serano Leaps of faith Patch, its changing too much navmesh for no reason]
+- [Fertility Mode Reloaded, Messing with SSSO3](https://www.nexusmods.com/skyrimspecialedition/mods/165569)
+- [It Came From Akavir (nav conflicts)](https://www.nexusmods.com/skyrimspecialedition/mods/155449?tab=description)
+- [CINEMA - Dynamic Combat Letterboxes](https://www.nexusmods.com/skyrimspecialedition/mods/171912)
+- [ADXP MCO 1.6.0.6 Bug Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/117275)
+---
+
+##  Tweaks
+- Fixed Imperial sword damage
+- removed some carriage spawn points
+- fixed riverwood seam
+- more mcm tweaking
+- fixed lotd fissure
+- fixed riverwood Landscape
+- tweaked sunhelm default values
+- disabled sunhelm in easy mode
+- removed cistern in riverwood
+- Remove "fairy info" letter from inventory on startup
+- fixed campfire and frostfall settings
+- fixed silent moon camp tree
+- Hidden Bathing in Skyrim's Not Dirty effect from magic menu.
+- Added More starter Choices, Thanks to SparkleDemon. 
+- Fixed some more solitude ground meshes in winter (still needs a bit more work)
+- Fixed walking stick placement and animation
+- Patched custom races for requiem
+- Fixed stuck in dialogue bug
+- Fixed some summer season swaps
+- Fixed npcs freezing when using sword and shield, Sprinting light attacks requires a perk now.
+- Fixed Intro Scene Crash, thanks to SparkleDemon.
+- easy mode will have 100 Starting choices credits.
+- Fixed Horker Textures
+- Fixed Dreynos Cabin Lux Shadows.
+- Fixed floating bush in markarth
+- Fixed Scrap
+- Fixed Ivarstead Invis Bridge in Winter.
+- Converted (Hopefully) all available armors to UBE.
+- Fixed Kaidan neck seam, thanks to rynfri the goaaaaaaaat
+---
+
+## Known Issues
+
+---
+
+
+# KOK — Version 0.4
+
+<details>
+<summary><strong>Show / Hide full changelog</strong></summary>
+
+<br>
+
+> This is **not** a complete list of all changes.  
+> It highlights only the more notable or interesting updates.  
+>
+> The **MO2 modlist** remains the authoritative source for the full and exact modlist contents.
+
+---
+##  Additions
+
+
 
 - [Velh'hira - WeelBones' Illia Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/171495)
 - [Menu and Load Smoke Removed for ENB](https://www.nexusmods.com/skyrimspecialedition/mods/51986?tab=files)
@@ -89,8 +162,7 @@
 ## Known Issues
 - `Kaidan neck Seam`
 
-
----
+</details>
 
 # KOK — Version 0.2
 
