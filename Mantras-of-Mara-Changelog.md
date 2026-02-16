@@ -97,6 +97,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 - Added/edited the following custom patches 
    - `SOS - Lamb Recipe Fix.esp`   
+- Removed the following custom patches
+   - `MOM - Northern Roads Grass Patch - Frozen Pool Fix.esp`
 - Changed NPC Defeat percentage to 100% by default in Acheron MCM Recording to fix Hunter's Pride issue  
 - Fixed ultrawide MCM Recordings to play after the Scrolls of Love MCM Recording  
 - Sorted all armors & clothing mods into a cleaner format with the following separators:
