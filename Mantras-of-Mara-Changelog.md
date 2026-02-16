@@ -60,6 +60,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [JK's Windhelm Outskirts Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/87964)  
 [JK's Windhelm Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/86975)  
 [Khajiit Has Tents 4k](https://www.nexusmods.com/skyrimspecialedition/mods/119847)  
+[Nature of the Wild Lands](https://www.nexusmods.com/skyrimspecialedition/mods/63604)  
+[Nature of the Wild Lands - Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/63604)  
 [Nordic Farmfield Stonewalls](https://www.nexusmods.com/skyrimspecialedition/mods/157788)  
 [Nordic Stonewall Terraces](https://www.nexusmods.com/skyrimspecialedition/mods/115210)  
 [Northern Concept - Northern Roads](https://www.nexusmods.com/skyrimspecialedition/mods/107975)  
