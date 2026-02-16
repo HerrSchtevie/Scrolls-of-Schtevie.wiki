@@ -1,6 +1,6 @@
 # 📖 Mantras of Mara (MOM) – Modlist Overview
 
-[Installation Guide](Mantras-of-Mara-ReadMe) • [Load Order Library](https://loadorderlibrary.com/lists/journals-of-jyggalag-2) • [Guides](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki) • [Discord](https://discord.gg/themoddingbordello)
+[Installation Guide](Mantras-of-Mara-ReadMe) • [Load Order Library](https://loadorderlibrary.com/lists/mantras-of-mara) • [Guides](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki) • [Discord](https://discord.gg/themoddingbordello)
 
 ---
 
