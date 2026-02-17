@@ -50,6 +50,7 @@ NONE
 - Added/edited the following custom patches 
    - `SOS - Lamb Recipe Fix.esp`   
 - General reorganization on MO2 separators  
+- Put SSSO3 `settings.nlset` into `TOT - MCM and INI Settings` so all settings are setup by default  
 
 ---
 
