@@ -105,6 +105,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `Vanilla Replacers & Addons`  
    - `SOS Armor & Clothing Distribution`  
 - General reorganization on MO2 separators  
+- Put SSSO3 `settings.nlset` into `MOM - MCM and INI Settings` so all settings are setup by default  
 
 ---
 
