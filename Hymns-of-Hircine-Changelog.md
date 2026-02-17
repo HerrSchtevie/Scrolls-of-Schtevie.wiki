@@ -31,8 +31,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [PPA - Procedural Penis Animations](https://www.nexusmods.com/skyrimspecialedition/mods/172002)  
 [Follower Dialogue Expansion - Olfina Gray-Mane](https://www.nexusmods.com/skyrimspecialedition/mods/172562)  
-[Skyrim Reputation](https://www.nexusmods.com/skyrimspecialedition/mods/22374?tab=files&file_id=117415&nmm=1)  
-[Skyrim Reputation - Wintersun Patch](https://www.nexusmods.com/skyrimspecialedition/mods/22374?tab=files&file_id=117438&nmm=1)  
 
 ---
 
