@@ -37,7 +37,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Updates
 
-NONE
+[Vayne Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/157005?tab=files&file_id=656380&nmm=1)  
 
 ---
 
