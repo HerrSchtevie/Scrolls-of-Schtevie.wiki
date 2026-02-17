@@ -57,6 +57,7 @@ NONE
    - `Vanilla Replacers & Addons`  
    - `SOS Armor & Clothing Distribution`  
 - General reorganization on MO2 separators  
+- Put SSSO3 `settings.nlset` into `HOH - MCM and INI Settings` so all settings are setup by default  
 
 ---
 
