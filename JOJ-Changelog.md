@@ -33,8 +33,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Follower Dialogue Expansion - Olfina Gray-Mane](https://www.nexusmods.com/skyrimspecialedition/mods/172562)  
 [FLM ini for Shadow of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/96722?tab=files&file_id=410747&nmm=1)  
 [FLM ini for Shadow of Skyrim - Forgotten City Locations Add-on](https://www.nexusmods.com/skyrimspecialedition/mods/96722?tab=files&file_id=410748&nmm=1)  
-[Skyrim Reputation](https://www.nexusmods.com/skyrimspecialedition/mods/22374?tab=files&file_id=117415&nmm=1)  
-[Skyrim Reputation - Wintersun Patch](https://www.nexusmods.com/skyrimspecialedition/mods/22374?tab=files&file_id=117438&nmm=1)  
 
 ---
 
