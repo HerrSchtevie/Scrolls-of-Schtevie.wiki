@@ -6,13 +6,20 @@
 
 ### 📎 Community
 
-| [Join our Discord](https://discord.gg/themoddingbordello) | [Join our Subreddit](https://www.reddit.com/r/themoddingbordello/) | [Support on Ko-fi](https://ko-fi.com/herrschtevie) |
-|:--:|:--:|:--:|
-| Join the Community | Public Discussion Hub | Buy Me a Coffee |
+<div align="center">
 
-| [View on Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/146771?tab=description) | [View Changelog](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Changelog) | [Load Order Library](https://loadorderlibrary.com/lists/journals-of-jyggalag-2) | [Watch on Twitch](https://www.twitch.tv/herrschtevie) |
+| [Join our Discord](https://discord.gg/themoddingbordello) | [Join our Subreddit](https://www.reddit.com/r/themoddingbordello/) | [Load Order Library](https://loadorderlibrary.com/lists/journals-of-jyggalag-2) | [Support on Ko-fi](https://ko-fi.com/herrschtevie) |
 |:--:|:--:|:--:|:--:|
-| View the Modlist | See Version History | View Full Load Order | Watch Live on Twitch |
+| Join the Community | Public Discussion Hub | View Full Load Order | Buy Me a Coffee |
+
+<br>
+
+| [View on Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/146771?tab=description) | [View Changelog](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Changelog) | [Watch on YouTube](https://www.youtube.com/@herrschtevie) | [Watch on Twitch](https://www.twitch.tv/herrschtevie) |
+|:--:|:--:|:--:|:--:|
+| View the Modlist | See Version History | Shorts & Updates | Watch Live on Twitch |
+
+</div>
+
 
 ---
 
