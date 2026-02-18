@@ -6,20 +6,29 @@
 
 ### 📎 Community
 
-<div align="center">
+<div align="center" style="width: 100%;">
 
-| [Join our Discord](https://discord.gg/themoddingbordello) | [Join our Subreddit](https://www.reddit.com/r/themoddingbordello/) | [Load Order Library](https://loadorderlibrary.com/lists/journals-of-jyggalag-2) | [Support on Ko-fi](https://ko-fi.com/herrschtevie) |
-|:--:|:--:|:--:|:--:|
-| Join the Community | Public Discussion Hub | View Full Load Order | Buy Me a Coffee |
+<table width="100%">
+<tr>
+<td align="center"><a href="https://discord.gg/themoddingbordello"><strong>Join our Discord</strong></a><br>Join the Community</td>
+<td align="center"><a href="https://www.reddit.com/r/themoddingbordello/"><strong>Join our Subreddit</strong></a><br>Public Discussion Hub</td>
+<td align="center"><a href="https://loadorderlibrary.com/lists/journals-of-jyggalag-2"><strong>Load Order Library</strong></a><br>View Full Load Order</td>
+<td align="center"><a href="https://ko-fi.com/herrschtevie"><strong>Support on Ko-fi</strong></a><br>Buy Me a Coffee</td>
+</tr>
+</table>
 
 <br>
 
-| [View on Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/146771?tab=description) | [View Changelog](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Changelog) | [Watch on YouTube](https://www.youtube.com/@herrschtevie) | [Watch on Twitch](https://www.twitch.tv/herrschtevie) |
-|:--:|:--:|:--:|:--:|
-| View the Modlist | See Version History | Shorts & Updates | Watch Live on Twitch |
+<table width="100%">
+<tr>
+<td align="center"><a href="https://www.nexusmods.com/skyrimspecialedition/mods/146771?tab=description"><strong>View on Nexus Mods</strong></a><br>View the Modlist</td>
+<td align="center"><a href="https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Changelog"><strong>View Changelog</strong></a><br>See Version History</td>
+<td align="center"><a href="https://www.youtube.com/@herrschtevie"><strong>Watch on YouTube</strong></a><br>Shorts & Dev Clips</td>
+<td align="center"><a href="https://www.twitch.tv/herrschtevie"><strong>Watch on Twitch</strong></a><br>Watch Live on Twitch</td>
+</tr>
+</table>
 
 </div>
-
 
 ---
 
