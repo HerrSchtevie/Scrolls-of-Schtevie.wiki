@@ -19,13 +19,62 @@ https://www.youtube.com/watch?v=fG7D8meR0cY
 
 ---
 
+## Before you begin
+Mods customization:
+Scroll the on the left panel of mo2, you will find a Customization seperator followed by things you can customize in the modlist:
+![alt text](image-1.png)
+
+All the customizations MUST be made on a new save file!
+
+Controller Setup:
+enable every mod in this seperator if you plan on playing with a controller.
+
+Skyrim Souls RE:
+Disable everything in this seperator if you want to bring back pausing of menus.
+
+Racemenu Presets:
+Add the presets you want to use here.
+
+Outfit Distribution Customization:
+- KoK - Bodyslide Output - Vanilla -> Enable this if you want all clothing to use vanilla models.
+- KoK - Custom Outfit Distribution -> Disable this to disable outfit distribution to NPCs.
+
+Dragon Claws Auto Unlock:
+- Either pick one of the auto unlock options, or disable it entirely.
+
+ENB Presets:
+- Pick your Preferable ENB Preset, Make sure to disable Cabbage ENB then clear overwrite, more options will be added in the future.
+
+Reshade:
+- Enable everything in this seperator if you want to use Reshade.
+
+Disable this if not using UBE:
+- if you are using any race other than UBE, disable the mod inside this seperator to fix Dirt textures.
+
+Vanilla Skill Leveling:
+- Enable the mod inside this seperator to use vanilla Skill leveling instead of static skill leveling.
+
+Difficulty:
+- Easy mode Settings -> Enable this mod to enable [Requiem Lite](https://www.nexusmods.com/skyrimspecialedition/mods/120272), this is VERY recommended if this is your first requiem playthrough.
+- Hard mode settings -> Enable this to play on higher difficulty.
+
+IMPORTANT: You will be notified in game to pick your difficulty as well, your choice in game HAS to match your choice in mod organizer.
+
+Once you're done, set your CPU affinity in mo2, make sure Kismet of Kynareth is seleted in the drop down in mo2 and run the game.
+---
+
 ## 🧬 Character Creation & Progression
 
+## Planning Ahead
+- It is recommended to have a build in mind before starting character creation, a lot of choices during and after character creation depend on the build you want to play with.
+
 ### Race Selection
-Your choice of race determines:
-- Racial bonuses
-- Standing Stone bonuses
-- Available deities for worship
+Custom Races:
+UBE:
+- currently, there are only female UBE Presets available, if a preset fails to load properly, double check that you selected the female gender in racemenu.
+- Picking a UBE race means that ONLY ube face AND body presets will work on it, loading presets has been organized accordingly.
+- the vanilla armor conversion for UBE is not the greatest, please report any issues with outfits in the "insert channel name" channel and we will slowly fix them, modded outfits and outfits added by console will be INGORED (use rule 11 channel)
+- other than these , other gameplay aspects are not changed.
 
 In addition to Requiem, KoK uses **Requiem - Races Redone**. Please check its details on its [Nexus page](https://www.nexusmods.com/skyrimspecialedition/articles/6669)    
 
@@ -42,44 +91,13 @@ Flow order:
 3. **[Starting Choices](https://www.nexusmods.com/skyrimspecialedition/mods/62901)** runs  
 4. Difficulty selection  
 5. Final message appears → movement enabled  
-6. Continue into **[Why I Came to Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/167166)**, and pick your preferred start at the golden idol  
-   
-
-> **Note to beta testers:**  
-> There is currently only **Normal** and **Hard** difficulty.  
-> To play on **Hard**, you must enable the **KoK - Hard Mode Settings** mod in MO2 first.  
-> This process will be fully automated in the future, and an Easy mode may be added.
 
 ---
 
 ### Starter Kits
 Starting Choices has been modified to contain mainly **[Starter Kits](https://www.nexusmods.com/skyrimspecialedition/mods/168445)**:  
 
-There are currently **4 Starter Kits** (with more to come in the future):
-
-- **Mage** — [Traveler Mage Outfit](https://www.nexusmods.com/skyrimspecialedition/mods/69394), a Conjure Familiar Scroll, Magicka Potions, and an Elsweyr Fondue.  
-
-- **Thief** — [New Leather Armor](https://www.nexusmods.com/skyrimspecialedition/mods/132069), a Hunting Bow, Arrows, an Iron Dagger, Stamina Potions, and Cabbage Potato Stew.  
-  
-- **Warrior (One Handed)** — [Rogue Nord Armor](https://www.nexusmods.com/skyrimspecialedition/mods/60304), Sword, and Shield, Health Potions, and Beef Stew.  
-  
-- **Warrior (Two Handed)** — Iron Armor, Boots, Greatsword, Health Potions, and Beef Stew.
-
----
-
-### Potions Overhaul (Important)
-Health, Stamina, and Magicka potions have been [completely overhauled](https://www.nexusmods.com/skyrimspecialedition/mods/170374):  
-
-- You will get health, stamina, and magicka potions by default at the start of the game
-- You **cannot craft or buy** these potions
-- Vanilla potions have been replaced with other effects
-- Using a potion will put it on cooldown
-
-**Gem of Deep Thirst** and **Gem of Swift Renewal** can be found in the world:  
-- Gem of Deep Thirst increases all potions’ restore percentage  
-- Gem of Swift Renewal increases all potions’ restoration rate  
-
-> This idea is completely experimental, and will be expanded on depending on how it plays out.
+There are currently **8 Starter Kits** , with one of them being locked behind easy mode, the items given by the starter kit are displayed in the item's description.
 
 ---
 
@@ -92,8 +110,19 @@ You can select your blessing in the starting room by using the **“Select Bless
 
 ## 🪨 Standing Stones
 KoK uses **[Birthsigns Redone](https://www.nexusmods.com/skyrimspecialedition/articles/6668)**:  
+Once you select your birthsign, you can not change it.
 
 You can select your birthsign in the starting room by using the **“Select Birthsign”** spell in the power menu.
+
+---
+
+## Notable MCMs to tweak:
+1) [Select your season](https://www.nexusmods.com/skyrimspecialedition/mods/64278): you can select which season to start in in this mcm.
+2) [Sunhelm](https://www.nexusmods.com/skyrimspecialedition/mods/39414): you can tweak survival aspects in this mcm (Hunger rate, Thirst rate, and Fatigue rate).
+3) [Frostfall](https://www.nexusmods.com/skyrimspecialedition/mods/671): you can tweak Cold rate from this mcm.
+4) [Smoothcam](https://www.nexusmods.com/skyrimspecialedition/mods/41252): you can select your prefered smoothcam preset in the Presets tab.
+5) [TK Dodge](https://www.nexusmods.com/skyrimspecialedition/mods/56956): to assign your dodge key.
+6) [One Click Power Attack NG](https://www.nexusmods.com/skyrimspecialedition/mods/60878): to assign your power attack key.
 
 ---
 
@@ -109,13 +138,6 @@ A full list of modded armors/weapons and where they are can be found [here](http
 
 ---
 
-## 🧛 Vampire Overhaul
-KoK uses **[Everdamned](https://www.nexusmods.com/skyrimspecialedition/mods/162489)** as its main vampire overhaul:  
-
-> This mod is experimental and will be removed/expanded on depending on feedback.
-
----
-
 ## ⚔️ Combat
 Combat has been completely overhauled with:
 - MCO
@@ -123,20 +145,19 @@ Combat has been completely overhauled with:
 - Simple Timed Block
 
 Notes:
-- To unlock dodging you need the corresponding perks in the Evasion or Heavy Armor perk tree.
-- Simple timed block will become stronger as you level your Block skill level *(still not implemented)*.
-- Completing certain quests will unlock stronger movesets for weapons *(still not implemented)*.
+- To unlock dodging you need the corresponding perks in the Evasion or Heavy Armor perk tree (does not apply to easy mode).
 
 ---
 
 ## 👤 OBody and Character Appearance
-- Once you have completed character setup, press **F10** and select a preset of your choice from the menu that appears.  
-  - If your modlist includes a copy of **The Firmament** in the starting room and you want to use it to choose your starting stone, do that **BEFORE** selecting body presets.
+- Once you have completed character setup, press **\** and select a preset of your choice from the menu that appears.
+  - only pick UBE presets if you are using the UBE race.  
   - You may change presets as much as you like.
   - If your clothing/armor fails to resize correctly, re-equipping it should solve it.
 
 - You can change body shapes for NPCs in the same way:
-  - Target them at close range and press **F10**
+  - Target them at close range and press **\**
+  - None of the npcs use UBE, make sure to scroll down and pick a 3BA Preset for npcs.
   - NPCs are assigned body shapes randomly from the available presets when first encountered, so the same NPC may look different between playthroughs.
 
 ---
@@ -180,7 +201,7 @@ Olenveld<br>
 The Forgotten City<br>
 Sirenroot<br>
 Sleepwalking Into a Nightmare<br>
-Siege at Icemoth<br>
+Siege at Icemoth<br>  
 Saints and Seducers Extended Cut<br>
 Penitus Oculatus
 </details>
@@ -188,10 +209,10 @@ Penitus Oculatus
 The following are tweaks that relate to gameplay:
 
 1) VICN mods’ starting requirements:
-- Dac0da ->
-- Vigilant ->
-- Glenmoril ->
-- Unsladd ->
+- Dac0da -> Be level 30
+- Vigilant -> Be level 30 and finish Dac0da
+- Glenmoril -> Be level 30, finish Discerning the Transmundane, Waking Nightmare, At the Summit of Apocrypha, Dac0da, and finally vigilant's scared anatomancer quest, then sleep.
+- Unsladd -> Be level 40, finish Dragon Slayer quest (Final Vanilla main Quest), Dac0da, Vigilant, and Glenmoril
 
 2) Legacy of the Dragonborn’s replicas have been heavily nerfed.  
 They serve the purpose of being used for displays only.  
