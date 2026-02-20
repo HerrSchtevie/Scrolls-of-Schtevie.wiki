@@ -147,7 +147,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Landscape Patch - The Shadow Stone.esp`  
    - `JOJ - Landscape Patch - Whiterun Exterior Carriage.esp`  
    - `JOJ - Landscape Patch - Whiterun Outskirts.esp`  
-   - `JOJ - Northern Roads Grass Patch - Frozen Pool Fix.esp`  
    - `TOT - Northern Roads Grass Patch - Frozen Pool Fix.esp`  
    - All previous landscape patches have now all been merged into Hold specific mega patches thanks to [Juntii](https://www.nexusmods.com/profile/Juntii?gameId=1704)!  
 - General reorganization on MO2 separators  
