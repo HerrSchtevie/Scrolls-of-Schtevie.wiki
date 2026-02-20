@@ -116,37 +116,37 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Landscape Patch - Winterhold.esp`  
 - Removed the following custom patches  
    - `JOJ - Cell Patch - Largashbur Fixes.esp`  
-   - `JOJ - Landscape Patch - 7k Steps.esp`  
-   - `JOJ - Landscape Patch - Alchemists Shack.esp`  
-   - `JOJ - Landscape Patch - Dawnstar Navmesh.esp`  
-   - `JOJ - Landscape Patch - Dayspring Canyon.esp`  
-   - `JOJ - Landscape Patch - Dragon Bridge.esp`  
-   - `JOJ - Landscape Patch - Elysium Estate.esp`  
-   - `JOJ - Landscape Patch - Falkreath Hold.esp`  
-   - `JOJ - Landscape Patch - Falkreath Longhouse Exterior.esp`  
-   - `JOJ - Landscape Patch - Granite Hill.esp`  
-   - `JOJ - Landscape Patch - Gray Fox Cowl.esp`  
-   - `JOJ - Landscape Patch - Hillgrund's Tomb.esp`  
-   - `JOJ - Landscape Patch - Honningbrew Bridge Fix.esp`  
-   - `JOJ - Landscape Patch - Ivarstead.esp`  
-   - `JOJ - Landscape Patch - Karthwasten.esp`  
    - `JOJ - Landscape Patch - Largashbur.esp`  
-   - `JOJ - Landscape Patch - Levelers Tower.esp`  
-   - `JOJ - Landscape Patch - Little Vivec.esp`  
-   - `JOJ - Landscape Patch - Markarth Outskirts.esp`  
-   - `JOJ - Landscape Patch - Raven Rock.esp`  
-   - `JOJ - Landscape Patch - Riften Outskirts.esp`  
-   - `JOJ - Landscape Patch - Riverwood Hill.esp`  
-   - `JOJ - Landscape Patch - Riverwood Tree.esp`  
-   - `JOJ - Landscape Patch - Riverwood.esp`  
-   - `JOJ - Landscape Patch - Robbers Gorge.esp`  
-   - `JOJ - Landscape Patch - Rorikstead.esp`  
-   - `JOJ - Landscape Patch - Solitude Arch.esp`  
-   - `JOJ - Landscape Patch - Solitude Underwater.esp`  
-   - `JOJ - Landscape Patch - The Pale.esp`  
-   - `JOJ - Landscape Patch - The Shadow Stone.esp`  
-   - `JOJ - Landscape Patch - Whiterun Exterior Carriage.esp`  
-   - `JOJ - Landscape Patch - Whiterun Outskirts.esp`  
+   - `MOM - Landscape Patch - 7k Steps.esp`  
+   - `MOM - Landscape Patch - Alchemists Shack.esp`  
+   - `MOM - Landscape Patch - Dawnstar Navmesh.esp`  
+   - `MOM - Landscape Patch - Dayspring Canyon.esp`  
+   - `MOM - Landscape Patch - Dragon Bridge.esp`  
+   - `MOM - Landscape Patch - Elysium Estate.esp`  
+   - `MOM - Landscape Patch - Falkreath Hold.esp`  
+   - `MOM - Landscape Patch - Falkreath Longhouse Exterior.esp`  
+   - `MOM - Landscape Patch - Granite Hill.esp`  
+   - `MOM - Landscape Patch - Gray Fox Cowl.esp`  
+   - `MOM - Landscape Patch - Hillgrund's Tomb.esp`  
+   - `MOM - Landscape Patch - Honningbrew Bridge Fix.esp`  
+   - `MOM - Landscape Patch - Ivarstead.esp`  
+   - `MOM - Landscape Patch - Karthwasten.esp`  
+   - `MOM - Landscape Patch - Levelers Tower.esp`  
+   - `MOM - Landscape Patch - Little Vivec.esp`  
+   - `MOM - Landscape Patch - Markarth Outskirts.esp`  
+   - `MOM - Landscape Patch - Raven Rock.esp`  
+   - `MOM - Landscape Patch - Riften Outskirts.esp`  
+   - `MOM - Landscape Patch - Riverwood Hill.esp`  
+   - `MOM - Landscape Patch - Riverwood Tree.esp`  
+   - `MOM - Landscape Patch - Riverwood.esp`  
+   - `MOM - Landscape Patch - Robbers Gorge.esp`  
+   - `MOM - Landscape Patch - Rorikstead.esp`  
+   - `MOM - Landscape Patch - Solitude Arch.esp`  
+   - `MOM - Landscape Patch - Solitude Underwater.esp`  
+   - `MOM - Landscape Patch - The Pale.esp`  
+   - `MOM - Landscape Patch - The Shadow Stone.esp`  
+   - `MOM - Landscape Patch - Whiterun Exterior Carriage.esp`  
+   - `MOM - Landscape Patch - Whiterun Outskirts.esp`   
    - `MOM - Northern Roads Grass Patch - Frozen Pool Fix.esp`  
    - All previous landscape patches have now all been merged into Hold specific mega patches thanks to [Juntii](https://www.nexusmods.com/profile/Juntii?gameId=1704)!
 - Changed NPC Defeat percentage to 100% by default in Acheron MCM Recording to fix Hunter's Pride issue  
