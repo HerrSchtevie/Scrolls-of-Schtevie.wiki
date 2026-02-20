@@ -115,8 +115,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Landscape Patch - Whiterun Hold.esp`  
    - `SOS - Landscape Patch - Winterhold.esp`  
 - Removed the following custom patches  
-   - `JOJ - Cell Patch - Largashbur Fixes.esp`  
    - `JOJ - Landscape Patch - Largashbur.esp` 
+   - `TOT - Cell Patch - Largashbur Fixes.esp`  
    - `TOT - Landscape Patch - 7k Steps.esp`  
    - `TOT - Landscape Patch - Alchemists Shack.esp`  
    - `TOT - Landscape Patch - Dawnstar Navmesh.esp`  
