@@ -31,6 +31,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [PPA - Procedural Penis Animations](https://www.nexusmods.com/skyrimspecialedition/mods/172002)  
 [Follower Dialogue Expansion - Olfina Gray-Mane](https://www.nexusmods.com/skyrimspecialedition/mods/172562)  
+[Goam Elven Ears - Redone](https://www.nexusmods.com/skyrimspecialedition/mods/165502?tab=files&file_id=696860&nmm=1)  
+[BnP Patch](https://www.nexusmods.com/skyrimspecialedition/mods/165502?tab=files&file_id=696428&nmm=1) 
 
 ---
 
@@ -89,6 +91,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [Female Skeleton hkx](https://www.nexusmods.com/skyrimspecialedition/mods/82745?tab=files&file_id=460065&nmm=1)  
 [Immersive Dialogue Expansion - Whiterun](https://www.nexusmods.com/skyrimspecialedition/mods/149724)  
+[Goam's Elven Ears (Old Version)](https://www.nexusmods.com/skyrimspecialedition/mods/99528?tab=description)  
+[Goam's Elven Ears - Proper RaceMenu Integration](https://www.nexusmods.com/skyrimspecialedition/mods/122236?tab=description)  
 
 ---
 
