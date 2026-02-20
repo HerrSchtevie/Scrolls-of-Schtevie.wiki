@@ -151,13 +151,13 @@ Notes:
 ---
 
 ## 👤 OBody and Character Appearance
-- Once you have completed character setup, press **\** and select a preset of your choice from the menu that appears.
+- Once you have completed character setup, press \ (the key under backspace) and select a preset of your choice from the menu that appears.
   - only pick UBE presets if you are using the UBE race.  
   - You may change presets as much as you like.
   - If your clothing/armor fails to resize correctly, re-equipping it should solve it.
 
 - You can change body shapes for NPCs in the same way:
-  - Target them at close range and press **\**
+  - Target them at close range and press \
   - None of the npcs use UBE, make sure to scroll down and pick a 3BA Preset for npcs.
   - NPCs are assigned body shapes randomly from the available presets when first encountered, so the same NPC may look different between playthroughs.
 
