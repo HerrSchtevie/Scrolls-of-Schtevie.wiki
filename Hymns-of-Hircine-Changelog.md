@@ -116,38 +116,38 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Landscape Patch - Whiterun Hold.esp`  
    - `SOS - Landscape Patch - Winterhold.esp`  
 - Removed the following custom patches  
-   - `JOJ - Cell Patch - Largashbur Fixes.esp`  
-   - `JOJ - Landscape Patch - 7k Steps.esp`  
-   - `JOJ - Landscape Patch - Alchemists Shack.esp`  
-   - `JOJ - Landscape Patch - Dawnstar Navmesh.esp`  
-   - `JOJ - Landscape Patch - Dayspring Canyon.esp`  
-   - `JOJ - Landscape Patch - Dragon Bridge.esp`  
-   - `JOJ - Landscape Patch - Elysium Estate.esp`  
-   - `JOJ - Landscape Patch - Falkreath Hold.esp`  
-   - `JOJ - Landscape Patch - Falkreath Longhouse Exterior.esp`  
-   - `JOJ - Landscape Patch - Granite Hill.esp`  
-   - `JOJ - Landscape Patch - Gray Fox Cowl.esp`  
-   - `JOJ - Landscape Patch - Hillgrund's Tomb.esp`  
-   - `JOJ - Landscape Patch - Honningbrew Bridge Fix.esp`  
-   - `JOJ - Landscape Patch - Ivarstead.esp`  
-   - `JOJ - Landscape Patch - Karthwasten.esp`  
    - `JOJ - Landscape Patch - Largashbur.esp`  
-   - `JOJ - Landscape Patch - Levelers Tower.esp`  
-   - `JOJ - Landscape Patch - Little Vivec.esp`  
-   - `JOJ - Landscape Patch - Markarth Outskirts.esp`  
-   - `JOJ - Landscape Patch - Raven Rock.esp`  
-   - `JOJ - Landscape Patch - Riften Outskirts.esp`  
-   - `JOJ - Landscape Patch - Riverwood Hill.esp`  
-   - `JOJ - Landscape Patch - Riverwood Tree.esp`  
-   - `JOJ - Landscape Patch - Riverwood.esp`  
-   - `JOJ - Landscape Patch - Robbers Gorge.esp`  
-   - `JOJ - Landscape Patch - Rorikstead.esp`  
-   - `JOJ - Landscape Patch - Solitude Arch.esp`  
-   - `JOJ - Landscape Patch - Solitude Underwater.esp`  
-   - `JOJ - Landscape Patch - The Pale.esp`  
-   - `JOJ - Landscape Patch - The Shadow Stone.esp`  
-   - `JOJ - Landscape Patch - Whiterun Exterior Carriage.esp`  
-   - `JOJ - Landscape Patch - Whiterun Outskirts.esp`  
+   - `HOH - Cell Patch - Largashbur Fixes.esp`  
+   - `HOH - Landscape Patch - 7k Steps.esp`  
+   - `HOH - Landscape Patch - Alchemists Shack.esp`  
+   - `HOH - Landscape Patch - Dawnstar Navmesh.esp`  
+   - `HOH - Landscape Patch - Dayspring Canyon.esp`  
+   - `HOH - Landscape Patch - Dragon Bridge.esp`  
+   - `HOH - Landscape Patch - Elysium Estate.esp`  
+   - `HOH - Landscape Patch - Falkreath Hold.esp`  
+   - `HOH - Landscape Patch - Falkreath Longhouse Exterior.esp`  
+   - `HOH - Landscape Patch - Granite Hill.esp`  
+   - `HOH - Landscape Patch - Gray Fox Cowl.esp`  
+   - `HOH - Landscape Patch - Hillgrund's Tomb.esp`  
+   - `HOH - Landscape Patch - Honningbrew Bridge Fix.esp`  
+   - `HOH - Landscape Patch - Ivarstead.esp`  
+   - `HOH - Landscape Patch - Karthwasten.esp`  
+   - `HOH - Landscape Patch - Levelers Tower.esp`  
+   - `HOH - Landscape Patch - Little Vivec.esp`  
+   - `HOH - Landscape Patch - Markarth Outskirts.esp`  
+   - `HOH - Landscape Patch - Raven Rock.esp`  
+   - `HOH - Landscape Patch - Riften Outskirts.esp`  
+   - `HOH - Landscape Patch - Riverwood Hill.esp`  
+   - `HOH - Landscape Patch - Riverwood Tree.esp`  
+   - `HOH - Landscape Patch - Riverwood.esp`  
+   - `HOH - Landscape Patch - Robbers Gorge.esp`  
+   - `HOH - Landscape Patch - Rorikstead.esp`  
+   - `HOH - Landscape Patch - Solitude Arch.esp`  
+   - `HOH - Landscape Patch - Solitude Underwater.esp`  
+   - `HOH - Landscape Patch - The Pale.esp`  
+   - `HOH - Landscape Patch - The Shadow Stone.esp`  
+   - `HOH - Landscape Patch - Whiterun Exterior Carriage.esp`  
+   - `HOH - Landscape Patch - Whiterun Outskirts.esp`  
    - `HOH - Northern Roads Grass Patch - Frozen Pool Fix.esp`  
    - All previous landscape patches have now all been merged into Hold specific mega patches thanks to [Juntii](https://www.nexusmods.com/profile/Juntii?gameId=1704)!  
 - Sorted all armors & clothing mods into a cleaner format with the following separators:
