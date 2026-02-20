@@ -86,7 +86,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Diverse Chicken Coops - Great Town of Shor's Stone](https://www.nexusmods.com/skyrimspecialedition/mods/152612?tab=files&file_id=698552&nmm=1)  
 [Praedy's Soul Cairn 2K](https://www.nexusmods.com/skyrimspecialedition/mods/66261?tab=files&file_id=624760&nmm=1)  
 [Lux Orbis - Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/114169?tab=files&file_id=695720&nmm=1)  
-[Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks, [Kyler]
+[Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks, [Kyler](https://www.nexusmods.com/profile/Kyler45?gameId=1704)!  
 
 ---
 
