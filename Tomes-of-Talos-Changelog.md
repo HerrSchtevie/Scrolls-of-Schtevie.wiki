@@ -32,25 +32,90 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Follower Dialogue Expansion - Olfina Gray-Mane](https://www.nexusmods.com/skyrimspecialedition/mods/172562)  
 [FLM ini for Shadow of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/96722?tab=files&file_id=410747&nmm=1)  
 [FLM ini for Shadow of Skyrim - Forgotten City Locations Add-on](https://www.nexusmods.com/skyrimspecialedition/mods/96722?tab=files&file_id=410748&nmm=1)  
+[Goam Elven Ears - Redone](https://www.nexusmods.com/skyrimspecialedition/mods/165502?tab=files&file_id=696860&nmm=1)  
+[Goam Elven Ears - BnP Patch](https://www.nexusmods.com/skyrimspecialedition/mods/165502?tab=files&file_id=696428&nmm=1) 
 
 ---
 
 ## Updates
 
 [Vayne Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/157005?tab=files&file_id=656380&nmm=1)  
+[Northern Roads - Collision and Placement Fix](https://www.nexusmods.com/skyrimspecialedition/mods/112554?tab=files&file_id=699898&nmm=1)  
+[Northern Roads Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/77386?tab=files&file_id=715390&nmm=1)  
+[Northern Roads - Patches Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/77893?tab=files&file_id=718302&nmm=1)  
+[Northern Roads Patch Collection Addons](https://www.nexusmods.com/skyrimspecialedition/mods/91969?tab=files&file_id=448633&nmm=1)  
+[Northern Concept - Northern Roads](https://www.nexusmods.com/skyrimspecialedition/mods/107975?tab=files&file_id=521343&nmm=1)  
+[JK's Raven Rock](https://www.nexusmods.com/skyrimspecialedition/mods/141070?tab=files&file_id=719478&nmm=1)  
+[JK's Raven Rock Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/143840?tab=files&file_id=705774&nmm=1)  
+[Khajiit Has Tents](https://www.nexusmods.com/skyrimspecialedition/mods/119847?tab=files&file_id=642018&nmm=1)  
+[City Trees](https://www.nexusmods.com/skyrimspecialedition/mods/35546?tab=files&file_id=720446&nmm=1)  
+[The Great Village of Kynesgrove Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/42957?tab=files&file_id=719842&nmm=1)  
+[The Great Town of Ivarstead](https://www.nexusmods.com/skyrimspecialedition/mods/34505?tab=files&file_id=655006&nmm=1)  
+[Great Town of Ivarstead Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/36380?tab=files&file_id=707661&nmm=1)  
+[JK's Whiterun Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/78351?tab=files&file_id=652546&nmm=1)  
+[Stony AF Markarth Complex Material](https://www.nexusmods.com/skyrimspecialedition/mods/127407?tab=files&file_id=603904&nmm=1)  
+[JK's Markarth Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/93006?tab=files&file_id=670464&nmm=1)  
+[Skyking Riften 2k](https://www.nexusmods.com/skyrimspecialedition/mods/118714?tab=files&file_id=546210&nmm=1)  
+[Skyking Riften Complex Parallax 2k](https://www.nexusmods.com/skyrimspecialedition/mods/118714?tab=files&file_id=641415&nmm=1)  
+[FYX - The Temple of Mara - ENB Light Windows](https://www.nexusmods.com/skyrimspecialedition/mods/73063?tab=files&file_id=307785&nmm=1)  
+[RYFTEN DOWN - A little addition to the Riften canal](https://www.nexusmods.com/skyrimspecialedition/mods/60670?tab=files&file_id=717202&nmm=1)  
+[RYFTEN DOWN - Interesting NPCs Patch (Full)](https://www.nexusmods.com/skyrimspecialedition/mods/90202?tab=files&file_id=382748&nmm=1)  
+[HFs - Riften Plaza well 3D trellis - 4K](https://www.nexusmods.com/skyrimspecialedition/mods/126669?tab=files&file_id=531170&nmm=1)  
+[JK's Solitude Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/103209?tab=files&file_id=648597&nmm=1)  
+[Ancient AF Windhelm Complex Material](https://www.nexusmods.com/skyrimspecialedition/mods/132706?tab=files&file_id=603909&nmm=1)  
+[JK's Windhelm Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/86975?tab=files&file_id=621416&nmm=1)  
+[Anga's Mill - COTN Addon Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/64685?tab=files&file_id=681316&nmm=1)  
+[Half-Moon Mill - COTN Addon Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/64522?tab=files&file_id=646077&nmm=1)  
+[The Great City of Winterhold Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/74560?tab=files&file_id=679604&nmm=1)  
+[COTN Dawnstar Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/30885?tab=files&file_id=679582&nmm=1)  
+[COTN Morthal Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/34228?tab=files&file_id=635138&nmm=1)  
+[COTN Falkreath Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/56734?tab=files&file_id=708837&nmm=1)  
+[Whiterun Exteriors Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/78920?tab=files&file_id=705779&nmm=1)  
+[JK's Markarth Outskirts Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/95750?tab=files&file_id=670467&nmm=1)  
+[JK's Riften Outskirts Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/91642?tab=files&file_id=679989&nmm=1)  
+[JK's Solitude Outskirts Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/103927?tab=files&file_id=712574&nmm=1)  
+[JK's Windhelm Outskirts Patch Collection](https://www.nexusmods.com/skyrimspecialedition/mods/87964?tab=files&file_id=618915&nmm=1)  
+[Praedy's College of Winterhold 4K](https://www.nexusmods.com/skyrimspecialedition/mods/46334?tab=files&file_id=626074&nmm=1)  
+[ECPLW (ENB Complex Particle Lights for Windows)](https://www.nexusmods.com/skyrimspecialedition/mods/85416?tab=files&file_id=670631&nmm=1)  
+[Orc Settlements Enhanced 2K](https://www.nexusmods.com/skyrimspecialedition/mods/28566?tab=files&file_id=623874&nmm=1)  
+[Skyking Signs](https://www.nexusmods.com/skyrimspecialedition/mods/112902?tab=files&file_id=639271&nmm=1)  
+[Skyking Unique Signs](https://www.nexusmods.com/skyrimspecialedition/mods/114940?tab=files&file_id=639272&nmm=1)  
+[Nordic Stonewall Terraces](https://www.nexusmods.com/skyrimspecialedition/mods/115210?tab=files&file_id=688537&nmm=1)  
+[Nordic Farmfield Stonewalls](https://www.nexusmods.com/skyrimspecialedition/mods/157788?tab=files&file_id=713928&nmm=1)  
+[Diverse Chicken Coops](https://www.nexusmods.com/skyrimspecialedition/mods/152612?tab=files&file_id=698510&nmm=1)  
+[Diverse Chicken Coops - Great Town of Shor's Stone](https://www.nexusmods.com/skyrimspecialedition/mods/152612?tab=files&file_id=698552&nmm=1)  
+[Praedy's Soul Cairn 2K](https://www.nexusmods.com/skyrimspecialedition/mods/66261?tab=files&file_id=624760&nmm=1)  
+[Lux Orbis - Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/114169?tab=files&file_id=695720&nmm=1)  
+[Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks, [Kyler](https://www.nexusmods.com/profile/Kyler45?gameId=1704)!  
+[Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) - Thanks [papacr0w](https://www.nexusmods.com/profile/papacr0w?gameId=1704)!   
 
 ---
 
 ## Removals 
 
 [Immersive Dialogue Expansion - Whiterun](https://www.nexusmods.com/skyrimspecialedition/mods/149724)  
+[Goam's Elven Ears (Old Version)](https://www.nexusmods.com/skyrimspecialedition/mods/99528?tab=description)  
+[Goam's Elven Ears - Proper RaceMenu Integration](https://www.nexusmods.com/skyrimspecialedition/mods/122236?tab=description)  
 
 ---
 
 ## Tweaks
 
 - Added/edited the following custom patches 
-   - `SOS - Lamb Recipe Fix.esp`   
+   - `SOS - Lamb Recipe Fix.esp` 
+   - `SOS - Landscape Patch - Eastmarch.esp`  
+   - `SOS - Landscape Patch - Falkreath Hold.esp`  
+   - `SOS - Landscape Patch - Haafingar.esp`  
+   - `SOS - Landscape Patch - Hjaalmarch.esp`  
+   - `SOS - Landscape Patch - Raven Rock.esp`  
+   - `SOS - Landscape Patch - The Pale.esp`  
+   - `SOS - Landscape Patch - The Reach.esp`  
+   - `SOS - Landscape Patch - The Rift.esp`  
+   - `SOS - Landscape Patch - Whiterun Hold.esp`  
+   - `SOS - Landscape Patch - Winterhold.esp`  
+- Removed the following custom patches
+   - `TOT - Northern Roads Grass Patch - Frozen Pool Fix.esp`  
+   - All previous landscape patches have now all been merged into Hold specific mega patches thanks to [Juntii](https://www.nexusmods.com/profile/Juntii?gameId=1704)!  
 - General reorganization on MO2 separators  
 - Put SSSO3 `settings.nlset` into `TOT - MCM and INI Settings` so all settings are setup by default  
 
