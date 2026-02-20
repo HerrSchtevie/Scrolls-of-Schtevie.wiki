@@ -32,7 +32,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [PPA - Procedural Penis Animations](https://www.nexusmods.com/skyrimspecialedition/mods/172002)  
 [Follower Dialogue Expansion - Olfina Gray-Mane](https://www.nexusmods.com/skyrimspecialedition/mods/172562)  
 [Goam Elven Ears - Redone](https://www.nexusmods.com/skyrimspecialedition/mods/165502?tab=files&file_id=696860&nmm=1)  
-[BnP Patch](https://www.nexusmods.com/skyrimspecialedition/mods/165502?tab=files&file_id=696428&nmm=1) 
+[Goam Elven Ears - BnP Patch](https://www.nexusmods.com/skyrimspecialedition/mods/165502?tab=files&file_id=696428&nmm=1) 
 
 ---
 
