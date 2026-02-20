@@ -101,8 +101,19 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 - Added/edited the following custom patches 
    - `SOS - Lamb Recipe Fix.esp`   
+   - `SOS - Landscape Patch - Eastmarch.esp`  
+   - `SOS - Landscape Patch - Falkreath Hold.esp`  
+   - `SOS - Landscape Patch - Haafingar.esp`  
+   - `SOS - Landscape Patch - Hjaalmarch.esp`  
+   - `SOS - Landscape Patch - Raven Rock.esp`  
+   - `SOS - Landscape Patch - The Pale.esp`  
+   - `SOS - Landscape Patch - The Reach.esp`  
+   - `SOS - Landscape Patch - The Rift.esp`  
+   - `SOS - Landscape Patch - Whiterun Hold.esp`  
+   - `SOS - Landscape Patch - Winterhold.esp`  
 - Removed the following custom patches
-   - `MOM - Northern Roads Grass Patch - Frozen Pool Fix.esp`  
+   - `JOJ - Northern Roads Grass Patch - Frozen Pool Fix.esp`  
+   - All previous landscape patches have now all been merged into Hold specific mega patches thanks to [Juntii](https://www.nexusmods.com/profile/Juntii?gameId=1704)!
 - Changed NPC Defeat percentage to 100% by default in Acheron MCM Recording to fix Hunter's Pride issue  
 - Fixed ultrawide MCM Recordings to play after the Scrolls of Love MCM Recording  
 - Sorted all armors & clothing mods into a cleaner format with the following separators:
