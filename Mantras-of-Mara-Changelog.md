@@ -85,7 +85,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Praedy's Soul Cairn 2K](https://www.nexusmods.com/skyrimspecialedition/mods/66261?tab=files&file_id=624760&nmm=1)  
 [Lux Orbis - Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/114169?tab=files&file_id=695720&nmm=1)  
 [Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks, [Kyler](https://www.nexusmods.com/profile/Kyler45?gameId=1704)!  
-[Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) - Thanks [papacr0w](https://www.nexusmods.com/profile/papacr0w?gameId=1704)!   
+[Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) - Thanks, [papacr0w](https://www.nexusmods.com/profile/papacr0w?gameId=1704)!   
 [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) - Thanks, [Piranha91](https://www.nexusmods.com/profile/Piranha91?gameId=1704)!  
 
 ---
