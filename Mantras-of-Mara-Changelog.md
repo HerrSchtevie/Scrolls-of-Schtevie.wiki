@@ -95,6 +95,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Immersive Dialogue Expansion - Whiterun](https://www.nexusmods.com/skyrimspecialedition/mods/149724)  
 [Goam's Elven Ears (Old Version)](https://www.nexusmods.com/skyrimspecialedition/mods/99528?tab=description)  
 [Goam's Elven Ears - Proper RaceMenu Integration](https://www.nexusmods.com/skyrimspecialedition/mods/122236?tab=description)  
+[No Overpenetration](https://www.loverslab.com/files/file/10339-no-overpenetration-se)  
 
 ---
 
