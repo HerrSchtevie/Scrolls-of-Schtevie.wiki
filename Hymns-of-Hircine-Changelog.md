@@ -115,7 +115,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Landscape Patch - Whiterun Hold.esp`  
    - `SOS - Landscape Patch - Winterhold.esp`  
 - Removed the following custom patches
-   - `JOJ - Northern Roads Grass Patch - Frozen Pool Fix.esp`  
+   - `HOH - Northern Roads Grass Patch - Frozen Pool Fix.esp`  
    - All previous landscape patches have now all been merged into Hold specific mega patches thanks to [Juntii](https://www.nexusmods.com/profile/Juntii?gameId=1704)!  
 - Sorted all armors & clothing mods into a cleaner format with the following separators:
    - `New Armors & Clothing - Immersive`   
@@ -123,7 +123,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `Vanilla Replacers & Addons`  
    - `SOS Armor & Clothing Distribution`  
 - General reorganization on MO2 separators  
-- Put SSSO3 `settings.nlset` into `JOJ - MCM and INI Settings` so all settings are setup by default  
+- Put SSSO3 `settings.nlset` into `HOH - MCM and INI Settings` so all settings are setup by default  
 
 ---
 
