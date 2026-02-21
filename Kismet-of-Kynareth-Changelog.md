@@ -1,4 +1,64 @@
+# KOK — Version 1.0
+
+> This is **not** a complete list of all changes.  
+> It highlights only the more notable or interesting updates.  
+>
+> The **MO2 modlist** remains the authoritative source for the full and exact modlist contents.
+
+---
+##  Additions
+
+- [Skyrim SafeSave System Overhaul - Rotating save and optional Hardcore mode - Settings Loader](https://www.nexusmods.com/skyrimspecialedition/mods/58947?tab=description)
+- [Racemenu Presets For vanilla races from Forms-of-order]
+- [Smart Optimal Salves - SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/172207)
+- [Requiem - Lockpicking SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/172898)
+- [Flat Map Framework](https://www.nexusmods.com/skyrimspecialedition/mods/29932)
+- [Vanity Mirror](https://www.nexusmods.com/skyrimspecialedition/mods/72665)
+- [iWant Frostfall Widgets](https://www.nexusmods.com/skyrimspecialedition/mods/35714?tab=description)
+- [Fortify Attribute Refill fix](https://www.nexusmods.com/skyrimspecialedition/mods/171105)
+- [ENB Frame Generation, optional](https://www.nexusmods.com/skyrimspecialedition/mods/144507)
+
+- LOD Outputs
+---
+
+##  Removals
+
+- [Duplicate Auto Input Switch](https://www.nexusmods.com/skyrimspecialedition/mods/54309)
+- [Growl, Will be added back later along with a vamp overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/31245?tab=files)
+- [Purple's Kodlak Graymane](https://www.nexusmods.com/skyrimspecialedition/mods/124325?tab=files)
+- [Requiem - Food and Beverage Redone](https://www.nexusmods.com/skyrimspecialedition/mods/168433)
+- [Diaolgue History](https://www.nexusmods.com/skyrimspecialedition/mods/114238)
+---
+
+##  Tweaks
+
+- Fixed all UBE Racemenu Presets
+- Fixed Helgen inn npc face.
+- Install DAV and its requirements for your Skyrim version.
+- npcs wont wear helmets in interiors, posing with helmets should work now.
+- fixed chair in solstheim
+- fixed image space not matching the correct season
+- fixed remi's scrap
+- fixed intro scene crash
+- fixed extended cut saints and seducers spiky terrain
+
+
+---
+
+## Known Issues
+- Kaidan Neck Seam.
+- UI Icons disappearing.
+
+---
+
+
+
 # KOK — Version 1.0b
+
+<details>
+<summary><strong>Show / Hide full changelog</strong></summary>
+
+<br>
 
 > This is **not** a complete list of all changes.  
 > It highlights only the more notable or interesting updates.  
@@ -62,7 +122,7 @@
 ## Known Issues
 
 ---
-
+</details>
 
 # KOK — Version 0.4
 
