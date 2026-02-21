@@ -124,6 +124,7 @@ You can select your birthsign in the starting room by using the **“Select Birt
 4) [Smoothcam](https://www.nexusmods.com/skyrimspecialedition/mods/41252): you can select your prefered smoothcam preset in the Presets tab.
 5) [TK Dodge](https://www.nexusmods.com/skyrimspecialedition/mods/56956): to assign your dodge key.
 6) [One Click Power Attack NG](https://www.nexusmods.com/skyrimspecialedition/mods/60878): to assign your power attack key.
+7) [Navigation Restrictions](https://www.nexusmods.com/skyrimspecialedition/mods/129086): to enable compass and map mechanics.
 
 ---
 
