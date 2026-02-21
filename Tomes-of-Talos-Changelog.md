@@ -114,6 +114,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Landscape Patch - The Rift.esp`  
    - `SOS - Landscape Patch - Whiterun Hold.esp`  
    - `SOS - Landscape Patch - Winterhold.esp`  
+   - `SOS - S7 Customization.esp`  
 - Removed the following custom patches  
    - `JOJ - Landscape Patch - Largashbur.esp` 
    - `TOT - Cell Patch - Largashbur Fixes.esp`  
