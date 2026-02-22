@@ -32,7 +32,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [PPA - Procedural Penis Animations](https://www.nexusmods.com/skyrimspecialedition/mods/172002)  
 [Follower Dialogue Expansion - Olfina Gray-Mane](https://www.nexusmods.com/skyrimspecialedition/mods/172562)  
 [Goam Elven Ears - Redone](https://www.nexusmods.com/skyrimspecialedition/mods/165502?tab=files&file_id=696860&nmm=1)  
-[Goam Elven Ears - BnP Patch](https://www.nexusmods.com/skyrimspecialedition/mods/165502?tab=files&file_id=696428&nmm=1) 
+[Goam Elven Ears - BnP Patch](https://www.nexusmods.com/skyrimspecialedition/mods/165502?tab=files&file_id=696428&nmm=1)  
+[Kynreeve Armor SSE](https://www.nexusmods.com/skyrimspecialedition/mods/14899)  
 
 ---
 
@@ -115,6 +116,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Landscape Patch - Whiterun Hold.esp`  
    - `SOS - Landscape Patch - Winterhold.esp`  
    - `SOS - S7 Customization.esp`  
+   - `Relics of Order.esp`  
 - Removed the following custom patches  
    - `JOJ - Cell Patch - Largashbur Fixes.esp`  
    - `JOJ - Landscape Patch - Largashbur.esp`  
