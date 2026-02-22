@@ -116,7 +116,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Landscape Patch - Whiterun Hold.esp`  
    - `SOS - Landscape Patch - Winterhold.esp`  
    - `SOS - S7 Customization.esp`  
-   ` `Relics of Order.esp`  
+   - `Relics of Order.esp`  
 - Removed the following custom patches
    - `JOJ - Cell Patch - Largashbur Fixes.esp`  
    - `JOJ - Landscape Patch - 7k Steps.esp`  
