@@ -34,7 +34,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [FLM ini for Shadow of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/96722?tab=files&file_id=410747&nmm=1)  
 [FLM ini for Shadow of Skyrim - Forgotten City Locations Add-on](https://www.nexusmods.com/skyrimspecialedition/mods/96722?tab=files&file_id=410748&nmm=1)  
 [Goam Elven Ears - Redone](https://www.nexusmods.com/skyrimspecialedition/mods/165502?tab=files&file_id=696860&nmm=1)  
-[Goam Elven Ears - BnP Patch](https://www.nexusmods.com/skyrimspecialedition/mods/165502?tab=files&file_id=696428&nmm=1) 
+[Goam Elven Ears - BnP Patch](https://www.nexusmods.com/skyrimspecialedition/mods/165502?tab=files&file_id=696428&nmm=1)  
 [Kynreeve Armor SSE](https://www.nexusmods.com/skyrimspecialedition/mods/14899)  
 
 ---
