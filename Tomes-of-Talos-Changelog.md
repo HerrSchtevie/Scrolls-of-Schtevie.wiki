@@ -35,6 +35,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Goam Elven Ears - Redone](https://www.nexusmods.com/skyrimspecialedition/mods/165502?tab=files&file_id=696860&nmm=1)  
 [Goam Elven Ears - BnP Patch](https://www.nexusmods.com/skyrimspecialedition/mods/165502?tab=files&file_id=696428&nmm=1)  
 [Kynreeve Armor SSE](https://www.nexusmods.com/skyrimspecialedition/mods/14899)  
+[Music Replacer Reverter](https://www.nexusmods.com/skyrimspecialedition/mods/137806?tab=files&file_id=578246&nmm=1)  
 
 ---
 
@@ -98,6 +99,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Immersive Dialogue Expansion - Whiterun](https://www.nexusmods.com/skyrimspecialedition/mods/149724)  
 [Goam's Elven Ears (Old Version)](https://www.nexusmods.com/skyrimspecialedition/mods/99528?tab=description)  
 [Goam's Elven Ears - Proper RaceMenu Integration](https://www.nexusmods.com/skyrimspecialedition/mods/122236?tab=description)  
+[Unofficial High Definition Audio Project](https://www.nexusmods.com/skyrimspecialedition/mods/18115)  
 
 ---
 
