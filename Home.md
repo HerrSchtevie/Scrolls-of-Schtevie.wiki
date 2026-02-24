@@ -130,7 +130,8 @@ Use these alongside the list-specific guides for the best experience.
 ## 💫 Mantras of Mara (MOM)
 > *“Whispered Words Become Eternal Bonds.”*
 
-<p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/pictures/MOM%20book.png" width="850"/> </p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6a2e553b-bae6-4abd-9ea4-ca00cc89fc24"    
 
 - [📖 MOM Overview](Mantras-of-Mara-Overview)  
   Introduction to the list, its themes, audience, and major features.
@@ -152,7 +153,8 @@ Use these alongside the list-specific guides for the best experience.
 ## 🕊️ Kismet of Kynareth (KOK) - Work in Progress
 > *“By Wind and Will, Ascend.”*
 
-<p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/pictures/KOK%20book.png" width="850"/> </p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d84359dc-447a-44dc-aa73-a3ecc6efe64e"      
 
 - [📖 KOK Overview](Kismet-of-Kynareth-Overview)  
   Introduction to the list, its themes, audience, and major features.
