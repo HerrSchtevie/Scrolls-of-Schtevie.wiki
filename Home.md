@@ -1,15 +1,14 @@
 # 📜 The Modding Bordello
 > *"Knowledge written in blood and bound in Order."*
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/2116b2e5-6e97-4c49-a7dd-1a96bca328fb"  
-
 <div align="center">
+  <div style="max-width: 700px; margin: 0 auto;">
 
-<p>Welcome to the official wiki for The Modding Bordello — the central archive for all Bordello modlists.</p>
+    <p>Welcome to the official wiki for The Modding Bordello — the central archive for all Bordello modlists.</p>
 
-<p>Each modlist has its own tailored installation guide, overview, and support resources. Choose your journey below:</p>
+    <p>Each modlist has its own tailored installation guide, overview, and support resources. Choose your journey below:</p>
 
+  </div>
 </div>
 
 
