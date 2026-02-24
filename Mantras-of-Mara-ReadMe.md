@@ -1,6 +1,7 @@
 # Mantras of Mara (MOM)
 
-![splash](https://github.com/user-attachments/assets/7b439d29-29b3-4046-b6c5-eee61f9ae53e)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6a2e553b-bae6-4abd-9ea4-ca00cc89fc24"    
 
 ---
 
