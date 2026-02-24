@@ -1,6 +1,6 @@
 # Kismet of Kynareth (KOK)
 
-![splash](https://github.com/user-attachments/assets/56085567-9720-400e-b3be-e27ac1c0c850)
+![splash](https://github.com/user-attachments/assets/68ebccb5-964a-4e94-96c6-d884e090d163)  
 
 ---
 
