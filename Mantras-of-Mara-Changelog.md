@@ -35,6 +35,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Goam Elven Ears - BnP Patch](https://www.nexusmods.com/skyrimspecialedition/mods/165502?tab=files&file_id=696428&nmm=1)  
 [Kynreeve Armor SSE](https://www.nexusmods.com/skyrimspecialedition/mods/14899)  
 [Music Replacer Reverter](https://www.nexusmods.com/skyrimspecialedition/mods/137806?tab=files&file_id=578246&nmm=1)  
+[Phostwood's QLP - MO2 Crash Log Quick-Link Plugin](https://www.nexusmods.com/skyrimspecialedition/mods/173224?tab=files)  
 
 ---
 
