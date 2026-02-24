@@ -91,6 +91,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Kodex - An Automated Mod List Support Reporter](https://www.nexusmods.com/skyrimspecialedition/mods/157869) - Thanks, [Kyler](https://www.nexusmods.com/profile/Kyler45?gameId=1704)!  
 [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327) - Thanks [papacr0w](https://www.nexusmods.com/profile/papacr0w?gameId=1704)!  
 [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) - Thanks, [Piranha91](https://www.nexusmods.com/profile/Piranha91?gameId=1704)!  
+[PGPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/120946?tab=files&file_id=725052&nmm=1)  
+[STB Widgets](https://www.nexusmods.com/skyrimspecialedition/mods/136148?tab=files&file_id=724974&nmm=1)  
 
 ---
 
@@ -120,6 +122,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Landscape Patch - Winterhold.esp`  
    - `SOS - S7 Customization.esp`  
    - `Relics of Order.esp`  
+   - `HOH - Item Rebalancing.esp`  
+   - `HOH - Lost Grimoire Rebalanced.esp`  
 - Removed the following custom patches  
    - `JOJ - Landscape Patch - Largashbur.esp`  
    - `HOH - Cell Patch - Largashbur Fixes.esp`  
