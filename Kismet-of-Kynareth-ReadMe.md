@@ -417,12 +417,10 @@ If you encounter issues:
 - Visit the Wabbajack Discord or The Modding Bordello Discord for assistance.
 
 ## 📸 Screenshots 
+![20FC061](https://github.com/user-attachments/assets/4ab35d9c-e2d8-4fb5-8558-06c4b2bd5233)
+![2048081](https://github.com/user-attachments/assets/7e887f46-3940-4eff-88ff-ffe7b874134e)
 
-<img width="2560" height="1440" alt="Screenshot1759" src="https://github.com/user-attachments/assets/a61c8283-24e7-4e32-9d02-89092b85bba2" />
-<img width="2560" height="1440" alt="Screenshot1763" src="https://github.com/user-attachments/assets/80ab19e3-1a8d-40b7-a479-14ee05612e51" />
-<img width="2560" height="1440" alt="Screenshot1764" src="https://github.com/user-attachments/assets/42db9553-73fa-45c9-8c16-9aa7dde1d17f" />
-![2048081](https://github.com/user-attachments/assets/ce52b533-0b62-482d-a9fe-095c8cb7e0d0)
-![20FC061](https://github.com/user-attachments/assets/d83b281f-987e-4dab-82d9-dadd48227001)
+
 
 
 ## 🔗 Links
