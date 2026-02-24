@@ -5,11 +5,10 @@
   <img src="https://github.com/user-attachments/assets/2116b2e5-6e97-4c49-a7dd-1a96bca328fb"  
 
 <div align="center">
-
 Welcome to the official wiki for The Modding Bordello — the central archive for all Bordello modlists.  
 
 Each modlist has its own tailored installation guide, overview, and support resources. Choose your journey below:  
-</p>
+</div>
 
 
 </div>
