@@ -1,6 +1,7 @@
 # Journals of Jyggalag (JOJ)
 
-![splash](https://github.com/user-attachments/assets/e4cc5755-425a-47ac-9d5d-bfbfcdb61e24)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5568612f-0a05-4651-96bc-bddbf3f023da"
 
 ---
 
