@@ -1,6 +1,9 @@
 # 📜 The Modding Bordello
 > *"Knowledge written in blood and bound in Order."*
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/315f0ea3-4e5e-43e2-aa18-bd92d3149698"    
+
 <div align="center">
   <div style="max-width: 700px; margin: 0 auto;">
 
