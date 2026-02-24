@@ -90,7 +90,8 @@ Use these alongside the list-specific guides for the best experience.
 ## 🗡️ Tomes of Talos (TOT)
 > *"Strength in voice, strength in faith."*
 
-<p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/TOT%20book.png" width="850"/> </p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/70b422ce-4769-4000-bc20-55a2cac16bc8"  
 
 - [📖 TOT Overview](Tomes-of-Talos-Overview)  
   Introduction to the list, its themes, audience, and major features.
