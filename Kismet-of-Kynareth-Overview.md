@@ -1,6 +1,6 @@
 # Kismet of Kynareth (KOK)
 
-![splash](https://github.com/Drheisen1/Kismet-of-Kynareth/blob/main/Kismet%20of%20Kynareth_Book.png)
+![splash](https://github.com/user-attachments/assets/e85cf0f9-6060-4edc-9224-2c468fe8be6a)  
 
 ---
 
