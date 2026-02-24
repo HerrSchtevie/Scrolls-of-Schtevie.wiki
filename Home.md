@@ -110,7 +110,8 @@ Use these alongside the list-specific guides for the best experience.
 ## 🦌 Hymns of Hircine (HOH)
 > *"In the Name of the Hunter, Let None Escape."*
 
-<p align="center"> <img src="https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/HOH%20book.png" width="850"/> </p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ba19dd35-9a47-47a6-92e3-d97666541411"   
 
 - [📖 HOH Overview](Hymns-of-Hircine-Overview)  
   Introduction to the list, its themes, audience, and major features.
