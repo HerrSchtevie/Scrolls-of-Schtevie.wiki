@@ -174,6 +174,8 @@ Use the **Moonlight Tales Mini ** MCM to further customize your werewolf’s app
 
 You're done! The new save system is now active and tailored to your character.
 
+Note: the system assumes that any character with the default name "Prisoner" is a throwaway and does not set up safe saving for them. Give your character *any other name* if you intend to play them for more than a few minutes.
+
 ---
 
 <a id="encounter-levels-and-game-difficulty"></a>
