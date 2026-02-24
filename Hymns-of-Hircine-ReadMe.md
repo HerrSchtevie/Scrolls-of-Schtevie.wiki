@@ -1,6 +1,7 @@
 # Hymns of Hircine (HOH)
 
-![splash](https://raw.githubusercontent.com/HerrSchtevie/Scrolls-of-Schtevie/refs/heads/main/HOH%20book.png)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ba19dd35-9a47-47a6-92e3-d97666541411"  
 
 ---
 
