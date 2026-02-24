@@ -416,13 +416,14 @@ If you encounter issues:
 - Ensure all prerequisites are installed correctly.
 - Visit the Wabbajack Discord or The Modding Bordello Discord for assistance.
 
-## 📸 Screenshots (currently joj)
+## 📸 Screenshots 
 
-![Screenshot746](https://github.com/user-attachments/assets/24db3828-9f30-45d0-9bd5-7ce3261d65ad)
-![Screenshot746](https://github.com/user-attachments/assets/4a3131ff-cb3b-42fd-9441-7920610ad885)
-![SkyrimSE_2025-05-05_18-13-53](https://github.com/user-attachments/assets/9497cd29-0583-47ee-8844-59e180adce40)
-![Screenshot748](https://github.com/user-attachments/assets/961bed94-9a11-4bd9-ab82-a3d744678a5b)
-![image](https://github.com/user-attachments/assets/43647165-2094-4c42-a9c8-8cff2ada0c4a)
+<img width="2560" height="1440" alt="Screenshot1759" src="https://github.com/user-attachments/assets/a61c8283-24e7-4e32-9d02-89092b85bba2" />
+<img width="2560" height="1440" alt="Screenshot1763" src="https://github.com/user-attachments/assets/80ab19e3-1a8d-40b7-a479-14ee05612e51" />
+<img width="2560" height="1440" alt="Screenshot1764" src="https://github.com/user-attachments/assets/42db9553-73fa-45c9-8c16-9aa7dde1d17f" />
+![2048081](https://github.com/user-attachments/assets/ce52b533-0b62-482d-a9fe-095c8cb7e0d0)
+![20FC061](https://github.com/user-attachments/assets/d83b281f-987e-4dab-82d9-dadd48227001)
+
 
 ## 🔗 Links
 
