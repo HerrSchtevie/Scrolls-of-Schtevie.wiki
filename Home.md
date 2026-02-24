@@ -71,8 +71,7 @@ Use these alongside the list-specific guides for the best experience.
 > *"Let Order guide your path."*
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5568612f-0a05-4651-96bc-bddbf3f023da" />" alt="JOJ Splash" width="800">
-</p>
+  <img src="https://github.com/user-attachments/assets/5568612f-0a05-4651-96bc-bddbf3f023da"  
 
 - [📖 JOJ Overview](Journals-of-Jyggalag-Overview)  
   High-level intro to the list, its themes, audience, and structure.
