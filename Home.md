@@ -71,7 +71,7 @@ Use these alongside the list-specific guides for the best experience.
 > *"Let Order guide your path."*
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HerrSchtevie/Journals-of-Jyggalag/refs/heads/main/JOJ_dark_fantasy_splash.png" alt="JOJ Splash" width="800">
+  <img src="https://github.com/user-attachments/assets/5568612f-0a05-4651-96bc-bddbf3f023da" />" alt="JOJ Splash" width="800">
 </p>
 
 - [📖 JOJ Overview](Journals-of-Jyggalag-Overview)  
