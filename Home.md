@@ -9,14 +9,6 @@ Welcome to the official wiki for The Modding Bordello — the central archive fo
 
 Each modlist has its own tailored installation guide, overview, and support resources. Choose your journey below:
 
-<p align="center">
-  <a href="https://discord.gg/themoddingbordello"><strong>🧠 Join the Discord for support, updates, and madness</strong></a>
-</p>
-
-<p align="center">
-  <a href="https://www.reddit.com/r/themoddingbordello/"><strong>📜 Join the Subreddit for updates, discussion, and public support</strong></a>
-</p>
-
 
 </div>
 
