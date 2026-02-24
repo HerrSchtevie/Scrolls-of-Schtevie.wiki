@@ -1,6 +1,7 @@
 # Tomes of Talos (TOT)
 
-![splash](https://github.com/user-attachments/assets/bcf856a2-d846-4b18-9185-1c786aadc53b)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/70b422ce-4769-4000-bc20-55a2cac16bc8"  
 
 ---
 
