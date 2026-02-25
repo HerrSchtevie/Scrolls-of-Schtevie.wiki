@@ -8,7 +8,7 @@ This guide is your comprehensive companion to the **Kismet of Kynareth** modlist
 Whether you are a first-time player or a returning champion of Tamriel, this guide covers everything from character creation and combat mechanics to questing and troubleshooting.
 
 - Remember that you can always check the keybinds by pressing the **F11** key on your keyboard. 
-- Extra controller keybinds for combo inputs and wheeler menu are found in the Complete Controller Setup MCM Menu
+- Extra controller keybinds for combo inputs and wheeler menu can be viewed in the Complete Controller Setup MCM Menu
 
 ---
 
