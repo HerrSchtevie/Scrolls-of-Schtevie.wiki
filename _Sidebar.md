@@ -40,8 +40,7 @@
 - [🔞 MOM Manual Downloads](MOM-Manual-Downloads)
 
 
-# 🕊️ Kismet of Kynareth (KOK)
-- [📖 KOK Overview](Kismet-of-Kynareth-Overview)  
+# 🕊️ Kismet of Kynareth (KOK)  
 - [📘 KOK ReadMe](Kismet-of-Kynareth-ReadMe)  
 - [📝 KOK Changelog](Kismet-of-Kynareth-Changelog)  
 - [🧭 KOK Gameplay Guide](KOK-Gameplay-Guide)
