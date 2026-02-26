@@ -156,9 +156,6 @@ Use these alongside the list-specific guides for the best experience.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/d84359dc-447a-44dc-aa73-a3ecc6efe64e"      
 
-- [📖 KOK Overview](Kismet-of-Kynareth-Overview)  
-  Introduction to the list, its themes, audience, and major features.
-
 - [📘 KOK ReadMe](Kismet-of-Kynareth-ReadMe)  
   Full install guide, system requirements, and Wabbajack instructions.
 
