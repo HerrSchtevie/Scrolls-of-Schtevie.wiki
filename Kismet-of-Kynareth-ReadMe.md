@@ -134,7 +134,7 @@ High Graphics | Full Feature Set | Maximum Visuals
 | Component     | 🟡 Minimum (Playable)                                   | 🟢 Recommended (Ideal)                               |
 |---------------|---------------------------------------------------------|------------------------------------------------------|
 | **CPU**       | Intel Core i5 (11th Gen) / AMD Ryzen 5 (5000 series)    | Intel Core i7 (13th Gen) / AMD Ryzen 7 (7000 series) |
-| **RAM**       | 32GB DDR4                                               | 32GB DDR4                                            |
+| **RAM**       | 32GB DDR4                                               | 32GB DDR5                                            |
 | **Pagefile**  | 40GB                                                    | 40GB                                                 |
 | **Storage**   | Internal SATA SSD                                       | NVMe M.2 SSD                                         |
 | **GPU**       | NVIDIA RTX 3000 series / AMD RX 6000 series             | NVIDIA RTX 4000 series / AMD RX 7000 XT              |
