@@ -34,7 +34,7 @@
 
 **PRERELEASE INFORMATION. THIS MODLIST IS NOT YET PUBLISHED.**
 
-Kismet of Kynareth (KOK) is a Skyrim modlist designed for mature audiences. It includes NSFW content, SexLab integration, and other adult-oriented modifications. Ensure you are legally allowed to access such content in your region before proceeding.
+Kismet of Kynareth (KOK) is a Skyrim modlist designed for mature audiences. It includes NSFW content, Ostim integration, and other adult-oriented modifications. Ensure you are legally allowed to access such content in your region before proceeding.
 
 ## 📌 Introduction
 
@@ -109,7 +109,7 @@ Kismet of Kynareth (KOK) is a NSFW Skyrim modlist built around Requiem and full 
 </details>
 
 - **NSFW Integration:**  
-  KOK integrates SexLab P+, OBody, SOS, and 3BA with immersive balance. All adult content is carefully implemented. (not yet)
+  KOK integrates Ostim, OBody, SOS, and 3BA with immersive balance. All adult content is carefully implemented. (not yet)
 
 - **Comprehensive NPC Overhauls:**  
   Nearly every NPC in Skyrim has been visually enhanced through a custom NPC2 merge for maximum compatibility and consistency.
