@@ -93,6 +93,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [PGPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/120946?tab=files&file_id=725052&nmm=1)  
 [STB Widgets](https://www.nexusmods.com/skyrimspecialedition/mods/136148?tab=files&file_id=724974&nmm=1)  
 [Diverse NPC Movesets](https://www.nexusmods.com/skyrimspecialedition/mods/141893?tab=files&file_id=725243&nmm=1)  
+[Dynamic Feminine Female Modesty Animations OAR](https://www.nexusmods.com/skyrimspecialedition/mods/104374?tab=files&file_id=724338&nmm=1)  
+[Advanced Nudity Detection](https://www.nexusmods.com/skyrimspecialedition/mods/165289)  
+[Fertility Mode Reloaded](https://www.nexusmods.com/skyrimspecialedition/mods/165569)  
 
 ---
 
