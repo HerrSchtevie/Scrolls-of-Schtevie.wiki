@@ -1,4 +1,109 @@
+# KOK — Version 1.02
+
+> This is **not** a complete list of all changes.  
+> It highlights only the more notable or interesting updates.  
+>
+> The **MO2 modlist** remains the authoritative source for the full and exact modlist contents.
+
+---
+##  Additions
+- [Fluted Armor SE](https://www.nexusmods.com/skyrimspecialedition/mods/106381)
+- [Ysmir Armor SE](https://www.nexusmods.com/skyrimspecialedition/mods/112454)
+- [Infantry Armor SE](https://www.nexusmods.com/skyrimspecialedition/mods/88099)
+- [Northern God Armor SE](https://www.nexusmods.com/skyrimspecialedition/mods/63772)
+- [Bishop Armor](https://www.nexusmods.com/skyrimspecialedition/mods/170576)
+- [Thalmor Investigator HDT-SMP Armor](https://www.nexusmods.com/skyrimspecialedition/mods/173158)
+- [Scout HDT-SMP Armor](https://www.nexusmods.com/skyrimspecialedition/mods/160961?tab=files)
+- [DDV - Ruby Flower Armor](https://www.nexusmods.com/skyrimspecialedition/mods/172558)
+- [RB's Sand Snake Armor and Weapon CBBE 3BA BHUNP](https://www.nexusmods.com/skyrimspecialedition/mods/155393)
+- [Rogue Stalker (3BA SMP)](https://www.nexusmods.com/skyrimspecialedition/mods/166526)
+- [Falmer Slayer](https://www.nexusmods.com/skyrimspecialedition/mods/170391)
+- [Armors od the Velothi Pt.1](https://www.nexusmods.com/skyrimspecialedition/mods/62752)
+- [Armors of the Velothi Pt.2](https://www.nexusmods.com/skyrimspecialedition/mods/69996)
+- [Jade Dragon Katana 1-2h SE](https://www.nexusmods.com/skyrimspecialedition/mods/116980)
+- Schlongs of Skyrim AE no DLL
+- [Talos' Tease](https://www.nexusmods.com/skyrimspecialedition/mods/160241)
+- [Skyrim Reputation](https://www.nexusmods.com/skyrimspecialedition/mods/22374)
+- [Wait Carriage in Inns](https://www.nexusmods.com/skyrimspecialedition/mods/83044)
+- [One Quiver to rule them all](https://www.nexusmods.com/skyrimspecialedition/mods/172070)
+- [Dynamic Boats at Docks](https://www.nexusmods.com/skyrimspecialedition/mods/172480)
+- [Dac0da True HUD Boss Bars](https://www.nexusmods.com/skyrimspecialedition/mods/168268?tab=description)
+- [Wear the Jagged Crown](https://www.nexusmods.com/skyrimspecialedition/mods/28962)
+- [Penetrator Boss](https://www.nexusmods.com/skyrimspecialedition/mods/111193)
+- [Fire and Blood](https://www.nexusmods.com/skyrimspecialedition/mods/156018)
+- [Bersekyr ENB](https://www.nexusmods.com/skyrimspecialedition/mods/62381)
+- [Elder ENB](https://www.nexusmods.com/skyrimspecialedition/mods/117327)
+- [Glow Be Gone Redone NG](https://www.nexusmods.com/skyrimspecialedition/mods/171248)
+- [Morskom Estate](https://www.nexusmods.com/skyrimspecialedition/mods/33408)
+- [Mirelle Bismeth](https://www.nexusmods.com/skyrimspecialedition/mods/93817)
+---
+
+##  Removals
+- [Pandora](https://www.nexusmods.com/skyrimspecialedition/mods/133232?tab=files)
+- Schlongs of Skyrim AE-NG
+- [Better Carriage Destinations](https://www.nexusmods.com/skyrimspecialedition/mods/164485)
+---
+
+##  Tweaks
+
+- redone grass cache and lods
+- performance improvements
+- size optimizations
+- fixed dac0da bridge
+- fixed requiem - magic redone dupe staves
+- alooot of fixes
+
+---
+
+## Known Issues
+
+---
+
+# KOK — Version 1.01
+
+<details>
+<summary><strong>Show / Hide full changelog</strong></summary>
+
+<br>
+
+> This is **not** a complete list of all changes.  
+> It highlights only the more notable or interesting updates.  
+>
+> The **MO2 modlist** remains the authoritative source for the full and exact modlist contents.
+
+---
+##  Additions
+- [Alternate Perspective - TrueHUD Compatibility Fix](https://www.nexusmods.com/skyrimspecialedition/mods/157666)
+- [KittyTail Magic - Custom I4 Icons](https://www.nexusmods.com/skyrimspecialedition/mods/173046?tab=files)
+- [Project New Reign - Nemesis Unlimited Behavior Engine](https://www.nexusmods.com/skyrimspecialedition/mods/60033)
+---
+
+##  Removals
+- [Pandora](https://www.nexusmods.com/skyrimspecialedition/mods/133232?tab=files)
+---
+
+##  Tweaks
+
+- Turned off tutorial hints.
+- Disabled empty chests in AP Start room.
+- Fixed skeleton crashes (including helgen intro crash) for real this time
+- Fixed carriage dup dialogue
+- fixed ravenrock item placement
+- fixed animated carriage stuck in place
+
+---
+
+## Known Issues
+
+---
+</details>
+
 # KOK — Version 1.0
+
+<details>
+<summary><strong>Show / Hide full changelog</strong></summary>
+
+<br>
 
 > This is **not** a complete list of all changes.  
 > It highlights only the more notable or interesting updates.  
@@ -51,7 +156,7 @@
 
 ---
 
-
+</details>
 
 # KOK — Version 1.0b
 
