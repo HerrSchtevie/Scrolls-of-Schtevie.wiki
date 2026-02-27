@@ -133,12 +133,16 @@ High Graphics | Full Feature Set | Maximum Visuals
 
 | Component     | 🟡 Minimum (Playable)                                   | 🟢 Recommended (Ideal)                               |
 |---------------|---------------------------------------------------------|------------------------------------------------------|
-| **CPU**       | Intel Core i5 (10th Gen) / AMD Ryzen 5 (3000 series)    | Intel Core i7 (12th Gen) / AMD Ryzen 7 (5000 series)|
-| **RAM**       | 16GB DDR4                                               | 32GB DDR4                                            |
+| **CPU**       | Intel Core i5 (11th Gen) / AMD Ryzen 5 (5000 series)    | Intel Core i7 (13th Gen) / AMD Ryzen 7 (7000 series) |
+| **RAM**       | 32GB DDR4                                               | 32GB DDR4                                            |
 | **Pagefile**  | 40GB                                                    | 40GB                                                 |
 | **Storage**   | Internal SATA SSD                                       | NVMe M.2 SSD                                         |
-| **GPU**       | NVIDIA RTX 3060 Ti / AMD RX 6600 XT (8 GB VRAM)         | NVIDIA RTX 4070 Ti / AMD RX 7800 XT (16 GB VRAM)    |
-| **Disk Space**| ~289GB Download / ~630GB Installed / ~919GB Total       | ~289GB Download / ~630GB Installed / ~919GB Total  |
+| **GPU**       | NVIDIA RTX 3000 series / AMD RX 6000 series             | NVIDIA RTX 4000 series / AMD RX 7000 XT              |
+| **VRAM**      | 16GB                                                    | 24GB                                                 |
+| **Disk Space**| ~247GB Download / ~450GB Installed / ~697GB Total       | ~247GB Download / ~450GB Installed / ~697GB Total    |
+
+A Frame Gen mod is included in the list and is disabled by default. Pleas note that the list is locked to 60FPS for stability.
+It is only recommended to enable Framgen if your native FPS is above 40. 
 
 ---
 
