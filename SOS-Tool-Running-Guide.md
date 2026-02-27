@@ -2,7 +2,7 @@
 
 ---
 
-This is the **complete guide** to running your tools on the **Scrolls of Schtevie** modlists.
+This is the **complete guide** to running your tools on the **Scrolls of Schtevie** modlists.a
 
 This guide walks you through **how to run all tools**, but not all of them need to be run **every time** you make changes. Below is a summary of when and why each tool should be run:
 
