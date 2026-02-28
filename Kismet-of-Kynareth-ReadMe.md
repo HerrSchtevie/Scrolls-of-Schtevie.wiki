@@ -294,24 +294,6 @@ Before diving into your playthrough, take a moment to configure the list to matc
 
 ---
 
-### 🖥️ Widescreen & Resolution Support
-
-Kismet of Kynareth (KOK) includes full widescreen support with UI presets for all major aspect ratios. These options are found near the **bottom of MO2** under the **`Resolution Presets`** separator (highlighted in blue).
-
-- **✅ Always enabled:**
-  - `KOK - Core UI`
-
-- **Choose one (and only one) based on your monitor:**
-  - `KOK - 21x9 UI Patch` → for ultrawide (21:9)
-  - `KOK - 32x9 UI Patch` → for super ultrawide (32:9)
-
- ![image](https://github.com/user-attachments/assets/b8a9102e-c462-44e3-9233-6a359730d5bd)  
-
-
-> Do not enable multiple resolution patches. Choose the one that fits your monitor setup.
-
----
-
 ### 🛠️ Performance Tuning (Optional)
 
 * We encourage users to run **VRAMr** unless you have at least 16 GB of VRAM. If you have 10 GB of VRAM or less, we consider it a functional *necessity*. 
@@ -327,17 +309,14 @@ Controller support is fully integrated into KoK — but all related mods are **d
 1. Scroll to the **`Controller Support`** separator in MO2 (highlighted in blue).
 2. **Enable all of the following mods**:
    - `Gamepad++`
-   - `Wheeler - Quick Action Wheel Of Skyrim`
-   - `Wheeler CTD-Fix`
-   - `Dragonborn - Wheeler Reskin`
-   - `Dragonborn - Wheeler Reskin Edge UI Colors`
    - `Complete Controller Setup`
-  
+   - `KoK - Controller Configs`
+
   ![image](https://github.com/user-attachments/assets/e4a1f679-a09b-418a-9775-9fa1bc4228e6)  
 
 3. In the **right-side plugin pane**, locate the following plugins and drag them into the correct plugin groups:
    - `Gamepad++` → move to the **User Interface** group
-   - `Complete Controller Setup` → move to the **Master Plugins** group
+   - `Complete Controller Setup` → move to the **Master Files - UI** group
 
 > ⚠️ Incorrect plugin group assignment can cause controller-related bugs or interface issues.
 
