@@ -299,11 +299,11 @@ Before diving into your playthrough, take a moment to configure the list to matc
 Kismet of Kynareth (KOK) includes full widescreen support with UI presets for all major aspect ratios. These options are found near the **bottom of MO2** under the **`Resolution Presets`** separator (highlighted in blue).
 
 - **✅ Always enabled:**
-  - `MOM - Core UI`
+  - `KOK - Core UI`
 
 - **Choose one (and only one) based on your monitor:**
-  - `MOM - 21x9 UI Patch` → for ultrawide (21:9)
-  - `MOM - 32x9 UI Patch` → for super ultrawide (32:9)
+  - `KOK - 21x9 UI Patch` → for ultrawide (21:9)
+  - `KOK - 32x9 UI Patch` → for super ultrawide (32:9)
 
  ![image](https://github.com/user-attachments/assets/b8a9102e-c462-44e3-9233-6a359730d5bd)  
 
