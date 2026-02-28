@@ -104,6 +104,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Goam's Elven Ears (Old Version)](https://www.nexusmods.com/skyrimspecialedition/mods/99528?tab=description)  
 [Goam's Elven Ears - Proper RaceMenu Integration](https://www.nexusmods.com/skyrimspecialedition/mods/122236?tab=description)  
 [Unofficial High Definition Audio Project](https://www.nexusmods.com/skyrimspecialedition/mods/18115)  
+[Scythe Of The Crow Mother](https://www.nexusmods.com/skyrimspecialedition/mods/3480)  
 
 ---
 
@@ -123,6 +124,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Landscape Patch - Winterhold.esp`  
    - `SOS - S7 Customization.esp`  
    - `Relics of Order.esp`  
+   - `JOJ - Modded Weapon Consistency Patch.esp`  
 - Removed the following custom patches
    - `JOJ - Cell Patch - Largashbur Fixes.esp`  
    - `JOJ - Landscape Patch - 7k Steps.esp`  
