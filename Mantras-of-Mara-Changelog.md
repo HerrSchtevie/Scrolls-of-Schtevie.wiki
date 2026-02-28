@@ -126,7 +126,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Landscape Patch - Winterhold.esp`  
    - `SOS - S7 Customization.esp`  
    - `Relics of Order.esp`  
-   - ` - Modded Weapon Consistency Patch.esp`  
+   - `MOM - Modded Weapon Consistency Patch.esp`  
 - Removed the following custom patches  
    - `JOJ - Cell Patch - Largashbur Fixes.esp`  
    - `JOJ - Landscape Patch - Largashbur.esp`  
