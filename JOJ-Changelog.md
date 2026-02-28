@@ -39,6 +39,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Music Replacer Reverter](https://www.nexusmods.com/skyrimspecialedition/mods/137806?tab=files&file_id=578246&nmm=1)  
 [Phostwood's QLP - MO2 Crash Log Quick-Link Plugin](https://www.nexusmods.com/skyrimspecialedition/mods/173224?tab=files)  
 [Lingering Subtitles Fix](https://www.nexusmods.com/skyrimspecialedition/mods/172844?tab=files&file_id=724522&nmm=1)  
+[OTalkDuringSex](https://www.nexusmods.com/skyrimspecialedition/mods/145606?tab=files&file_id=610728&nmm=1)  
 
 ---
 
