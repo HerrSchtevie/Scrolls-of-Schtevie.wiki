@@ -1,5 +1,5 @@
 # Home
-- [📜 Scrolls of Schtevie](Home)
+- [📜 The Modding Bordello](Home)
 
 # 📚 Scrolls of Schtevie Guides (SOS)
 - [🛠️ SOS Tool Running Guide](SOS-Tool-Running-Guide)
