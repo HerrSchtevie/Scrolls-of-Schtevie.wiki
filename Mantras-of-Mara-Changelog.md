@@ -97,6 +97,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Dynamic Feminine Female Modesty Animations OAR](https://www.nexusmods.com/skyrimspecialedition/mods/104374?tab=files&file_id=724338&nmm=1)  
 [Advanced Nudity Detection](https://www.nexusmods.com/skyrimspecialedition/mods/165289)  
 [Fertility Mode Reloaded](https://www.nexusmods.com/skyrimspecialedition/mods/165569)  
+[Swiftly Order Squad](https://www.nexusmods.com/skyrimspecialedition/mods/63259?tab=files&file_id=716679&nmm=1)  
 
 ---
 
@@ -114,8 +115,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Tweaks
 
-- Added/edited the following custom patches 
-   - `SOS - Lamb Recipe Fix.esp`   
+- Added/edited the following custom patches  
    - `SOS - Landscape Patch - Eastmarch.esp`  
    - `SOS - Landscape Patch - Falkreath Hold.esp`  
    - `SOS - Landscape Patch - Haafingar.esp`  
@@ -129,6 +129,10 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - S7 Customization.esp`  
    - `Relics of Order.esp`  
    - `MOM - Modded Weapon Consistency Patch.esp`  
+   - `SOS - Cell and Worldspace Edits.esp`  
+   - `SOS - Gameplay Edits.esp`  
+   - `SOS - NPC and Race Edits.esp`  
+   - `SOS - NSFW Patches.esp`  
 - Removed the following custom patches  
    - `JOJ - Cell Patch - Largashbur Fixes.esp`  
    - `JOJ - Landscape Patch - Largashbur.esp`  
@@ -163,7 +167,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `MOM - Landscape Patch - Whiterun Exterior Carriage.esp`  
    - `MOM - Landscape Patch - Whiterun Outskirts.esp`   
    - `MOM - Northern Roads Grass Patch - Frozen Pool Fix.esp`  
-   - All previous landscape patches have now all been merged into Hold specific mega patches thanks to [Juntii](https://www.nexusmods.com/profile/Juntii?gameId=1704)!
+- All previous landscape patches have now all been merged into Hold specific mega patches thanks to [Juntii](https://www.nexusmods.com/profile/Juntii?gameId=1704)!
+- All previous custom patches have now all been merged into mega patches thanks to Rynfri! - there were over 100 patches in total that were merged, too many to list here  
 - Changed NPC Defeat percentage to 100% by default in Acheron MCM Recording to fix Hunter's Pride issue  
 - Fixed ultrawide MCM Recordings to play after the Scrolls of Love MCM Recording  
 - Sorted all armors & clothing mods into a cleaner format with the following separators:
