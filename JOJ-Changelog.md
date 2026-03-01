@@ -113,7 +113,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Tweaks
 
 - Added/edited the following custom patches 
-   - `SOS - Lamb Recipe Fix.esp`   
    - `SOS - Landscape Patch - Eastmarch.esp`  
    - `SOS - Landscape Patch - Falkreath Hold.esp`  
    - `SOS - Landscape Patch - Haafingar.esp`  
