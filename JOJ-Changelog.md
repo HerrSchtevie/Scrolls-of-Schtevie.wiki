@@ -165,8 +165,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Landscape Patch - Whiterun Exterior Carriage.esp`  
    - `JOJ - Landscape Patch - Whiterun Outskirts.esp`  
    - `JOJ - Northern Roads Grass Patch - Frozen Pool Fix.esp`  
-   - All previous landscape patches have now all been merged into Hold specific mega patches thanks to [Juntii](https://www.nexusmods.com/profile/Juntii?gameId=1704)!  
-   - All previous custom patches have now all been merged into mega patches thanks to Rynfri! - there were over 100 patches in total that were merged, too many to list here
+- All previous landscape patches have now all been merged into Hold specific mega patches thanks to [Juntii](https://www.nexusmods.com/profile/Juntii?gameId=1704)!  
+- All previous custom patches have now all been merged into mega patches thanks to Rynfri! - there were over 100 patches in total that were merged, too many to list here
 - Sorted all armors & clothing mods into a cleaner format with the following separators:
    - `New Armors & Clothing - Immersive`   
    - `New Armors & Clothing - Exotic`   
