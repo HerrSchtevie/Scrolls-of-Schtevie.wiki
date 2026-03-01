@@ -96,6 +96,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055) - Thanks, [Piranha91](https://www.nexusmods.com/profile/Piranha91?gameId=1704)!  
 [PGPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/120946?tab=files&file_id=725052&nmm=1)  
 [Diverse NPC Movesets](https://www.nexusmods.com/skyrimspecialedition/mods/141893?tab=files&file_id=725243&nmm=1)  
+[Swiftly Order Squad](https://www.nexusmods.com/skyrimspecialedition/mods/63259?tab=files&file_id=716679&nmm=1)  
 
 ---
 
@@ -126,6 +127,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - S7 Customization.esp`  
    - `Relics of Order.esp`  
    - `TOT - Modded Weapon Consistency Patch.esp`  
+   - `SOS - Cell and Worldspace Edits.esp`  
+   - `SOS - Gameplay Edits.esp`  
+   - `SOS - NPC and Race Edits.esp`  
 - Removed the following custom patches  
    - `JOJ - Landscape Patch - Largashbur.esp` 
    - `TOT - Cell Patch - Largashbur Fixes.esp`  
@@ -160,7 +164,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `TOT - Landscape Patch - Whiterun Exterior Carriage.esp`  
    - `TOT - Landscape Patch - Whiterun Outskirts.esp`  
    - `TOT - Northern Roads Grass Patch - Frozen Pool Fix.esp`  
-   - All previous landscape patches have now all been merged into Hold specific mega patches thanks to [Juntii](https://www.nexusmods.com/profile/Juntii?gameId=1704)!  
+- All previous landscape patches have now all been merged into Hold specific mega patches thanks to [Juntii](https://www.nexusmods.com/profile/Juntii?gameId=1704)!  
+- All previous custom patches have now all been merged into mega patches thanks to Rynfri! - there were over 100 patches in total that were merged, too many to list here  
 - General reorganization on MO2 separators  
 - Put SSSO3 `settings.nlset` into `TOT - MCM and INI Settings` so all settings are setup by default  
 
