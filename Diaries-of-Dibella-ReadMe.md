@@ -109,7 +109,7 @@ Diaries of Dibella (DOD) is a highly NSFW Skyrim modlist with full SexLab integr
   Includes a wide range of high-quality, lore-friendly armors (as well as NSFW armors/clothing) and weapons curated for visual consistency and seamless distribution across leveled lists.
 
 - **NSFW & OStim Integration:**  
-  MOM integrates SexLab P+, OBody, HIMBO, and 3BA with immersive balance. All adult content is carefully implemented.
+  DOD integrates SexLab P+, OBody, HIMBO, and 3BA with immersive balance. All adult content is carefully implemented.
 
 - **Comprehensive NPC Overhauls:**  
   Nearly every NPC in Skyrim has been visually enhanced through a custom EasyNPC merge for maximum compatibility and consistency.
@@ -131,7 +131,7 @@ For reference, I run this list on a 32:9 ultrawide monitor (5120 x 1440) with sm
 
 ### 📋 Recommended System Specs
 
-🎮 **System Requirements for Mantras of Mara - 🛡️ Lord’s Vision Profile** 🎮
+🎮 **System Requirements for Diaries of Dibella - 🛡️ Lord’s Vision Profile** 🎮
 
 High Graphics | Full Feature Set | Maximum Visuals
 
@@ -146,7 +146,7 @@ High Graphics | Full Feature Set | Maximum Visuals
 
 ---
 
-🎮 **System Requirements for Mantras of Mara - 🛡️ Performance Profile** 🎮
+🎮 **System Requirements for Diaries of Dibella - 🛡️ Performance Profile** 🎮
 
 Optimized for Lower-End Hardware | Reduced Visual Load
 
@@ -222,16 +222,16 @@ Before you begin, make sure you meet the following **hard requirements**:
    - (If you're using an antivirus other than Defender, add exclusions in whatever manner your AV requires.)
 
 4. **Manually Download Required LoversLab & External Files (Required)**
-   - **Mantras of Mara requires several files that cannot be downloaded automatically**, primarily from **LoversLab** and other external sources.
+   - **Diaries of Dibella requires several files that cannot be downloaded automatically**, primarily from **LoversLab** and other external sources.
    - All required manual files are listed here:  
      👉 **[DOD Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/DOD-Manual-Downloads)**
    - These files **must be downloaded manually** to ensure the installation proceeds smoothly.
    - Once downloaded, **move all required archives into your DOD Download Location** (`\downloaded mods` from Step 3).
    - If Wabbajack encounters a missing file, **it will explicitly tell you which file is missing**.
-     - Refer back to the **[MOM Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Manual-Downloads)** if needed.
+     - Refer back to the **[DOD Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/DOD-Manual-Downloads)** if needed.
      - Copy the URL into your browser shown in Wabbajack.
      - Download the correct file.
-     - Place it into the MOM downloads folder.
+     - Place it into the DOD downloads folder.
      - Resume the installation.
    - **Double-check that all required manual files listed on the [DOD Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/DOD-Manual-Downloads) are present before asking for support.**
   
@@ -247,10 +247,10 @@ Before you begin, make sure you meet the following **hard requirements**:
    - In the **upper-left corner**, enable both:
      - ✅ **Show Unofficial Lists**
      - ✅ **Show NSFW Lists**
-   - Use the search bar to find **Mantras of Mara**.
+   - Use the search bar to find **Diaries of Dibella**.
 
 6. **Select the Modlist**
-   - Click on **Mantras of Mara**.
+   - Click on **Diaries of Dibella**.
    - Choose:
      - A **Download Location** – where Wabbajack will store mod archives.  
        Select the `\downloaded mods` directory from Step 3.  
@@ -259,13 +259,13 @@ Before you begin, make sure you meet the following **hard requirements**:
        Create a `\DOD` directory in the `\modlists` folder from Step 3.  
        💾 Requires approximately **630 GB of free space**.  
        ⚠️ **This must be on an SSD** for performance and stability.  
-       > SSDs perform *very poorly* when over 85–90% capacity. Do not attempt to install MOM on a drive that will be nearly full.
+       > SSDs perform *very poorly* when over 85–90% capacity. Do not attempt to install DOD on a drive that will be nearly full.
 
 7. **Start Installation**
    - Click **Start** to begin the automated installation.
    - Wabbajack will handle the process automatically.
    - If any files fail to download, Wabbajack will **clearly identify the missing file**.
-   - Refer to the **[MOM Manual Downloads Page](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Manual-Downloads)**, download the missing file, place it into the MOM downloads folder, and resume the installation.
+   - Refer to the **[DOD Manual Downloads Page](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/DOD-Manual-Downloads)**, download the missing file, place it into the DOD downloads folder, and resume the installation.
 
    > 📺 *Optional:* [Watch Biggie’s Wabbajack Install Guide](https://www.youtube.com/watch?v=nApuOZWp12c&ab_channel=biggie_boss)
 
@@ -298,7 +298,7 @@ Once Wabbajack finishes, you're not quite ready to jump in yet — follow these 
 
 ### 1. **Open MO2**
 
-- Navigate to your **Mantras of Mara installation folder**.
+- Navigate to your **Diaries of Dibella installation folder**.
 - Launch **ModOrganizer.exe** (MO2) from that directory.
 
 ---
@@ -324,9 +324,9 @@ You can select your profile from the **dropdown in the upper-left corner of MO2*
 
 ---
 
-### 3. **Configure MOM to your preferences**
+### 3. **Configure DOD to your preferences**
 
-Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Mantras of Mara is built to adapt — but it expects you to pick your setup and stick with it.
+Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Diaries of Dibella is built to adapt — but it expects you to pick your setup and stick with it.
 
 ---
 
@@ -358,7 +358,7 @@ Diaries of Dibella includes full widescreen support with UI presets for all majo
 
 ### 🎮 Controller Support (Optional)
 
-Controller support is fully integrated into MOM — but all related mods are **disabled by default** so players can opt in manually. To enable controller support:
+Controller support is fully integrated into DOD — but all related mods are **disabled by default** so players can opt in manually. To enable controller support:
 
 1. Scroll to the **`Controller Support`** separator in MO2 (highlighted in blue).
 2. **Enable all of the following mods**:
@@ -386,7 +386,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 > ⚠️ **Important Warning: Never Click "Unlock" in MO2**
 >
-> Do **not** click **"Unlock"** in Mod Organizer 2 while Mantras of Mara is launching or running.
+> Do **not** click **"Unlock"** in Mod Organizer 2 while Diaries of Dibella is launching or running.
 >
 > **The game may take several minutes to launch depending on your system specs.**  
 > That’s normal. Be patient. If it’s taking forever, your PC might just be a potato in disguise. Don’t take it out on MO2.
@@ -421,7 +421,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 4. **Reopen MO2, relaunch the game and enable SSSO3 in the MCM Menu**
    - Once back in-game, enable **Skyrim Save System Overhaul 3 (SSSO3)** per the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/DOD-Gameplay-Guide#-skyrim-save-system-overhaul-3) instructions.
 
-> ⚠️ More information about the gameplay and NSFW mods can be found in the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide).  
+> ⚠️ More information about the gameplay and NSFW mods can be found in the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/DOD-Gameplay-Guide).  
 
 - **Hotkey Reminder** (press **F11** in-game to view all keybinds).
 
@@ -433,7 +433,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 - Skyrim’s default save and load system has long-standing issues that can introduce corruption into your saves over time. This corruption accumulates, eventually rendering saves unstable or unplayable. These are limitations of the Skyrim engine itself, not conflicts with this modlist.
 
-- To address this, we include Skyrim Save System Overhaul 3 (SSSO3). This mod ensures that saves are only written when the engine can safely create a clean file, greatly reducing the chance of progressive corruption. Refer to our [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/MOM-Gameplay-Guide#-skyrim-save-system-overhaul-3) for configuration instructions.
+- To address this, we include Skyrim Save System Overhaul 3 (SSSO3). This mod ensures that saves are only written when the engine can safely create a clean file, greatly reducing the chance of progressive corruption. Refer to our [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/DOD-Gameplay-Guide#-skyrim-save-system-overhaul-3) for configuration instructions.
 
 - When SSSO3 displays a “Saving Delayed” message, it means the engine is too busy to make a clean save. To improve your chances of saving safely:
   - Exit dialogues and menus
@@ -445,7 +445,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 - Loading during play is even riskier than saving. When you reload mid-session, leftover data from the current session mixes with the new one; then, the next time you save, that bad data is baked into your save file from then on.
   - Never quickload.
   - Always exit to desktop and restart Skyrim before loading another save, including when reloading after death.
-  - Again, this guidance applies to all Skyrim configurations, not just MOM.
+  - Again, this guidance applies to all Skyrim configurations, not just DOD.
 
 - To reduce the number of reloads you’ll need to perform, the list includes the Acheron death alternative mod. While it won’t prevent every death, it will minimize situations where you’re forced to reload. Feel free to use a different death alternative if you prefer.
 
@@ -499,7 +499,7 @@ While we absolutely encourage learning and modding, please understand that:
 
 That said, we understand modding is fun and personal. If you're stuck after making changes, you may post in the `🛡️ Grey Aegis` channel on our [Discord server](https://discord.gg/8ZCa7w8BZQ). Help is not guaranteed — but if we can (and want to), we may offer guidance.
 
-Thank you for respecting the work that went into MOM, and for being part of the community!
+Thank you for respecting the work that went into DOD, and for being part of the community!
 
 ➡️ [Here is the in-depth guide to help you out if you really want to modify the list.](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-Rule-11-Guide)
 
@@ -546,7 +546,7 @@ If you encounter issues:
 
 Thank you for taking the time to install and experience **Diaries of Dibella**. This project is a passion-driven labor of love built on the shoulders of an incredible modding community.
 
-Whether you're here for the lore, the visuals, the chaos, or the adult content — I truly appreciate you choosing MOM as your journey through Skyrim.
+Whether you're here for the lore, the visuals, the chaos, or the adult content — I truly appreciate you choosing DOD as your journey through Skyrim.
 
 If you enjoyed the list, consider joining the [Discord](https://discord.gg/8ZCa7w8BZQ), sharing your screenshots, and helping others in the community. Your feedback, bug reports, and kind words help keep this project alive and growing.
 
