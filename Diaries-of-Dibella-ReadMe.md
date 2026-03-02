@@ -1,7 +1,7 @@
 # Diaries of Dibella (DOD)
 
 <p align="center">
-  <img src=https://github.com/user-attachments/assets/9849a12c-df14-4a22-aaa0-8075dd73d38e"     
+  <img src="https://github.com/user-attachments/assets/9849a12c-df14-4a22-aaa0-8075dd73d38e"     
 
 ---
 
