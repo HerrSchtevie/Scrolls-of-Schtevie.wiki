@@ -29,7 +29,7 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 *Tomes of Talos (TOT)* is the fully SFW counterpart to Journals of Jyggalag. Built from the same core foundation, TOT delivers the same gameplay systems, visuals, and progression as JOJ, while removing OStim, erotic quests, and adult content, and using nevernude character models with more modest outfitting.
 
-*Hymns of Hircine* is an immersive, NSFW challenge-focused modlist. Designed for players who want a harsh and unforgiving experience, HOH emphasizes punishing combat, survival pressure, and demanding progression, aiming to be as close to Requiem as possible without actually using Requiem, and rewarding preparation, discipline, and mastery.
+*Hymns of Hircine (HOH)* is an immersive, NSFW challenge-focused modlist. Designed for players who want a harsh and unforgiving experience, HOH emphasizes punishing combat, survival pressure, and demanding progression, aiming to be as close to Requiem as possible without actually using Requiem, and rewarding preparation, discipline, and mastery.
 
 *Mantras of Mara (MOM)* is a SexLab-based NSFW modlist forked from the Journals of Jyggalag foundation. MOM integrates full adult gameplay systems while maintaining the same high standards for visuals, stability, and mechanical cohesion found across the Scrolls of Schtevie modlists, with a focus on deep system integration and long-term reliability.
 
