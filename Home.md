@@ -150,6 +150,30 @@ Use these alongside the list-specific guides for the best experience.
 
 ---
 
+## 🪻 Diaries of Dibella (DOD) - Work in Progress
+> *“In Pleasure and Peril, We Persist.”*
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2bb04b6d-6f5f-41dd-b3d2-ade8a4b8144e"  
+ 
+
+- [📖 DOD Overview](Diaries-of-Dibella-Overview)  
+  Introduction to the list, its themes, audience, and major features.
+
+- [📘 DOD ReadMe](Diaries-of-Dibella-ReadMe)  
+  Full install guide, system requirements, and Wabbajack instructions.
+
+- [📝 DOD Changelog](Diaries-of-Dibella-Changelog)  
+  Version history and update log for Mantras of Mara.
+
+- [🧭 DOD Gameplay Guide](DOD-Gameplay-Guide)  
+  Explains key gameplay systems, progression, mechanics, and builds.
+
+- [🔞 DOD Manual Downloads](DOD-Manual-Downloads)  
+  Links to the download files that must be manually added to your MOM downloads folder.
+
+---
+
 ## 🕊️ Kismet of Kynareth (KOK) - Work in Progress
 > *“By Wind and Will, Ascend.”*
 
