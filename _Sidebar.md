@@ -40,6 +40,14 @@
 - [🔞 MOM Manual Downloads](MOM-Manual-Downloads)
 
 
+# 🪻 Diaries of Dibella (DOD)
+- [📖 DOD Overview](Diaries-of-Dibella-Overview)  
+- [📘 DOD ReadMe](Diaries-of-Dibella-ReadMe)  
+- [📝 DOD Changelog](Diaries-of-Dibella-Changelog)  
+- [🧭 DOD Gameplay Guide](DOD-Gameplay-Guide)
+- [🔞 DOD Manual Downloads](DOD-Manual-Downloads)
+
+
 # 🕊️ Kismet of Kynareth (KOK)  
 - [📘 KOK ReadMe](Kismet-of-Kynareth-ReadMe)  
 - [📝 KOK Changelog](Kismet-of-Kynareth-Changelog)  
