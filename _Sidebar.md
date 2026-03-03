@@ -55,6 +55,12 @@
 - [🔞 KOK Manual Downloads](KOK-Manual-Downloads)
 
 
+# 🌌 Visions of Vaermina (VOV)
+- [📖 VOV Overview](Visions-of-Vaermina-Overview)  
+- [📘 VOV ReadMe](Visions-of-Vaermina-ReadMe)  
+- [📝 VOV Changelog](Visions-of-Vaermina-Changelog)  
+
+
 # 🏛️ Community
 - [Discord](https://discord.gg/themoddingbordello)
 - [Ko-fi Support](https://ko-fi.com/herrschtevie)
