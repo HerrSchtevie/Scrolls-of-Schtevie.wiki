@@ -48,17 +48,17 @@
 - [🔞 DOD Manual Downloads](DOD-Manual-Downloads)
 
 
+# 🌌 Visions of Vaermina (VOV)
+- [📖 VOV Overview](Visions-of-Vaermina-Overview)  
+- [📘 VOV ReadMe](Visions-of-Vaermina-ReadMe)  
+- [📝 VOV Changelog](Visions-of-Vaermina-Changelog)  
+
+
 # 🕊️ Kismet of Kynareth (KOK)  
 - [📘 KOK ReadMe](Kismet-of-Kynareth-ReadMe)  
 - [📝 KOK Changelog](Kismet-of-Kynareth-Changelog)  
 - [🧭 KOK Gameplay Guide](KOK-Gameplay-Guide)
 - [🔞 KOK Manual Downloads](KOK-Manual-Downloads)
-
-
-# 🌌 Visions of Vaermina (VOV)
-- [📖 VOV Overview](Visions-of-Vaermina-Overview)  
-- [📘 VOV ReadMe](Visions-of-Vaermina-ReadMe)  
-- [📝 VOV Changelog](Visions-of-Vaermina-Changelog)  
 
 
 # 🏛️ Community
