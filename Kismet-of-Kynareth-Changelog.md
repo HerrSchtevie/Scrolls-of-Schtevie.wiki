@@ -1,4 +1,52 @@
+# KOK — Version 1.1
+
+> This is **not** a complete list of all changes.  
+> It highlights only the more notable or interesting updates.  
+>
+> The **MO2 modlist** remains the authoritative source for the full and exact modlist contents.
+
+---
+##  Additions
+- [Norden UI](https://www.nexusmods.com/skyrimspecialedition/mods/166086)
+- [A Matter of Time](https://www.nexusmods.com/skyrimspecialedition/mods/12937?tab=description)
+- [HDT-SMP Flex](https://www.nexusmods.com/skyrimspecialedition/mods/101564)
+- [Requiem - Food and Beverage Redone](https://www.nexusmods.com/skyrimspecialedition/mods/168433?tab=posts)
+- [Better Chests Optimized](https://www.nexusmods.com/skyrimspecialedition/mods/71680?tab=files) 
+- [Seamless Saving - Skyrim Save Accelerator](https://www.nexusmods.com/skyrimspecialedition/mods/173161)
+---
+
+##  Removals
+- [STB Widgets](https://www.nexusmods.com/skyrimspecialedition/mods/136148)
+- [Oathvein UI](https://www.nexusmods.com/skyrimspecialedition/mods/160916)
+- [Lightened Blue Palace](https://www.nexusmods.com/skyrimspecialedition/mods/152335?tab=files)
+- [Solitude Docks - Updated](https://www.nexusmods.com/skyrimspecialedition/mods/33777)
+- [HFs Chests](https://www.nexusmods.com/skyrimspecialedition/mods/153839)
+- [Local Map Upgrade](https://www.nexusmods.com/skyrimspecialedition/mods/129756)
+- [faster HDT - SMP](https://www.nexusmods.com/skyrimspecialedition/mods/57339)
+---
+
+##  Tweaks
+
+- Fixed rorikstead Landscape.
+- Fixed Bluepalace Meshes.
+- Fixed Solitude landscape.
+- Fixed Disappearing Icons.
+- Fixed Harkon and Valerica Blackface.
+- Fixed Brelyna Manor Body color.
+- Fixed mirelle bismeth exterior.
+- Fixed Ohmes Raht Sliders.
+---
+
+## Known Issues
+
+---
+
 # KOK — Version 1.02
+
+<details>
+<summary><strong>Show / Hide full changelog</strong></summary>
+
+<br>
 
 > This is **not** a complete list of all changes.  
 > It highlights only the more notable or interesting updates.  
@@ -58,6 +106,7 @@
 ## Known Issues
 
 ---
+</details>
 
 # KOK — Version 1.01
 
