@@ -479,6 +479,18 @@ If your specs meet or exceed the recommended, you can skip this step, but it wil
 
 ---
 
+If your VRAMr output is hundreds of GB instead of a couple dozen, it's very likely that a part of the optimization process was blocked by Windows Smart App Control. To disable this "helpful" "security" "feature":
+
+* Press the Windows key and type Settings, then click Open.,
+* Navigate to Privacy & security from the left-hand menu.,
+* Under Security, click on Windows Security.,
+* Select App & browser control in the Windows Security window.,
+* Click on Smart App Control settings under the Smart App Control section.,
+* Choose Off to disable Smart App Control.,
+* Confirm the action by selecting Yes, I’m sure in the pop-up menu.
+
+---
+
 ### 🎉 Done with VRAMr!
 
 That’s it — you’ve successfully optimized textures for better performance.  
