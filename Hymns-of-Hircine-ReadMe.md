@@ -229,6 +229,14 @@ Before you begin, make sure you meet the following **hard requirements**:
    - Select and add the two directories mentioned above.
    - (If you're using an antivirus other than Defender, add exclusions in whatever manner your AV requires.)
 
+---
+
+A note about BitDefender
+
+We have seen numerous reports from players experiencing installation failures or unexplained crashes during play, that removing or disabling BitDefender massively improved their game stability. If you are using BitDefender, we strongly encourage you to consider uninstalling it and relying on the native Windows Defender security features. Failing that, you may wish to put the app into a temporary disable mode while you are installing or playing Skyrim. 
+
+---
+
 4. **Launch Wabbajack**
    - Open Wabbajack.
    - Click the **Modlists Browser** tab.
