@@ -98,6 +98,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Advanced Nudity Detection](https://www.nexusmods.com/skyrimspecialedition/mods/165289)  
 [Fertility Mode Reloaded](https://www.nexusmods.com/skyrimspecialedition/mods/165569)  
 [Swiftly Order Squad](https://www.nexusmods.com/skyrimspecialedition/mods/63259?tab=files&file_id=716679&nmm=1)  
+[Billyy's SLAL Animations 10.0 SE](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-3-5/)  
 
 ---
 
