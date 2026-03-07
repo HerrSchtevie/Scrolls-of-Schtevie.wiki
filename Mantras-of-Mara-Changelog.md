@@ -37,7 +37,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Music Replacer Reverter](https://www.nexusmods.com/skyrimspecialedition/mods/137806?tab=files&file_id=578246&nmm=1)  
 [Phostwood's QLP - MO2 Crash Log Quick-Link Plugin](https://www.nexusmods.com/skyrimspecialedition/mods/173224?tab=files)  
 [Lingering Subtitles Fix](https://www.nexusmods.com/skyrimspecialedition/mods/172844?tab=files&file_id=724522&nmm=1)  
-[SLPP Talk During Sex](https://www.nexusmods.com/skyrimspecialedition/mods/173592?tab=files&file_id=726233&nmm=1) Thanks, [Juntii](https://www.nexusmods.com/profile/Juntii?gameId=1704)!
+[SLPP Talk During Sex](https://www.nexusmods.com/skyrimspecialedition/mods/173592?tab=files&file_id=726233&nmm=1) Thanks, [Juntii](https://www.nexusmods.com/profile/Juntii?gameId=1704)!  
+[Wait Carriage in Inns Anywhere](https://www.nexusmods.com/skyrimspecialedition/mods/174018?tab=files&file_id=728318&nmm=1) Thanks, [Guurzak](https://www.nexusmods.com/profile/Guurzak)!    
 
 ---
 
