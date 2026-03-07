@@ -330,7 +330,7 @@ If you receive a **blocking error** when launching or running Synthesis:
 **Recommended Fixes:**
 - Run **MO2 as Administrator** and try again.
 - Reboot your PC to clear temp/cache files and try again.
-- Ensure .Net 8 and .Net 9 are installed, and .Net 10 is NOT installed. 
+- Ensure .Net 8 and .Net 9 are installed and updated, and .Net 10 is NOT installed. 
 
 ---
 <a id="vramr"></a>
