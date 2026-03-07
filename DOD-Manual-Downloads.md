@@ -88,7 +88,7 @@ This page is kept up to date to ensure a **smooth, repeatable installation exper
 | Sir Nibbles Anim Pack SE 5.82 (page 3, scroll down) | https://www.loverslab.com/topic/97964-sir-nibbles-anim-pack-se/page/3/ |
 | SL Solutions v3 Revisited 1.1.6 Voicepack bsa.7z | https://www.loverslab.com/files/file/36329-sl-solutions-revisited-voicepack/?do=download&r=2016548&confirm=1&t=1&csrfKey=355e792d6fa52c8df9631d9d5f2e37edd |
 | SLAL - Animations By Leito - 9/12/16 1.6 | https://www.loverslab.com/files/file/2615-slal-animations-by-leito-91216/?do=download |
-| SLAL Billyy Animations v9.3 SE | https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-1-1/?do=download&r=2105886&confirm=1&t=1&csrfKey=181ff905010669d06fa0a4fe14e5529b |
+| SLAL Billyy Animations v10.0 SE | https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-3-5/?do=download&r=2141447&confirm=1&t=1&csrfKey=159caad51f69b7f9575c1ac7057dc472 |
 | SLAL SE Creature Animations by Sailing Rebel (SRB) v03.0 | https://www.loverslab.com/files/file/6024-slal-se-animations-by-sailing-rebel-srb-2023-11-04/?do=download&r=1772768&confirm=1&t=1&csrfKey=8e541197e53ac3217308356e8674eebf |
 | SlaveTatsNG-0.7.6.7z | https://www.loverslab.com/files/file/35989-slavetatsng/?do=download&r=2101783&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
 | SlaveTatsSE-1.3.9.7z | https://www.loverslab.com/files/file/619-slavetats/?do=download&r=1362382&confirm=1&t=1&csrfKey=265928ac2a1fd7302ab254ea55a36391 |
