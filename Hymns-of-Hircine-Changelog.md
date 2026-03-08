@@ -40,6 +40,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Phostwood's QLP - MO2 Crash Log Quick-Link Plugin](https://www.nexusmods.com/skyrimspecialedition/mods/173224?tab=files)  
 [Lingering Subtitles Fix](https://www.nexusmods.com/skyrimspecialedition/mods/172844?tab=files&file_id=724522&nmm=1)  
 [OTalkDuringSex](https://www.nexusmods.com/skyrimspecialedition/mods/145606?tab=files&file_id=610728&nmm=1)  
+[Wait Carriage in Inns Anywhere](https://www.nexusmods.com/skyrimspecialedition/mods/174018?tab=files&file_id=728318&nmm=1) Thanks, [Guurzak](https://www.nexusmods.com/profile/Guurzak)!    
 
 ---
 
@@ -97,6 +98,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [PGPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/120946?tab=files&file_id=725052&nmm=1)  
 [Diverse NPC Movesets](https://www.nexusmods.com/skyrimspecialedition/mods/141893?tab=files&file_id=725243&nmm=1)  
 [Swiftly Order Squad](https://www.nexusmods.com/skyrimspecialedition/mods/63259?tab=files&file_id=716679&nmm=1)  
+[Yoana custom voiced follower](https://www.nexusmods.com/skyrimspecialedition/mods/164506)  
 
 ---
 
@@ -108,6 +110,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Goam's Elven Ears - Proper RaceMenu Integration](https://www.nexusmods.com/skyrimspecialedition/mods/122236?tab=description)  
 [Unofficial High Definition Audio Project](https://www.nexusmods.com/skyrimspecialedition/mods/18115)  
 [Scythe Of The Crow Mother](https://www.nexusmods.com/skyrimspecialedition/mods/3480)  
+[Immersive Equipment Displays (IED) - Mura Presets](https://www.nexusmods.com/skyrimspecialedition/mods/62360)  
 
 ---
 
