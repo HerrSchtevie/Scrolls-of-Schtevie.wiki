@@ -182,16 +182,16 @@ Use these alongside the list-specific guides for the best experience.
 <p align="center">
   <img src="https://github.com/user-attachments/assets/dafab518-6269-470e-9e7c-8302de57840d"     
 
-- [📘 Authoria ReadMe](Authoria-Requiem-Reforged-ReadMe)  
+- [📘 Authoria ReadMe](Authoria-‐-Requiem-Reforged-ReadMe)  
   Full install guide, system requirements, and Wabbajack instructions.
 
-- [📝 Authoria Changelog](Authoria-Requiem-Reforged-Changelog)  
+- [📝 Authoria Changelog](Authoria-‐-Requiem-Reforged-Changelog)  
   Version history and update log for Mantras of Mara.
 
-- [🧭 Authoria Gameplay Guide](Authoria-Requiem-Reforged-Guide)  
+- [🧭 Authoria Gameplay Guide](Authoria-‐-Requiem-Reforged-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.
 
-- [🔞 Authoria Manual Downloads](Authoria-Requiem-Reforged-Manual-Downloads)  
+- [🔞 Authoria Manual Downloads](Authoria-Manual-Downloads)  
   Links to the download files that must be manually added to your MOM downloads folder.
 
 ---
