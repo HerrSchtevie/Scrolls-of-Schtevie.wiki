@@ -1,9 +1,9 @@
-# Kismet of Kynareth — Gameplay Guide
+# Authoria - Requiem Reforged — Gameplay Guide
 
 ## 📖 Introduction
 Welcome, Seeker of Destiny.
 
-This guide is your comprehensive companion to the **Kismet of Kynareth** modlist for Skyrim. It provides essential information to help you navigate the early game, understand the systems and mechanics at play, and fully enjoy the carefully curated experience this list offers.
+This guide is your comprehensive companion to the **Authoria - Requiem Reforged** modlist for Skyrim. It provides essential information to help you navigate the early game, understand the systems and mechanics at play, and fully enjoy the carefully curated experience this list offers.
 
 Whether you are a first-time player or a returning champion of Tamriel, this guide covers everything from character creation and combat mechanics to questing and troubleshooting.
 
@@ -13,7 +13,7 @@ Whether you are a first-time player or a returning champion of Tamriel, this gui
 ---
 
 ## 🎮 Gameplay
-Kismet of Kynareth uses **Requiem** as its core gameplay overhaul.
+Authoria - Requiem Reforged uses **Requiem** as its core gameplay overhaul.
 
 If you are new to Requiem, watch this video first:  
 https://www.youtube.com/watch?v=fG7D8meR0cY
@@ -22,24 +22,24 @@ https://www.youtube.com/watch?v=fG7D8meR0cY
 
 ## Before you begin
 Mods customization:
-Scroll the on the left panel of mo2, you will find a Customization seperator followed by things you can customize in the modlist:
+Scroll the on the left panel of mo2, you will find a Customization separator followed by things you can customize in the modlist:
 
 ![Customization Panel](https://raw.githubusercontent.com/Drheisen1/Kismet-of-Kynareth/main/image-1.png)
 
 All the customizations MUST be made on a new save file!
 
 Controller Setup:
-enable every mod in this seperator if you plan on playing with a controller.
+enable every mod in this separator if you plan on playing with a controller.
 
 Skyrim Souls RE:
-Disable everything in this seperator if you want to bring back pausing of menus.
+Disable everything in this separator if you want to bring back pausing of menus.
 
 Racemenu Presets:
 Add the presets you want to use here.
 
 Outfit Distribution Customization:
-- KoK - Bodyslide Output - Vanilla -> Enable this if you want all clothing to use vanilla models.
-- KoK - Custom Outfit Distribution -> Disable this to disable outfit distribution to NPCs.
+- Authoria - Bodyslide Output - Vanilla -> Enable this if you want all clothing to use vanilla models.
+- Authoria - Custom Outfit Distribution -> Disable this to disable outfit distribution to NPCs.
 
 Dragon Claws Auto Unlock:
 - Either pick one of the auto unlock options, or disable it entirely.
@@ -62,7 +62,7 @@ Difficulty:
 
 IMPORTANT: You will be notified in game to pick your difficulty as well, your choice in game HAS to match your choice in mod organizer.
 
-Once you're done, set your CPU affinity in mo2, make sure Kismet of Kynareth is seleted in the drop down in mo2 and run the game.
+Once you're done, set your CPU affinity in mo2, make sure Authoria - Requiem Reforged is seleted in the drop down in mo2 and run the game.
 ---
 
 ## 🧬 Character Creation & Progression
@@ -78,7 +78,7 @@ UBE:
 - the vanilla armor conversion for UBE is not the greatest, please report any issues with outfits in the "insert channel name" channel and we will slowly fix them, modded outfits and outfits added by console will be INGORED (use rule 11 channel)
 - other than these , other gameplay aspects are not changed.
 
-In addition to Requiem, KoK uses **Requiem - Races Redone**. Please check its details on its [Nexus page](https://www.nexusmods.com/skyrimspecialedition/articles/6669)    
+In addition to Requiem, Authoria uses **Requiem - Races Redone**. Please check its details on its [Nexus page](https://www.nexusmods.com/skyrimspecialedition/articles/6669)    
 
 ---
 
@@ -104,14 +104,14 @@ There are currently **8 Starter Kits** , with one of them being locked behind ea
 ---
 
 ## 🙏 Religion
-KoK expands Requiem’s religion system with **[Blessings Redone](https://www.nexusmods.com/skyrimspecialedition/articles/6396)**:  
+Authoria expands Requiem’s religion system with **[Blessings Redone](https://www.nexusmods.com/skyrimspecialedition/articles/6396)**:  
 
 You can select your blessing in the starting room by using the **“Select Blessing”** spell in the power menu.
 
 ---
 
 ## 🪨 Standing Stones
-KoK uses **[Birthsigns Redone](https://www.nexusmods.com/skyrimspecialedition/articles/6668)**:  
+Authoria uses **[Birthsigns Redone](https://www.nexusmods.com/skyrimspecialedition/articles/6668)**:  
 Once you select your birthsign, you can not change it.
 
 You can select your birthsign in the starting room by using the **“Select Birthsign”** spell in the power menu.
@@ -175,7 +175,7 @@ This means:
 - You are free to play naturally without being penalized for your actions
 
 Optional:
-- You can enable **"KoK - Enable Vanilla Skill Levening"** in MO2 to disable static skill leveling  
+- You can enable **"Authoria - Enable Vanilla Skill Levening"** in MO2 to disable static skill leveling  
   - No extra steps needed  
   - Requires a new save  
 
