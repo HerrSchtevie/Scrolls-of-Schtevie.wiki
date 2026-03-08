@@ -221,7 +221,7 @@ We have seen numerous reports from players experiencing installation failures or
    - All required manual files are listed here:  
      👉 **[Authoria Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Authoria-%E2%80%90-Requiem-Reforged-Manual-Downloads)**
    - These files **must be downloaded manually** to ensure the installation proceeds smoothly.
-   - Once downloaded, **move all required archives into your KOK Download Location** (`\downloaded mods` from Step 3).
+   - Once downloaded, **move all required archives into your ARR Download Location** (`\downloaded mods` from Step 3).
    - If Wabbajack encounters a missing file, **it will explicitly tell you which file is missing**.
      - Refer back to the **[Authoria Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Authoria-%E2%80%90-Requiem-Reforged-Manual-Downloads)** if needed.
      - Copy the URL into your browser shown in Wabbajack.
@@ -434,7 +434,7 @@ If you encounter issues:
 
 Thank you for taking the time to install and experience **Authoria - Requiem Reforged**. This project is a passion-driven labor of love built on the shoulders of an incredible modding community.
 
-Whether you're here for the lore, the visuals, the chaos, or the adult content — we truly appreciate you choosing KOK as your journey through Skyrim.
+Whether you're here for the lore, the visuals, the chaos, or the adult content — we truly appreciate you choosing ARR as your journey through Skyrim.
 
 If you enjoyed the list, consider joining the [Discord](https://discord.gg/8ZCa7w8BZQ), sharing your screenshots, and helping others in the community. Your feedback, bug reports, and kind words help keep this project alive and growing.
 
