@@ -180,7 +180,7 @@ Use these alongside the list-specific guides for the best experience.
 > *“By Wind and Will, Ascend.”*
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d84359dc-447a-44dc-aa73-a3ecc6efe64e"      
+  <img src=https://github.com/user-attachments/assets/dafab518-6269-470e-9e7c-8302de57840d"     
 
 - [📘 Authoria ReadMe](Kismet-of-Kynareth-ReadMe)  
   Full install guide, system requirements, and Wabbajack instructions.
