@@ -55,10 +55,10 @@
 
 
 # 🕊️ Authoria - Requiem Reforged  
-- [📘 Authoria ReadMe](Kismet-of-Kynareth-ReadMe)  
-- [📝 Authoria Changelog](Kismet-of-Kynareth-Changelog)  
-- [🧭 Authoria Gameplay Guide](KOK-Gameplay-Guide)
-- [🔞 Authoria Manual Downloads](KOK-Manual-Downloads)
+- [📘 Authoria ReadMe](Authoria---Requiem-Reforged-ReadMe)  
+- [📝 Authoria Changelog](Authoria---Requiem-Reforged-Changelog)  
+- [🧭 Authoria Gameplay Guide](Authoria---Requiem-Reforged-Guide)
+- [🔞 Authoria Manual Downloads](Authoria---Requiem-Reforged-Manual-Downloads)
 
 
 # 🏛️ Community
