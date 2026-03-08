@@ -1,6 +1,6 @@
-# Kismet of Kynareth (KOK)
+# Authoria - Requiem Reforged
 
-![splash](https://github.com/user-attachments/assets/68ebccb5-964a-4e94-96c6-d884e090d163)  
+<img width="1536" height="1024" alt="Authoria_book_3" src="https://github.com/user-attachments/assets/9f399869-d19a-4832-961e-07711370d7c4" />
 
 ---
 
@@ -32,18 +32,18 @@
 
 ## ⚠️ Disclaimer
 
-**PRERELEASE INFORMATION. THIS MODLIST IS NOT YET PUBLISHED.**
+**PRE-RELEASE INFORMATION. THIS MODLIST IS NOT YET PUBLISHED.**
 
-Kismet of Kynareth (KOK) is a Skyrim modlist designed for mature audiences. It includes NSFW content, Ostim integration, and other adult-oriented modifications. Ensure you are legally allowed to access such content in your region before proceeding.
+Authoria is a Skyrim modlist designed for mature audiences. It includes NSFW content, gore, and other adult-oriented modifications. Ensure you are legally allowed to access such content in your region before proceeding.
 
 ## 📌 Introduction
 
-Kismet of Kynareth (KOK) is a NSFW Skyrim modlist built around Requiem and full Seasons integration with Unfrozen. Centered on nature, freedom, and the ever-changing balance of the world, KOK delivers a visually rich and mechanically demanding experience where survival and indulgence coexist. With sweeping landscape and city overhauls, seasonal world balancing, and a carefully curated selection of adult content and gameplay expansions, the list transforms Skyrim into a living, breathing wilderness—beautiful in summer, brutal in winter, and unforgiving to the unprepared.
+Authoria - Requiem Reforged is a NSFW Skyrim modlist built around Requiem, with full Seasons integration including Unfrozen. Centered on nature, freedom, and the ever-changing balance of the world, Authoria - Requiem Reforged delivers a visually rich and mechanically demanding experience where survival and indulgence coexist. With sweeping landscape and city overhauls, seasonal world balancing, and a carefully curated selection of content and gameplay expansions, the list transforms Skyrim into a living, breathing wilderness—beautiful in summer, brutal in winter, and unforgiving to the unprepared.
 
 ## 📋 Features
   
 - **Quest Mods:**  
-  KOK includes a massive lineup of lore-rich, fully patched quests that expand Skyrim’s world with new factions, dungeons, and narratives. Major entries include:  
+  Authoria - Requiem Reforged includes a massive lineup of lore-rich, fully patched quests that expand Skyrim’s world with new factions, dungeons, and narratives. Major entries include:  
   Legacy of the Dragonborn, DAc0da, Vigilant, Glenmoril, Unslaad, The Forgotten City, Project AHO, Wyrmstooth, Sirenroot, Olenveld, Ascend, Sleepwalking into a Nightmare — and many more.
 
 - **Combat:**  
@@ -81,7 +81,6 @@ Kismet of Kynareth (KOK) is a NSFW Skyrim modlist built around Requiem and full 
 - [Grand Solitude](https://www.nexusmods.com/skyrimspecialedition/mods/157506)
 - [MRF's Solitude](https://www.nexusmods.com/skyrimspecialedition/mods/55903)
 - [JK's Solitude Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/103209)
-- [Enhanced Solitude Docks](https://www.nexusmods.com/skyrimspecialedition/mods/28349)
 - [Drengin's Blue Palace Terrace](https://www.nexusmods.com/skyrimspecialedition/mods/35180)
 
 ### Winterhold
@@ -109,7 +108,7 @@ Kismet of Kynareth (KOK) is a NSFW Skyrim modlist built around Requiem and full 
 </details>
 
 - **NSFW Integration:**  
-  KOK integrates Ostim, OBody, SOS, and 3BA with immersive balance. All adult content is carefully implemented. (not yet)
+  Authoria - Requiem Reforged integrates Ostim, OBody, SOS, 3BA, and UBE with immersive balance. All adult content is carefully implemented. (a continual work in progress)
 
 - **Comprehensive NPC Overhauls:**  
   Nearly every NPC in Skyrim has been visually enhanced through a custom NPC2 merge for maximum compatibility and consistency.
@@ -127,7 +126,7 @@ Kismet of Kynareth (KOK) is a NSFW Skyrim modlist built around Requiem and full 
 
 ### 📋 Recommended System Specs
 
-🎮 **System Requirements for Kismet of Kynareth (KOK)** 🎮
+🎮 **System Requirements for Authoria - Requiem Reforged** 🎮
 
 High Graphics | Full Feature Set | Maximum Visuals
 
@@ -142,7 +141,7 @@ High Graphics | Full Feature Set | Maximum Visuals
 | **Disk Space**| ~247GB Download / ~450GB Installed / ~697GB Total       | ~247GB Download / ~450GB Installed / ~697GB Total    |
 
 A Frame Gen mod is included in the list and is disabled by default. Pleas note that the list is locked to 60FPS for stability.
-It is only recommended to enable Framgen if your native FPS is above 40. 
+It is only recommended to enable Framegen if your native FPS is above 40. 
 
 ---
 
@@ -169,10 +168,12 @@ If you're unsure whether these are already installed, it's safe to install them 
 Before you begin, make sure you meet the following **hard requirements**:
 
 - **You must own and install Skyrim Anniversary Edition (AE).**  
-  The Standard Special Edition (SSE) will not work — this modlist requires the full AE version with all Creation Club content.
+  The Standard Special Edition (SSE) will not work — this modlist requires the full AE version with all Creation Club content. You must launch the game and download the CC content prior to Wabbajack install
+  
+
 
 - **You must have the Creation Kit installed via Steam.**  
-  It is required for the modlist to compile and **must be installed on the same drive** as your Skyrim AE installation.  
+  It is required for the modlist to compile and **must be installed on the same drive** as your Skyrim AE installation.  Must run at least once, click yes when asked to extract scripts.
   > Example: If Skyrim AE is installed on `D:\`, the Creation Kit must also be installed on `D:\`.
 
 - **Installation must be on an Internal SSD.**  
@@ -215,7 +216,7 @@ We have seen numerous reports from players experiencing installation failures or
 ---
 
 4. **Manually Download Required LoversLab & External Files (Required)**
-   - **Kismet of Kynareth (KOK) requires several files that cannot be downloaded automatically**, primarily from **LoversLab** and other external sources.
+   - **Authoria - Requiem Reforged requires several files that cannot be downloaded automatically**, primarily from **LoversLab** and other external sources.
    - All required manual files are listed here:  
      👉 **[KOK Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Manual-Downloads)**
    - These files **must be downloaded manually** to ensure the installation proceeds smoothly.
@@ -224,13 +225,13 @@ We have seen numerous reports from players experiencing installation failures or
      - Refer back to the **[KOK Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Manual-Downloads)** if needed.
      - Copy the URL into your browser shown in Wabbajack.
      - Download the correct file.
-     - Place it into the KOK downloads folder.
+     - Place it into the Authoria downloads folder.
      - Resume the installation.
    - **Double-check that all required manual files listed on the [KOK Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Manual-Downloads) are present before asking for support.**
   
 ---
 
-### ⚠️ **SexLab / LoversLab modlists are notoriously difficult to download** due to site restrictions, mirrors, and login requirements. This is normal and expected.
+### ⚠️ **LoversLab mods are notoriously difficult to download** due to site restrictions, mirrors, and login requirements. This is normal and expected.
 
 ---
 
@@ -240,25 +241,25 @@ We have seen numerous reports from players experiencing installation failures or
    - In the **upper-left corner**, enable both:
      - ✅ **Show Unofficial Lists**
      - ✅ **Show NSFW Lists**
-   - Use the search bar to find **Kismet of Kynareth (KOK)**.
+   - Use the search bar to find **Authoria - Requiem Reforged**.
 
 6. **Select the Modlist**
-   - Click on **Kismet of Kynareth (KOK)**.
+   - Click on **Authoria - Requiem Reforged**.
    - Choose:
      - A **Download Location** – where Wabbajack will store mod archives.  
        Select the `\downloaded mods` directory from Step 3.  
        📦 Requires approximately **289 GB of free space**.
      - An **Installation Location** – where the modlist will be fully installed and run from.  
-       Create a `\KOK` directory in the `\modlists` folder from Step 3.  
+       Create a `\Authoria` directory in the `\modlists` folder from Step 3.  
        💾 Requires approximately **630 GB of free space**.  
        ⚠️ **This must be on an SSD** for performance and stability.  
-       > SSDs perform *very poorly* when over 85–90% capacity. Do not attempt to install KOK on a drive that will be nearly full.
+       > SSDs perform *very poorly* when over 85–90% capacity. Do not attempt to install Authoria on a drive that will be nearly full.
 
 7. **Start Installation**
    - Click **Start** to begin the automated installation.
    - Wabbajack will handle the process automatically.
    - If any files fail to download, Wabbajack will **clearly identify the missing file**.
-   - Refer to the **[KOK Manual Downloads Page](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Manual-Downloads)**, download the missing file, place it into the KOK downloads folder, and resume the installation.
+   - Refer to the **[KOK Manual Downloads Page](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Manual-Downloads)**, download the missing file, place it into the Authoria downloads folder, and resume the installation.
 
    > 📺 *Optional:* [Watch Biggie’s Wabbajack Install Guide](https://www.youtube.com/watch?v=nApuOZWp12c&ab_channel=biggie_boss)
 
@@ -291,14 +292,14 @@ Once Wabbajack finishes, you're not quite ready to jump in yet — follow these 
 
 ### 1. **Open MO2**
 
-- Navigate to your **Kismet of Kynareth (KOK) installation folder**.
+- Navigate to your **Authoria - Requiem Reforged installation folder**.
 - Launch **ModOrganizer.exe** (MO2) from that directory.
 
 ---
 
-### 2. **Configure KOK to your preferences**
+### 2. **Configure Authoria - Requiem Reforged to your preferences**
 
-Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Kismet of Kynareth (KOK) is built to adapt — but it expects you to pick your setup and stick with it.
+Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Authoria - Requiem Reforged is built to adapt — but it expects you to pick your setup and stick with it.
 
 ---
 
@@ -312,13 +313,13 @@ Before diving into your playthrough, take a moment to configure the list to matc
 
 ### 🎮 Controller Support (Optional)
 
-Controller support is fully integrated into KoK — but all related mods are **disabled by default** so players can opt in manually. To enable controller support:
+Controller support is fully integrated into Authoria — but all related mods are **disabled by default** so players can opt in manually. To enable controller support:
 
 1. Scroll to the **`Controller Support`** separator in MO2 (highlighted in blue).
 2. **Enable all of the following mods**:
    - `Gamepad++`
    - `Complete Controller Setup`
-   - `KoK - Controller Configs`
+   - `Authoria - Controller Configs`
 
   ![image](https://github.com/user-attachments/assets/e4a1f679-a09b-418a-9775-9fa1bc4228e6)  
 
@@ -332,12 +333,12 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 ### 3. **Set the Executable and Launch the Game**
 
-- Ensure **`Kismet of Kynareth`** is selected as the modlist in the **top-right executable dropdown** in MO2.
+- Ensure **`Authoria - Requiem Reforged`** is selected as the modlist in the **top-right executable dropdown** in MO2.
 - Click **Run** to start the game.
 
 > ⚠️ **Important Warning: Never Click "Unlock" in MO2**
 >
-> Do **not** click **"Unlock"** in Mod Organizer 2 while Kismet of Kynareth is launching or running.
+> Do **not** click **"Unlock"** in Mod Organizer 2 while Authoria - Requiem Reforged is launching or running.
 >
 > **The game may take several minutes to launch depending on your system specs.**  
 > That’s normal. Be patient. If it’s taking forever, your PC might just be a potato in disguise. Don’t take it out on MO2.
@@ -357,7 +358,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 For more information on controller support, NPC management, and running essential tools, check out the following:
 
-- [🧭 KOK Gameplay Guide](KOK-Gameplay-Guide)  
+- [🧭 Authoria Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Authoria-%E2%80%90-Requiem-Reforged-Gameplay-Guide)
   Explains key gameplay systems, progression, mechanics, and builds.  
 
 - [🛠️ SOS Tool Running Guide](SOS-Tool-Running-Guide)  
@@ -382,7 +383,7 @@ For more information on controller support, NPC management, and running essentia
 
 ## ⚖️ Rule 11 – Modlist Modification Disclaimer
 
-By choosing to modify or tweak **Kismet of Kynareth (KOK)** in any way — whether by adding mods, changing load order, editing settings, or rebuilding components — you are doing so at your own risk.
+By choosing to modify or tweak **Authoria - Requiem Reforged** in any way — whether by adding mods, changing load order, editing settings, or rebuilding components — you are doing so at your own risk.
 
 > 🛠️ **You have effectively voided your warranty.**
 
@@ -394,9 +395,8 @@ While we absolutely encourage learning and modding, please understand that:
 
 That said, we understand modding is fun and personal. If you're stuck after making changes, you may post in the `🛡️ Grey Aegis` channel on our [Discord server](https://discord.gg/8ZCa7w8BZQ). Help is not guaranteed — but if we can (and want to), we may offer guidance.
 
-Thank you for respecting the work that went into KOK, and for being part of the community!
+Thank you for respecting the work that went into Authoria - Requiem Reforged, and for being part of the community!
 
-➡️ [Here is the in-depth guide to help you out if you really want to modify the list.](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-Rule-11-Guide)
 
 ---
 
@@ -431,7 +431,7 @@ If you encounter issues:
 
 ## 💬 Thank You
 
-Thank you for taking the time to install and experience **Kismet of Kynareth (KOK)**. This project is a passion-driven labor of love built on the shoulders of an incredible modding community.
+Thank you for taking the time to install and experience **Authoria - Requiem Reforged**. This project is a passion-driven labor of love built on the shoulders of an incredible modding community.
 
 Whether you're here for the lore, the visuals, the chaos, or the adult content — we truly appreciate you choosing KOK as your journey through Skyrim.
 
