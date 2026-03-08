@@ -6,7 +6,7 @@
 
 ### 📎 Community
 
-| [Join our Discord](https://discord.gg/themoddingbordello) | [View on Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/170235) | [View Changelog](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Kismet-of-Kynareth-Changelog) |
+| [Join our Discord](https://discord.gg/themoddingbordello) | [View on Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/170235) | [View Changelog](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Authoria-%E2%80%90-Requiem-Reforged-Changelog) |
 |:--:|:--:|:--:|
 | Join the Community | View the Modlist | See Version History | 
 
@@ -218,16 +218,16 @@ We have seen numerous reports from players experiencing installation failures or
 4. **Manually Download Required LoversLab & External Files (Required)**
    - **Authoria - Requiem Reforged requires several files that cannot be downloaded automatically**, primarily from **LoversLab** and other external sources.
    - All required manual files are listed here:  
-     👉 **[KOK Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Manual-Downloads)**
+     👉 **[Authoria Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Authoria-%E2%80%90-Requiem-Reforged-Manual-Downloads)**
    - These files **must be downloaded manually** to ensure the installation proceeds smoothly.
    - Once downloaded, **move all required archives into your KOK Download Location** (`\downloaded mods` from Step 3).
    - If Wabbajack encounters a missing file, **it will explicitly tell you which file is missing**.
-     - Refer back to the **[KOK Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Manual-Downloads)** if needed.
+     - Refer back to the **[Authoria Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Authoria-%E2%80%90-Requiem-Reforged-Manual-Downloads)** if needed.
      - Copy the URL into your browser shown in Wabbajack.
      - Download the correct file.
      - Place it into the Authoria downloads folder.
      - Resume the installation.
-   - **Double-check that all required manual files listed on the [KOK Manual Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Manual-Downloads) are present before asking for support.**
+   - **Double-check that all required manual files listed on the [Authoria Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Authoria-%E2%80%90-Requiem-Reforged-Manual-Downloads) are present before asking for support.**
   
 ---
 
@@ -259,7 +259,7 @@ We have seen numerous reports from players experiencing installation failures or
    - Click **Start** to begin the automated installation.
    - Wabbajack will handle the process automatically.
    - If any files fail to download, Wabbajack will **clearly identify the missing file**.
-   - Refer to the **[KOK Manual Downloads Page](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/KOK-Manual-Downloads)**, download the missing file, place it into the Authoria downloads folder, and resume the installation.
+   - Refer to the **[Authoria Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Authoria-%E2%80%90-Requiem-Reforged-Manual-Downloads)**, download the missing file, place it into the Authoria downloads folder, and resume the installation.
 
    > 📺 *Optional:* [Watch Biggie’s Wabbajack Install Guide](https://www.youtube.com/watch?v=nApuOZWp12c&ab_channel=biggie_boss)
 
