@@ -322,7 +322,7 @@ Controller support is fully integrated into Authoria — but all related mods ar
    - `Complete Controller Setup`
    - `Authoria - Controller Configs`
 
-  ![image](https://github.com/user-attachments/assets/e4a1f679-a09b-418a-9775-9fa1bc4228e6)  
+  ![image](https://github.com/user-attachments/assets/c88e097c-b34c-415c-a39e-d00d28f15776)  
 
 3. In the **right-side plugin pane**, locate the following plugins and drag them into the correct plugin groups:
    - `Gamepad++` → move to the **User Interface** group
