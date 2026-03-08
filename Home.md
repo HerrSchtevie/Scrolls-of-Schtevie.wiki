@@ -176,22 +176,22 @@ Use these alongside the list-specific guides for the best experience.
 
 ---
 
-## 🕊️ Kismet of Kynareth (KOK) - Work in Progress
+## 🕊️ Authoria - Requiem Reforged - Work in Progress
 > *“By Wind and Will, Ascend.”*
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/d84359dc-447a-44dc-aa73-a3ecc6efe64e"      
 
-- [📘 KOK ReadMe](Kismet-of-Kynareth-ReadMe)  
+- [📘 Authoria ReadMe](Kismet-of-Kynareth-ReadMe)  
   Full install guide, system requirements, and Wabbajack instructions.
 
-- [📝 KOK Changelog](Kismet-of-Kynareth-Changelog)  
+- [📝 Authoria Changelog](Kismet-of-Kynareth-Changelog)  
   Version history and update log for Mantras of Mara.
 
-- [🧭 KOK Gameplay Guide](KOK-Gameplay-Guide)  
+- [🧭 Authoria Gameplay Guide](KOK-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.
 
-- [🔞 KOK Manual Downloads](KOK-Manual-Downloads)  
+- [🔞 Authoria Manual Downloads](KOK-Manual-Downloads)  
   Links to the download files that must be manually added to your MOM downloads folder.
 
 ---
