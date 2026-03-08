@@ -54,11 +54,11 @@
 - [📝 VOV Changelog](Visions-of-Vaermina-Changelog)  
 
 
-# 🕊️ Kismet of Kynareth (KOK)  
-- [📘 KOK ReadMe](Kismet-of-Kynareth-ReadMe)  
-- [📝 KOK Changelog](Kismet-of-Kynareth-Changelog)  
-- [🧭 KOK Gameplay Guide](KOK-Gameplay-Guide)
-- [🔞 KOK Manual Downloads](KOK-Manual-Downloads)
+# 🕊️ Authoria - Requiem Reforged  
+- [📘 Authoria ReadMe](Kismet-of-Kynareth-ReadMe)  
+- [📝 Authoria Changelog](Kismet-of-Kynareth-Changelog)  
+- [🧭 Authoria Gameplay Guide](KOK-Gameplay-Guide)
+- [🔞 Authoria Manual Downloads](KOK-Manual-Downloads)
 
 
 # 🏛️ Community
