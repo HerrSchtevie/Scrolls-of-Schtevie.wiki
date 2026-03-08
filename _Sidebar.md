@@ -55,10 +55,10 @@
 
 
 # 🕊️ Authoria - Requiem Reforged  
-- [📘 Authoria ReadMe](Authoria---Requiem-Reforged-ReadMe)  
-- [📝 Authoria Changelog](Authoria---Requiem-Reforged-Changelog)  
-- [🧭 Authoria Gameplay Guide](Authoria---Requiem-Reforged-Guide)
-- [🔞 Authoria Manual Downloads](Authoria---Requiem-Reforged-Manual-Downloads)
+- [📘 Authoria ReadMe](Authoria-Requiem-Reforged-ReadMe)  
+- [📝 Authoria Changelog](Authoria-Requiem-Reforged-Changelog)  
+- [🧭 Authoria Gameplay Guide](Authoria-Requiem-Reforged-Guide)
+- [🔞 Authoria Manual Downloads](Authoria-Requiem-Reforged-Manual-Downloads)
 
 
 # 🏛️ Community
