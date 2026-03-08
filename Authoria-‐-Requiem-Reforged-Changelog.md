@@ -1,3 +1,9 @@
+# Authoria - Requiem Reforged Version 0.9.0
+>Renamed files for rebrand
+>Merged Patches
+
+
+
 # KOK — Version 1.1
 
 > This is **not** a complete list of all changes.  
