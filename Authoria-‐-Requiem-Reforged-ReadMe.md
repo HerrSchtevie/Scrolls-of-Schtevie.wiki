@@ -1,6 +1,7 @@
 # Authoria - Requiem Reforged
 
-<img width="1536" height="1024" alt="Authoria_book_3" src="https://github.com/user-attachments/assets/9f399869-d19a-4832-961e-07711370d7c4" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4e18200c-f59a-4a66-afe0-c39933bac819"     
 
 ---
 
