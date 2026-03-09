@@ -40,7 +40,11 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Phostwood's QLP - MO2 Crash Log Quick-Link Plugin](https://www.nexusmods.com/skyrimspecialedition/mods/173224?tab=files)  
 [Lingering Subtitles Fix](https://www.nexusmods.com/skyrimspecialedition/mods/172844?tab=files&file_id=724522&nmm=1)  
 [OTalkDuringSex](https://www.nexusmods.com/skyrimspecialedition/mods/145606?tab=files&file_id=610728&nmm=1)  
-[Wait Carriage in Inns Anywhere](https://www.nexusmods.com/skyrimspecialedition/mods/174018?tab=files&file_id=728318&nmm=1) Thanks, [Guurzak](https://www.nexusmods.com/profile/Guurzak)!    
+[Wait Carriage in Inns Anywhere](https://www.nexusmods.com/skyrimspecialedition/mods/174018?tab=files&file_id=728318&nmm=1) Thanks, [Guurzak](https://www.nexusmods.com/profile/Guurzak)!  
+[Prisma UI - Next-Gen Web UI Framework](https://www.nexusmods.com/skyrimspecialedition/mods/148718)  
+[Typing Mode](https://www.nexusmods.com/skyrimspecialedition/mods/164851)  
+[Tailor - An Outfit and Wig Manager](https://www.nexusmods.com/skyrimspecialedition/mods/173691) Thanks, [Coldsun](https://www.nexusmods.com/profile/coldsun1187)!  
+
 
 ---
 
@@ -99,6 +103,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Diverse NPC Movesets](https://www.nexusmods.com/skyrimspecialedition/mods/141893?tab=files&file_id=725243&nmm=1)  
 [Swiftly Order Squad](https://www.nexusmods.com/skyrimspecialedition/mods/63259?tab=files&file_id=716679&nmm=1)  
 [Yoana custom voiced follower]() - Thanks, [bridgeburnerr](https://www.nexusmods.com/profile/bridgeburnerr)!  
+[Vayne Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/157005)  
 
 ---
 
