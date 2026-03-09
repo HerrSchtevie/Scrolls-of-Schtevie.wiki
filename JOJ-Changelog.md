@@ -44,7 +44,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Prisma UI - Next-Gen Web UI Framework](https://www.nexusmods.com/skyrimspecialedition/mods/148718)  
 [Typing Mode](https://www.nexusmods.com/skyrimspecialedition/mods/164851)  
 [Tailor - An Outfit and Wig Manager](https://www.nexusmods.com/skyrimspecialedition/mods/173691) Thanks, [Coldsun](https://www.nexusmods.com/profile/coldsun1187)!  
-
+[Main Menu Video](https://www.nexusmods.com/skyrimspecialedition/mods/160238)  
 
 ---
 
