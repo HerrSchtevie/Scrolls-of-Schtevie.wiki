@@ -98,7 +98,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [PGPatcher](https://www.nexusmods.com/skyrimspecialedition/mods/120946?tab=files&file_id=725052&nmm=1)  
 [Diverse NPC Movesets](https://www.nexusmods.com/skyrimspecialedition/mods/141893?tab=files&file_id=725243&nmm=1)  
 [Swiftly Order Squad](https://www.nexusmods.com/skyrimspecialedition/mods/63259?tab=files&file_id=716679&nmm=1)  
-[Yoana custom voiced follower](https://www.nexusmods.com/skyrimspecialedition/mods/164506)  
+[Yoana custom voiced follower]() - Thanks, [bridgeburnerr](https://www.nexusmods.com/profile/bridgeburnerr)!  
 
 ---
 
@@ -177,6 +177,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS Armor & Clothing Distribution`  
 - General reorganization on MO2 separators  
 - Put SSSO3 `settings.nlset` into `JOJ - MCM and INI Settings` so all settings are setup by default  
+- Fixed [KreatE](https://www.nexusmods.com/skyrimspecialedition/mods/83757) hotkey within [KauzENB](https://www.nexusmods.com/skyrimspecialedition/mods/111431)  
 
 ---
 
