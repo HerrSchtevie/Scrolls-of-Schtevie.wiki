@@ -20,6 +20,39 @@ Save compatibility depends on **which number changes** between releases.
 
 ---
 
+# MOM 2.0.1 (Updated - 03.08.2026)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+NONE
+
+---
+
+## Updates
+
+[Yoana custom voiced follower]() - Thanks, [bridgeburnerr](https://www.nexusmods.com/profile/bridgeburnerr)!  
+[More Nasty Critters](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition) - no need to manually download, will download automatically via Wabbajack CDN
+[Creature Framework](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/?do=download&r=2140033&confirm=1&t=1&csrfKey=350ecccebdfac4831d7579439f5e3c1f) - added to manual downloads page  
+
+---
+
+## Removals 
+
+NONE
+
+---
+
+## Tweaks
+
+- Fixed [KreatE](https://www.nexusmods.com/skyrimspecialedition/mods/83757) hotkey within [KauzENB](https://www.nexusmods.com/skyrimspecialedition/mods/111431)  
+
+---
+
 # MOM 2.0.0 (Updated 03.07.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
