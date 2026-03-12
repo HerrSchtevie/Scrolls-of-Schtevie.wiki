@@ -31,15 +31,9 @@
 
 ---
 
-## ⚠️ Disclaimer
-
-**PRE-RELEASE INFORMATION. THIS MODLIST IS NOT YET PUBLISHED.**
-
-Authoria is a Skyrim modlist designed for mature audiences. It includes NSFW content, gore, and other adult-oriented modifications. Ensure you are legally allowed to access such content in your region before proceeding.
-
 ## 📌 Introduction
 
-Authoria - Requiem Reforged is a NSFW Skyrim modlist built around Requiem, with full Seasons integration including Unfrozen. Centered on nature, freedom, and the ever-changing balance of the world, Authoria - Requiem Reforged delivers a visually rich and mechanically demanding experience where survival and indulgence coexist. With sweeping landscape and city overhauls, seasonal world balancing, and a carefully curated selection of content and gameplay expansions, the list transforms Skyrim into a living, breathing wilderness—beautiful in summer, brutal in winter, and unforgiving to the unprepared.
+Authoria - Requiem Reforged is a SFW Skyrim modlist built around Requiem, with full Seasons integration including Unfrozen. Centered on nature, freedom, and the ever-changing balance of the world, Authoria - Requiem Reforged delivers a visually rich and mechanically demanding experience where survival and indulgence coexist. With sweeping landscape and city overhauls, seasonal world balancing, and a carefully curated selection of content and gameplay expansions, the list transforms Skyrim into a living, breathing wilderness—beautiful in summer, brutal in winter, and unforgiving to the unprepared.
 
 ## 📋 Features
   
@@ -56,8 +50,7 @@ Authoria - Requiem Reforged is a NSFW Skyrim modlist built around Requiem, with 
   <summary><strong>City & Location Overhauls (Click to expand)</strong></summary>
 
 ### Whiterun
-- [Capital Whiterun Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/37982)
-- https://www.nexusmods.com/skyrimspecialedition/mods/40094
+- [Whiterun Has Walls - Redone]
 - [JK's Whiterun Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/78351)
 
 ### Riverwood
@@ -107,9 +100,6 @@ Authoria - Requiem Reforged is a NSFW Skyrim modlist built around Requiem, with 
 - ...and many more
 
 </details>
-
-- **NSFW Integration:**  
-  Authoria - Requiem Reforged integrates Ostim, OBody, SOS, 3BA, and UBE with immersive balance. All adult content is carefully implemented. (a continual work in progress)
 
 - **Comprehensive NPC Overhauls:**  
   Nearly every NPC in Skyrim has been visually enhanced through a custom NPC2 merge for maximum compatibility and consistency.
@@ -170,8 +160,6 @@ Before you begin, make sure you meet the following **hard requirements**:
 
 - **You must own and install Skyrim Anniversary Edition (AE).**  
   The Standard Special Edition (SSE) will not work — this modlist requires the full AE version with all Creation Club content. You must launch the game and download the CC content prior to Wabbajack install
-  
-
 
 - **You must have the Creation Kit installed via Steam.**  
   It is required for the modlist to compile and **must be installed on the same drive** as your Skyrim AE installation.  Must run at least once, click yes when asked to extract scripts.
@@ -216,27 +204,7 @@ We have seen numerous reports from players experiencing installation failures or
 
 ---
 
-4. **Manually Download Required LoversLab & External Files (Required)**
-   - **Authoria - Requiem Reforged requires several files that cannot be downloaded automatically**, primarily from **LoversLab** and other external sources.
-   - All required manual files are listed here:  
-     👉 **[Authoria Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Authoria-%E2%80%90-Requiem-Reforged-Manual-Downloads)**
-   - These files **must be downloaded manually** to ensure the installation proceeds smoothly.
-   - Once downloaded, **move all required archives into your ARR Download Location** (`\downloaded mods` from Step 3).
-   - If Wabbajack encounters a missing file, **it will explicitly tell you which file is missing**.
-     - Refer back to the **[Authoria Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Authoria-%E2%80%90-Requiem-Reforged-Manual-Downloads)** if needed.
-     - Copy the URL into your browser shown in Wabbajack.
-     - Download the correct file.
-     - Place it into the Authoria downloads folder.
-     - Resume the installation.
-   - **Double-check that all required manual files listed on the [Authoria Downloads](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/Authoria-%E2%80%90-Requiem-Reforged-Manual-Downloads) are present before asking for support.**
-  
----
-
-### ⚠️ **LoversLab mods are notoriously difficult to download** due to site restrictions, mirrors, and login requirements. This is normal and expected.
-
----
-
-5. **Launch Wabbajack**
+4. **Launch Wabbajack**
    - Open Wabbajack.
    - Click the **Modlists Browser** tab.
    - In the **upper-left corner**, enable both:
@@ -244,7 +212,7 @@ We have seen numerous reports from players experiencing installation failures or
      - ✅ **Show NSFW Lists**
    - Use the search bar to find **Authoria - Requiem Reforged**.
 
-6. **Select the Modlist**
+5. **Select the Modlist**
    - Click on **Authoria - Requiem Reforged**.
    - Choose:
      - A **Download Location** – where Wabbajack will store mod archives.  
@@ -256,7 +224,7 @@ We have seen numerous reports from players experiencing installation failures or
        ⚠️ **This must be on an SSD** for performance and stability.  
        > SSDs perform *very poorly* when over 85–90% capacity. Do not attempt to install Authoria on a drive that will be nearly full.
 
-7. **Start Installation**
+6. **Start Installation**
    - Click **Start** to begin the automated installation.
    - Wabbajack will handle the process automatically.
    - If any files fail to download, Wabbajack will **clearly identify the missing file**.
@@ -264,13 +232,13 @@ We have seen numerous reports from players experiencing installation failures or
 
    > 📺 *Optional:* [Watch Biggie’s Wabbajack Install Guide](https://www.youtube.com/watch?v=nApuOZWp12c&ab_channel=biggie_boss)
 
-8. **While Wabbajack is running:**
+7. **While Wabbajack is running:**
    - Join the [Discord server](https://discord.gg/8ZCa7w8BZQ) and ask any questions you might have.
    - Review the gameplay guides and Requiem Guides
 
 ---
 
-9. **Having Issues? Run Through This Checklist First**  
+8. **Having Issues? Run Through This Checklist First**  
 If Wabbajack is refusing to download or install the modlist, double-check the following **before requesting support**:
 
 - ❓ Did you completely clean your system of all traces of Skyrim before beginning?
