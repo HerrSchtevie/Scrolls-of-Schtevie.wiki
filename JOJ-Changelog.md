@@ -136,7 +136,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Landscape Patch - The Rift.esp`  
    - `SOS - Landscape Patch - Whiterun Hold.esp`  
    - `SOS - Landscape Patch - Winterhold.esp`  
-   - `SOS - S7 Customization.esp`  
    - `Relics of Order.esp`  
    - `JOJ - Modded Weapon Consistency Patch.esp`  
    - `SOS - Cell and Worldspace Edits.esp`  
