@@ -53,7 +53,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Tweaks
 
-- placeholder
+- Added back `SOS - S7 Customization Facegen` with some tweaks - Thanks, Rynfri!
 
 ---
 
