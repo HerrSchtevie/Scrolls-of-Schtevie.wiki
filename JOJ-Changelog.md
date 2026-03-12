@@ -105,6 +105,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Yoana custom voiced follower]() - Thanks, [bridgeburnerr](https://www.nexusmods.com/profile/bridgeburnerr)!  
 [Vayne Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/157005)  
 [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557)  
+[Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
 
 ---
 
@@ -117,6 +118,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Unofficial High Definition Audio Project](https://www.nexusmods.com/skyrimspecialedition/mods/18115)  
 [Scythe Of The Crow Mother](https://www.nexusmods.com/skyrimspecialedition/mods/3480)  
 [Immersive Equipment Displays (IED) - Mura Presets](https://www.nexusmods.com/skyrimspecialedition/mods/62360)  
+[GKB Waves Reborn](https://www.nexusmods.com/skyrimspecialedition/mods/71126)  
+[GKB Waves For Various Mods](https://www.nexusmods.com/skyrimspecialedition/mods/124742)  
 
 ---
 
