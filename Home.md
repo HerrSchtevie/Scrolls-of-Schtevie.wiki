@@ -191,9 +191,6 @@ Use these alongside the list-specific guides for the best experience.
 - [🧭 Authoria Gameplay Guide](Authoria-‐-Requiem-Reforged-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.
 
-- [🔞 Authoria Manual Downloads](Authoria-Manual-Downloads)  
-  Links to the download files that must be manually added to your MOM downloads folder.
-
 ---
 
 ## 🏛️ Community
