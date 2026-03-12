@@ -103,6 +103,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Diverse NPC Movesets](https://www.nexusmods.com/skyrimspecialedition/mods/141893?tab=files&file_id=725243&nmm=1)  
 [Swiftly Order Squad](https://www.nexusmods.com/skyrimspecialedition/mods/63259?tab=files&file_id=716679&nmm=1)  
 [Yoana custom voiced follower]() - Thanks, [bridgeburnerr](https://www.nexusmods.com/profile/bridgeburnerr)!  
+[Vayne Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/157005)  
 [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557)  
 [Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)   
 
