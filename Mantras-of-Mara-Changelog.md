@@ -48,6 +48,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [GKB Waves Reborn](https://www.nexusmods.com/skyrimspecialedition/mods/71126)  
 [GKB Waves For Various Mods](https://www.nexusmods.com/skyrimspecialedition/mods/124742)  
+[Main Menu Randomizer SE](https://www.nexusmods.com/skyrimspecialedition/mods/33574)  
 
 ---
 
