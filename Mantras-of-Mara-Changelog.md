@@ -20,6 +20,43 @@ Save compatibility depends on **which number changes** between releases.
 
 ---
 
+# MOM 2.0.2 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+[Prisma UI - Next-Gen Web UI Framework](https://www.nexusmods.com/skyrimspecialedition/mods/148718)  
+[Typing Mode](https://www.nexusmods.com/skyrimspecialedition/mods/164851)  
+[Tailor - An Outfit and Wig Manager](https://www.nexusmods.com/skyrimspecialedition/mods/173691) Thanks, [Coldsun](https://www.nexusmods.com/profile/coldsun1187)!  
+[Main Menu Video](https://www.nexusmods.com/skyrimspecialedition/mods/160238)  
+
+---
+
+## Updates
+
+[Vayne Remastered](https://www.nexusmods.com/skyrimspecialedition/mods/157005)  
+[VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557)  
+[Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226) 
+
+---
+
+## Removals 
+
+[GKB Waves Reborn](https://www.nexusmods.com/skyrimspecialedition/mods/71126)  
+[GKB Waves For Various Mods](https://www.nexusmods.com/skyrimspecialedition/mods/124742)  
+
+---
+
+## Tweaks
+
+- placeholder
+
+---
+
 # MOM 2.0.1 (Updated - 03.08.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
