@@ -20,7 +20,7 @@ Save compatibility depends on **which number changes** between releases.
 
 ---
 
-# MOM 2.0.2 (WORK IN PROGRESS)
+# MOM 2.1.0 (WORK IN PROGRESS)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
