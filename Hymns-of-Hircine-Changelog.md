@@ -120,6 +120,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Immersive Equipment Displays (IED) - Mura Presets](https://www.nexusmods.com/skyrimspecialedition/mods/62360)  
 [GKB Waves Reborn](https://www.nexusmods.com/skyrimspecialedition/mods/71126)  
 [GKB Waves For Various Mods](https://www.nexusmods.com/skyrimspecialedition/mods/124742)  
+[Main Menu Randomizer SE](https://www.nexusmods.com/skyrimspecialedition/mods/33574)  
 
 ---
 
