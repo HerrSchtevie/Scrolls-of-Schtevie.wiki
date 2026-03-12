@@ -209,7 +209,6 @@ We have seen numerous reports from players experiencing installation failures or
    - Click the **Modlists Browser** tab.
    - In the **upper-left corner**, enable both:
      - ✅ **Show Unofficial Lists**
-     - ✅ **Show NSFW Lists**
    - Use the search bar to find **Authoria - Requiem Reforged**.
 
 5. **Select the Modlist**
