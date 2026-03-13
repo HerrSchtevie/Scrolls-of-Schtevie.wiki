@@ -91,7 +91,6 @@ Authoria - Requiem Reforged is a SFW Skyrim modlist built around Requiem, with f
 
 ### Dawnstar
 - [COTN - Dawnstar](https://www.nexusmods.com/skyrimspecialedition/mods/28952)
-- [The Great City of Dawnstar](https://www.nexusmods.com/skyrimspecialedition/mods/19491) *(combo)*
 
 ### Misc Locations
 - [Unmarked Locations AIO](https://www.nexusmods.com/skyrimspecialedition/mods/113660)
@@ -207,7 +206,7 @@ We have seen numerous reports from players experiencing installation failures or
 4. **Launch Wabbajack**
    - Open Wabbajack.
    - Click the **Modlists Browser** tab.
-   - In the **upper-left corner**, enable both:
+   - In the **upper-left corner**, enable:
      - ✅ **Show Unofficial Lists**
    - Use the search bar to find **Authoria - Requiem Reforged**.
 
@@ -273,7 +272,6 @@ Before diving into your playthrough, take a moment to configure the list to matc
 ### 🛠️ Performance Tuning (Optional)
 
 * We encourage users to run **VRAMr** unless you have at least 16 GB of VRAM. If you have 10 GB of VRAM or less, we consider it a functional *necessity*. 
-* We encourage users to install and run **Bethini PIE** to optimize Skyrim's ini files to suit your system.
 * Instructions for both tools and additional performance improvements can be found in the Tome section of our Discord.
 
 ---
