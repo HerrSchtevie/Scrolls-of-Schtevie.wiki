@@ -8,7 +8,7 @@ This guide is your comprehensive companion to the **Authoria - Requiem Reforged*
 Whether you are a first-time player or a returning champion of Tamriel, this guide covers everything from character creation and combat mechanics to questing and troubleshooting.
 
 - Remember that you can always check the keybinds by pressing the **F11** key on your keyboard. 
-- Extra controller keybinds for combo inputs and wheeler menu can be viewed in the Complete Controller Setup MCM Menu
+- Extra controller keybinds for combo inputs and wheeler menu can be viewed in the Complete Controller Setup MCM Menu.
 
 ---
 
@@ -39,10 +39,7 @@ Add the presets you want to use here.
 
 Outfit Distribution Customization:
 - Authoria - Bodyslide Output - Vanilla -> Enable this if you want all clothing to use vanilla models.
-- Authoria - Custom Outfit Distribution -> Disable this to disable outfit distribution to NPCs.
-
-Dragon Claws Auto Unlock:
-- Either pick one of the auto unlock options, or disable it entirely.
+- Authoria - Custom Outfit Distribution -> Disable this to disable outfit distribution to NPCs (NOTE: This will disable ALL modded armor integration into the game, you probably won't find any modded armor pieces)
 
 ENB Presets:
 - Pick your Preferable ENB Preset, Make sure to disable Cabbage ENB then clear overwrite, more options will be added in the future.
@@ -50,17 +47,16 @@ ENB Presets:
 Reshade:
 - Enable everything in this seperator if you want to use Reshade.
 
-Disable this if not using UBE:
-- if you are using any race other than UBE, disable the mod inside this seperator to fix Dirt textures.
-
 Vanilla Skill Leveling:
 - Enable the mod inside this seperator to use vanilla Skill leveling instead of static skill leveling.
 
 Difficulty:
 - Easy mode Settings -> Enable this mod to enable [Requiem Lite](https://www.nexusmods.com/skyrimspecialedition/mods/120272), this is VERY recommended if this is your first requiem playthrough.
-- Hard mode settings -> Enable this to play on higher difficulty.
+- Hard mode settings -> Enable this to play on higher difficulty, this entails harder survival elements, more aggressive enemies, harder Dragons etc.
 
 IMPORTANT: You will be notified in game to pick your difficulty as well, your choice in game HAS to match your choice in mod organizer.
+
+Changing anything in the customization tab is considered **NOT save safe**.
 
 Once you're done, set your CPU affinity in mo2, make sure Authoria - Requiem Reforged is seleted in the drop down in mo2 and run the game.
 ---
@@ -71,13 +67,6 @@ Once you're done, set your CPU affinity in mo2, make sure Authoria - Requiem Ref
 - It is recommended to have a build in mind before starting character creation, a lot of choices during and after character creation depend on the build you want to play with.
 
 ### Race Selection
-Custom Races:
-UBE:
-- currently, there are only female UBE Presets available, if a preset fails to load properly, double check that you selected the female gender in racemenu.
-- Picking a UBE race means that ONLY ube face AND body presets will work on it, loading presets has been organized accordingly.
-- the vanilla armor conversion for UBE is not the greatest, please report any issues with outfits in the "insert channel name" channel and we will slowly fix them, modded outfits and outfits added by console will be INGORED (use rule 11 channel)
-- other than these , other gameplay aspects are not changed.
-
 In addition to Requiem, Authoria uses **Requiem - Races Redone**. Please check its details on its [Nexus page](https://www.nexusmods.com/skyrimspecialedition/articles/6669)    
 
 ---
@@ -85,14 +74,15 @@ In addition to Requiem, Authoria uses **Requiem - Races Redone**. Please check i
 ### Initialization (Starting Room Flow)
 After selecting your race, you will be prompted with messages that will run you through initialization.
 
-⚠️ During this time, you will **not** be able to move.
+⚠️ During this time, you will **not** be able to move, Please don't spam your keyboard.
 
 Flow order:
 1. First welcome message
-2. **[Biggie Traits](https://www.nexusmods.com/skyrimspecialedition/mods/136384)** runs (pick your traits)  
-3. **[Starting Choices](https://www.nexusmods.com/skyrimspecialedition/mods/62901)** runs  
-4. Difficulty selection  
-5. Final message appears → movement enabled  
+2. **[SkySigns](https://www.nexusmods.com/skyrimspecialedition/mods/147884)** runs (pick your birthsign)
+3. **[Biggie Traits](https://www.nexusmods.com/skyrimspecialedition/mods/136384)** runs (pick your traits)  
+4. **[Starting Choices](https://www.nexusmods.com/skyrimspecialedition/mods/62901)** runs  
+5. Difficulty selection  
+6. Final message appears → movement enabled  
 
 ---
 
@@ -104,17 +94,14 @@ There are currently **8 Starter Kits** , with one of them being locked behind ea
 ---
 
 ## 🙏 Religion
-Authoria expands Requiem’s religion system with **[Blessings Redone](https://www.nexusmods.com/skyrimspecialedition/articles/6396)**:  
-
-You can select your blessing in the starting room by using the **“Select Blessing”** spell in the power menu.
+Authoria uses Archon as it's Religion Framework 
+https://www.nexusmods.com/skyrimspecialedition/mods/160141?tab=description
 
 ---
 
 ## 🪨 Standing Stones
 Authoria uses **[Birthsigns Redone](https://www.nexusmods.com/skyrimspecialedition/articles/6668)**:  
-Once you select your birthsign, you can not change it.
-
-You can select your birthsign in the starting room by using the **“Select Birthsign”** spell in the power menu.
+Once you select your birthsign, you can only interchange it with the same group.
 
 ---
 
@@ -126,6 +113,7 @@ You can select your birthsign in the starting room by using the **“Select Birt
 5) [TK Dodge](https://www.nexusmods.com/skyrimspecialedition/mods/56956): to assign your dodge key.
 6) [One Click Power Attack NG](https://www.nexusmods.com/skyrimspecialedition/mods/60878): to assign your power attack key.
 7) [Navigation Restrictions](https://www.nexusmods.com/skyrimspecialedition/mods/129086): to enable compass and map mechanics.
+8) [Sunhelm Auto Eat and Drink](https://www.nexusmods.com/skyrimspecialedition/mods/66772): self-explanatory
 
 ---
 
@@ -153,14 +141,12 @@ Notes:
 ---
 
 ## 👤 OBody and Character Appearance
-- Once you have completed character setup, press \ (the key under backspace) and select a preset of your choice from the menu that appears.
-  - only pick UBE presets if you are using the UBE race.  
+- Once you have completed character setup, press **O** (the key under backspace) and select a preset of your choice from the menu that appears.
   - You may change presets as much as you like.
   - If your clothing/armor fails to resize correctly, re-equipping it should solve it.
 
 - You can change body shapes for NPCs in the same way:
-  - Target them at close range and press \
-  - None of the npcs use UBE, make sure to scroll down and pick a 3BA Preset for npcs.
+  - Target them at close range and press **O**
   - NPCs are assigned body shapes randomly from the available presets when first encountered, so the same NPC may look different between playthroughs.
 
 ---
