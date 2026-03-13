@@ -24,7 +24,7 @@ https://www.youtube.com/watch?v=fG7D8meR0cY
 Mods customization:
 Scroll the on the left panel of mo2, you will find a Customization separator followed by things you can customize in the modlist:
 
-![Customization Panel](https://raw.githubusercontent.com/Drheisen1/Kismet-of-Kynareth/main/Screenshot%202026-03-13%20082243.png)
+![Customization Panel](https://raw.githubusercontent.com/Drheisen1/Kismet-of-Kynareth/main/Authoria_Seperators.png)
 
 All the customizations MUST be made on a new save file!
 
