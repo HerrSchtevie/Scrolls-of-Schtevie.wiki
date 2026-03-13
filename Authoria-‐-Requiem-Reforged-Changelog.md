@@ -2,9 +2,148 @@
 >Renamed files for rebrand
 >Merged Patches
 
+# Authoria Update
 
+## Summary
+
+This update focuses on **simplifying gameplay, improving stability, and cleaning up legacy systems**. A large number of redundant, script-heavy, or problematic mods were removed, Whiterun received adjustments, and many gameplay systems and patches were reworked.
+
+All **NSFW elements have been removed**.
+
+**UBE** has been removed to simplify development, with the intention of revisiting it in the future.
+
+---
+
+# Added
+
+- Imperial Thalmor Stormcloak Patrols Fixes
+- Fire and Blood - Story Mode
+- Fire and Blood - Deadly Dragons Patch
+- Skyground - Underwear (optional mod)
+- Combat Animation Overhaul - Draugr
+- Dismemberment framework patch for True Nordic Trolls
+- Skyrim Teas (madgbi edition) returns flagons
+- Relevant Meshes Optimization Project
+- Common Clothing Expansion
+- Archon
+- Race Compatibility SKSE
+- Auto Physics Reset
+- Nimhe - Unique Webmother
+- Character Menu SE
+- STB Widgets
+- Thogra
+- Ghostblade Unique
+- Fiery Souls Unique
+- Radiance Weapon
+- Viking Weaponry SE
+- Whiterun Has Walls Redone
+- Navigator - Navmesh Fixes
+- Dawnguard Arsenal
+- Stormfang - Truly Unique
+- Smithscript Greathammer
+- Gleamstrike
+- Dreadbinder
+- Helga Armor by Fuse
+- Abstract Whiterun - Vargr Entrance
+
+---
+
+# Removed
+
+- A Good Death - Old Orc Overhaul
+- Moonlight Tales Mini
+- Entire OStim separator
+- Schlongs of Skyrim
+- All XPMSE fixed scripts
+- Wet Function Redux
+- Petite to Plenty - CBPC Configuration
+- Conditional Expressions and Extended
+- Skyrim Reputation
+- Elden Handheld Lanterns
+- Legacy Handheld Lanterns
+- MoreHUD
+- Troll by Kajuan
+- Requiem - ST - Alduin Redone
+- Trad_AE_CC_Collection
+- Trad_SaintsExtendedCut_Compatibility_Requiem_Patch.esp
+- CC Staves
+- Requiem-general_NPC_Iweaks
+- UBE
+- Capital Whiterun Expansion
+- Fortified Whiterun
+- Clean Up the Physics Outfit - Collision Reset
+- Character Sheet
+- Maelstrom
+- Helrising
+- The Great City Of Dawnstar
+
+---
+
+# Updated
+
+- Ultimate Optimized Scripts Compilation
+- No Grass in Objects
+- VIGILANT - NPCs Refined
+- Assorted Mesh Fixes
+- Fire and Blood
+- Core Impact Framework
+
+---
+
+# Fixed
+
+- Wrong installation of **Ultimate Optimized Scripts Compilation - Simplicity of Seeding Patch**
+- Fire and Blood patched (dragon difficulty still needs testing in a normal playthrough)
+- Patched Sons of Skyrim properly
+- Patched Campfire backpacks for Archon
+- Attempt to remove blank skill tree from Campfire
+- Fixed arm clipping on LOTD NPC
+- Fixed Talos' Tease lighting (still limited by MLO2 due to lack of natural light sources)
+- Fixed Riften marker discovery
+- Fixed Riverwood log pile
+- Fixed perk tree choices (Alteration)
+- Fixed Tundra shrub replacer
+- Fixed Maj'had crash
+- Fixed seam in Whiterun exterior and Riften exterior
+- Fixed Dark Brotherhood floating
+- Fixed Windhelm bridge grass
+
+---
+
+# Replaced
+
+- **Nether's Follower Framework (NFF)** → **Simple Follower Framework**
+- **Blessings Redone** → **Archon**
+- **Steel Plate Armor** → **Nord Steel Heart Armor**
+
+---
+
+# Changed
+
+- Patched Fire and Blood; dragon difficulty still needs testing in a normal playthrough
+- Removed the custom outfit from Camilla and distributed it to wenches instead
+- Added front skirt to Danica outfit
+- Organized the starting message
+- Made Common Clothing Expansion replace vanilla regular clothing
+- Merged, reorganized, and reordered all custom patches
+- Renamed everything to **Authoria**
+- One Requiem Lite Synthesis Patcher
+- Made Immersive Hunting Animations disabled by default
+- Disabled some Mihail seagulls
+- Made Wounds COBJs enabled by default
+- Slowly and painfully rebalanced CC content
+- Moved dragon claws auto unlock from optional files to Gameplay - Misc
+- Tweaked Whiterun interior
+- Custom tweak to Whiterun's trees and flora
+
+
+---
+</details>
 
 # KOK — Version 1.1
+
+<details>
+<summary><strong>Show / Hide full changelog</strong></summary>
 
 > This is **not** a complete list of all changes.  
 > It highlights only the more notable or interesting updates.  
