@@ -105,6 +105,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Yoana custom voiced follower]() - Thanks, [bridgeburnerr](https://www.nexusmods.com/profile/bridgeburnerr)!  
 [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557)  
 [Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)   
+[Why I Came to Skyrim - Origin Stories](https://www.nexusmods.com/skyrimspecialedition/mods/167166)  
 
 ---
 
@@ -119,6 +120,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [GKB Waves Reborn](https://www.nexusmods.com/skyrimspecialedition/mods/71126)  
 [GKB Waves For Various Mods](https://www.nexusmods.com/skyrimspecialedition/mods/124742)  
 [Main Menu Randomizer SE](https://www.nexusmods.com/skyrimspecialedition/mods/33574)  
+[Why I Came to Skyrim - Dragonsreach Book](https://www.nexusmods.com/skyrimspecialedition/mods/167166)   
+[Why I Came to Skyrim - Select Your Own Quest](https://www.nexusmods.com/skyrimspecialedition/mods/169773)  
 
 ---
 
