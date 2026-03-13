@@ -26,37 +26,37 @@ Scroll the on the left panel of mo2, you will find a Customization separator fol
 
 ![Customization Panel](https://raw.githubusercontent.com/Drheisen1/Kismet-of-Kynareth/main/Authoria_Seperators.png)
 
-All the customizations MUST be made on a new save file!
+All the customizations **MUST be made on a new save file**!
 
-Controller Setup:
-enable every mod in this separator if you plan on playing with a controller.
+**Controller Setup**:
+- enable every mod in this separator if you plan on playing with a controller.
 
-Skyrim Souls RE:
-Disable everything in this separator if you want to bring back pausing of menus.
+**Skyrim Souls RE**:
+- Disable everything in this separator if you want to bring back pausing of menus.
 
-Slip of Slopes:
-Disable this to prevent ragdolling when falling from heights.
+**Slip of Slopes**:
+- Disable this to prevent ragdolling when falling from heights.
 
-Racemenu Presets:
-Add the presets you want to use here.
+**Racemenu Presets**:
+- Add the presets you want to use here.
 
-Outfit Distribution Customization:
+**Outfit Distribution Customization**:
 - Authoria - Bodyslide Output - Vanilla -> Enable this if you want all clothing to use vanilla models.
 - Authoria - Custom Outfit Distribution -> Disable this to disable outfit distribution to NPCs (NOTE: This will disable ALL modded armor integration into the game, you probably won't find any modded armor pieces)
 
-NeverNude:
+**NeverNude**:
 - Disable the mods in here if you are planning on adding NSFW to the list.
 
-ENB Presets:
+**ENB Presets**:
 - Pick your Preferable ENB Preset, Make sure to disable Cabbage ENB then clear overwrite, more options will be added in the future.
 
-Reshade:
+**Reshade**:
 - Enable everything in this seperator if you want to use Reshade.
 
-Vanilla Skill Leveling:
+**Vanilla Skill Leveling**:
 - Enable the mod inside this seperator to use vanilla Skill leveling instead of static skill leveling.
 
-Difficulty:
+**Difficulty**:
 - Easy mode Settings -> Enable this mod to enable [Requiem Lite](https://www.nexusmods.com/skyrimspecialedition/mods/120272), this is VERY recommended if this is your first requiem playthrough.
 - Hard mode settings -> Enable this to play on higher difficulty, this entails harder survival elements, more aggressive enemies, harder Dragons etc.
 
