@@ -34,12 +34,18 @@ enable every mod in this separator if you plan on playing with a controller.
 Skyrim Souls RE:
 Disable everything in this separator if you want to bring back pausing of menus.
 
+Slip of Slopes:
+Disable this to prevent ragdolling when falling from heights.
+
 Racemenu Presets:
 Add the presets you want to use here.
 
 Outfit Distribution Customization:
 - Authoria - Bodyslide Output - Vanilla -> Enable this if you want all clothing to use vanilla models.
 - Authoria - Custom Outfit Distribution -> Disable this to disable outfit distribution to NPCs (NOTE: This will disable ALL modded armor integration into the game, you probably won't find any modded armor pieces)
+
+NeverNude:
+- Disable the mods in here if you are planning on adding NSFW to the list.
 
 ENB Presets:
 - Pick your Preferable ENB Preset, Make sure to disable Cabbage ENB then clear overwrite, more options will be added in the future.
