@@ -35,6 +35,8 @@ Each modlist has its own tailored installation guide, overview, and support reso
 
 *Diaries of Dibella (DOD)* is a survival-driven, SexLab-based NSFW modlist forked from the Hymns of Hircine foundation. Retaining HOH’s punishing combat and environmental pressure, DOD integrates full adult gameplay systems directly into its survival framework, merging endurance and desire into a cohesive experience while maintaining the same standards of visual cohesion and mechanical stability found across the Bordello collections.
 
+*Visions of Vaermina (VOV)* is the visual baseline for Herr Schtevie’s modlists, focused on graphics, lighting, atmosphere, and environmental presentation while leaving gameplay systems largely untouched. OStim is included out of the box, providing a ready-to-use adult framework while serving as the graphical foundation from which other lists are built.
+
 *Authoria - Requiem Reforged (ARR)* is a Requiem-based NSFW modlist **authored by Heisen and jbish**, and hosted in The Modding Bordello server. Focused on survival, immersion, and a world shaped by full Seasons integration, ARR emphasizes nature, freedom, and environmental challenge, delivering a visually rich but unforgiving Skyrim experience where preparation is essential.
 
 Additional lists are currently in development. For more information on each project, see the links in the sidebar, or visit our Discord for questions not covered in the documentation.
@@ -173,6 +175,24 @@ Use these alongside the list-specific guides for the best experience.
 
 - [🔞 DOD Manual Downloads](DOD-Manual-Downloads)  
   Links to the download files that must be manually added to your MOM downloads folder.
+
+---
+
+## 🪻 Visions of Vaermina (VOV) - Work in Progress
+> *“Where dreams reshape reality.”*
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/05dc760d-4b9f-4dbc-b0fc-b945416a6ade"   
+ 
+
+- [📖 VOV Overview](Visions-of-Vaermina-Overview)  
+  Introduction to the list, its themes, audience, and major features.
+
+- [📘 VOV ReadMe](Visions-of-Vaermina-ReadMe)  
+  Full install guide, system requirements, and Wabbajack instructions.
+
+- [📝 VOV Changelog](Visions-of-Vaermina-Changelog)  
+  Version history and update log for Mantras of Mara.
 
 ---
 
