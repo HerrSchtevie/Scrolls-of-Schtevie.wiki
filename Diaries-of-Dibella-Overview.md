@@ -1,6 +1,6 @@
-# 📖 Mantras of Mara (MOM) – Modlist Overview
+# 📖 Diaries of Dibella (DOD) – Modlist Overview
 
-[Installation Guide](Mantras-of-Mara-ReadMe) • [Load Order Library](https://loadorderlibrary.com/lists/mantras-of-mara) • [Guides](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki) • [Discord](https://discord.gg/themoddingbordello)
+[Installation Guide](Diaries-of-Dibella-ReadMe) • [Load Order Library](https://loadorderlibrary.com/lists/diaires-of-dibella) • [Guides](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki) • [Discord](https://discord.gg/themoddingbordello)
 
 ---
 
