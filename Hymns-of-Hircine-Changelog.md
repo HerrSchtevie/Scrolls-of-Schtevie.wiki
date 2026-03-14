@@ -213,6 +213,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - General reorganization on MO2 separators  
 - Put SSSO3 `settings.nlset` into `HOH - MCM and INI Settings` so all settings are setup by default  
 - Fixed [KreatE](https://www.nexusmods.com/skyrimspecialedition/mods/83757) hotkey within [KauzENB](https://www.nexusmods.com/skyrimspecialedition/mods/111431)  
+- Relocated `HOH scrolls.ini` from removed mod (`HOH - Security Overhaul`) to `HOH - MCM and INI Settings`
 
 ---
 
