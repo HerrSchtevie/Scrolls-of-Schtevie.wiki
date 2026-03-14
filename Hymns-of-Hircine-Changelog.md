@@ -122,6 +122,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)   
 [Why I Came to Skyrim - Origin Stories](https://www.nexusmods.com/skyrimspecialedition/mods/167166)  
 [Lost Grimoire SSE ](https://www.nexusmods.com/skyrimspecialedition/mods/4455)  
+[VRAMr v16 Exclusions Update](<https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=files>)  
 
 ---
 
