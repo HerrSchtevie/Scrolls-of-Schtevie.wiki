@@ -59,6 +59,12 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Vokrii - ADXP And Balance Patch](https://www.nexusmods.com/skyrimspecialedition/mods/128529)  
 [SALSa - Skill-Access Locking by Synergy](https://www.nexusmods.com/skyrimspecialedition/mods/174469?tab=files&file_id=730252&nmm=1) Thanks, [Guurzak](https://www.nexusmods.com/profile/Guurzak)!  
 [SALSIFY Vokrii](https://www.nexusmods.com/skyrimspecialedition/mods/174469?tab=files&file_id=730254&nmm=1) Thanks, [Guurzak](https://www.nexusmods.com/profile/Guurzak)!  
+[Modern Stagger Lock Framework-v1.07 AE](https://github.com/SkyHorizon3/ModernStaggerLock/releases/tag/v1.07)  
+[PaulMix's dTry Key Utils extend](https://www.nexusmods.com/skyrimspecialedition/mods/141040)   
+[For Honor Reforged](https://www.nexusmods.com/skyrimspecialedition/mods/172176)  
+[For Honor Reforged - First Person Addon](https://www.nexusmods.com/skyrimspecialedition/mods/172666)  
+[State Behavior Framework](https://www.nexusmods.com/skyrimspecialedition/mods/164546)  
+[For Honor Stamina System](https://www.nexusmods.com/skyrimspecialedition/mods/174120)  
 
 ---
 
@@ -123,6 +129,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Why I Came to Skyrim - Origin Stories](https://www.nexusmods.com/skyrimspecialedition/mods/167166)  
 [Lost Grimoire SSE ](https://www.nexusmods.com/skyrimspecialedition/mods/4455)  
 [VRAMr v16 Exclusions Update](<https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=files>)  
+[For Honor in Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/151478)  
 
 ---
 
@@ -144,6 +151,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Synergy - MCO](https://www.nexusmods.com/skyrimspecialedition/mods/138536?tab=files&file_id=581098&nmm=1)  
 [Synergy - Formlists](https://www.nexusmods.com/skyrimspecialedition/mods/138536?tab=files&file_id=581095&nmm=1)  
 [Unusual Perks of Barenziah](https://www.nexusmods.com/skyrimspecialedition/mods/118484)  
+[The Last Breath - Combat Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/162646)  
 
 ---
 
