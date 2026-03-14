@@ -338,7 +338,7 @@ Visions of Vaermina includes full widescreen support with UI presets for all maj
 
 ### 🎮 Controller Support (Optional)
 
-Controller support is fully integrated into JOJ — but all related mods are **disabled by default** so players can opt in manually. To enable controller support:
+Controller support is fully integrated into VOV — but all related mods are **disabled by default** so players can opt in manually. To enable controller support:
 
 1. Scroll to the **`Controller Support`** separator in MO2 (highlighted in blue).
 2. **Enable all of the following mods**:
@@ -390,7 +390,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 - Loading during play is even riskier than saving. When you reload mid-session, leftover data from the current session mixes with the new one; then, the next time you save, that bad data is baked into your save file from then on.
   -    Never quickload.
   -    Always exit to desktop and restart Skyrim before loading another save, including when reloading after death.
-  -    Again, this guidance applies to all Skyrim configurations, not just JOJ.
+  -    Again, this guidance applies to all Skyrim configurations, not just VOV.
 
 - To reduce the number of reloads you’ll need to perform, the list includes the Acheron death alternative mod. While it won’t prevent every death, it will minimize situations where you’re forced to reload. Feel free to use a different death alternative if you prefer.
  
@@ -444,9 +444,9 @@ While we absolutely encourage learning and modding, please understand that:
 
 That said, we understand modding is fun and personal. If you're stuck after making changes, you may post in the `🛡️ Grey Aegis` channel on our [Discord server](https://discord.gg/8ZCa7w8BZQ). Help is not guaranteed — but if we can (and want to), we may offer guidance.
 
-Thank you for respecting the work that went into JOJ, and for being part of the community!
+Thank you for respecting the work that went into VOV, and for being part of the community!
 
-➡️ [Here is the in-depth guide to help you out if you really want to modify the list.](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/JOJ-Rule-11-Guide)
+➡️ [Here is the in-depth guide to help you out if you really want to modify the list.](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/SOS-Rule-11-Guide)
 
 ---
 
@@ -491,7 +491,7 @@ If you encounter issues:
 
 Thank you for taking the time to install and experience **Visions of Vaermina**. This project is a passion-driven labor of love built on the shoulders of an incredible modding community.
 
-Whether you're here for the lore, the visuals, the chaos, or the adult content — I truly appreciate you choosing JOJ as your journey through Skyrim.
+Whether you're here for the lore, the visuals, the chaos, or the adult content — I truly appreciate you choosing VOV as your journey through Skyrim.
 
 If you enjoyed the list, consider joining the [Discord](https://discord.gg/8ZCa7w8BZQ), sharing your screenshots, and helping others in the community. Your feedback, bug reports, and kind words help keep this project alive and growing.
 
