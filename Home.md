@@ -168,13 +168,13 @@ Use these alongside the list-specific guides for the best experience.
   Full install guide, system requirements, and Wabbajack instructions.
 
 - [📝 DOD Changelog](Diaries-of-Dibella-Changelog)  
-  Version history and update log for Mantras of Mara.
+  Version history and update log for Diaries of Dibella.
 
 - [🧭 DOD Gameplay Guide](DOD-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.
 
 - [🔞 DOD Manual Downloads](DOD-Manual-Downloads)  
-  Links to the download files that must be manually added to your MOM downloads folder.
+  Links to the download files that must be manually added to your DOD downloads folder.
 
 ---
 
@@ -192,7 +192,7 @@ Use these alongside the list-specific guides for the best experience.
   Full install guide, system requirements, and Wabbajack instructions.
 
 - [📝 VOV Changelog](Visions-of-Vaermina-Changelog)  
-  Version history and update log for Mantras of Mara.
+  Version history and update log for Visions of Vaermina.
 
 ---
 
@@ -206,7 +206,7 @@ Use these alongside the list-specific guides for the best experience.
   Full install guide, system requirements, and Wabbajack instructions.
 
 - [📝 Authoria Changelog](Authoria-‐-Requiem-Reforged-Changelog)  
-  Version history and update log for Mantras of Mara.
+  Version history and update log for Authoria.
 
 - [🧭 Authoria Gameplay Guide](Authoria-‐-Requiem-Reforged-Gameplay-Guide)  
   Explains key gameplay systems, progression, mechanics, and builds.
