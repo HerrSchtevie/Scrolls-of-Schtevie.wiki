@@ -60,18 +60,6 @@ This list removes level-scaling, grounding Skyrim in a harsh, static danger curv
 • Enhanced lighting and weather using [Lux](https://www.nexusmods.com/skyrimspecialedition/mods/43158)﻿, [EmbersXD](https://www.nexusmods.com/skyrimspecialedition/mods/37085)﻿, [Obsidian Weathers](https://www.nexusmods.com/skyrimspecialedition/mods/12125)﻿, and more  
 • High-res textures, handpicked ENB support, lush foliage, dense forests, and region-specific landscapes
 
-
-  
-
-  
-
-
-
-﻿
-
-Screenshot credits: Hoody, Tidal, and Gurley
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
 🧙‍♂️ Armors, Magic, & Loot
 
 • Massive collection of armors and clothing — a curated blend of lore-friendly and NSFW styles — fully integrated for 3BA, HIMBO, and dynamic in-game distribution  
