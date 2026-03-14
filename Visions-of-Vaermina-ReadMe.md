@@ -96,9 +96,6 @@ Visions of Vaermina (VOV) is a visuals-only Skyrim modlist serving as the graphi
 - **City and World Overhauls:**  
   Fully integrated combinations of JK’s Skyrim, Cities of the North, and The Great Cities series — all patched for terrain, navmesh, AI paths, and visual consistency.
 
-- **Armor & Weapon Add-ons:**  
-  Includes a wide range of high-quality, lore-friendly armors (as well as NSFW armors/clothing) and weapons curated for visual consistency and seamless distribution across leveled lists.
-
 - **NSFW & OStim Integration:**  
   VOV integrates OStim Standalone, OBody, HIMBO, and 3BA with immersive balance. All adult content is carefully implemented — no defeat mods, no excessive scripts, and no forced interactions.
 
