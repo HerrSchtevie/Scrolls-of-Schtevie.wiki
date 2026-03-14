@@ -48,8 +48,7 @@ NONE
 
 ## Tweaks
 
-- Added/edited the following custom patches 
-   - `placeholder.esp`  
+- Fixed VRAMr executable to correct pathing
 
 ---
 
