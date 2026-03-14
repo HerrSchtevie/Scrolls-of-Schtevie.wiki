@@ -46,13 +46,15 @@ All quests are patched and rebalanced to feel like natural parts of the game wor
 
 ---
 
-## ⚔️ Combat, Animations & Gameplay
+## ⚔️ Combat and Skill Progression
 
-- **For Honor in Skyrim** movesets via BFCO  
-- **Optional Wolong movesets** through a custom ring system  
-- True directional movement + stamina-based dodge roll  
-- Full magic overhaul with modern Pandora animations  
-- Tuned for challenge and flexibility across all playstyles: mage, rogue, battlemage, archer, berserker
+Combat is brutal, punishing, and designed to test both your skill and your determination with modern animation and progression systems. 
+
+• [MCO](https://www.distaranimation.com/mods/attack)﻿ combat featuring [For Honor in Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/151478)﻿.  
+• [The Last Breath - Combat Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/162646)﻿, made exclusively for HOH by [Heisen](https://next.nexusmods.com/profile/drheisen?gameId=1704)﻿.﻿  
+• [True directional movement](https://www.nexusmods.com/skyrimspecialedition/mods/51614)﻿, stamina-based dodge rolling.  
+• Perk overhaul from [Synergy - Skills and Perks Reimagined](https://www.nexusmods.com/skyrimspecialedition/mods/72352)﻿
+with support from [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219)﻿, [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043)﻿, [Sacrilege](https://www.nexusmods.com/skyrimspecialedition/mods/42408)﻿, [Growl](https://www.nexusmods.com/skyrimspecialedition/mods/31245)﻿, and [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506)﻿.  
 
 ---
 
@@ -75,7 +77,7 @@ All quests are patched and rebalanced to feel like natural parts of the game wor
 
 ## 🔞 Adult Content Integration
 
-MOM delivers a divine, erotic gameplay experience built on SexLab, romance, and sensual danger.
+DOD delivers a divine, erotic gameplay experience built on SexLab, romance, and sensual danger.
 
 • [SexLab P+ Framework](https://www.loverslab.com/files/file/25318-sexlab-p/)﻿ with curated animations, romance, and pleasure systems  
 • Extensive SLP+ addons and quest content, featuring a large suite of [Shadowman’s mods](https://next.nexusmods.com/profile/shadowman2777?gameId=1704)﻿  
