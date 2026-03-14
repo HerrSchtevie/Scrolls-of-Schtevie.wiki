@@ -29,7 +29,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-NONE
+[VRAMr v16 Exclusions Update](<https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=files>)  
 
 ---
 
@@ -48,7 +48,7 @@ NONE
 
 ## Tweaks
 
-- Fixed VRAMr executable to correct pathing
+- Fixed [VRAMr](<https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=files>) executable to correct pathing  
 
 ---
 
