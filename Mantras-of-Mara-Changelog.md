@@ -49,6 +49,7 @@ NONE
 ## Tweaks
 
 - Fixed [VRAMr](<https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=files>) executable to correct pathing  
+- Re-cropped main menu video
 
 ---
 
