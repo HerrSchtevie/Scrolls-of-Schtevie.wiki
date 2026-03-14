@@ -80,25 +80,18 @@ Buy Me a Coffee
 
 ## ⚠️ Disclaimer
 
-Journals of Jyggalag (JOJ) is a Skyrim modlist designed for mature audiences. It includes NSFW content, OStim integration, and other adult-oriented modifications. Ensure you are legally allowed to access such content in your region before proceeding.
+Visions of Vaermina (VOV) is a Skyrim modlist designed for mature audiences. It includes NSFW content, OStim integration, and other adult-oriented modifications. Ensure you are legally allowed to access such content in your region before proceeding.
 
 ## 📌 Introduction
 
-Journals of Jyggalag (JOJ) is a NSFW Skyrim modlist combining stunning visuals, expanded quests, and rich lore integration for a cohesive and immersive experience. Featuring enhanced graphics, detailed landscapes, refined character models, and countless new storylines, JOJ transforms Skyrim into a vibrant, living world. With balanced gameplay improvements and performance tweaks, it offers a polished and captivating journey for both exploration and storytelling.
+Visions of Vaermina (VOV) is a visuals-only Skyrim modlist serving as the graphical foundation for Herr Schtevie's modlists. Focused on visual fidelity, atmosphere, and environmental immersion, VOV delivers enhanced graphics, detailed landscapes, modern lighting, and refined character presentation without gameplay overhauls. OStim and core NSFW frameworks are included as an optional foundation, creating a stable, performance-focused visual baseline upon which other Bordello modlists are built.
 
 ## 📋 Features
 
 - **Two Unique Profiles Included:**  
-  JOJ offers two distinct profiles tailored to your preferred experience:  
+  VOV offers two distinct profiles tailored to your preferred experience:  
   - **Lord's Vision** – ENB with multiple preset options﻿, full graphics, and all features enabled 
   - **Performance** – Community Shaders﻿, same gameplay experience with optimized graphics for smoother play on lower-end systems
-  
-- **Quest Mods:**  
-  JOJ includes a massive lineup of lore-rich, fully patched quests that expand Skyrim’s world with new factions, dungeons, and narratives. Major entries include:  
-  Legacy of the Dragonborn, DAc0da, Vigilant, Glenmoril, Unslaad, The Forgotten City, Project AHO, Wyrmstooth, The Tools of Kagrenac, The Gray Cowl of Nocturnal, Sirenroot, Olenveld, Moon and Star, Legends of Aetherium, Heart of the Reach, Ascend, Sleepwalking into a Nightmare — and many more.
-
-- **Combat:**  
-  Features For Honor and Wo Long movesets, full BFCO integration, and a suite of enemy balance and difficulty tweaks. The combat system supports a challenging but fair experience where any playstyle is viable—battlemage, stealth archer, heavy melee, dual wield, and more. 
 
 - **City and World Overhauls:**  
   Fully integrated combinations of JK’s Skyrim, Cities of the North, and The Great Cities series — all patched for terrain, navmesh, AI paths, and visual consistency.
@@ -107,12 +100,9 @@ Journals of Jyggalag (JOJ) is a NSFW Skyrim modlist combining stunning visuals, 
   Includes a wide range of high-quality, lore-friendly armors (as well as NSFW armors/clothing) and weapons curated for visual consistency and seamless distribution across leveled lists.
 
 - **NSFW & OStim Integration:**  
-  JOJ integrates OStim Standalone, OBody, HIMBO, and 3BA with immersive balance. All adult content is carefully implemented — no defeat mods, no excessive scripts, and no forced interactions.
+  VOV integrates OStim Standalone, OBody, HIMBO, and 3BA with immersive balance. All adult content is carefully implemented — no defeat mods, no excessive scripts, and no forced interactions.
 
-- **Comprehensive NPC Overhauls:**  
-  Nearly every NPC in Skyrim has been visually enhanced through a custom NPC 2 merge for maximum compatibility and consistency.
-
-
+---
 
 ## 💻 Requirements
 
@@ -129,7 +119,7 @@ For reference, I run this list on a 32:9 ultrawide monitor (5120 x 1440) with sm
 
 ### 📋 Recommended System Specs
 
-🎮 **System Requirements for Journals of Jyggalag - 🛡️ Lord’s Vision Profile** 🎮
+🎮 **System Requirements for Visions of Vaermina - 🛡️ Lord’s Vision Profile** 🎮
 
 High Graphics | Full Feature Set | Maximum Visuals
 
@@ -144,7 +134,7 @@ High Graphics | Full Feature Set | Maximum Visuals
 
 ---
 
-🎮 **System Requirements for Journals of Jyggalag - 🛡️ Performance Profile** 🎮
+🎮 **System Requirements for Visions of Vaermina - 🛡️ Performance Profile** 🎮
 
 Optimized for Lower-End Hardware | Reduced Visual Load
 
@@ -238,15 +228,16 @@ We have seen numerous reports from players experiencing installation failures or
    - Open Wabbajack.
    - Click the **Modlists Browser** tab.
    - In the **upper-left corner**, enable:
+     - ✅ **Show Unofficial Lists**
      - ✅ **Show NSFW Lists**
-   - Use the search bar to find **Journals of Jyggalag (JOJ)**.
+   - Use the search bar to find **Visions of Vaermina (VOV)**.
 
 5. **Select the Modlist**
-   - Click on **Journals of Jyggalag**.
+   - Click on **Visions of Vaermina**.
    - Choose:
      - A **Download Location** – where Wabbajack will store mod archives. Select the `\downloaded mods` directory from step 3. 
        📦 Requires approximately **283 GB of free space**.
-     - An **Installation Location** – where the modlist will be fully installed and run from. Create a `\JOJ` directory in the \modlists folder from step 3.
+     - An **Installation Location** – where the modlist will be fully installed and run from. Create a `\VOV` directory in the \modlists folder from step 3.
        💾 Requires approximately **594 GB of free space**.  
        ⚠️ **This must be on an Internal SSD** for performance and stability.
           Note that SSDs perform *very poorly* when over 85-90% capacity. Don't try to cram this onto a drive where it will only barely fit.
@@ -286,7 +277,7 @@ Once Wabbajack finishes, you're not quite ready to jump in yet — follow these 
 
 ### 1. **Open MO2**
 
-- Navigate to your **Journals of Jyggalag installation folder**.
+- Navigate to your **Visions of Vaermina installation folder**.
 - Launch **ModOrganizer.exe** (MO2) from that directory.
 - If you get a popup asking if you want to associate Mod Organizer with NXM links, click Yes.
 
@@ -294,7 +285,7 @@ Once Wabbajack finishes, you're not quite ready to jump in yet — follow these 
 
 ### 2. **Select Your Profile (and Stick With It)**
 
-Journals of Jyggalag includes **two distinct profiles**, each preconfigured with its own settings, tool outputs, and game experience.  
+Visions of Vaermina includes **two distinct profiles**, each preconfigured with its own settings, tool outputs, and game experience.  
 You can select your profile from the **dropdown in the upper-left corner of MO2** (just above the mod pane).
 
 | Profile Name                | Description                                                                 |
@@ -313,24 +304,24 @@ You can select your profile from the **dropdown in the upper-left corner of MO2*
 
 ---
 
-### 3. **Configure JOJ to your preferences**
+### 3. **Configure VOV to your preferences**
 
-Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Journals of Jyggalag is built to adapt — but it expects you to pick your setup and stick with it.
+Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Visions of Vaermina is built to adapt — but it expects you to pick your setup and stick with it.
 
 ---
 
 ### 🖥️ Widescreen & Resolution Support
 
-Journals of Jyggalag includes full widescreen support with UI presets for all major aspect ratios. These options are found near the **bottom of MO2** under the **`Resolution Presets`** separator (highlighted in blue).
+Visions of Vaermina includes full widescreen support with UI presets for all major aspect ratios. These options are found near the **bottom of MO2** under the **`Resolution Presets`** separator (highlighted in blue).
 
 - **✅ Always enabled:**
-  - `JOJ - Core UI`
+  - `VOV - Core UI`
 
 - **Choose one (and only one) based on your monitor:**
-  - `JOJ - 21x9 UI Patch` → for ultrawide (21:9)
-  - `JOJ - 32x9 UI Patch` → for super ultrawide (32:9)
+  - `VOV - 21x9 UI Patch` → for ultrawide (21:9)
+  - `VOV - 32x9 UI Patch` → for super ultrawide (32:9)
 
- ![image](https://github.com/user-attachments/assets/ff60a2cb-7e4e-4d2c-924f-cd0279052a10)
+ ![image](https://github.com/user-attachments/assets/66d96c2b-7805-4846-9da7-43a19d7a96d9)  
 
 
 > Do not enable multiple resolution patches. Choose the one that fits your monitor setup.
@@ -358,7 +349,7 @@ Controller support is fully integrated into JOJ — but all related mods are **d
    - `Dragonborn - Wheeler Reskin Edge UI Colors`
    - `Complete Controller Setup`
   
-  ![image](https://github.com/user-attachments/assets/5fe209c6-c88c-4dfe-a55f-b239931c4e19)
+  ![image](https://github.com/user-attachments/assets/5f13b251-2b08-4afc-b3a5-9b34d761fe39)  
 
 3. In the **right-side plugin pane**, locate the following plugins and drag them into the correct plugin groups:
    - `Gamepad++` → move to the **User Interface** group
@@ -370,12 +361,12 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 ### 4. **Set the Executable and Launch the Game**
 
-- Ensure **`Journals of Jyggalag`** is selected as the modlist in the **top-right executable dropdown** in MO2.
+- Ensure **`Visions of Vaermina`** is selected as the modlist in the **top-right executable dropdown** in MO2.
 - Click **Run** to start the game.
 
 > ⚠️ **Important Warning: Never Click "Unlock" in MO2**
 >
-> Do **not** click **"Unlock"** in Mod Organizer 2 while Journals of Jyggalag is launching or running.
+> Do **not** click **"Unlock"** in Mod Organizer 2 while Visions of Vaermina is launching or running.
 >
 > **The game may take several minutes to launch depending on your system specs.**  
 > That’s normal. Be patient. If it’s taking forever, your PC might just be a potato in disguise. Don’t take it out on MO2.
@@ -441,7 +432,7 @@ For more information on controller support, NPC management, and running essentia
 
 ## ⚖️ Rule 11 – Modlist Modification Disclaimer
 
-By choosing to modify or tweak **Journals of Jyggalag (JOJ)** in any way — whether by adding mods, changing load order, editing settings, or rebuilding components — you are doing so at your own risk.
+By choosing to modify or tweak **Visions of Vaermina (VOV)** in any way — whether by adding mods, changing load order, editing settings, or rebuilding components — you are doing so at your own risk.
 
 > 🛠️ **You have effectively voided your warranty.**
 
@@ -492,13 +483,13 @@ If you encounter issues:
   A: **Anniversary Edition (AE) and Creation Kit are hard requirements.** This modlist will not work correctly with Standard Skyrim Special Edition (SSE), and will not download correctly without Creation Kit.
 
 - **Q: Where do I go for support?**  
-  A: Visit the Wabbajack Discord or Journals of Jyggalag Discord for assistance.
+  A: Visit the Wabbajack Discord or Visions of Vaermina Discord for assistance.
 
 ---
 
 ## 💬 Thank You
 
-Thank you for taking the time to install and experience **Journals of Jyggalag**. This project is a passion-driven labor of love built on the shoulders of an incredible modding community.
+Thank you for taking the time to install and experience **Visions of Vaermina**. This project is a passion-driven labor of love built on the shoulders of an incredible modding community.
 
 Whether you're here for the lore, the visuals, the chaos, or the adult content — I truly appreciate you choosing JOJ as your journey through Skyrim.
 
