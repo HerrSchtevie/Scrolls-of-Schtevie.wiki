@@ -20,7 +20,40 @@ Save compatibility depends on **which number changes** between releases.
 
 ---
 
-# TOT 4.0.0 (WORK IN PROGRESS)
+# TOT 4.0.1 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+NONE
+
+---
+
+## Updates
+
+[Lost Grimoire SSE](https://www.nexusmods.com/skyrimspecialedition/mods/4455)   
+[AMON ENB REBORN for NAT 3 weathers and LUX](https://www.nexusmods.com/skyrimspecialedition/mods/99786?tab=files)  
+
+---
+
+## Removals 
+
+NONE
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches 
+   - `placeholder.esp`  
+
+---
+
+# TOT 4.0.0 (Updated - 03.13.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
