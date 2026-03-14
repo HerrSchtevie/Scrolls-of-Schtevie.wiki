@@ -45,6 +45,20 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Typing Mode](https://www.nexusmods.com/skyrimspecialedition/mods/164851)  
 [Tailor - An Outfit and Wig Manager](https://www.nexusmods.com/skyrimspecialedition/mods/173691) Thanks, [Coldsun](https://www.nexusmods.com/profile/coldsun1187)!  
 [Main Menu Video](https://www.nexusmods.com/skyrimspecialedition/mods/160238)  
+[Vokrii - Minimalistic Perks of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/26176)  
+[Vokrii - Scrambled Bugs Compatibility](https://www.nexusmods.com/skyrimspecialedition/mods/52631)  
+[Vokrii - Spells Patch Hub](https://www.nexusmods.com/skyrimspecialedition/mods/134005)  
+[Lost Grimoire SSE Patch - Vokrii](https://www.nexusmods.com/skyrimspecialedition/mods/4455?tab=files&file_id=637185&nmm=1)  
+[Odin - Vokrii Compatibility Patch](https://www.nexusmods.com/skyrimspecialedition/mods/46000?tab=files&file_id=664485&nmm=1)  
+[Apocalypse - Vokrii Compatibility Patch](https://www.nexusmods.com/skyrimspecialedition/mods/1090?tab=files&file_id=624685&nmm=1)  
+[Optimised Scripts for Vokrii](https://www.nexusmods.com/skyrimspecialedition/mods/77356)  
+[Vokrii Perks For NPCS](https://www.nexusmods.com/skyrimspecialedition/mods/47055)  
+[No Player Disarms from Vokrii](https://www.nexusmods.com/skyrimspecialedition/mods/77599)  
+[Vokrii J'zargo Expert Destruction Dialogue fix](https://www.nexusmods.com/skyrimspecialedition/mods/86889)  
+[Umgak's Vokrii Compatibility Patch Compendium](https://www.nexusmods.com/skyrimspecialedition/mods/26278)  
+[Vokrii - ADXP And Balance Patch](https://www.nexusmods.com/skyrimspecialedition/mods/128529)  
+[SALSa - Skill-Access Locking by Synergy](https://www.nexusmods.com/skyrimspecialedition/mods/174469?tab=files&file_id=730252&nmm=1) Thanks, [Guurzak](https://www.nexusmods.com/profile/Guurzak)!  
+[SALSIFY Vokrii](https://www.nexusmods.com/skyrimspecialedition/mods/174469?tab=files&file_id=730254&nmm=1) Thanks, [Guurzak](https://www.nexusmods.com/profile/Guurzak)!  
 
 ---
 
@@ -107,6 +121,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [VRAMr](https://www.nexusmods.com/skyrimspecialedition/mods/90557)  
 [Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)   
 [Why I Came to Skyrim - Origin Stories](https://www.nexusmods.com/skyrimspecialedition/mods/167166)  
+[Lost Grimoire SSE ](https://www.nexusmods.com/skyrimspecialedition/mods/4455)  
 
 ---
 
@@ -124,6 +139,10 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Main Menu Randomizer SE](https://www.nexusmods.com/skyrimspecialedition/mods/33574)  
 [Why I Came to Skyrim - Dragonsreach Book](https://www.nexusmods.com/skyrimspecialedition/mods/167166)   
 [Why I Came to Skyrim - Select Your Own Quest](https://www.nexusmods.com/skyrimspecialedition/mods/169773)  
+[Synergy - Speech Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/138536?tab=files&file_id=581100&nmm=1)  
+[Synergy - MCO](https://www.nexusmods.com/skyrimspecialedition/mods/138536?tab=files&file_id=581098&nmm=1)  
+[Synergy - Formlists](https://www.nexusmods.com/skyrimspecialedition/mods/138536?tab=files&file_id=581095&nmm=1)  
+[Unusual Perks of Barenziah](https://www.nexusmods.com/skyrimspecialedition/mods/118484)  
 
 ---
 
@@ -149,6 +168,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `SOS - Gameplay Edits.esp`  
    - `SOS - NPC and Race Edits.esp`  
    - `SOS - NSFW Patches.esp`  
+   - `HOH - Patch of the Hunt.esp`  
 - Removed the following custom patches  
    - `JOJ - Landscape Patch - Largashbur.esp`  
    - `HOH - Cell Patch - Largashbur Fixes.esp`  
