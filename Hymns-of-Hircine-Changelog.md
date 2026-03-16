@@ -65,6 +65,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [For Honor Reforged - First Person Addon](https://www.nexusmods.com/skyrimspecialedition/mods/172666)  
 [State Behavior Framework](https://www.nexusmods.com/skyrimspecialedition/mods/164546)  
 [For Honor Stamina System](https://www.nexusmods.com/skyrimspecialedition/mods/174120)  
+[Experience - MCM](https://www.nexusmods.com/skyrimspecialedition/mods/65880)  
 
 ---
 
