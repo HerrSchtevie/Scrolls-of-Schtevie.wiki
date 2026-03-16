@@ -38,6 +38,10 @@ The images below mirror the in-game keyboard reference for quick access from the
   <img src="https://github.com/user-attachments/assets/946ce041-e421-46d0-b186-ae38d650f51c" width="900">
 </p>
 
+## ⚠️ Notes
+
+- To use the **PPA keys**, you must hold **`Shift`** in addition to the listed modifier key.
+
 ---
 
 ## 💫 Mantras of Mara (MOM)
@@ -46,6 +50,10 @@ The images below mirror the in-game keyboard reference for quick access from the
   <img src="https://github.com/user-attachments/assets/6c05e0fa-3698-46bc-87b3-c6a90d2f4b28" width="900">
 </p>
 
+## ⚠️ Notes
+
+- To use the **PPA keys**, you must hold **`Shift`** in addition to the listed modifier key.
+
 ---
 
 ## 🪻 Diaries of Dibella (DOD)
@@ -53,6 +61,10 @@ The images below mirror the in-game keyboard reference for quick access from the
 <p align="center">
   <img src="https://github.com/user-attachments/assets/afa7cbe4-337b-4fb2-8792-4ddec49d53dd" width="900">
 </p>
+
+## ⚠️ Notes
+
+- To use the **PPA keys**, you must hold **`Shift`** in addition to the listed modifier key.
 
 ---
 
