@@ -18,6 +18,10 @@ The images below mirror the in-game keyboard reference for quick access from the
   <img src="https://github.com/user-attachments/assets/4b689c29-24bb-4a95-a4e0-bcda91f5ee97" width="900">
 </p>
 
+## ⚠️ Notes
+
+- To use the **PPA keys**, you must hold **`Shift`** in addition to the listed modifier key.
+
 ---
 
 ## 🗡️ Tomes of Talos (TOT)
