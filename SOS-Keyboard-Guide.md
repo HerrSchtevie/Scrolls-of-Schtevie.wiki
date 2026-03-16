@@ -52,7 +52,8 @@ The images below mirror the in-game keyboard reference for quick access from the
 
 ## ⚠️ Notes
 
-- To use the **PPA keys**, you must hold **`Shift`** in addition to the listed modifier key.
+- To use the **PPA keys**, you must hold **`Shift`** in addition to the listed modifier key.  
+- To use the **Hunters Pride** and **Surrender** keys, you must hold the **Acheron Modifier** key in addition to the listed modifier key.
 
 ---
 
@@ -64,7 +65,8 @@ The images below mirror the in-game keyboard reference for quick access from the
 
 ## ⚠️ Notes
 
-- To use the **PPA keys**, you must hold **`Shift`** in addition to the listed modifier key.
+- To use the **PPA keys**, you must hold **`Shift`** in addition to the listed modifier key.  
+- To use the **Hunters Pride** and **Surrender** keys, you must hold the **Acheron Modifier** key in addition to the listed modifier key.
 
 ---
 
