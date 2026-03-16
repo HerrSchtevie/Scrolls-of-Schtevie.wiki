@@ -54,6 +54,8 @@ These resources cover universal tools, troubleshooting, and gameplay systems tha
 
 - [🛠️ SOS Tool Running Guide](SOS-Tool-Running-Guide)  
   Covers when and how to safely run Pandora, Synthesis, ParallaxGen, xLODGen, TexGen, and DynDOLOD.  
+- [⌨️ SOS Keyboard Guide](SOS-Keyboard-Guide)  
+  All keyboard Hotkey Reminders across the lists.  
 - [🎮 SOS Controller Setup Guide](SOS-Controller-Guide)  
   How to enable and configure controller support.  
 - [🧑‍🤝‍🧑 SOS Follower Guide](SOS-Follower-Guide)  
