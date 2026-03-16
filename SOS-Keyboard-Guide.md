@@ -36,7 +36,7 @@ The images below mirror the in-game keyboard reference for quick access from the
 
 ---
 
-## 🐚 Mantras of Mara (MOM)
+## 💫 Mantras of Mara (MOM)
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/6c05e0fa-3698-46bc-87b3-c6a90d2f4b28" width="900">
@@ -44,7 +44,7 @@ The images below mirror the in-game keyboard reference for quick access from the
 
 ---
 
-## 🍇 Diaries of Dibella (DOD)
+## 🪻 Diaries of Dibella (DOD)
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/afa7cbe4-337b-4fb2-8792-4ddec49d53dd" width="900">
@@ -52,7 +52,7 @@ The images below mirror the in-game keyboard reference for quick access from the
 
 ---
 
-## 🌙 Visions of Vaermina (VOV)
+## 🌌 Visions of Vaermina (VOV)
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9b2ff1c4-ca98-44ac-a9f4-6dcb6181b889" width="900">
