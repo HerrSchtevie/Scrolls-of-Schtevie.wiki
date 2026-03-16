@@ -343,6 +343,7 @@ For more information on controller support, NPC management, and running essentia
 
 - [🧩 SOS Rule 11 Guide](SOS-Rule-11-Guide)  
   Understanding list modifications and their risks  
+- [R11 Guides](https://www.youtube.com/playlist?list=PLF-HXyx5H2BMhZjI4aq2aBsvNlsSdrWX_)
 
 ---
 
