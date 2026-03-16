@@ -3,6 +3,7 @@
 
 # 📚 Scrolls of Schtevie Guides (SOS)
 - [🛠️ SOS Tool Running Guide](SOS-Tool-Running-Guide)
+- [⌨️ SOS Keyboard Guide](SOS-Keyboard-Guide)
 - [🎮 SOS Controller Guide](SOS-Controller-Guide)
 - [🧑‍🤝‍🧑 SOS Follower Guide](SOS-Follower-Guide)
 - [🏠 SOS Player Home Guide](SOS-Player-Home-Guide)
