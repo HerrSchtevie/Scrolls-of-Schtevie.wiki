@@ -50,7 +50,7 @@ Authoria - Requiem Reforged is a SFW Skyrim modlist built around Requiem, with f
   <summary><strong>City & Location Overhauls (Click to expand)</strong></summary>
 
 ### Whiterun
-- [Whiterun Has Walls - Redone]
+- [Whiterun Has Walls - Redone](https://www.nexusmods.com/skyrimspecialedition/mods/119229)
 - [JK's Whiterun Outskirts](https://www.nexusmods.com/skyrimspecialedition/mods/78351)
 
 ### Riverwood
@@ -265,7 +265,7 @@ Once Wabbajack finishes, you're not quite ready to jump in yet — follow these 
 
 ### 2. **Configure Authoria - Requiem Reforged to your preferences**
 
-Before diving into your playthrough, take a moment to configure the list to match your setup. Whether you're using ultrawide resolutions or a controller, Authoria - Requiem Reforged is built to adapt — but it expects you to pick your setup and stick with it.
+Before diving into your playthrough, take a moment to configure the list to match your setup. Authoria - Requiem Reforged is built to adapt — but it expects you to pick your setup and stick with it.
 
 ---
 
@@ -287,12 +287,6 @@ Controller support is fully integrated into Authoria — but all related mods ar
    - `Authoria - Controller Configs`
 
   ![image](https://github.com/user-attachments/assets/c88e097c-b34c-415c-a39e-d00d28f15776)  
-
-3. In the **right-side plugin pane**, locate the following plugins and drag them into the correct plugin groups:
-   - `Gamepad++` → move to the **User Interface** group
-   - `Complete Controller Setup` → move to the **Master Files - UI** group
-
-> ⚠️ Incorrect plugin group assignment can cause controller-related bugs or interface issues.
 
 Once enabled and properly sorted, you’ll have full access to enhanced controller features including radial wheels, custom stances, and a gamepad-friendly UI.
 
@@ -343,7 +337,8 @@ For more information on controller support, NPC management, and running essentia
 
 - [🧩 SOS Rule 11 Guide](SOS-Rule-11-Guide)  
   Understanding list modifications and their risks  
-- [R11 Guides](https://www.youtube.com/playlist?list=PLF-HXyx5H2BMhZjI4aq2aBsvNlsSdrWX_)
+
+- [Auhtoria Specific R11 Guides](https://www.youtube.com/playlist?list=PLF-HXyx5H2BMhZjI4aq2aBsvNlsSdrWX_)
 
 ---
 
