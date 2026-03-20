@@ -27,7 +27,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ---
 
-## :warning: Important — Read Before Updating
+## :warning: Important — Read Before Updating to HOH 3.0.0
 
 Combat and skill progression in **Hymns of Hircine 3.0.0** have been **significantly overhauled**.
 
