@@ -131,6 +131,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Lost Grimoire SSE ](https://www.nexusmods.com/skyrimspecialedition/mods/4455)  
 [VRAMr v16 Exclusions Update](<https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=files>)  
 [For Honor in Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/151478)  
+[Modex - A Mod Explorer Menu (AddItemMenu)](https://www.nexusmods.com/skyrimspecialedition/mods/137877)  
 
 ---
 
@@ -153,6 +154,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Synergy - Formlists](https://www.nexusmods.com/skyrimspecialedition/mods/138536?tab=files&file_id=581095&nmm=1)  
 [Unusual Perks of Barenziah](https://www.nexusmods.com/skyrimspecialedition/mods/118484)  
 [The Last Breath - Combat Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/162646)  
+[SDA 4.2.2 Hotfix](https://www.nexusmods.com/skyrimspecialedition/mods/32161?tab=files)  
 
 ---
 
@@ -223,7 +225,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - General reorganization on MO2 separators  
 - Put SSSO3 `settings.nlset` into `HOH - MCM and INI Settings` so all settings are setup by default  
 - Fixed [KreatE](https://www.nexusmods.com/skyrimspecialedition/mods/83757) hotkey within [KauzENB](https://www.nexusmods.com/skyrimspecialedition/mods/111431)  
-- Relocated `HOH scrolls.ini` from removed mod (`HOH - Security Overhaul`) to `HOH - MCM and INI Settings`
+- Relocated `HOH scrolls.ini` from removed mod (`HOH - Security Overhaul`) to `HOH - MCM and INI Settings`  
+- Tweaked `SkyrimUncapper.ini` located in `HOH - MCM and INI Settings`  
 
 ---
 
