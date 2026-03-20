@@ -302,7 +302,6 @@ To commence the main quest, you must either start the game in Helgen or return t
 
 * Our recommended start is to use the button behind the table in the starting shack to begin the game at the end of the Helgen Tunnel, ready to jog to Riverwood with Hadvar or Ralof.
 * Alternatively, parkour into the Helgen Inn's backyard at any time, and speak to the Messenger there to either start the Helgen Keep sequence, or skip ahead to Ivarstead with Dragon Rising already complete.
-* If you did not skip to Way of the Voice, you must then **talk to Farengar** after reporting to Jarl Balgruuf. Ask him about dragons to commence the Bleak Falls Barrow sequence. [At Your Own Pace](https://www.nexusmods.com/skyrimspecialedition/mods/52704) is installed for the main quest so it will not advance without your intentional progression.
 
 ---
 
