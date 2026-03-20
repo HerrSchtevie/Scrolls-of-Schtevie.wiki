@@ -84,6 +84,8 @@ Special credit to [Guurzak](<https://www.nexusmods.com/profile/Guurzak>) for imp
 [State Behavior Framework](https://www.nexusmods.com/skyrimspecialedition/mods/164546)  
 [For Honor Stamina System](https://www.nexusmods.com/skyrimspecialedition/mods/174120)  
 [Experience - MCM](https://www.nexusmods.com/skyrimspecialedition/mods/65880)  
+[OStim Prism](https://www.nexusmods.com/skyrimspecialedition/mods/174750)  
+[OActorOpacity](https://www.nexusmods.com/skyrimspecialedition/mods/143624)  
 
 ---
 
@@ -152,6 +154,7 @@ Special credit to [Guurzak](<https://www.nexusmods.com/profile/Guurzak>) for imp
 [Modex - A Mod Explorer Menu (AddItemMenu)](https://www.nexusmods.com/skyrimspecialedition/mods/137877)  
 [Attack - MCO](https://www.nexusmods.com/skyrimspecialedition/mods/175044) - Switched to Nexus published version  
 [WaterForENB Synthesis Patcher](https://github.com/panthuncia/WaterForENBPatcher)  
+[OStim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/98163)  
 
 ---
 
