@@ -133,6 +133,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [For Honor in Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/151478)  
 [Modex - A Mod Explorer Menu (AddItemMenu)](https://www.nexusmods.com/skyrimspecialedition/mods/137877)  
 [Attack - MCO](https://www.nexusmods.com/skyrimspecialedition/mods/175044) - Switched to Nexus published version  
+[WaterForENB Synthesis Patcher](https://github.com/panthuncia/WaterForENBPatcher)  
 
 ---
 
