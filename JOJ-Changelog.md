@@ -30,6 +30,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Additions
 
 [VRAMr v16 Exclusions Update](<https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=files>)  
+[OStim Prism](https://www.nexusmods.com/skyrimspecialedition/mods/174750)  
+[OActorOpacity](https://www.nexusmods.com/skyrimspecialedition/mods/143624)  
 
 ---
 
@@ -37,19 +39,22 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [Lost Grimoire SSE](https://www.nexusmods.com/skyrimspecialedition/mods/4455)   
 [AMON ENB REBORN for NAT 3 weathers and LUX](https://www.nexusmods.com/skyrimspecialedition/mods/99786?tab=files)  
+[OStim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/98163)  
+[Modex - A Mod Explorer Menu (AddItemMenu)](https://www.nexusmods.com/skyrimspecialedition/mods/137877)  
 
 ---
 
 ## Removals 
 
-NONE
+[SDA 4.2.2 Hotfix](https://www.nexusmods.com/skyrimspecialedition/mods/32161?tab=files)  
 
 ---
 
 ## Tweaks
 
 - Added/edited the following custom patches 
-   - `placeholder.esp`  
+   - `JOJ - Armour WAAT Patch 5.esp`  
+   - `JOJ - Armour Crafting Manuals 0.esp`  
 
 ---
 
