@@ -27,6 +27,24 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ---
 
+## :warning: Important — Read Before Updating
+
+Combat and skill progression in **Hymns of Hircine 3.0.0** have been **significantly overhauled**.
+
+These changes fundamentally alter how the game is played, progressed, and balanced. It is **strongly recommended** that you read this changelog in full before starting or continuing a playthrough. 
+
+For a deeper understanding of the new combat systems, please review the following Nexus pages:
+
+- [For Honor Reforged](<https://www.nexusmods.com/skyrimspecialedition/mods/172176>)
+- [For Honor Reforged - First Person Addon](<https://www.nexusmods.com/skyrimspecialedition/mods/172666>)
+- [For Honor Stamina System](<https://www.nexusmods.com/skyrimspecialedition/mods/174120>)
+- [Vokrii - Minimalistic Perks of Skyrim](<https://www.nexusmods.com/skyrimspecialedition/mods/26176>)
+- [SALSa - Skill-Access Locking by Synergy](<https://www.nexusmods.com/skyrimspecialedition/mods/174469>) - Thanks, [Guurzak](<https://www.nexusmods.com/profile/Guurzak>)!
+
+Special credit to [Guurzak](<https://www.nexusmods.com/profile/Guurzak>) for implementing a solution to allow use of Synergy's skill locking mechanics with other perk mods, used in both Hymns of Hircine (HOH) and Diaries of Dibella (DOD).
+
+---
+
 ## Additions
 
 [PPA - Procedural Penis Animations](https://www.nexusmods.com/skyrimspecialedition/mods/172002)  
