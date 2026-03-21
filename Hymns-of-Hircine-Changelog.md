@@ -155,6 +155,7 @@ Special credit to [Guurzak](<https://www.nexusmods.com/profile/Guurzak>) for imp
 [Attack - MCO](https://www.nexusmods.com/skyrimspecialedition/mods/175044) - Switched to Nexus published version  
 [WaterForENB Synthesis Patcher](https://github.com/panthuncia/WaterForENBPatcher)  
 [OStim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/98163)  
+[Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751)  
 
 ---
 
