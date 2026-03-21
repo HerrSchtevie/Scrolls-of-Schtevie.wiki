@@ -198,23 +198,6 @@ Use these alongside the list-specific guides for the best experience.
 
 ---
 
-## 🕊️ Authoria - Requiem Reforged - Work in Progress
-> *“By Wind and Will, Ascend.”*
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/dafab518-6269-470e-9e7c-8302de57840d"     
-
-- [📘 Authoria ReadMe](Authoria-‐-Requiem-Reforged-ReadMe)  
-  Full install guide, system requirements, and Wabbajack instructions.
-
-- [📝 Authoria Changelog](Authoria-‐-Requiem-Reforged-Changelog)  
-  Version history and update log for Authoria.
-
-- [🧭 Authoria Gameplay Guide](Authoria-‐-Requiem-Reforged-Gameplay-Guide)  
-  Explains key gameplay systems, progression, mechanics, and builds.
-
----
-
 ## 🏛️ Community
 > *Get help, give feedback, or simply bask in divine Discord degeneracy.*
 
