@@ -1,4 +1,4 @@
-# Authoria - Requiem Reforged Version 0.9.0
+# Authoria - Requiem Reforged Version 1.0.0
 >Renamed files for rebrand
 >Merged Patches
 
