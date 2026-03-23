@@ -123,8 +123,29 @@ Use the **Moonlight Tales Mini ** MCM to further customize your werewolf’s app
 
 ---
 
+### Character Creation and Initialization
+
+There's a lot going on during character setup. It'll take a bit more time and a bit more care than vanilla character creation. It'll be worth it.
+
+* To start, select New Character at the main menu. Racemenu opens. Play with sliders and presets for a while or not, but don't press R until about 5 minutes have passed. Go make some tea.
+* Optionally, save your appearance as a preset in case you need to recreate the character later for any reason.
+* Finish and select your name. Do not leave your name as the default Prisoner, unless this is a throwaway/testing character. 
+* The Pronouns screen comes up; make your selection. 
+* The Commence screen comes up; wait until the notification scroll at the top right has cleared. Wait another minute. Now click Commence.
+* If you get an immediate *mod failed* message, click try again. Otherwise, let the process proceed. 
+* Make your initial gear selections when that menu appears. Ok the various notifications. Do not configure MCMs yet.
+* If you repeatedly get failure messages on the same mod, select Skip, but that shouldn't happen if you've been adequately patient til now.
+* If you get a Dialog Quest error at any point, something has gone irrevocably wrong. Delete the character and try again.
+* Once all MCM recordings have finished playback, **save and quit the game to desktop**. 
+* Read the **Skyrim Save System Overhaul 3** section below and follow its instructions.
+* Once that's done, open the MCM menu and select the Configuration option at the top. Click **Reset**. If it's greyed out, exit the menu, wait several seconds, and try again. 
+* Once the reset completes, all MCMs should be available for your configuration needs; you may now tune all game settings to your preferences.
+* Before leaving the room, collect anything from the room you'd like to keep, and spend all your initial perk points. We recommend the "button" start if you don't have another vision for your character. If exiting through the door, you will have to click it twice in order to confirm you've spent all your perks.
+
+---
+
 ### OBody and Character Appearance
-- Your character may appear **distorted or incorrect** in RaceMenu, or may be unable to apply tattoos/overlays during initial setup. This is expected. Finalizing your character and then reopening Racemenu via the Vanity Mirror should resolve most such issues. 
+- During your initial character customization, your character may appear **distorted or incorrect** in RaceMenu, or may be unable to apply tattoos/overlays during initial setup. This is expected. Finalizing your character and then reopening Racemenu via the Vanity Mirror should resolve most such issues. 
 
 - You may be accustomed to adjusting your body proportions in Racemenu during character creation. This is not possible or needed on our lists. Instead, we use Obody, which allows you to change your own body shape or any NPC's to any installed body preset at will.
 
@@ -147,7 +168,7 @@ Use the **Moonlight Tales Mini ** MCM to further customize your werewolf’s app
 
 ### 🎮 Save Your Game & Restart
 
-- Once you've finished the intro and entered the main game world (e.g., just outside the Helgen cave or your chosen start):
+- Once your character's initial setup has completed:
   - Create a **manual save**.
   - **Exit the game completely.**
   - If this is your *first new character* after installing or updating the list, also **exit and restart MO2**.
@@ -168,7 +189,7 @@ Use the **Moonlight Tales Mini ** MCM to further customize your werewolf’s app
   - ✅ High Speed
 
 - 🎮 Controls:
-  - In the main Skyrim Controls interface, remap **vanilla quicksave** to any unused key
+  - In the main Skyrim Controls interface, remap **vanilla quicksave** to any unused key (Pause/Break should be available)
   - In the SSSO3 MCM, set **Save Shortcut** to `F5`
   - Always use `F5` to save. **Do not** use the Pause Menu save option; that menu does not engage SSSO3's quality protection logic.
   - Do not use either the vanilla or SSSO3 quickload option. If you must reload your game, exit to desktop first and restart Skyrim.
