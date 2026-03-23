@@ -20,7 +20,7 @@ Save compatibility depends on **which number changes** between releases.
 
 ---
 
-# DOD 1.0.0 (WORK IN PROGRESS - Placeholder)
+# DOD 1.0.0-Live (WORK IN PROGRESS)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
@@ -29,24 +29,24 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-Placeholder
+NONE
 
 ---
 
 ## Updates
 
-Placeholder
+NONE
 
 ---
 
 ## Removals 
 
-Placeholder
+NONE
 
 ---
 
 ## Tweaks
 
-Placeholder
+NONE
 
 ---
