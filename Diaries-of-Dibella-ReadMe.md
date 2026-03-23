@@ -99,8 +99,9 @@ Diaries of Dibella (DOD) is a highly NSFW Skyrim modlist with full SexLab integr
   DOD includes a massive lineup of lore-rich, fully patched quests that expand Skyrim’s world with new factions, dungeons, and narratives. Major entries include:  
   Legacy of the Dragonborn, DAc0da, Vigilant, Glenmoril, Unslaad, The Forgotten City, Project AHO, Wyrmstooth, The Tools of Kagrenac, The Gray Cowl of Nocturnal, Sirenroot, Olenveld, Moon and Star, Legends of Aetherium, Heart of the Reach, Ascend, Sleepwalking into a Nightmare — and many more.
 
-- **Combat:**  
-  Features For Honor and Wo Long movesets, full BFCO integration, and a suite of enemy balance and difficulty tweaks. The combat system supports a challenging but fair experience where any playstyle is viable—battlemage, stealth archer, heavy melee, dual wield, and more. 
+- **Combat & Perks:**  
+  MCO combat featuring For Honor in Skyrim Reforged. A complete magic overhaul with many of the most popular spell add-ons. Combat is brutal, punishing, and designed to test both your skill and your determination with modern animation and progression systems.    
+  Perk overhaul is Vokrii with additional features from SALSa, and support from Mannaz, Freyr, Sacrilege, Growl, and Wintersun.
 
 - **City and World Overhauls:**  
   Fully integrated combinations of JK’s Skyrim, Cities of the North, and The Great Cities series — all patched for terrain, navmesh, AI paths, and visual consistency.
@@ -281,6 +282,17 @@ We have seen numerous reports from players experiencing installation failures or
    - Join the [Discord server](https://discord.gg/8ZCa7w8BZQ) and ask any questions you might have.
    - Review the mod pages for [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219), [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043), and [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506) and start planning your character build.
 
+> ⚠️ **Important Notice — Read Before You Begin**  
+>  
+> **Diaries of Dibella** is *not* like the other Scrolls of Schtevie lists.  
+> While it may have been forked from them, it shares only **visual similarities** with our Power Fantasy lists.  
+> This list is built around **hardcore survival and punishing gameplay mechanics** that demand preparation, patience, and awareness.  
+>  
+> It is **absolutely essential** that you read the full **[Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/DOD-Gameplay-Guide)** before beginning your journey — especially if you are new to survival-focused modlists.  
+>  
+> Proceeding without doing so will almost certainly result in frustration and confusion. You have been warned.
+
+
 ---
 
 9. **Having Issues? Run Through This Checklist First**  
@@ -301,6 +313,10 @@ If Wabbajack is refusing to download or install the modlist, double-check the fo
 ## ✅ Post-Installation Steps
 
 Once Wabbajack finishes, you're not quite ready to jump in yet — follow these steps carefully to finalize your setup.
+
+---
+
+### 0. **Seriously, read the [DOD Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/DOD-Gameplay-Guide) first**!
 
 ---
 
@@ -408,7 +424,7 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 
 **Order of operations for a smooth new game:**
 
-1. **Stay in the starting room**  
+**Stay in the starting room**  
 
 - Once you enter the game:
   - Your character will load into a small setup room.
@@ -422,12 +438,9 @@ Once enabled and properly sorted, you’ll have full access to enhanced controll
 ![image](https://github.com/user-attachments/assets/b3941434-2ca0-4687-a4d0-5147ed119120)  
 
 
-2. **Leave the starting room - whichever Alternate Start you prefer (I personally always hit the button behind the table), and save your game.**
-
-3. **Quit the game completely to desktop, and close MO2**
-
-4. **Reopen MO2, relaunch the game and enable SSSO3 in the MCM Menu**
-   - Once back in-game, enable **Skyrim Save System Overhaul 3 (SSSO3)** per the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/DOD-Gameplay-Guide#-skyrim-save-system-overhaul-3) instructions.
+**After MCMs have finished loading, relog:**  
+  Once character initialization is complete, **save your game, exit to desktop, and relaunch**.  
+  This relog is required by the SSSO3 start-up procedures specified in the [DOD Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/DOD-Gameplay-Guide#-skyrim-save-system-overhaul-3).
 
 > ⚠️ More information about the gameplay and NSFW mods can be found in the [Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/DOD-Gameplay-Guide).  
 
