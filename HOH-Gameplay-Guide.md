@@ -68,7 +68,7 @@ Also review the mod page for [Vokrii - Minimalistic Perks of Skyrim](https://www
 This system makes each perk point a meaningful decision.  
 Should you enhance your primary combat skill, or is it time to unlock **Speechcraft**, **Lockpicking**, or another utility tree? 
 
-Occasionally, **boss chests** may reward you with a **Skyshard**, granting a free perk point — but these are rare, and precious. So are the Stones of Barenziah, which also grant perk points when acquired. Expect to make **tough choices** about progression throughout your journey.
+In addition to your starting perks, you will receive an **extra perk** at level-up when you reach **level two and three**. And occasionally, **boss chests** may reward you with a **Skyshard**, granting a free perk point — but these are rare, and precious. Expect to make **tough choices** about progression throughout your journey.
 
 ---
 
