@@ -18,9 +18,41 @@ Save compatibility depends on **which number changes** between releases.
 
 **If an update is not explicitly marked as save-safe, assume it requires a new game.**
 
+
 ---
 
-# HOH 3.0.0-beta (Updated - 03.22.2026)
+# HOH 3.0.0-Live (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+NONE
+
+---
+
+## Updates
+
+NONE
+
+---
+
+## Removals 
+
+NONE
+
+---
+
+## Tweaks
+
+- placeholder
+
+---
+
+# HOH 3.0.0-Beta (Updated - 03.22.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
