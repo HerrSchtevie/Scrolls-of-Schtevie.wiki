@@ -213,7 +213,6 @@ Below are the **key SexLab and NSFW mods** used in **Diaries of Dibella**.
 ---
 
 ### SexLab Addons & Gameplay Systems
-- **Sexcraft – A Speech Overhaul**
 - **Dynamic Feminine Female Modesty Animations (OAR)**
 - **Advanced Nudity Detection**
 - **Modesty Toggle**
