@@ -44,6 +44,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Modex - A Mod Explorer Menu (AddItemMenu)](https://www.nexusmods.com/skyrimspecialedition/mods/137877)  
 [Photo Mode](https://www.nexusmods.com/skyrimspecialedition/mods/91701)  
 [Tailor - An Outfit and Wig Manager](https://www.nexusmods.com/skyrimspecialedition/mods/173691) Thanks, [Coldsun](https://www.nexusmods.com/profile/coldsun1187)!  
+[WaterForENB Synthesis Patcher](https://github.com/panthuncia/WaterForENBPatcher)  
 
 ---
 
