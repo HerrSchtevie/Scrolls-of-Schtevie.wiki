@@ -98,11 +98,11 @@ Hymns of Hircine (HOH) is the immersive challenge modlist from the Scrolls of Sc
   Legacy of the Dragonborn, DAc0da, Vigilant, Glenmoril, Unslaad, The Forgotten City, Project AHO, Wyrmstooth, The Tools of Kagrenac, The Gray Cowl of Nocturnal, Sirenroot, Olenveld, Moon and Star, Legends of Aetherium, Heart of the Reach, Ascend, Sleepwalking into a Nightmare — and many more.
 
 - **Combat & Perks:**  
-  MCO combat featuring For Honor in Skyrim. A complete magic overhaul with many of the most popular spell add-ons. Combat is brutal, punishing, and designed to test both your skill and your determination with modern animation and progression systems.    
-  Perk overhaul from Synergy - Skills and Perks Reimagined, with support from Mannaz, Freyr, Sacrilege, Growl, and Gods & Worship.
+  MCO combat featuring For Honor in Skyrim Reforged. A complete magic overhaul with many of the most popular spell add-ons. Combat is brutal, punishing, and designed to test both your skill and your determination with modern animation and progression systems.    
+  Perk overhaul is Vokrii with additional features from SALSa, and support from Mannaz, Freyr, Sacrilege, Growl, and Wintersun.
 
 - **Survival and Needs:**  
-   Last Seed, Frostfall, Campfire, Skills of the Wild, Carry Your Carcasses, Hunters Loot, Stress and Fear, Bathing in Skyrim, and CACO all contribute to the immersion experience.
+   Last Seed, Frostfall, Campfire, Skills of the Wild, Carry Your Carcasses, Hunters Loot, Stress and Fear, and Bathing in Skyrim all contribute to the immersion experience.
 
 - **City and World Overhauls:**  
   Fully integrated combinations of JK’s Skyrim, Cities of the North, and The Great Cities series — all patched for terrain, navmesh, AI paths, and visual consistency.
@@ -263,7 +263,7 @@ We have seen numerous reports from players experiencing installation failures or
 
 5. **While Wabbajack is running:**
    - Join the [Discord server](https://discord.gg/themoddingbordello) and ask any questions you might have.
-   - Review the mod pages for [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219), [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043), and [Synergy](https://www.nexusmods.com/skyrimspecialedition/mods/72352) and start planning your character build.
+   - Review the mod pages for [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219), [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043), and [SALSa](https://www.nexusmods.com/skyrimspecialedition/mods/174469) and start planning your character build.
 
 > ⚠️ **Important Notice — Read Before You Begin**  
 >  
@@ -426,10 +426,10 @@ When starting a **brand-new character** in **Hymns of Hircine**, keep these thin
 
 - **Last Seed status bars on first load:**  
   On a new save, **Last Seed status bars may appear at the bottom of the screen**, even though they are disabled by default.  
-  This is expected behavior on first load.
+  This is expected behavior on first load; they will remove themselves when you reload the game in the next step.
 
-- **Exit the start room, then relog:**  
-  After leaving the start room, **save your game, exit to desktop, and relaunch**.  
+- **After MCMs have finished loading, relog:**  
+  Once character initialization is complete, **save your game, exit to desktop, and relaunch**.  
   This relog is required by the SSSO3 start-up procedures specified in the [HOH Gameplay Guide](https://github.com/HerrSchtevie/Scrolls-of-Schtevie/wiki/HOH-Gameplay-Guide#-skyrim-save-system-overhaul-3).
 
 - **Verify Last Seed and Frostfall MCMs:**  
