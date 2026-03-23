@@ -18,6 +18,7 @@ Let Dibella’s call shape your steps.
 
 1. 🧙 [Character Creation and Progression](#character-creation-and-progression)
 2. 💾 [Skyrim Save System Overhaul 3](#skyrim-save-system-overhaul-3)
+3. 🔞 [SexLab and NSFW](#-sexlab-and-nsfw)
 3. ⚖️ [Encounter Levels and Game Difficulty](#encounter-levels-and-game-difficulty)
 4. ⛺ [Survival Suite](#survival-suite)
 5. ⚔️ [Combat](#combat)
@@ -175,6 +176,73 @@ Use the **Moonlight Tales Mini ** MCM to further customize your werewolf’s app
 You're done! The new save system is now active and tailored to your character.
 
 Note: the system assumes that any character with the default name "Prisoner" is a throwaway and does not set up safe saving for them. Give your character *any other name* if you intend to play them for more than a few minutes.
+
+---
+
+<a id="sexlab-and-nsfw"></a>
+## 🔞 SexLab and NSFW
+
+## SexLab & NSFW (Core Mods)
+
+Below are the **key SexLab and NSFW mods** used in **Diaries of Dibella**.
+
+> **Important Note**  
+> This is **not an exhaustive list** of every NSFW or adult-oriented mod included in the list.  
+> These are the **most important and impactful mods** to be aware of.
+
+---
+
+### SexLab Framework & Essentials
+- **SexLab Framework**
+- **SexLab Framework P+**
+- **SLO Aroused NG**
+- **Creature Framework**
+- **More Nasty Critters**
+- **SL Widgets**
+
+---
+
+### SexLab Enhancements
+- **Vampire Feed Proxy**
+- **ORomance**
+- **ORomance Plus – Multiple Marriage and Relationship System**
+- **Official ORomance Plus Patch Hub**
+- **Sex Grants Experience**
+- **Practical Defeat Reanimated**
+
+---
+
+### SexLab Addons & Gameplay Systems
+- **Sexcraft – A Speech Overhaul**
+- **Dynamic Feminine Female Modesty Animations (OAR)**
+- **Advanced Nudity Detection**
+- **Modesty Toggle**
+- **Fertility Mode Reloaded**
+- **SexLab Nights**
+- **Yamete Kudasai**
+- **Simple Slavery Plus Plus**
+
+---
+
+### Devious Devices & Extended NSFW Content
+- **Submissive Lola Resubmission**
+- **Devious Devices**
+- **Devious Devices NG**
+- **Devious Sounds**
+- **Deviously Enchanted Chests SE**
+- **Devious Follower Escape**
+- **Devious Lore SE**
+- **Devious Lore – Voicepack**
+- **Devious Devices – Laura’s Bondage Shop**
+
+---
+
+### Additional NSFW Systems & Flavor
+- **SexLab Eager NPCs**
+- **SexLab Eager NPCs – Voicepack**
+- **Collectible Waifu Cards**
+- **Dripping When Aroused NG**
+- **Children of Lilith**
 
 ---
 
