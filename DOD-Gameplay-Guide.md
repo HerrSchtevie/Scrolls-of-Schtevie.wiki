@@ -420,10 +420,10 @@ Make sure to replace `[your desired key's scancode]` with the actual scancode of
 
 ---
 
-<a id="acheron-alternative"></a>
+<a id="acheron-death-alternative"></a>
 ## 💀 Acheron Death Alternative
 
-**Mantras of Mara** uses **[Acheron – A Combat Death Alternative Framework](https://www.nexusmods.com/skyrimspecialedition/mods/108159)** by default.
+**Diaries of Dibella** uses **[Acheron – A Combat Death Alternative Framework](https://www.nexusmods.com/skyrimspecialedition/mods/108159)** by default.
 
 Acheron enhances hostile encounters by introducing a **Defeat State** system rather than relying on traditional death. This only applies to **combat scenarios**—non-hostile damage (e.g. falling, traps, or scripted kills) and executions (like killmoves) **can still result in true death**.
 
