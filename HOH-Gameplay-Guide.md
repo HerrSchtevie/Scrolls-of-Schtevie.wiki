@@ -52,7 +52,7 @@ Your **choice of race** determines not only your starting bonuses, but also gran
 
 ### 📜 **Skill Unlocks and Perk Progression**
 
-Also review the mod page for [Synergy - Skills and Perks Reimagined](https://www.nexusmods.com/skyrimspecialedition/mods/72352). **Synergy** completely redefines the way character progression works in Skyrim: you can **only use**, **gain experience in**, or **spend perks** on skill trees you have **unlocked**. This means:
+Also review the mod page for [Vokrii - Minimalistic Perks of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/26176) and [SALSa - Skill-Access Locking by Synergy](<https://www.nexusmods.com/skyrimspecialedition/mods/174469>) . **SALSa** completely redefines the way character progression works in Skyrim: you can **only use**, **gain experience in**, or **spend perks** on skill trees you have **unlocked**. This means:
 
 * Wearing armor you are not proficient in will encumber you
 * Weapons you are not proficient in will do no damage
@@ -254,9 +254,7 @@ HOH utilizes the following combat mods — please see their modpages for details
 - [SIGA NG](https://www.nexusmods.com/skyrimspecialedition/mods/161590)
 - [For Honor Reforged](<https://www.nexusmods.com/skyrimspecialedition/mods/172176>)  
 - [For Honor Reforged - First Person Addon](<https://www.nexusmods.com/skyrimspecialedition/mods/172666>)  
-- [For Honor Stamina System](<https://www.nexusmods.com/skyrimspecialedition/mods/174120>)  
-- [Vokrii - Minimalistic Perks of Skyrim](<https://www.nexusmods.com/skyrimspecialedition/mods/26176>)  
-- [SALSa - Skill-Access Locking by Synergy](<https://www.nexusmods.com/skyrimspecialedition/mods/174469>)  
+- [For Honor Stamina System](<https://www.nexusmods.com/skyrimspecialedition/mods/174120>)   
 
 ---
 
