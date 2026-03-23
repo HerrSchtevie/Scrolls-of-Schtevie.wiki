@@ -217,7 +217,8 @@ If you wish to fine-tune your experience — whether to make the game more punis
 
 - Increase the **game difficulty slider** in the Skyrim **Gameplay Settings**  
 - In the **SkyValor MCM**, raise the follower damage reduction from **25% → 50%**, or up to **62.5%** by checking both boxes  
-- Install and configure **Dynamic Follower Weakening** to fine-tune follower strength even further
+- Configure **Dynamic Follower Weakening** to fine-tune follower strength even further
+- Configure **Fading of Followers** to have some or all of your followers sit out of combat completely
 
 > 🦌 *The Hunt favors the strong — tread carefully, Hunter.*
 
