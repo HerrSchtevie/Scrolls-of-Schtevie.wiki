@@ -37,7 +37,6 @@ NONE
 
 [Modex - A Mod Explorer Menu (AddItemMenu)](https://www.nexusmods.com/skyrimspecialedition/mods/137877)  
 [Photo Mode](https://www.nexusmods.com/skyrimspecialedition/mods/91701)  
-[AMON ENB REBORN for NAT 3 weathers and LUX](https://www.nexusmods.com/skyrimspecialedition/mods/99786?tab=files)  
 
 ---
 
