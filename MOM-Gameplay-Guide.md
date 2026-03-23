@@ -2,7 +2,7 @@
 
 ## 📖 Introduction
 
-Welcome, Seeker of Order.
+Welcome, Consort of Mara.
 
 This guide is your comprehensive companion to the **Mantras of Mara** modlist for Skyrim. It provides essential information to help you navigate the early game, understand the systems and mechanics at play, and fully enjoy the carefully curated experience this list offers.
 
@@ -10,7 +10,7 @@ Whether you are a first-time player or a returning champion of Tamriel, this gui
 
 All information here is accurate to the latest release of the modlist and assumes no additional modifications. For additional support, updates, and discussion, please join **The Modding Bordello Discord server**.
 
-Let the path of Order guide you.
+Let the Path of Love guide you.
 
 ---
 
@@ -19,13 +19,13 @@ Let the path of Order guide you.
 1. 🧙 [Character Creation and Progression](#-character-creation-and-progression)
 2. 💾 [Skyrim Save System Overhaul 3](#-skyrim-save-system-overhaul-3)
 3. 🔞 [SexLab and NSFW](#-sexlab-and-nsfw)
-3. 🧭 [Questing](#-questing)
-4. 🧑‍🎨 [Face & Appearance Issues](#-face--appearance-issues)
-5. 🗺️ [Map Marker Issues](#-map-marker-issues)
-6. 🏃 [Change Dodge Key](#-change-dodge-key)
-7. 💀 [Acheron Death Alternative](#-acheron-death-alternative)
-8. 🗡️ [Attacking Innocents](#-attacking-innocents)
-9. ✅ [Conclusion](#-conclusion)
+4. 🧭 [Questing](#-questing)
+5. 🧑‍🎨 [Face & Appearance Issues](#-face--appearance-issues)
+6. 🗺️ [Map Marker Issues](#-map-marker-issues)
+7. 🏃 [Change Dodge Key](#-change-dodge-key)
+8. 💀 [Acheron Death Alternative](#-acheron-death-alternative)
+9. 🗡️ [Attacking Innocents](#-attacking-innocents)
+10. ✅ [Conclusion](#-conclusion)
 
 
 ## 🧙 Character Creation and Progression
@@ -257,7 +257,6 @@ Below are the **key SexLab and NSFW mods** used in **Mantras of Mara**.
 - **Collectible Waifu Cards**
 - **Dripping When Aroused NG**
 - **Children of Lilith**
-
 
 ---
 
