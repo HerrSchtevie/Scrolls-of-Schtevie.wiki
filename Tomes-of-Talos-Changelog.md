@@ -20,7 +20,7 @@ Save compatibility depends on **which number changes** between releases.
 
 ---
 
-# TOT 4.0.1 (WORK IN PROGRESS)
+# TOT 4.1.0 (WORK IN PROGRESS)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
@@ -30,6 +30,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Additions
 
 [VRAMr v16 Exclusions Update](<https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=files>)  
+[Lost Grimoire SSE - Addon - Survival Mode Spells](https://www.nexusmods.com/skyrimspecialedition/mods/4455?tab=files&file_id=714551&nmm=1)  
 
 ---
 
@@ -37,12 +38,15 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [Lost Grimoire SSE](https://www.nexusmods.com/skyrimspecialedition/mods/4455)   
 [AMON ENB REBORN for NAT 3 weathers and LUX](https://www.nexusmods.com/skyrimspecialedition/mods/99786?tab=files)  
+[Modex - A Mod Explorer Menu (AddItemMenu)](https://www.nexusmods.com/skyrimspecialedition/mods/137877)  
+[Photo Mode](https://www.nexusmods.com/skyrimspecialedition/mods/91701)  
+[Tailor - An Outfit and Wig Manager](https://www.nexusmods.com/skyrimspecialedition/mods/173691) Thanks, [Coldsun](https://www.nexusmods.com/profile/coldsun1187)!  
 
 ---
 
 ## Removals 
 
-NONE
+[SDA 4.2.2 Hotfix](https://www.nexusmods.com/skyrimspecialedition/mods/32161?tab=files)  
 
 ---
 
