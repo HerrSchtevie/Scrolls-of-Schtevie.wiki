@@ -123,7 +123,7 @@ Use the **Moonlight Tales Mini ** MCM to further customize your werewolf’s app
 
 ---
 
-### Character Creation and Initialization
+### Setup and Initialization
 
 There's a lot going on during character setup. It'll take a bit more time and a bit more care than vanilla character creation. It'll be worth it.
 
