@@ -37,6 +37,8 @@ NONE
 
 [Modex - A Mod Explorer Menu (AddItemMenu)](https://www.nexusmods.com/skyrimspecialedition/mods/137877)  
 [Photo Mode](https://www.nexusmods.com/skyrimspecialedition/mods/91701)  
+[WaterForENB Synthesis Patcher](https://github.com/panthuncia/WaterForENBPatcher)  
+[Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751)  
 
 ---
 
