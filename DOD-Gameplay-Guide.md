@@ -25,7 +25,7 @@ Let Dibella’s call shape your steps.
 7. 🧑‍🎨 [Face & Appearance Issues](#face--appearance-issues)
 8. 🗺️ [Map Marker Issues](#map-marker-issues)
 9. 🏃 [Change Dodge Key](#change-dodge-key)
-10. 💀 [Shadow of Skyrim Death Alternative](#shadow-of-skyrim-death-alternative)
+10. 💀 [Acheron Death Alternative](#acheron-death-alternative)
 11. 🗡️ [Attacking Innocents](#attacking-innocents)
 12. 🔒 [Lockpicking](#lockpicking)
 13. ✅ [Conclusion](#conclusion)
@@ -420,22 +420,45 @@ Make sure to replace `[your desired key's scancode]` with the actual scancode of
 
 ---
 
-<a id="shadow-of-skyrim-death-alternative"></a>
-## 💀 Shadow of Skyrim Death Alternative
+<a id="acheron-alternative"></a>
+## 💀 Acheron Death Alternative
+
+**Mantras of Mara** uses **[Acheron – A Combat Death Alternative Framework](https://www.nexusmods.com/skyrimspecialedition/mods/108159)** by default.
+
+Acheron enhances hostile encounters by introducing a **Defeat State** system rather than relying on traditional death. This only applies to **combat scenarios**—non-hostile damage (e.g. falling, traps, or scripted kills) and executions (like killmoves) **can still result in true death**.
+
+Rather than forcing a player to reload every time they're downed, Acheron provides a flexible way to manage defeat, allowing for greater immersion, challenge, and narrative flexibility.
 
 ---
 
-**Diaries of Dibella** uses **[Shadow of Skyrim - Nemesis and Alternative Death System](https://www.nexusmods.com/skyrimspecialedition/mods/65136)** by default.
+#### ⚙️ Acheron Defeat Triggers
 
-This mod introduces a dynamic Nemesis system that turns any enemy who defeats you into a unique, persistent rival. When you’re defeated in combat, that foe becomes your Nemesis — gaining a unique name, improved stats, and a thematic buff. For example, an Argonian vampire might become *Breaks-Many-Shields*, empowered with a special **“Shield-Breaker”** ability.
+Acheron uses multiple configurable systems to determine when the player (or NPCs) should be defeated instead of dying:
 
-Upon defeat, your character suffers a situational or random debuff such as being unable to use shields. Your Nemesis may also loot and equip your gear, meaning that when you cross paths again, you might find them wearing your stolen armor or wielding your favorite weapon.
+- **Lethal Trigger**  
+  Prevents a lethal hit from killing you outright. Instead, you're defeated and enter a downed state. This can be customized separately for the player and NPCs.
 
-Rather than forcing you to reload, the mod keeps gameplay continuous by respawning you in a fitting location — such as a vampire lair if your Nemesis was a vampire. You’ll also receive a quest with immersive directions to help you track down your Nemesis or recover your lost belongings.
+- **Trauma Trigger**  
+  Calculates stagger potency and attack direction to simulate being overwhelmed or knocked out, even before reaching 0 HP. Factors like perks, blocking, and stagger multipliers are fully considered. Not enabled by default.
 
-Defeating your Nemesis later will remove your debuff and may grant a permanent reward buff tied to their theme, creating a satisfying arc of defeat and redemption.
+- **Exposed Trigger**  
+  Based on how much armor you're wearing. Less armor increases the chance of being defeated. Ideal for users with **Armor Break** or **strip-based mods**, though Acheron includes a minimal armor-stripping feature for everyone. Not enabled by default.
 
-Designed for deep integration, this system synergizes beautifully with other mods that expand Skyrim’s enemies, locations, and abilities — turning every loss into a story-driven opportunity for revenge and progression.
+---
+
+#### 🩸 Hunters Pride & NSFW Integration
+
+In **Mantras of Mara**, Acheron is also leveraged by select NSFW systems to expand what can happen **after** a defeat occurs.
+
+- **Hunters Pride (Acheron Option)**  
+  When enabled, **Hunters Pride** causes NPCs you would normally kill to instead enter Acheron’s **Defeat State**.  
+  This shifts lethal encounters into post-combat outcomes rather than instant death, creating additional narrative and gameplay possibilities.
+
+- **Yamete Kudasai Integration**  
+  **Yamete Kudasai** builds directly on Acheron’s Defeat State, significantly expanding the **interaction options available while an NPC is defeated**.  
+  Rather than defeat being a simple knockdown or recovery moment, Yamete introduces additional contextual actions, outcomes, and roleplay-driven consequences during this vulnerable state.
+
+Together, these systems tie combat, defeat, and NSFW mechanics into a more cohesive loop—where victory does not always mean death, and defeat does not always mean a reload.
 
 ---
 
