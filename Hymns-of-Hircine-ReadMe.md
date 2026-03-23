@@ -263,7 +263,7 @@ We have seen numerous reports from players experiencing installation failures or
 
 5. **While Wabbajack is running:**
    - Join the [Discord server](https://discord.gg/themoddingbordello) and ask any questions you might have.
-   - Review the mod pages for [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219), [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043), and [SALSa](https://www.nexusmods.com/skyrimspecialedition/mods/174469) and start planning your character build.
+   - Review the mod pages for [Mannaz](https://www.nexusmods.com/skyrimspecialedition/mods/87219), [Freyr](https://www.nexusmods.com/skyrimspecialedition/mods/88043), and [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506) and start planning your character build.
 
 > ⚠️ **Important Notice — Read Before You Begin**  
 >  
