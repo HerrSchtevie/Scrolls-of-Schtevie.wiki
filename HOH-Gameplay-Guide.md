@@ -252,7 +252,11 @@ HOH utilizes the following combat mods — please see their modpages for details
 - [TK Dodge Suite](https://www.nexusmods.com/skyrimspecialedition/mods/115408)
 - [SkyValor](https://www.nexusmods.com/skyrimspecialedition/mods/106240)
 - [SIGA NG](https://www.nexusmods.com/skyrimspecialedition/mods/161590)
-- [The Last Breath - Combat Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/162646)
+- [For Honor Reforged](<https://www.nexusmods.com/skyrimspecialedition/mods/172176>)  
+- [For Honor Reforged - First Person Addon](<https://www.nexusmods.com/skyrimspecialedition/mods/172666>)  
+- [For Honor Stamina System](<https://www.nexusmods.com/skyrimspecialedition/mods/174120>)  
+- [Vokrii - Minimalistic Perks of Skyrim](<https://www.nexusmods.com/skyrimspecialedition/mods/26176>)  
+- [SALSa - Skill-Access Locking by Synergy](<https://www.nexusmods.com/skyrimspecialedition/mods/174469>)  
 
 ---
 
