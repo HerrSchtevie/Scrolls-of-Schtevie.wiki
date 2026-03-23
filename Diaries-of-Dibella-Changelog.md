@@ -35,7 +35,7 @@ NONE
 
 ## Updates
 
-NONE
+[Modex - A Mod Explorer Menu (AddItemMenu)](https://www.nexusmods.com/skyrimspecialedition/mods/137877)  
 
 ---
 
