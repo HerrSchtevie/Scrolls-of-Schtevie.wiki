@@ -73,7 +73,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Removals 
 
-[Skyrim Outfit Equipment System NG](https://www.nexusmods.com/skyrimspecialedition/mods/147011) - unfortunately does not play well with Devious Devices
+NONE
 
 ---
 
