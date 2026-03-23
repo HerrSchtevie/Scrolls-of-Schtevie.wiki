@@ -41,7 +41,7 @@ NONE
 
 ## Removals 
 
-NONE
+[Wet Function Redux SE compatibility for Skyrim Outfit System](https://www.nexusmods.com/skyrimspecialedition/mods/89585)  
 
 ---
 
