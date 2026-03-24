@@ -8,7 +8,7 @@
 Welcome to the official wiki for The Modding Bordello — the central archive for all Bordello modlists.  
 
 <p align="center">
-Each modlist has its own tailored installation guide, overview, and support resources. Choose your journey below:
+Each modlist has its own tailored installation guide, overview, and support resources. Choose your journey below
 
 
 </div>
