@@ -239,7 +239,6 @@ Below are the **key SexLab and NSFW mods** used in **Diaries of Dibella**.
 - **Modesty Toggle**
 - **Fertility Mode Reloaded**
 - **SexLab Nights**
-- **Yamete Kudasai**
 - **Simple Slavery Plus Plus**
 
 ---
