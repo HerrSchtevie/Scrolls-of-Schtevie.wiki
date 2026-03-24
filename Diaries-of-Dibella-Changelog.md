@@ -29,7 +29,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-NONE
+[Lucien Replacer 2 - TNG Patch](https://www.nexusmods.com/skyrimspecialedition/mods/61263?tab=files&file_id=732677&nmm=1)   
 
 ---
 
