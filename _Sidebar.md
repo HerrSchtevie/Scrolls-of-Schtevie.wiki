@@ -56,10 +56,9 @@
 
 
 # 🕊️ Authoria - Requiem Reforged (ARR)    
-- [📘 Authoria ReadMe](Authoria-‐-Requiem-Reforged-ReadMe)  
-- [📝 Authoria Changelog](Authoria-‐-Requiem-Reforged-Changelog)  
-- [🧭 Authoria Gameplay Guide](Authoria-‐-Requiem-Reforged-Gameplay-Guide)
-- [🔞 Authoria Manual Downloads](Authoria-Manual-Downloads)
+- [📘 Authoria ReadMe](https://github.com/Drheisen1/Authoria-Requiem-Reforged/blob/main/README.md)  
+- [📝 Authoria Changelog](https://github.com/Drheisen1/Authoria-Requiem-Reforged/blob/main/Changelog.md)  
+- [🧭 Authoria Gameplay Guide](https://github.com/Drheisen1/Authoria-Requiem-Reforged/blob/main/GameplayGuide.md)
 
 
 # 🏛️ Community
