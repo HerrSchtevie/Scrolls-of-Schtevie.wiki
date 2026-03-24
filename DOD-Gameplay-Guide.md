@@ -229,7 +229,7 @@ Below are the **key SexLab and NSFW mods** used in **Diaries of Dibella**.
 - **ORomance Plus – Multiple Marriage and Relationship System**
 - **Official ORomance Plus Patch Hub**
 - **Sex Grants Experience**
-- **Practical Defeat Reanimated**
+- **Acheron** with **Yamete Kudasai**
 
 ---
 
