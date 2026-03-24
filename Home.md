@@ -156,7 +156,7 @@ Use these alongside the list-specific guides for the best experience.
 
 ---
 
-## 🪻 Diaries of Dibella (DOD) - Work in Progress
+## 🪻 Diaries of Dibella (DOD)  
 > *“In Pleasure and Peril, We Persist.”*
 
 <p align="center">
@@ -180,7 +180,7 @@ Use these alongside the list-specific guides for the best experience.
 
 ---
 
-## 🪻 Visions of Vaermina (VOV) - Work in Progress
+## 🪻 Visions of Vaermina (VOV)  
 > *“Where dreams reshape reality.”*
 
 <p align="center">
