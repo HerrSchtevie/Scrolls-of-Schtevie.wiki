@@ -48,7 +48,10 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Tweaks
 
-- placeholder
+- Added/edited the following custom patches
+   - `HOH - TRX Futanari BNP Frostnip textures`  
+- Set Power Attack to M3 in OCPA MCM
+- Set Lock-On to M5 in TDM MCM
 
 ---
 
