@@ -80,7 +80,7 @@ Buy Me a Coffee
 
 ## ⚠️ Disclaimer
 
-**PRERELEASE INFORMATION. THIS MODLIST IS NOT YET PUBLISHED.**
+**PRERELEASE INFORMATION. THIS MODLIST IS CURRENTLY IN PUBLIC BETA VIA NEXUS DOWNLOAD.**
 
 Diaries of Dibella (DOD) is a Skyrim modlist designed for mature audiences. It includes NSFW content, SexLab integration, and other adult-oriented modifications. Ensure you are legally allowed to access such content in your region before proceeding.
 
