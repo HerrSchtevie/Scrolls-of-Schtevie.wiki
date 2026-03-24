@@ -2,9 +2,9 @@
 
 This page exists to document **all files that must be downloaded manually** for **Diaries of Dibella (DOD)** in order for the Wabbajack installation to complete successfully.
 
-Due to hosting restrictions, permissions, or site limitations (most commonly on LoversLab and select third-party pages), **some required mods cannot be downloaded automatically by Wabbajack**. These files must be downloaded by hand and placed into your MOM downloads folder before or during installation.
+Due to hosting restrictions, permissions, or site limitations (most commonly on LoversLab and select third-party pages), **some required mods cannot be downloaded automatically by Wabbajack**. These files must be downloaded by hand and placed into your DOD downloads folder before or during installation.
 
-This is **normal behavior** for modlists that utilize LoversLab mods and is **not an error** with MOM, Wabbajack, or your setup.
+This is **normal behavior** for modlists that utilize LoversLab mods and is **not an error** with DOD, Wabbajack, or your setup.
 
 ---
 
@@ -27,7 +27,7 @@ Most common installation and gameplay questions are answered there.
 - **Do not rename files.**
 - Manual downloads are a prerequisite before requesting support for install errors.
 
-This page is kept up to date to ensure a **smooth, repeatable installation experience** for all MOM users.
+This page is kept up to date to ensure a **smooth, repeatable installation experience** for all DOD users.
 
 | Title | 🔗 Download |
 |---|---|
