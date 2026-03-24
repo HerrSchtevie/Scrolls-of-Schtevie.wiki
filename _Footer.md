@@ -10,7 +10,6 @@ The **Scrolls of Schtevie** serve as the official knowledge archive for all Skyr
 - 💫 **Mantras of Mara (MOM)** - A carnal hymn of love, surrender, and divine connection.
 - 🪻 **Diaries of Dibella (DOD)** - A sensual crucible of survival and devotion, where beauty is power and only the worthy endure.
 - 🌌 **Visions of Vaermina (VOV)** - The visual baseline for Herr Schtevie’s modlists, focused purely on atmosphere, lighting, and beauty.
-- 🕊️ **Authoria - Requiem Reforged** - A seasonal, survival-focused Requiem experience shaped by the will of the sky.
 
 More modlists may be added in the future — and with them, more scrolls will be written.
 
