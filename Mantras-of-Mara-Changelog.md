@@ -53,8 +53,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ---
 
 ## Tweaks
-
-- placeholder
+- Added/edited the following custom patches
+   - `MOM - TRX Futanari BNP Frostnip textures`  
 
 ---
 
