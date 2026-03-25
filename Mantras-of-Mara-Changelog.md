@@ -41,6 +41,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Tailor - An Outfit and Wig Manager](https://www.nexusmods.com/skyrimspecialedition/mods/173691) Thanks, [Coldsun](https://www.nexusmods.com/profile/coldsun1187)!  
 [WaterForENB Synthesis Patcher](https://github.com/panthuncia/WaterForENBPatcher)  
 [Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751)  
+[Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
+[Growl - Werebeasts of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/31245)  
 
 ---
 
@@ -55,6 +57,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Tweaks
 - Added/edited the following custom patches
    - `MOM - TRX Futanari BNP Frostnip textures`  
+- Added custom werewolf transformation scripts into `HOH - Merged Patches` - Thanks, Rynfri!  
 
 ---
 
