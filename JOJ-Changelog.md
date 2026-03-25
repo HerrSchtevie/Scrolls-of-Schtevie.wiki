@@ -34,6 +34,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [OActorOpacity](https://www.nexusmods.com/skyrimspecialedition/mods/143624)  
 [Lost Grimoire SSE - Addon - Survival Mode Spells](https://www.nexusmods.com/skyrimspecialedition/mods/4455?tab=files&file_id=714551&nmm=1)  
 [Lucien Replacer 2 - TNG Patch](https://www.nexusmods.com/skyrimspecialedition/mods/61263?tab=files&file_id=732677&nmm=1)   
+[Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
+[Growl - Werebeasts of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/31245)  
 
 ---
 
@@ -62,6 +64,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Armour WAAT Patch 5.esp`  
    - `JOJ - Armour Crafting Manuals 0.esp`  
    - `JOJ - TRX Futanari BNP Frostnip textures`  
+- Added custom werewolf transformation scripts into `HOH - Merged Patches` - Thanks, Rynfri!  
 
 ---
 
