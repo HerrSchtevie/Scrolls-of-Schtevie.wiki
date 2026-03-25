@@ -39,6 +39,7 @@ NONE
 [Photo Mode](https://www.nexusmods.com/skyrimspecialedition/mods/91701)  
 [WaterForENB Synthesis Patcher](https://github.com/panthuncia/WaterForENBPatcher)  
 [Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751)  
+[Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
 
 ---
 
