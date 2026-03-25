@@ -36,6 +36,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Updates
 
 [Modex - A Mod Explorer Menu (AddItemMenu)](https://www.nexusmods.com/skyrimspecialedition/mods/137877)  
+[Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
+[Growl - Werebeasts of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/31245)  
 
 ---
 
@@ -51,5 +53,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `DOD - TRX Futanari BNP Frostnip textures`  
 - Set Power Attack to M3 in OCPA MCM  
 - Set Lock-On to M5 in TDM MCM  
+- Added custom werewolf transformation scripts into `HOH - Merged Patches` - Thanks, Rynfri!
 
 ---
