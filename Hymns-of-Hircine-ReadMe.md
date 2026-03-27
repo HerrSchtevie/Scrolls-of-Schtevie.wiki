@@ -358,9 +358,9 @@ Hymns of Hircine includes full widescreen support with UI presets for all major 
 ---
 
 ### 🛠️ Performance Tuning (Optional)
-We encourage users to run VRAMr unless you have at least 16 GB of VRAM. If you have 10 GB of VRAM or less, we consider it a functional necessity.
-We encourage users to install and run Bethini PIE to optimize Skyrim's ini files to suit your system.
-Instructions for both tools and additional performance improvements can be found in the Tome section of our Discord.
+* We encourage users to run VRAMr unless you have at least 16 GB of VRAM. If you have 10 GB of VRAM or less, we consider it a functional *necessity*.
+* We encourage users to install and run Bethini PIE to optimize Skyrim's ini files to suit your system.
+* Instructions for both tools and additional performance improvements can be found in the Tome section of our Discord.
 
 ---
 
