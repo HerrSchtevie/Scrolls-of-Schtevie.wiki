@@ -58,6 +58,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Tweaks
 - Added/edited the following custom patches
    - `MOM - TRX Futanari BNP Frostnip textures`  
+   - `JOJ - Outfits.esp`  
 - Added custom werewolf transformation scripts into `HOH - Merged Patches` - Thanks, Rynfri!  
 - Updated `MOM - Armour WAAT Patch 5.esp` to correct misassignment of Adventurer's Tunic crafting recipes  
 - Fixed issues with OBody not working with certain BD's Armor replacers  
