@@ -52,6 +52,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 - Added/edited the following custom patches
    - `DOD - TRX Futanari BNP Frostnip textures`  
+   - `JOJ - Outfits.esp`  
 - Set Power Attack to M3 in OCPA MCM  
 - Set Lock-On to M5 in TDM MCM  
 - Added custom werewolf transformation scripts into `HOH - Merged Patches` - Thanks, Rynfri!  
