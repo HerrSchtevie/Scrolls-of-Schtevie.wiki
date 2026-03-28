@@ -333,7 +333,7 @@ DOD utilizes the following survival and needs mods — please see their modpages
 
 DOD utilizes the following combat mods — please see their modpages for details:
 
-- [MCO](https://www.distaranimation.com/mods/attack)
+- [MCO](https://www.nexusmods.com/skyrimspecialedition/mods/175044)
 - [For Honor in Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/151478)
 - [TK Dodge Suite](https://www.nexusmods.com/skyrimspecialedition/mods/115408)
 - [SkyValor](https://www.nexusmods.com/skyrimspecialedition/mods/106240)
