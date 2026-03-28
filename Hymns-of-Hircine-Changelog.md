@@ -55,6 +55,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Set Power Attack to M3 in OCPA MCM  
 - Set Lock-On to M5 in TDM MCM  
 - Added custom werewolf transformation scripts into `HOH - Merged Patches` - Thanks, Rynfri!  
+- Updated `HOH - Armour WAAT Patch 5.esp` to correct misassignment of Adventurer's Tunic crafting recipes  
 
 ---
 
