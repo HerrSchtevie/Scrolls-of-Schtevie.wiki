@@ -65,6 +65,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Armour Crafting Manuals 0.esp`  
    - `JOJ - TRX Futanari BNP Frostnip textures`  
 - Added custom werewolf transformation scripts into `HOH - Merged Patches` - Thanks, Rynfri!  
+- Updated `JOJ - Armour WAAT Patch 5.esp` to correct misassignment of Adventurer's Tunic crafting recipes
 
 ---
 
