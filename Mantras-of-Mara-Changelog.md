@@ -63,6 +63,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Added custom werewolf transformation scripts into `HOH - Merged Patches` - Thanks, Rynfri!  
 - Updated `MOM - Armour WAAT Patch 5.esp` to correct misassignment of Adventurer's Tunic crafting recipes  
 - Fixed issues with OBody not working with certain BD's Armor replacers  
+- Added VRAMr `Exclusions.mod` to `MOM - MCM and INI Settings` and added in Vampire Lord Overhaul textures that cause issues when run through VRAMr  
 
 ---
 
