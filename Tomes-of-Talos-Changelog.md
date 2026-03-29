@@ -58,7 +58,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 - Added/edited the following custom patches 
    - `placeholder.esp`  
-- Added custom werewolf transformation scripts into `TOT - Merged Patches` - Thanks, Rynfri!  
+- Added custom werewolf transformation scripts into `SOS - Merged Patches` - Thanks, Rynfri!  
 - Added VRAMr `Exclusions.mod` to `TOT - MCM and INI Settings` and added in Vampire Lord Overhaul textures that cause issues when run through VRAMr  
 
 ---
