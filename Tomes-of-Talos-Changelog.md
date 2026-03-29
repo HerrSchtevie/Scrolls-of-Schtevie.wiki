@@ -31,6 +31,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [VRAMr v16 Exclusions Update](<https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=files>)  
 [Lost Grimoire SSE - Addon - Survival Mode Spells](https://www.nexusmods.com/skyrimspecialedition/mods/4455?tab=files&file_id=714551&nmm=1)  
+[Follower Dialogue Expansion - Fura Bloodmouth](https://www.nexusmods.com/skyrimspecialedition/mods/165839)  
 
 ---
 
