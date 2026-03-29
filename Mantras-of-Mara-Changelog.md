@@ -32,6 +32,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Lost Grimoire SSE - Addon - Survival Mode Spells](https://www.nexusmods.com/skyrimspecialedition/mods/4455?tab=files&file_id=714551&nmm=1)  
 [Lucien Replacer 2 - TNG Patch](https://www.nexusmods.com/skyrimspecialedition/mods/61263?tab=files&file_id=732677&nmm=1)   
 [BD's Armor and Clothes - Complex Material Fix](https://www.nexusmods.com/skyrimspecialedition/mods/155281)  
+[Follower Dialogue Expansion - Fura Bloodmouth](https://www.nexusmods.com/skyrimspecialedition/mods/165839)  
 
 ---
 
