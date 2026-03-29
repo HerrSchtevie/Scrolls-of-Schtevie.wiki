@@ -364,18 +364,24 @@ If your specs meet or exceed the recommended, you can skip this step, but it wil
 
 ---
 
-### 📂 1. Select Profile in MO2
+### 📂 1. Select Profile in MO2, then launch VRAMr.
 
 - In **MO2**, make sure you have the correct **JOJ profile** selected before running VRAMr.
-
----
-
-### ▶️ 2. Launch VRAMr
-
 - From the **MO2 executable dropdown**, select **VRAMr**.  
 - Click **Run**.
 
 ![image](https://github.com/user-attachments/assets/cf8768dc-ad91-4f5c-aa10-b73c85a5c1af)  
+
+
+---
+
+### ▶️ 2. Select the Stock Game folder.
+
+- Choose option 2 to find your Skyrim location
+- Then browse to the modlist folder and select the Stock Game folder within it. Click OK.
+
+<img width="921" height="594" alt="image" src="https://github.com/user-attachments/assets/4db31307-633f-4ccb-b2d3-08b173c312ce" />
+
 
 ---
 
