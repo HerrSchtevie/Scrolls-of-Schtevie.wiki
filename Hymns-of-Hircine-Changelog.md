@@ -65,6 +65,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Added `settings.ini` to `HOH - MCM & INI Settings\MCM\config\Trade & Barter`  
 - Fixed [One Click Power Attack NG](https://www.nexusmods.com/skyrimspecialedition/mods/60878) keybind to RB for Gamepad users
 - Nerfed Thieves Guild Radiant Quest gold rewards  
+- Added VRAMr `Exclusions.mod` to `HOH - MCM and INI Settings` and added in Vampire Lord Overhaul textures that cause issues when run through VRAMr  
 
 ---
 
