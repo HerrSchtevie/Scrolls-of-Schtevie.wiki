@@ -35,6 +35,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Heavy Lance](https://www.nexusmods.com/skyrimspecialedition/mods/137829)  
 [Light Greatswords](https://www.nexusmods.com/skyrimspecialedition/mods/123515)  
 [Ultra Shields](https://www.nexusmods.com/skyrimspecialedition/mods/126024)  
+[Follower Dialogue Expansion - Fura Bloodmouth](https://www.nexusmods.com/skyrimspecialedition/mods/165839)  
 
 ---
 
