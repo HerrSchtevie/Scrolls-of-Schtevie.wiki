@@ -61,5 +61,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Fixed issues with OBody not working with certain BD's Armor replacers  
 - Added `settings.ini` to `DOD - MCM & INI Settings\MCM\config\Trade & Barter`  
 - Fixed [One Click Power Attack NG](https://www.nexusmods.com/skyrimspecialedition/mods/60878) keybind to RB for Gamepad users
+- Nerfed Thieves Guild Radiant Quest gold rewards  
 
 ---
