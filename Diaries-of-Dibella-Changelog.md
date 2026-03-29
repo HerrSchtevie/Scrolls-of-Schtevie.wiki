@@ -32,6 +32,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Lucien Replacer 2 - TNG Patch](https://www.nexusmods.com/skyrimspecialedition/mods/61263?tab=files&file_id=732677&nmm=1)   
 [BD's Armor and Clothes - Complex Material Fix](https://www.nexusmods.com/skyrimspecialedition/mods/155281)  
 [Reading Is Good (SKSE)](https://www.nexusmods.com/skyrimspecialedition/mods/42026)  
+[Heavy Lance](https://www.nexusmods.com/skyrimspecialedition/mods/137829)  
+[Light Greatswords](https://www.nexusmods.com/skyrimspecialedition/mods/123515)  
+[Ultra Shields](https://www.nexusmods.com/skyrimspecialedition/mods/126024)  
 
 ---
 
