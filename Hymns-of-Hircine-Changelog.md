@@ -60,6 +60,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Updated `HOH - Armour WAAT Patch 5.esp` to correct misassignment of Adventurer's Tunic crafting recipes  
 - Added `settings.ini` to `HOH - MCM & INI Settings\MCM\config\Trade & Barter`  
 - Fixed [One Click Power Attack NG](https://www.nexusmods.com/skyrimspecialedition/mods/60878) keybind to RB for Gamepad users
+- Nerfed Thieves Guild Radiant Quest gold rewards  
 
 ---
 
