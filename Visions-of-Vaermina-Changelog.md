@@ -51,7 +51,6 @@ NONE
 
 ## Tweaks
 
-- Added/edited the following custom patches 
-   - `placeholder.esp`  
+- Added VRAMr `Exclusions.mod` to `HOH - MCM and INI Settings` and added in Vampire Lord Overhaul textures that cause issues when run through VRAMr  
 
 ---
