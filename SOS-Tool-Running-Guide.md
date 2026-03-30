@@ -347,16 +347,14 @@ If your specs meet or exceed the recommended, you can skip this step, but it wil
 
 ### ⚠️ Tool Order and Activation Notes
 
-- **Run VRAMr** **before** running **ParallaxGen**
-- The **VRAMr Output** mod must be **enabled** while running:
-  - ✅ ParallaxGen
-  - ✅ xLODGen
-
-- The **VRAMr Output** mod must be **disabled** before running:
+- **Run VRAMr** *before* running **ParallaxGen** 
+- The **VRAMr Output** mod must be **disabled** while running:
+  - ❌ ParallaxGen
+  - ❌ xLODGen
   - ❌ TexGen
   - ❌ DynDOLOD
 
-- After all tools are finished, you may **re-enable the VRAMr Output** for normal gameplay.
+- After all tools are finished, you may **enable the VRAMr Output** for normal gameplay.
 
 ---
 
