@@ -36,6 +36,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Light Greatswords](https://www.nexusmods.com/skyrimspecialedition/mods/123515)  
 [Ultra Shields](https://www.nexusmods.com/skyrimspecialedition/mods/126024)  
 [Follower Dialogue Expansion - Fura Bloodmouth](https://www.nexusmods.com/skyrimspecialedition/mods/165839)  
+[Arclight](https://www.nexusmods.com/skyrimspecialedition/mods/90405)  
+[Arclight - Custom I4 Icons](https://www.nexusmods.com/skyrimspecialedition/mods/104642)  
 
 ---
 
