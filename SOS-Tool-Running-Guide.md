@@ -347,7 +347,7 @@ If your specs meet or exceed the recommended, you can skip this step, but it wil
 
 ### ⚠️ Tool Order and Activation Notes
 
-- **Run VRAMr** *before* running **ParallaxGen** 
+- If you are going to **run VRAMr**, do so *before* running **ParallaxGen** 
 - The **VRAMr Output** mod must be **disabled** while running:
   - ❌ ParallaxGen
   - ❌ xLODGen
