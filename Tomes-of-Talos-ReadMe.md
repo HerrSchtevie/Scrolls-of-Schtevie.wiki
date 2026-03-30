@@ -1,7 +1,19 @@
 # Tomes of Talos (TOT)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/70b422ce-4769-4000-bc20-55a2cac16bc8"  
+  <img src="https://github.com/user-attachments/assets/70b422ce-4769-4000-bc20-55a2cac16bc8">
+
+## IMPORTANT
+Heavily modded Skyrim is a complex and delicate machine. It's going to take some time and care to get everything set up. **Decide now** to embrace the process. 
+
+Read *all* the instructions. *Follow* all the instructions. If you do, you'll be playing Skyrim before you know it. 
+
+If you try to rush the procedure or cut corners, you'll be asking in Discord why things aren't working, when you could have been playing Skyrim instead. 
+
+Take your time, work through every step in sequence, and then enjoy the game.
+
+*Dedicate this quest to Order, else Chaos shall surely result.*
+  
 
 ---
 
