@@ -321,7 +321,6 @@ DOD utilizes the following survival and needs mods — please see their modpages
 - [Frostfall - Hypothermia Camping Survival](https://www.nexusmods.com/skyrimspecialedition/mods/671)
 - [Skills of the Wild - New Campfire Survival Skill Trees](https://www.nexusmods.com/skyrimspecialedition/mods/37693)
 - [Simple Hunting Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/95943)
-- [Stress and Fear - A Dynamic Sanity System](https://www.nexusmods.com/skyrimspecialedition/mods/116522)
 - [Bathing in Skyrim - Renewed](https://www.nexusmods.com/skyrimspecialedition/mods/135288)
 
 ---
