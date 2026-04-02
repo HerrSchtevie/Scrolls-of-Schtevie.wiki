@@ -40,6 +40,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Arclight - Custom I4 Icons](https://www.nexusmods.com/skyrimspecialedition/mods/104642)  
 [Dareni's Spells - Merchants](https://www.nexusmods.com/skyrimspecialedition/mods/109762)  
 [HOUSE OF WARRIORS - Immersive Dialogue Expansion - Jorrvaskr (Companions)](https://www.nexusmods.com/skyrimspecialedition/mods/173134)  
+[PSBoss Standing Stones AIO with New Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/174543)  
+[PSBoss Standing Stones AIO - Compatibility Patches](https://www.nexusmods.com/skyrimspecialedition/mods/175014)  
+[PSBoss Standing Stones AiO - LotD display Fix 1.0.0](https://www.loverslab.com/files/file/47795-psboss-standing-stones-aio-lotd-display-fix/)  
 
 ---
 
@@ -57,6 +60,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Wet Function Redux SE compatibility for Skyrim Outfit System](https://www.nexusmods.com/skyrimspecialedition/mods/89585)  
 [Semi-Phenomenal Cosmic Spells](https://www.nexusmods.com/skyrimspecialedition/mods/58844)  
 [Buy Dareni Spells at Vanilla Spell Merchant-Skypatch](https://www.nexusmods.com/skyrimspecialedition/mods/121771)  
+[Menhir - Standing Stones of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/59927)  
 
 ---
 
