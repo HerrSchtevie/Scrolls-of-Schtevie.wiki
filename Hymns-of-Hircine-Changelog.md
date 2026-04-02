@@ -38,6 +38,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Follower Dialogue Expansion - Fura Bloodmouth](https://www.nexusmods.com/skyrimspecialedition/mods/165839)  
 [Arclight](https://www.nexusmods.com/skyrimspecialedition/mods/90405)  
 [Arclight - Custom I4 Icons](https://www.nexusmods.com/skyrimspecialedition/mods/104642)  
+[Dareni's Spells - Merchants](https://www.nexusmods.com/skyrimspecialedition/mods/109762)  
 
 ---
 
@@ -53,6 +54,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [Lyssia - OStim Standalone Integration](https://www.nexusmods.com/skyrimspecialedition/mods/95479) - forgot to remove when I originally removed Lyssia  
 [Semi-Phenomenal Cosmic Spells](https://www.nexusmods.com/skyrimspecialedition/mods/58844)   
+[Buy Dareni Spells at Vanilla Spell Merchant-Skypatch](https://www.nexusmods.com/skyrimspecialedition/mods/121771)  
 
 ---
 
@@ -69,6 +71,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Fixed [One Click Power Attack NG](https://www.nexusmods.com/skyrimspecialedition/mods/60878) keybind to RB for Gamepad users
 - Nerfed Thieves Guild Radiant Quest gold rewards  
 - Added VRAMr `Exclusions.mod` to `HOH - MCM and INI Settings` and added in Vampire Lord Overhaul textures that cause issues when run through VRAMr  
+- Patched out Jarrin Root spawning gratuitously in JK's Hag's Cure and JK's Dark Brotherhood Sanctuary  
 
 ---
 
