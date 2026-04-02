@@ -52,6 +52,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Removals 
 
 [Lyssia - OStim Standalone Integration](https://www.nexusmods.com/skyrimspecialedition/mods/95479) - forgot to remove when I originally removed Lyssia  
+[Semi-Phenomenal Cosmic Spells](https://www.nexusmods.com/skyrimspecialedition/mods/58844)   
 
 ---
 
