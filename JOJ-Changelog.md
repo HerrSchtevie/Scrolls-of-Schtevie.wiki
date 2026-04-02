@@ -52,6 +52,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Tailor - An Outfit and Wig Manager](https://www.nexusmods.com/skyrimspecialedition/mods/173691) Thanks, [Coldsun](https://www.nexusmods.com/profile/coldsun1187)!  
 [WaterForENB Synthesis Patcher](https://github.com/panthuncia/WaterForENBPatcher)  
 [Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751)  
+[NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
 
 ---
 
