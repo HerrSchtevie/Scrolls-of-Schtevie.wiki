@@ -40,6 +40,7 @@ NONE
 [WaterForENB Synthesis Patcher](https://github.com/panthuncia/WaterForENBPatcher)  
 [Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751)  
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
+[NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
 
 ---
 
