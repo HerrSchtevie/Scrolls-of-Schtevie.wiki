@@ -52,6 +52,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Removals 
 
 [SDA 4.2.2 Hotfix](https://www.nexusmods.com/skyrimspecialedition/mods/32161?tab=files)  
+[Semi-Phenomenal Cosmic Spells](https://www.nexusmods.com/skyrimspecialedition/mods/58844)  
 
 ---
 
