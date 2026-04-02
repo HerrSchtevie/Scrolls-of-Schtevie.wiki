@@ -38,6 +38,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Follower Dialogue Expansion - Fura Bloodmouth](https://www.nexusmods.com/skyrimspecialedition/mods/165839)  
 [Arclight](https://www.nexusmods.com/skyrimspecialedition/mods/90405)  
 [Arclight - Custom I4 Icons](https://www.nexusmods.com/skyrimspecialedition/mods/104642)  
+[Dareni's Spells - Merchants](https://www.nexusmods.com/skyrimspecialedition/mods/109762)  
 
 ---
 
@@ -52,6 +53,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Removals 
 
 [Wet Function Redux SE compatibility for Skyrim Outfit System](https://www.nexusmods.com/skyrimspecialedition/mods/89585)  
+[Semi-Phenomenal Cosmic Spells](https://www.nexusmods.com/skyrimspecialedition/mods/58844)  
 
 ---
 
