@@ -39,6 +39,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Arclight](https://www.nexusmods.com/skyrimspecialedition/mods/90405)  
 [Arclight - Custom I4 Icons](https://www.nexusmods.com/skyrimspecialedition/mods/104642)  
 [Dareni's Spells - Merchants](https://www.nexusmods.com/skyrimspecialedition/mods/109762)  
+[HOUSE OF WARRIORS - Immersive Dialogue Expansion - Jorrvaskr (Companions)](https://www.nexusmods.com/skyrimspecialedition/mods/173134)  
 
 ---
 
@@ -47,6 +48,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Modex - A Mod Explorer Menu (AddItemMenu)](https://www.nexusmods.com/skyrimspecialedition/mods/137877)  
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
 [Growl - Werebeasts of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/31245)  
+[NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
 
 ---
 
