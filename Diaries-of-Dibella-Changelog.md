@@ -60,7 +60,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Wet Function Redux SE compatibility for Skyrim Outfit System](https://www.nexusmods.com/skyrimspecialedition/mods/89585)  
 [Semi-Phenomenal Cosmic Spells](https://www.nexusmods.com/skyrimspecialedition/mods/58844)  
 [Buy Dareni Spells at Vanilla Spell Merchant-Skypatch](https://www.nexusmods.com/skyrimspecialedition/mods/121771)  
-[Menhir - Standing Stones of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/59927)  
 
 ---
 
