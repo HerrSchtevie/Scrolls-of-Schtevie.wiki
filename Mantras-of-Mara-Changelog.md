@@ -33,6 +33,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Lucien Replacer 2 - TNG Patch](https://www.nexusmods.com/skyrimspecialedition/mods/61263?tab=files&file_id=732677&nmm=1)   
 [BD's Armor and Clothes - Complex Material Fix](https://www.nexusmods.com/skyrimspecialedition/mods/155281)  
 [Follower Dialogue Expansion - Fura Bloodmouth](https://www.nexusmods.com/skyrimspecialedition/mods/165839)  
+[Dareni's Spells - Merchants](https://www.nexusmods.com/skyrimspecialedition/mods/109762)  
+[HOUSE OF WARRIORS - Immersive Dialogue Expansion - Jorrvaskr (Companions)](https://www.nexusmods.com/skyrimspecialedition/mods/173134)  
 
 ---
 
@@ -45,6 +47,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751)  
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
 [Growl - Werebeasts of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/31245)  
+[NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
 
 ---
 
@@ -54,6 +57,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Wet Function Redux SE compatibility for Skyrim Outfit System](https://www.nexusmods.com/skyrimspecialedition/mods/89585)  
 [SDA 4.2.2 Hotfix](https://www.nexusmods.com/skyrimspecialedition/mods/32161?tab=files)  
 [Semi-Phenomenal Cosmic Spells](https://www.nexusmods.com/skyrimspecialedition/mods/58844)  
+[Buy Dareni Spells at Vanilla Spell Merchant-Skypatch](https://www.nexusmods.com/skyrimspecialedition/mods/121771)  
 
 ---
 
@@ -66,6 +70,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Updated `MOM - Armour WAAT Patch 5.esp` to correct misassignment of Adventurer's Tunic crafting recipes  
 - Fixed issues with OBody not working with certain BD's Armor replacers  
 - Added VRAMr `Exclusions.mod` to `MOM - MCM and INI Settings` and added in Vampire Lord Overhaul textures that cause issues when run through VRAMr  
+- Patched out Jarrin Root spawning gratuitously in JK's Hag's Cure and JK's Dark Brotherhood Sanctuary  
 
 ---
 
