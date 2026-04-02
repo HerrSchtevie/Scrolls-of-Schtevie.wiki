@@ -61,7 +61,6 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [SDA 4.2.2 Hotfix](https://www.nexusmods.com/skyrimspecialedition/mods/32161?tab=files)  
 [Semi-Phenomenal Cosmic Spells](https://www.nexusmods.com/skyrimspecialedition/mods/58844)  
 [Buy Dareni Spells at Vanilla Spell Merchant-Skypatch](https://www.nexusmods.com/skyrimspecialedition/mods/121771)  
-[Menhir - Standing Stones of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/59927)  
 
 ---
 
