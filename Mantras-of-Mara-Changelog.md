@@ -35,6 +35,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Follower Dialogue Expansion - Fura Bloodmouth](https://www.nexusmods.com/skyrimspecialedition/mods/165839)  
 [Dareni's Spells - Merchants](https://www.nexusmods.com/skyrimspecialedition/mods/109762)  
 [HOUSE OF WARRIORS - Immersive Dialogue Expansion - Jorrvaskr (Companions)](https://www.nexusmods.com/skyrimspecialedition/mods/173134)  
+[PSBoss Standing Stones AIO with New Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/174543)  
+[PSBoss Standing Stones AIO - Compatibility Patches](https://www.nexusmods.com/skyrimspecialedition/mods/175014)  
+[PSBoss Standing Stones AiO - LotD display Fix 1.0.0](https://www.loverslab.com/files/file/47795-psboss-standing-stones-aio-lotd-display-fix/)  
 
 ---
 
@@ -58,6 +61,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [SDA 4.2.2 Hotfix](https://www.nexusmods.com/skyrimspecialedition/mods/32161?tab=files)  
 [Semi-Phenomenal Cosmic Spells](https://www.nexusmods.com/skyrimspecialedition/mods/58844)  
 [Buy Dareni Spells at Vanilla Spell Merchant-Skypatch](https://www.nexusmods.com/skyrimspecialedition/mods/121771)  
+[Menhir - Standing Stones of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/59927)  
 
 ---
 
