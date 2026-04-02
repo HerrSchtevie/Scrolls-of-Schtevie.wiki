@@ -32,6 +32,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [VRAMr v16 Exclusions Update](<https://www.nexusmods.com/skyrimspecialedition/mods/90557?tab=files>)  
 [Lost Grimoire SSE - Addon - Survival Mode Spells](https://www.nexusmods.com/skyrimspecialedition/mods/4455?tab=files&file_id=714551&nmm=1)  
 [Follower Dialogue Expansion - Fura Bloodmouth](https://www.nexusmods.com/skyrimspecialedition/mods/165839)  
+[Dareni's Spells - Merchants](https://www.nexusmods.com/skyrimspecialedition/mods/109762)  
+[HOUSE OF WARRIORS - Immersive Dialogue Expansion - Jorrvaskr (Companions)](https://www.nexusmods.com/skyrimspecialedition/mods/173134)  
 
 ---
 
@@ -46,6 +48,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751)  
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
 [Growl - Werebeasts of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/31245)  
+[NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
 
 ---
 
@@ -53,6 +56,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 [SDA 4.2.2 Hotfix](https://www.nexusmods.com/skyrimspecialedition/mods/32161?tab=files)  
 [Semi-Phenomenal Cosmic Spells](https://www.nexusmods.com/skyrimspecialedition/mods/58844)  
+[Buy Dareni Spells at Vanilla Spell Merchant-Skypatch](https://www.nexusmods.com/skyrimspecialedition/mods/121771)  
 
 ---
 
@@ -62,6 +66,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `placeholder.esp`  
 - Added custom werewolf transformation scripts into `SOS - Merged Patches` - Thanks, Rynfri!  
 - Added VRAMr `Exclusions.mod` to `TOT - MCM and INI Settings` and added in Vampire Lord Overhaul textures that cause issues when run through VRAMr  
+- Patched out Jarrin Root spawning gratuitously in JK's Hag's Cure and JK's Dark Brotherhood Sanctuary  
 
 ---
 
