@@ -53,6 +53,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Skyrim Outfit Equipment System NG](https://www.nexusmods.com/skyrimspecialedition/mods/147011) - unfortunately does not play well with Devious Devices  
 [Wet Function Redux SE compatibility for Skyrim Outfit System](https://www.nexusmods.com/skyrimspecialedition/mods/89585)  
 [SDA 4.2.2 Hotfix](https://www.nexusmods.com/skyrimspecialedition/mods/32161?tab=files)  
+[Semi-Phenomenal Cosmic Spells](https://www.nexusmods.com/skyrimspecialedition/mods/58844)  
 
 ---
 
