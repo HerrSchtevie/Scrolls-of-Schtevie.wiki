@@ -43,6 +43,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [PSBoss Standing Stones AIO with New Fixes](https://www.nexusmods.com/skyrimspecialedition/mods/174543)  
 [PSBoss Standing Stones AIO - Compatibility Patches](https://www.nexusmods.com/skyrimspecialedition/mods/175014)  
 [PSBoss Standing Stones AiO - LotD display Fix 1.0.0](https://www.loverslab.com/files/file/47795-psboss-standing-stones-aio-lotd-display-fix/)  
+[Val Soprano - TNG Patch](https://www.nexusmods.com/skyrimspecialedition/mods/119001?tab=files&file_id=713978&nmm=1)  
+[Vigilant - Nature of the Wildlands - Gildergreen True End Patch](https://www.nexusmods.com/skyrimspecialedition/mods/174608)  
 
 ---
 
@@ -52,6 +54,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
 [Growl - Werebeasts of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/31245)  
 [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
+[Immersive Kaidan v5.1.0](<https://drive.google.com/file/d/1NueV2vocnF6PYuvkSGnb69F7x5bG-Ajj/view>) - Thanks, [Han Shot First](<https://www.nexusmods.com/profile/hanshotfirst01?gameId=1704>)!  
+[Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
+[Val Soprano - A Val Serano Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/119001)  
 
 ---
 
