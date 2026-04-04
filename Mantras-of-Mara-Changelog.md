@@ -57,6 +57,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Immersive Kaidan v5.1.0](https://drive.google.com/file/d/1NueV2vocnF6PYuvkSGnb69F7x5bG-Ajj/view) - Thanks, [Han Shot First](https://www.nexusmods.com/profile/hanshotfirst01?gameId=1704)!  
 [Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
 [Val Soprano - A Val Serano Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/119001)  
+[Khajiit Will Follow - Vigilant Patch](https://www.nexusmods.com/skyrimspecialedition/mods/2227?tab=files&file_id=665971&nmm=1)  
 
 ---
 
