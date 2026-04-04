@@ -48,6 +48,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Modex - A Mod Explorer Menu (AddItemMenu)](https://www.nexusmods.com/skyrimspecialedition/mods/137877)  
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
 [Growl - Werebeasts of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/31245)  
+[Immersive Kaidan v5.1.0](https://drive.google.com/file/d/1NueV2vocnF6PYuvkSGnb69F7x5bG-Ajj/view) - Thanks, [Han Shot First](https://www.nexusmods.com/profile/hanshotfirst01?gameId=1704)!  
+[Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
 
 ---
 
