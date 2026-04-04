@@ -168,9 +168,7 @@ There's a lot going on during character setup. It'll take a bit more time and a 
 
 ### 🎮 Save Your Game & Restart
 
-- Once your character's initial setup has completed:
-  - Create a **manual save**.
-  - **Exit the game completely.**
+- As mentioned above, once all MCM recordings have finished playback, **save and quit the game to desktop**.
   - If this is your *first new character* after installing or updating the list, also **exit and restart MO2**.
 - Relaunch the game.
 - Load your save.
