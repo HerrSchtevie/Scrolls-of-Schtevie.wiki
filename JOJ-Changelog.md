@@ -77,6 +77,8 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Armour Crafting Manuals 0.esp`  
    - `JOJ - TRX Futanari BNP Frostnip textures`  
    - `JOJ - Outfits.esp`  
+   - `SOS - Gameplay Patch.esp`  
+   - `SOS - Late Loaders.esp`  
 - Added custom werewolf transformation scripts into `SOS - Merged Patches` - Thanks, Rynfri!  
 - Updated `JOJ - Armour WAAT Patch 5.esp` to correct misassignment of Adventurer's Tunic crafting recipes  
 - Added VRAMr `Exclusions.mod` to `JOJ - MCM and INI Settings` and added in Vampire Lord Overhaul textures that cause issues when run through VRAMr  
