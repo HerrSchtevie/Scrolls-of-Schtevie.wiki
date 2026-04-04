@@ -45,6 +45,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [PSBoss Standing Stones AiO - LotD display Fix 1.0.0](https://www.loverslab.com/files/file/47795-psboss-standing-stones-aio-lotd-display-fix/)  
 [Val Soprano - TNG Patch](https://www.nexusmods.com/skyrimspecialedition/mods/119001?tab=files&file_id=713978&nmm=1)  
 [Vigilant - Nature of the Wildlands - Gildergreen True End Patch](https://www.nexusmods.com/skyrimspecialedition/mods/174608)  
+[Riften Bathhouse and Ryften Down Patch](https://www.nexusmods.com/skyrimspecialedition/mods/47576?tab=files&file_id=258520&nmm=1)  
 
 ---
 
