@@ -51,6 +51,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Growl - Werebeasts of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/31245)  
 [Immersive Kaidan v5.1.0](https://drive.google.com/file/d/1NueV2vocnF6PYuvkSGnb69F7x5bG-Ajj/view) - Thanks, [Han Shot First](https://www.nexusmods.com/profile/hanshotfirst01?gameId=1704)!  
 [Feris - Custom Voiced Rogue Follower](https://www.nexusmods.com/skyrimspecialedition/mods/142226)  
+[Val Soprano - A Val Serano Replacer](https://www.nexusmods.com/skyrimspecialedition/mods/119001)  
 
 ---
 
