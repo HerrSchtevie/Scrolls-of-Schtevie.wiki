@@ -76,7 +76,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `MOM - TRX Futanari BNP Frostnip textures`  
    - `JOJ - Outfits.esp`  
    - `MOM - Chloe's Aroused Patch.esp` - Thanks, Chloe!  
-   - `SOS - Gameplay Patch.esp`  
+   - `SOS - Gameplay Edits.esp` 
    - `SOS - Late Loaders.esp`  
 - Added custom werewolf transformation scripts into `SOS - Merged Patches` - Thanks, Rynfri!  
 - Updated `MOM - Armour WAAT Patch 5.esp` to correct misassignment of Adventurer's Tunic crafting recipes  
