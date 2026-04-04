@@ -40,6 +40,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Arclight - Custom I4 Icons](https://www.nexusmods.com/skyrimspecialedition/mods/104642)  
 [Dareni's Spells - Merchants](https://www.nexusmods.com/skyrimspecialedition/mods/109762)  
 [HOUSE OF WARRIORS - Immersive Dialogue Expansion - Jorrvaskr (Companions)](https://www.nexusmods.com/skyrimspecialedition/mods/173134)  
+[Vigilant - Nature of the Wildlands - Gildergreen True End Patch](https://www.nexusmods.com/skyrimspecialedition/mods/174608)  
 
 ---
 
