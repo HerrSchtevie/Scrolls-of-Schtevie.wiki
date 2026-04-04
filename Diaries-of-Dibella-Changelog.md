@@ -76,6 +76,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
    - `JOJ - Outfits.esp`  
    - `HOH - Gameplay Edits.esp`  
    - `Alternate Perspective - Spend Your Perks.esp`  
+   - `SOS - Landscape Patch - The Rift.esp`  
 - Set Power Attack to M3 in OCPA MCM  
 - Set Lock-On to M5 in TDM MCM  
 - Added custom werewolf transformation scripts into `HOH - Merged Patches` - Thanks, Rynfri!  
