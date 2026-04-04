@@ -42,6 +42,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [HOUSE OF WARRIORS - Immersive Dialogue Expansion - Jorrvaskr (Companions)](https://www.nexusmods.com/skyrimspecialedition/mods/173134)  
 [Vigilant - Nature of the Wildlands - Gildergreen True End Patch](https://www.nexusmods.com/skyrimspecialedition/mods/174608)  
 [Val Soprano - TNG Patch](https://www.nexusmods.com/skyrimspecialedition/mods/119001?tab=files&file_id=713978&nmm=1)  
+[Riften Bathhouse and Ryften Down Patch](https://www.nexusmods.com/skyrimspecialedition/mods/47576?tab=files&file_id=258520&nmm=1)  
 
 ---
 
