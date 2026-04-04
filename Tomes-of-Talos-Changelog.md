@@ -49,6 +49,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 [Skyrim Dress-Up](https://www.nexusmods.com/skyrimspecialedition/mods/142755)  
 [Growl - Werebeasts of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/31245)  
 [NPC Plugin Chooser 2](https://www.nexusmods.com/skyrimspecialedition/mods/157055)  
+[Khajiit Will Follow - Vigilant Patch](https://www.nexusmods.com/skyrimspecialedition/mods/2227?tab=files&file_id=665971&nmm=1)  
 
 ---
 
