@@ -20,6 +20,38 @@ Save compatibility depends on **which number changes** between releases.
 
 ---
 
+# VOV 1.1.1 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+NONE
+
+---
+
+## Updates
+
+NONE
+
+---
+
+## Removals 
+
+NONE
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches 
+   - `placeholder.esp`  
+
+---
+
 # VOV 1.1.0 (Updated - 04.04.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
