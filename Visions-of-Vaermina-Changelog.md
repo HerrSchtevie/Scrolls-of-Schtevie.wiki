@@ -35,7 +35,7 @@ NONE
 
 ## Updates
 
-NONE
+[Subsurface Scattering - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/114114)  
 
 ---
 
