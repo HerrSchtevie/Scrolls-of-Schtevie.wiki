@@ -49,6 +49,7 @@ NONE
 
 - Added/edited the following custom patches 
    - `placeholder.esp`  
+- Removed potions and helmet from belt via Immersive Equipment Display settings by default  
 
 ---
 
