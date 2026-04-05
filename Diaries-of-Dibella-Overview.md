@@ -4,7 +4,7 @@
 
 ---
 
-**Mantras of Mara (MOM)** is a NSFW Skyrim modlist with full SexLab integration. Built around themes of love, compassion, and divine unity, it offers a warm and indulgent experience where pleasure becomes an expression of devotion. Centered on Mara's radiant grace, this list combines sensuality with elegance, featuring an extensive collection of adult content, visual overhauls, and gameplay enhancements\u2014all crafted to embody the beauty and benevolence of the Mother Goddess herself.
+**Diaries of Dibella (DOD)** is a NSFW Skyrim modlist from The Modding Bordello with full SexLab integration, combining brutal survival mechanics and MCO-driven combat with decadent, unapologetic sensuality. Set in a harsh and demanding world, DOD blends overhauled visuals, punishing progression, immersive survival systems, and an expansive suite of adult content to create an intense and intoxicating experience where beauty, temptation, and danger intertwine beneath the radiant influence of Dibella.
 
 Built on the bones of NGVO, this is Skyrim reimagined — darker, deeper, and far more dangerous.
 
