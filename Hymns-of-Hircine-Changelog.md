@@ -28,6 +28,12 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ---
 
+## Complete [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) Update!
+   - Updated all related mods to bring the **Performance Profile** in line with the latest Community Shaders suite
+   - Special thanks to [Guurzak](https://www.nexusmods.com/profile/Guurzak) for the research and testing that made this update possible!
+
+---
+
 ## Additions
 
 [Lucien Replacer 2 - TNG Patch](https://www.nexusmods.com/skyrimspecialedition/mods/61263?tab=files&file_id=732677&nmm=1)   
@@ -79,7 +85,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 - Updated `HOH - Armour WAAT Patch 5.esp` to correct misassignment of Adventurer's Tunic crafting recipes  
 - Added `settings.ini` to `HOH - MCM & INI Settings\MCM\config\Trade & Barter`  
 - Fixed [One Click Power Attack NG](https://www.nexusmods.com/skyrimspecialedition/mods/60878) keybind to RB for Gamepad users
-- Nerfed Thieves Guild Radiant Quest gold rewards  
+- Nerfed Thieves Guild Radiant Quest gold and XP rewards  
 - Added VRAMr `Exclusions.mod` to `HOH - MCM and INI Settings` and added in Vampire Lord Overhaul textures that cause issues when run through VRAMr  
 - Patched out Jarrin Root spawning gratuitously in JK's Hag's Cure and JK's Dark Brotherhood Sanctuary  
 
