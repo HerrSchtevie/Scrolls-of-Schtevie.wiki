@@ -27,9 +27,9 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ---
 
-## Complete [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) update!    
-   - This includes many mod updates to bring the Performance Profile current with the most up-to-date CS suite!
-   - Thank you to [Guurzak](https://www.nexusmods.com/profile/Guurzak) for researching and testing this on the side to get into this update!
+## Complete [Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/86492) Update
+   - Updated all related mods to bring the Performance Profile in line with the latest Community Shaders suite
+   - Special thanks to [Guurzak](https://www.nexusmods.com/profile/Guurzak) for the research and testing that made this update possible
 
 ---
 
