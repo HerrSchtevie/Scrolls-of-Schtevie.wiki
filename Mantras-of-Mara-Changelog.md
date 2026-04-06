@@ -29,13 +29,14 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-NONE
+[SKSE Menu Framework](https://www.nexusmods.com/skyrimspecialedition/mods/120352)  
 
 ---
 
 ## Updates
 
 [Subsurface Scattering - Community Shaders](https://www.nexusmods.com/skyrimspecialedition/mods/114114)  
+[Vermillion the Succubus Redux](https://www.nexusmods.com/skyrimspecialedition/mods/96414)  
 
 ---
 
@@ -48,7 +49,7 @@ NONE
 ## Tweaks
 
 - Added/edited the following custom patches 
-   - `placeholder.esp`  
+   - `SOS - TRX Futanari BNP Frostnip textures`  
 
 ---
 
