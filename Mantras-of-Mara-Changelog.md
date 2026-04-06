@@ -51,7 +51,7 @@ NONE
 - Added/edited the following custom patches 
    - `SOS - TRX Futanari BNP Frostnip textures`  
 - Added `Display Tweaks for CS Upscaling` for `Upscaling - Community Shaders` users  
-- Added `SOS - DALC Fix customization (Performance)` to fix Performance Profile keybind conflicts  
+- Added `SOS - DALC Fix Customization (Performance)` to fix Performance Profile keybind conflicts  
 
 ---
 
