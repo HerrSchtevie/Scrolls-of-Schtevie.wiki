@@ -127,7 +127,7 @@ High Graphics | Full Feature Set | Maximum Visuals
 | **Pagefile**  | 40GB                                                    | 40GB                                                 |
 | **Storage**   | Internal SATA SSD                                       | NVMe M.2 SSD                                         |
 | **GPU**       | NVIDIA RTX 3060 Ti / AMD RX 6600 XT (8 GB VRAM)         | NVIDIA RTX 4070 Ti / AMD RX 7800 XT (16 GB VRAM)     |
-| **Disk Space**| ~283GB Download / ~594GB Installed / ~877GB Total       | ~283GB Download / ~594GB Installed / ~877GB Total    |
+| **Disk Space**| ~162GB Download / ~268GB Installed / ~430GB Total       | ~162GB Download / ~268GB Installed / ~430GB Total    |
 
 ---
 
@@ -142,7 +142,7 @@ Optimized for Lower-End Hardware | Reduced Visual Load
 | **Pagefile**  | 40GB                                                 | 40GB                                                 |
 | **Storage**   | Internal SATA SSD                                    | NVMe M.2 SSD                                         |
 | **GPU**       | NVIDIA RTX 2060 (6 GB VRAM) / AMD RX 5600 XT         | NVIDIA RTX 3060 Ti / AMD RX 6600 XT (8 GB VRAM)      |
-| **Disk Space**| ~283GB Download / ~594GB Installed / ~877GB Total   | ~283GB Download / ~594GB Installed / ~877GB Total     |
+| **Disk Space**| ~~162GB Download / ~268GB Installed / ~430GB Total   | ~162GB Download / ~268GB Installed / ~430GB Total    |
 
 ---
 
