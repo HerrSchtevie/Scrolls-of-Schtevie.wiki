@@ -48,7 +48,9 @@ NONE
 ## Tweaks
 
 - Added/edited the following custom patches 
-   - `placeholder.esp`   
+   - `JOJ - Armour Crafting Manuals 0.esp`
+   - `MOM - Armour WAAT Patch 4.esp`
+   - `MOM - Armour WAAT Patch 5.esp`
 
 ---
 
