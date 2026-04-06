@@ -51,7 +51,7 @@ NONE
    - `JOJ - Armour Crafting Manuals 0.esp`
    - `JOJ - Armour WAAT Patch 4.esp`
    - `JOJ - Armour WAAT Patch 5.esp` 
-- Set `ForceVSync = false` by default in AMON END `enblocal.ini`  
+- Set `ForceVSync = false` by default in AMON ENB `enblocal.ini`  
 
 ---
 
