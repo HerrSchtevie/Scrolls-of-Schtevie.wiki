@@ -15,7 +15,7 @@ The images below mirror the in-game keyboard reference for quick access from the
 ## 🛡️ Journals of Jyggalag (JOJ)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4b689c29-24bb-4a95-a4e0-bcda91f5ee97" width="900">
+  <img src="https://github.com/user-attachments/assets/33a13792-55f2-4a84-b31c-a333189a64f2" width="900">
 </p>
 
 ## ⚠️ Notes
@@ -27,7 +27,7 @@ The images below mirror the in-game keyboard reference for quick access from the
 ## 🗡️ Tomes of Talos (TOT)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b48d3746-49c2-44da-842a-73048482534b" width="900">
+  <img src="https://github.com/user-attachments/assets/f6bc0173-27d0-4425-9018-2cc7b01ab588" width="900">
 </p>
 
 ---
@@ -35,7 +35,7 @@ The images below mirror the in-game keyboard reference for quick access from the
 ## 🦌 Hymns of Hircine (HOH)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/946ce041-e421-46d0-b186-ae38d650f51c" width="900">
+  <img src="https://github.com/user-attachments/assets/e6fcfab0-fbd5-4184-ae6d-0c6a4091e468" width="900">
 </p>
 
 ## ⚠️ Notes
@@ -47,7 +47,7 @@ The images below mirror the in-game keyboard reference for quick access from the
 ## 💫 Mantras of Mara (MOM)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/6c05e0fa-3698-46bc-87b3-c6a90d2f4b28" width="900">
+  <img src="https://github.com/user-attachments/assets/5ba399f2-0984-46e6-8ff9-009e50e55732" width="900">
 </p>
 
 ## ⚠️ Notes
@@ -60,7 +60,7 @@ The images below mirror the in-game keyboard reference for quick access from the
 ## 🪻 Diaries of Dibella (DOD)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/afa7cbe4-337b-4fb2-8792-4ddec49d53dd" width="900">
+  <img src="https://github.com/user-attachments/assets/4676b41b-1295-4d7d-8c88-531d6ddd9c43" width="900">
 </p>
 
 ## ⚠️ Notes
@@ -73,7 +73,7 @@ The images below mirror the in-game keyboard reference for quick access from the
 ## 🌌 Visions of Vaermina (VOV)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9b2ff1c4-ca98-44ac-a9f4-6dcb6181b889" width="900">
+  <img src="https://github.com/user-attachments/assets/9641c7be-7256-4c2d-9e31-212b4f8689bf" width="900">
 </p>
 
 ---
