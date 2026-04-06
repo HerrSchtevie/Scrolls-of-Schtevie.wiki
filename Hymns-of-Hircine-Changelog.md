@@ -20,6 +20,38 @@ Save compatibility depends on **which number changes** between releases.
 
 ---
 
+# HOH 3.1.0 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+NONE
+
+---
+
+## Updates
+
+NONE
+
+---
+
+## Removals 
+
+NONE
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches 
+   - `placeholder.esp`   
+
+---
+
 # HOH 3.0.1 (Updated - 04.05.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
