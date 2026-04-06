@@ -49,7 +49,7 @@ NONE
 
 - Added/edited the following custom patches 
    - `placeholder.esp`   
-- Set `ForceVSync = false` by default in AMON END `enblocal.ini`  
+- Set `ForceVSync = false` by default in AMON ENB `enblocal.ini`  
 
 ---
 
