@@ -47,8 +47,8 @@ NONE
 
 ## Tweaks
 
-- Added/edited the following custom patches 
-   - `placeholder.esp`  
+- Added `Display Tweaks for CS Upscaling` for `Upscaling - Community Shaders` users  
+- Added `SOS - DALC Fix customization (Performance)` to fix Performance Profile keybind conflicts  
 
 ---
 
