@@ -20,6 +20,38 @@ Save compatibility depends on **which number changes** between releases.
 
 ---
 
+# JOJ 6.2.0 (WORK IN PROGRESS)
+
+This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
+The actual MO2 modlist is always the authoritative reference for modlist content.
+
+---
+
+## Additions
+
+NONE
+
+---
+
+## Updates
+
+NONE
+
+---
+
+## Removals 
+
+NONE
+
+---
+
+## Tweaks
+
+- Added/edited the following custom patches 
+   - `placeholder.esp`   
+
+---
+
 # JOJ 6.1.1 (Updated - 04.05.2026)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
@@ -52,6 +84,7 @@ NONE
    - `SOS - TRX Futanari BNP Frostnip textures`   
 - Added `Display Tweaks for CS Upscaling` for `Upscaling - Community Shaders` users  
 - Added `SOS - DALC Fix Customization (Performance)` to fix Performance Profile keybind conflicts  
+
 ---
 
 # JOJ 6.1.0 (Updated - 04.04.2026)
