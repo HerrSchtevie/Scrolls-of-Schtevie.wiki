@@ -49,7 +49,7 @@ NONE
 
 - Added/edited the following custom patches 
    - `placeholder.esp`   
-
+- Set `ForceVSync = false` by default in AMON END `enblocal.ini`  
 ---
 
 # TOT 4.1.1 (Updated - 04.05.2026)
