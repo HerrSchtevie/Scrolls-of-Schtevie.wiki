@@ -20,7 +20,7 @@ Save compatibility depends on **which number changes** between releases.
 
 ---
 
-# JOJ 6.2.0 (WORK IN PROGRESS)
+# JOJ 6.1.2 (WORK IN PROGRESS)
 
 This is not a comprehensive list of all changes, but an overview of the more notable or interesting updates.  
 The actual MO2 modlist is always the authoritative reference for modlist content.
@@ -29,7 +29,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-NONE
+[TRX Futanari SOS addon BnP Frostnip Skin Patch](https://www.nexusmods.com/skyrimspecialedition/mods/176687)  
 
 ---
 
@@ -52,6 +52,7 @@ NONE
    - `JOJ - Armour WAAT Patch 4.esp`
    - `JOJ - Armour WAAT Patch 5.esp` 
 - Set `ForceVSync = false` by default in AMON ENB `enblocal.ini`  
+- Removed `SOS - TRX Futanari BNP Frostnip textures` in favor of [Rynfri's](https://www.nexusmods.com/profile/Rynfri) new Nexus version  
 
 ---
 
