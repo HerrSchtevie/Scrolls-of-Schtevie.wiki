@@ -438,8 +438,6 @@ Dodge hotkey = [your desired key's scancode]
 Make sure to replace `[your desired key's scancode]` with the actual scancode of the key you want to assign.  
 > The scancode link provided in the `.ini` file is outdated. For an accurate list, refer to: https://ck.uesp.net/wiki/Input_Script
 
-**Important:** Do not enable `StepDodge`. It is not compatible with the combat systems used in this modlist and will break functionality.
-
 ---
 
 <a id="shadow-of-skyrim-death-alternative"></a>
