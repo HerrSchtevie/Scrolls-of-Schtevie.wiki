@@ -29,7 +29,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-NONE
+[TRX Futanari SOS addon BnP Frostnip Skin Patch](https://www.nexusmods.com/skyrimspecialedition/mods/176687)  
 
 ---
 
@@ -52,6 +52,7 @@ NONE
    - `HOH - Armour WAAT Patch 4.esp`
    - `HOH - Armour WAAT Patch 5.esp`
 - Set `ForceVSync = false` by default in AMON ENB `enblocal.ini`  
+- Removed `SOS - TRX Futanari BNP Frostnip textures` in favor of [Rynfri's](https://www.nexusmods.com/profile/Rynfri) new Nexus version  
 
 ---
 
