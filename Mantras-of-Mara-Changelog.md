@@ -52,6 +52,7 @@ NONE
    - `MOM - Armour WAAT Patch 4.esp`
    - `MOM - Armour WAAT Patch 5.esp`
 - Set `ForceVSync = false` by default in AMON ENB `enblocal.ini`  
+- Removed `SOS - TRX Futanari BNP Frostnip textures` in favor of [Rynfri's](https://www.nexusmods.com/profile/Rynfri) new Nexus version  
 
 ---
 
