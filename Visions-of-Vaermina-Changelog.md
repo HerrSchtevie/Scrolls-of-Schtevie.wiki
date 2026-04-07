@@ -50,7 +50,7 @@ NONE
 - Added/edited the following custom patches 
    - `placeholder.esp`   
 - Set `ForceVSync = false` by default in AMON ENB `enblocal.ini`  
-VOV - TRX Futanari BNP Frostnip textures
+- Removed `VOV - TRX Futanari BNP Frostnip textures` in favor of [Rynfri's](https://www.nexusmods.com/profile/Rynfri) new Nexus version  
 
 ---
 
