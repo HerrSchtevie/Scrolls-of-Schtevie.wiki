@@ -45,7 +45,7 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Removals 
 
-NONE
+[Devious Sounds V 1.2](https://www.loverslab.com/files/file/21101-devious-sounds-v-12/) - Removed due to conflict with [Khajiit Will Follow](https://www.nexusmods.com/skyrimspecialedition/mods/2227) and likely other added followers  
 
 ---
 
