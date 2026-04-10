@@ -30,18 +30,20 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Additions
 
 [TRX Futanari SOS addon BnP Frostnip Skin Patch](https://www.nexusmods.com/skyrimspecialedition/mods/176687)  
+[WHEELER - Refined](https://www.nexusmods.com/skyrimspecialedition/mods/167380)  
 
 ---
 
 ## Updates
 
-NONE
+[Tailor - An Outfit and Wig Manager](https://www.nexusmods.com/skyrimspecialedition/mods/173691) - Thanks, [Coldsun](https://www.nexusmods.com/profile/coldsun1187)!  
+[PPA - Procedural Penis Animations](https://www.nexusmods.com/skyrimspecialedition/mods/172002)  
 
 ---
 
 ## Removals 
 
-NONE
+[Devious Sounds V 1.2](https://www.loverslab.com/files/file/21101-devious-sounds-v-12/) - Removed due to conflict with [Khajiit Will Follow](https://www.nexusmods.com/skyrimspecialedition/mods/2227) and likely other added followers  
 
 ---
 
@@ -53,6 +55,8 @@ NONE
    - `MOM - Armour WAAT Patch 5.esp`
 - Set `ForceVSync = false` by default in AMON ENB `enblocal.ini`  
 - Removed `SOS - TRX Futanari BNP Frostnip textures` in favor of [Rynfri's](https://www.nexusmods.com/profile/Rynfri) new Nexus version  
+- Changed [Better Third Person Selector](https://www.nexusmods.com/skyrimspecialedition/mods/64339) hotkey to `Right Alt` to avoid [PPA](https://www.nexusmods.com/skyrimspecialedition/mods/172002) keybind overlap  
+- Changed `accurate-penetration.toml` to require console be open AND press modifier key (`Shift`) to adjust PPA Settings  
 
 ---
 
