@@ -30,12 +30,14 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Additions
 
 [TRX Futanari SOS addon BnP Frostnip Skin Patch](https://www.nexusmods.com/skyrimspecialedition/mods/176687)  
+[WHEELER - Refined](https://www.nexusmods.com/skyrimspecialedition/mods/167380)  
+[For Honor Stamina System - Vokrii Patch](https://www.nexusmods.com/skyrimspecialedition/mods/174120?tab=files&file_id=740214&nmm=1)  
 
 ---
 
 ## Updates
 
-NONE
+[Tailor - An Outfit and Wig Manager](https://www.nexusmods.com/skyrimspecialedition/mods/173691) - Thanks, [Coldsun](https://www.nexusmods.com/profile/coldsun1187)!  
 
 ---
 
