@@ -29,13 +29,13 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 
 ## Additions
 
-NONE
+[WHEELER - Refined](https://www.nexusmods.com/skyrimspecialedition/mods/167380)  
 
 ---
 
 ## Updates
 
-NONE
+[Tailor - An Outfit and Wig Manager](https://www.nexusmods.com/skyrimspecialedition/mods/173691) - Thanks, [Coldsun](https://www.nexusmods.com/profile/coldsun1187)!  
 
 ---
 
@@ -47,9 +47,9 @@ NONE
 
 ## Tweaks
 
-- Added/edited the following custom patches 
-   - `placeholder.esp`   
 - Set `ForceVSync = false` by default in AMON ENB `enblocal.ini`  
+- Changed [Better Third Person Selector](https://www.nexusmods.com/skyrimspecialedition/mods/64339) hotkey to `Right Alt`  
+
 ---
 
 # TOT 4.1.1 (Updated - 04.05.2026)
