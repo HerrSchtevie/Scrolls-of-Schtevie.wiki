@@ -30,12 +30,15 @@ The actual MO2 modlist is always the authoritative reference for modlist content
 ## Additions
 
 [TRX Futanari SOS addon BnP Frostnip Skin Patch](https://www.nexusmods.com/skyrimspecialedition/mods/176687)  
+[WHEELER - Refined](https://www.nexusmods.com/skyrimspecialedition/mods/167380)  
+[For Honor Stamina System - Vokrii Patch](https://www.nexusmods.com/skyrimspecialedition/mods/174120?tab=files&file_id=740214&nmm=1)  
 
 ---
 
 ## Updates
 
-NONE
+[Tailor - An Outfit and Wig Manager](https://www.nexusmods.com/skyrimspecialedition/mods/173691) - Thanks, [Coldsun](https://www.nexusmods.com/profile/coldsun1187)!  
+[PPA - Procedural Penis Animations](https://www.nexusmods.com/skyrimspecialedition/mods/172002)  
 
 ---
 
@@ -53,6 +56,9 @@ NONE
    - `HOH - Armour WAAT Patch 5.esp`
 - Set `ForceVSync = false` by default in AMON ENB `enblocal.ini`  
 - Removed `SOS - TRX Futanari BNP Frostnip textures` in favor of [Rynfri's](https://www.nexusmods.com/profile/Rynfri) new Nexus version  
+- Changed [Better Third Person Selector](https://www.nexusmods.com/skyrimspecialedition/mods/64339) hotkey to `Right Alt` to avoid [PPA](https://www.nexusmods.com/skyrimspecialedition/mods/172002) keybind overlap  
+- Changed `accurate-penetration.toml` to require console be open AND press modifier key (`Shift`) to adjust PPA Settings  
+- Fixed [Last Seed](https://www.nexusmods.com/skyrimspecialedition/mods/56393) keybinds  
 
 ---
 
