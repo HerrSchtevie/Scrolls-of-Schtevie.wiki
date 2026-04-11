@@ -18,7 +18,7 @@ Welcome to the SOS Player Home Guide — a categorized list of recommended house
 - [The Interdimensional Chambers](#the-interdimensional-chambers)
 
 ### 🎒 Portable Homes
-- [Dwemer Storage Cube](#dwemer-storage-cube)
+- [Home in a Hat](#home-in-a-hat)
 
 ### 🌲 Vanilla+ / Minimalist Homes
 - [Eclipse Cottage](#eclipse-cottage)
@@ -193,24 +193,23 @@ Welcome to the SOS Player Home Guide — a categorized list of recommended house
 
 ---
 
-## Dwemer Storage Cube
+## Home in a Hat
 
-<img src="https://github.com/user-attachments/assets/c59f2df6-1fc2-4150-85a4-56e2c7224170" alt="image" />
+<img src="https://github.com/user-attachments/assets/a3eba05d-54d7-4f06-a1ba-1687a4e4ddf2" alt="image" />
 
-**Location:** Temple of Xrib (Sightless Pit, NW of Azura Shrine)  
-**Acquisition:** Pick up cube in Temple  
-**Vibe:** Portable minimalist Dwemer
+**Location:** Can be purchased from Spell Vendors 
+**Acquisition:** Purchase from Spell vendor in spawn in with Modex
+**Vibe:** Portable minimalist
 
 **Special Features:**
-- Portable inventory entry
+- Al crafting stations within reach
 - Named storage for all categories
-- Disease curing shrine
 
 **Pros:**
 - Ultimate utility
-- Safe to spawn replacement cube
+- Home always available in your pocket
 
-**Modpage:** https://www.nexusmods.com/skyrimspecialedition/mods/475
+**Modpage:** https://www.nexusmods.com/skyrimspecialedition/mods/81722
 
 ---
 
