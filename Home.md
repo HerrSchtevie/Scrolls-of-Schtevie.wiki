@@ -1,5 +1,3 @@
-<div align="center">
-
 # 📜 The Modding Bordello
 
 > *"Knowledge written in blood and bound in Order."*
@@ -9,6 +7,8 @@
 </div>
 
 ---
+
+<div align="center">
 
 ## ⚠️ This Wiki Is Deprecated
 
