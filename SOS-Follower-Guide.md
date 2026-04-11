@@ -26,6 +26,7 @@ This guide was written by **Tidal**, a true **Crusader of Order**. A massive tha
 - [Katana, Megara & Shale](#katana-megara--shale)
 - [Taliesin – Thalmor in Shadow](#taliesin--thalmor-in-shadow)
 - [M'rissi's Tails of Troubles](#mrissi)
+- [Sa'chil](#sa'chil)
 - [Thogra gra-Mugur](#thogra-gra-mugur)
 - [Redcap the Riekling](#redcap-the-riekling)
 - [Khajiit Will Follow](#khajiit-will-follow)
@@ -135,6 +136,17 @@ M'Rissi is intentionally *not* Essential or Protected through most of her story.
 **Location:** Intercept Thalmor Patrol transporting Khajiit prisoner outside of Whiterun to begin the quest **(Level 15 Requirement)**
 
 ![image](https://github.com/user-attachments/assets/4b8e7aa7-8e84-439b-a21e-27c37d995dfa)
+
+---
+
+### Sa'chil
+[Sa'chil](https://www.nexusmods.com/skyrimspecialedition/mods/106892)  
+Sa'chil is a Dagi-Raht Khajiit spellsword from Hammerfell. She is nimble, clever, stubborn, optimistic, and a joker.
+ She prefers to fight like an aggressive spellsword with her fire-spells, but you can always change out her weaponry!
+
+**Location:** She is found on the cliff next to Reachwind Eyrie.
+
+![image](https://github.com/user-attachments/assets/f514d155-c31f-4087-b389-13d2862654ee)  
 
 ---
 
