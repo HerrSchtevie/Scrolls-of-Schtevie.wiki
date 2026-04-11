@@ -5,11 +5,46 @@
   <img src="https://github.com/user-attachments/assets/315f0ea3-4e5e-43e2-aa18-bd92d3149698"    
 
 <p align="center">
-Welcome to the official wiki for The Modding Bordello — the central archive for all Bordello modlists.  
+# ⚠️ This Wiki Is Deprecated
 
-<p align="center">
-Each modlist has its own tailored installation guide, overview, and support resources. Choose your journey below:
+> This wiki is **no longer maintained** and may contain outdated or incorrect information.
 
+---
+
+## 🌐 The Archive Has Moved
+
+All official Bordello documentation now lives on the website:
+
+## 👉 https://themoddingbordello.com
+
+---
+
+## 📖 Use the Website Instead
+
+The website is now the **single source of truth** for:
+
+- Modlist overviews  
+- Installation guides  
+- Changelogs  
+- Support resources  
+
+---
+
+## ⚠️ Important
+
+- Do NOT rely on this wiki for current instructions  
+- Do NOT follow old setup steps from this repository  
+- Always use the website for accurate information  
+
+---
+
+The old records remain.
+
+The living Archive endures elsewhere.
+
+Thus it is written. Thus it shall be.
+
+---
 
 </div>
 
