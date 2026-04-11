@@ -19,6 +19,7 @@ This guide was written by **Tidal**, a true **Crusader of Order**. A massive tha
 ## 📚 Table of Contents
 
 ### 🎭 Story & Custom Followers
+- [Kaidan](#kaidan)
 - [Remiel](#remiel)
 - [Auri – Song of the Green](#auri--song-of-the-green)
 - [Lucien – The Scholar Companion](#lucien--the-scholar-companion)
@@ -59,6 +60,18 @@ This guide was written by **Tidal**, a true **Crusader of Order**. A massive tha
 ---
 
 ## 🎭 Story & Custom Followers
+
+### Kaidan
+[Kaidan - Immersive Features](https://kaidanmod.com/)  
+Kaidan is written to be an immersive companion or lover for your Dragonborn, reactive to quests and choices.
+
+The Modding Bordello is proudly partnered with the [Immersive Kaidan Discord server](https://discord.gg/Z5sf5sCt3m). Special thanks to [Han Shot First](https://www.nexusmods.com/profile/hanshotfirst01?gameId=1704) and her team for their continued work and support of the community.
+
+**Location:** Abandoned Prison, southwest of Windhelm.
+
+![image](https://github.com/user-attachments/assets/d918e696-e2ba-4ef6-98e0-c55e71fdbbbf)
+
+---
 
 ### Remiel
 [Remiel](https://www.nexusmods.com/skyrimspecialedition/mods/51874)  
