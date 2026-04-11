@@ -4,7 +4,7 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/315f0ea3-4e5e-43e2-aa18-bd92d3149698"    
 
-<p align="center">
+
 # ⚠️ This Wiki Is Deprecated
 
 > This wiki is **no longer maintained** and may contain outdated or incorrect information.
