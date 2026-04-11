@@ -11,6 +11,7 @@ Welcome to the SOS Player Home Guide — a categorized list of recommended house
 - [Legacy of the Dragonborn Safehouse](#legacy-of-the-dragonborn-safehouse)
 - [Aemers Refuge](#aemers-refuge)
 - [Talos' Tease](#Talos-Tease)
+- [Thur Vonun Sanctum](#Thur-Vonun-Sanctum)
 
 ### 🛖 Small to Mid-Size Homes
 - [Mirele Bismath](#mirele-bismath)
@@ -124,6 +125,29 @@ Welcome to the SOS Player Home Guide — a categorized list of recommended house
 - Home to a large selection of recruitable followers
 
 **Modpage:** https://www.nexusmods.com/skyrimspecialedition/mods/160241
+
+
+---
+
+## Thur Vonun Sanctum
+
+<img alt="Talos' Tease" src="https://github.com/user-attachments/assets/d996ea72-c506-4c94-b18c-06f1f044d14b" />
+
+**Location:** The Reach, northwest of Riften
+**Acquisition:** Walk inside  
+**Vibe:** Nordic; Falmer and Dwemer themed Fortress
+
+**Special Features:**
+- Auto-Loot Crafting System and Auto-Sort Storage System
+- Guardian Black Sabretooth Family
+- Rope Travel Devices System (Thur Traverse's Togglable)
+
+**Pros:**
+- Massive, immersive fortress style home
+- Up to 8 Follower Sleep Places
+- Tons of Storage
+
+**Modpage:** https://www.nexusmods.com/skyrimspecialedition/mods/71283
 
 ---
 
