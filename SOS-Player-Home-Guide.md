@@ -133,7 +133,7 @@ Welcome to the SOS Player Home Guide — a categorized list of recommended house
 
 <img alt="Talos' Tease" src="https://github.com/user-attachments/assets/d996ea72-c506-4c94-b18c-06f1f044d14b" />
 
-**Location:** The Reach, northwest of Riften
+**Location:** The Reach, northwest of Riften  
 **Acquisition:** Walk inside  
 **Vibe:** Nordic; Falmer and Dwemer themed Fortress
 
@@ -197,7 +197,7 @@ Welcome to the SOS Player Home Guide — a categorized list of recommended house
 
 <img src="https://github.com/user-attachments/assets/a3eba05d-54d7-4f06-a1ba-1687a4e4ddf2" alt="image" />
 
-**Location:** Can be purchased from Spell Vendors 
+**Location:** Can be purchased from Spell Vendors  
 **Acquisition:** Purchase from Spell vendor in spawn in with Modex
 **Vibe:** Portable minimalist
 
