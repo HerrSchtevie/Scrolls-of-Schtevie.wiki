@@ -106,7 +106,7 @@ Welcome to the SOS Player Home Guide — a categorized list of recommended house
 
 ## Talos' Tease
 
-## JOJ and HOH only
+## Not available in TOT or VOV
 
 <img alt="Talos' Tease" src="https://github.com/user-attachments/assets/56dd63fc-a1fc-4439-b690-262f4a642d78" />
 
@@ -270,7 +270,7 @@ Welcome to the SOS Player Home Guide — a categorized list of recommended house
 
 ## Levelers Tower
 
-## Not available in HOH
+## Not available in HOH or DOD
 
 <img src="https://github.com/user-attachments/assets/1beecf4f-32b5-403a-8482-05590e36051a" alt="image" />
 
